@@ -1,6 +1,6 @@
-# Présidentielle 2027
+# Le Carnet 27
 
-Site grand public pour comparer les programmes point par point et vérifier les propos des candidats. En préparation.
+Site grand public sur la présidentielle 2027 : comparer les programmes point par point et vérifier les propos des candidats. En préparation.
 
 > Tant que ce dépôt est public, il ne contient que du code et des exemples fictifs. Aucun brouillon éditorial n'y est déposé.
 
@@ -17,6 +17,14 @@ pnpm build      # contrôle du contenu, puis construction dans dist/
 ```
 
 `MONTRER_BROUILLONS=oui pnpm dev` affiche aussi les contenus non relus. `pnpm build` ne les contient jamais.
+
+## Direction graphique
+
+Une risographie en deux encres, définie dans `src/styles/theme.css`.
+
+- La part de rouge et de bleu d'une silhouette vient de sa place sur l'échiquier (`src/lib/echiquier.ts`).
+- Les verdicts restent à l'encre noire : aucun ne doit prendre la teinte d'un camp. Un test le contrôle.
+- Les polices (Bricolage Grotesque et Spectral, licence OFL) sont servies par le site, sans appel à un tiers.
 
 ## Contenu
 

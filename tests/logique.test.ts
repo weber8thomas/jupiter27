@@ -1,7 +1,8 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { enReserve, joursAvantVote } from '../src/lib/calendrier';
 import { citationPresente } from '../src/lib/citations';
-import { angleHachures, couleur } from '../src/lib/echiquier';
+import { parts, rayonPoint } from '../src/lib/echiquier';
 import { equilibre } from '../src/lib/equite';
 import { entreesPubliees, montrerBrouillons, publiable } from '../src/lib/publication';
 import { lireLignes, marquerRelu } from '../src/lib/relecture';
@@ -92,17 +93,22 @@ describe('équité', () => {
 });
 
 describe('échiquier', () => {
-  it('va du rouge au bleu nuit et borne les valeurs', () => {
-    expect(couleur(-3)).toEqual(couleur(0));
-    expect(couleur(12)).toEqual(couleur(10));
-    const a = (p: number) => couleur(p).trait.match(/-?[\d.]+/g)!.map(Number) as [number, number, number];
-    expect(a(0)[1]).toBeGreaterThan(0.1);
-    expect(a(10)[2]).toBeLessThan(-0.05);
+  it('mélange les deux encres selon la place et borne les valeurs', () => {
+    expect(parts(0)).toEqual({ rouge: 1, bleu: 0 });
+    expect(parts(5)).toEqual({ rouge: 0.5, bleu: 0.5 });
+    expect(parts(12)).toEqual(parts(10));
+    expect(parts(-3)).toEqual(parts(0));
   });
-  it('donne une couleur différente à chaque place, sans vert', () => {
-    const places = Array.from({ length: 21 }, (_, i) => couleur(i / 2).trait);
-    expect(new Set(places).size).toBe(21);
-    for (const p of places) expect(Number(p.match(/-?[\d.]+/g)![1])).toBeGreaterThan(-0.06);
-    expect(new Set([0, 2, 4, 6, 8, 10].map(angleHachures)).size).toBe(6);
+  it('traite la gauche et la droite en miroir', () => {
+    for (const p of [0, 1.5, 3, 4.5]) expect(parts(p).rouge).toBeCloseTo(parts(10 - p).bleu, 10);
+  });
+  it('donne des points plus gros quand la part augmente, jusqu’à l’aplat', () => {
+    const rayons = [0.1, 0.3, 0.5, 0.7, 0.9, 1].map((p) => rayonPoint(p, 6));
+    expect(rayons).toEqual([...rayons].sort((a, b) => a - b));
+    expect(new Set(rayons).size).toBe(6);
+    expect(rayons.at(-1)!).toBeGreaterThan(3);
+  });
+  it('ne donne jamais à un verdict l’encre d’un camp', () => {
+    expect(readFileSync('src/components/Verdict.astro', 'utf8')).not.toMatch(/rouge|bleu|text-encre|#[0-9a-f]{3}/i);
   });
 });

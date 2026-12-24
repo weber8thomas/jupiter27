@@ -19,6 +19,14 @@ const { titre, description } = Astro.props;
     <title>{titre}</title>
   </head>
   <body class="bg-papier text-encre min-h-dvh font-serif text-lg leading-normal">
-    <slot />
+    <div class="mx-auto flex max-w-[1200px] flex-col gap-10 px-5 pt-6 pb-12 sm:px-10">
+      <header>
+        <a href="/" class="font-titre text-bleu block text-[clamp(3.1rem,17vw,14.5rem)] leading-[0.84] font-extrabold tracking-[-0.045em] whitespace-nowrap no-underline [text-shadow:0.035em_0.03em_0_var(--color-rouge-pale)]">
+          Le Carnet 27
+        </a>
+        <div aria-hidden="true" class="bg-bleu border-rouge mt-6 h-3 border-b-4"></div>
+      </header>
+      <slot />
+    </div>
   </body>
 </html>

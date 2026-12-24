@@ -1,21 +1,34 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque/opsz.css';
+@import '@fontsource/spectral/latin-400.css';
+@import '@fontsource/spectral/latin-400-italic.css';
+@import '@fontsource/spectral/latin-600.css';
 
 /*
- * Jetons communs aux trois directions graphiques. Les polices et la palette
- * définitives arrivent avec le choix de la direction. Les couleurs politiques
- * ne sont pas ici : elles se calculent depuis la position (src/lib/echiquier.ts).
+ * Le Carnet 27 : une risographie en deux encres.
+ * Le rouge et le bleu portent l'échiquier et l'habillage. Le noir porte les verdicts, et eux seuls.
  */
 @theme {
-  --color-papier: #f8f2e2;
-  --color-carte: #fffcf3;
-  --color-encre: #1b1a17;
-  --color-encre-douce: #57523f;
-  --color-surligneur: #fbe08f;
-  --color-vrai: #1e6b3a;
-  --color-plutot-vrai: #4f6412;
-  --color-trompeur: #8f4a00;
-  --color-faux: #a3132a;
-  --color-inverifiable: #57523f;
+  --font-titre: 'Bricolage Grotesque Variable', sans-serif;
+  --font-serif: Spectral, Georgia, serif;
+
+  --color-papier: #f3f4ef;
+  --color-carte: #fbfbf7;
+  --color-encre: #1a2b66;
+  --color-encre-douce: #4a5580;
+  --color-filet: #a9b4d8;
+  --color-bleu: #22409a;
+  --color-rouge: #d5332a;
+  --color-rouge-pale: #f08078;
+  --color-noir: #16181f;
+}
+
+@utility trame-claire {
+  background: radial-gradient(var(--color-noir) 1.2px, transparent 1.5px) 0 0 / 6px 6px;
+}
+
+@utility trame-dense {
+  background: radial-gradient(var(--color-noir) 2.3px, transparent 2.6px) 0 0 / 6px 6px;
 }
 
 @layer base {
