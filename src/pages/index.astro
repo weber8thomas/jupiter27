@@ -1,0 +1,28 @@
+---
+import Page from '../layouts/Page.astro';
+import { joursAvantVote } from '../lib/calendrier';
+import { lire } from '../lib/contenu';
+
+const vote = joursAvantVote(new Date());
+const verifications = (await lire('verifications')).sort((a, b) => b.data.date.localeCompare(a.data.date));
+---
+
+<Page titre="Présidentielle 2027" description="Comparer les programmes et vérifier les propos des candidats.">
+  <main class="mx-auto flex max-w-2xl flex-col gap-6 px-5 py-16">
+    <h1 class="text-5xl leading-none font-bold">Site en préparation</h1>
+    <p>Il permettra de comparer les programmes point par point et de vérifier les propos des candidats, sources à l'appui.</p>
+    {vote && <p><mark class="bg-surligneur px-2">Tour {vote.tour} dans {vote.jours} jours</mark></p>}
+    {
+      verifications.length > 0 && (
+        <ul class="flex flex-col gap-4">
+          {verifications.map(({ data }) => (
+            <li class="bg-carte border-encre border-2 p-4">
+              <p class="font-bold">« {data.citation} »</p>
+              <p>{data.resume}</p>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </main>
+</Page>

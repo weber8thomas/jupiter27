@@ -1,0 +1,24 @@
+---
+import '../styles/theme.css';
+
+interface Props {
+  titre: string;
+  description: string;
+}
+const { titre, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Retiré le jour de l'ouverture. -->
+    <meta name="robots" content="noindex" />
+    <meta name="description" content={description} />
+    <title>{titre}</title>
+  </head>
+  <body class="bg-papier text-encre min-h-dvh font-serif text-lg leading-normal">
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,259 @@
+import { z } from 'astro/zod';
+
+/**
+ * Les règles éditoriales du site, écrites sous forme de schémas.
+ * Tout fichier de contenu passe par ici : une source manquante ou un statut
+ * juridique absent bloque la construction du site.
+ */
+
+const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'minuscules, chiffres et tirets uniquement');
+/** Astro lit une date YAML sans guillemets comme un objet Date, le script de contrôle comme un texte : on accepte les deux. */
+const jour = z.preprocess((v) => (v instanceof Date && !Number.isNaN(v.valueOf()) ? v.toISOString().slice(0, 10) : v), z.iso.date());
+const adresse = z.url({ protocol: /^https$/ });
+const texte = (max: number) => z.string().trim().min(1).max(max);
+
+export const TYPES_SOURCE = ['primaire', 'presse', 'verification', 'candidat'] as const;
+
+export const schemaSource = z.strictObject({
+  titre: texte(200),
+  editeur: texte(100),
+  url: adresse,
+  /** primaire : document officiel ou statistique publique ; candidat : programme, discours, site de campagne. */
+  type: z.enum(TYPES_SOURCE),
+  publieLe: jour.optional(),
+  consulteLe: jour,
+});
+export type Source = z.infer<typeof schemaSource>;
+
+const editeurs = (sources: Source[]) => new Set(sources.map((s) => s.editeur.trim().toLocaleLowerCase('fr')));
+
+/** Un contenu sans relecture humaine ne sort jamais en production (voir publication.ts). */
+export const STATUTS = ['brouillon', 'a_relire', 'relu'] as const;
+
+const relisible = {
+  statut: z.enum(STATUTS),
+  relecture: z.strictObject({ par: texte(80), le: jour }).optional(),
+};
+
+type Relisible = { statut: (typeof STATUTS)[number]; relecture?: { par: string; le: string } | undefined };
+type Contexte = { addIssue: (probleme: { code: 'custom'; message: string; path: (string | number)[] }) => void };
+
+function verifierRelecture(entree: Relisible, ctx: Contexte) {
+  if (entree.statut === 'relu' && !entree.relecture)
+    ctx.addIssue({ code: 'custom', message: 'un contenu « relu » indique qui l’a relu et quand', path: ['relecture'] });
+  if (entree.statut !== 'relu' && entree.relecture)
+    ctx.addIssue({ code: 'custom', message: 'une relecture est renseignée mais le statut n’est pas « relu »', path: ['statut'] });
+}
+
+/* ---------- Thèmes ---------- */
+
+export const NB_THEMES = 15;
+export const NB_POINTS = 6;
+
+export const schemaTheme = z
+  .strictObject({
+    nom: texte(40),
+    ordre: z.int().min(1).max(NB_THEMES),
+    points: z
+      .array(z.strictObject({ id: slug, titre: texte(60), question: texte(160).endsWith('?', 'une question finit par « ? »') }))
+      .length(NB_POINTS),
+    ...relisible,
+  })
+  .superRefine((theme, ctx) => {
+    verifierRelecture(theme, ctx);
+    if (new Set(theme.points.map((p) => p.id)).size !== theme.points.length)
+      ctx.addIssue({ code: 'custom', message: 'deux points portent le même identifiant', path: ['points'] });
+  });
+
+/* ---------- Positions : un fichier par point, une case par candidat ---------- */
+
+export const schemaCase = z
+  .discriminatedUnion('etat', [
+    z.strictObject({
+      etat: z.literal('publiee'),
+      candidat: slug,
+      resume: texte(220),
+      detail: texte(1200).optional(),
+      citation: texte(600),
+      /** Regroupe les réponses proches dans la vue « tous sur un point ». */
+      groupe: texte(80),
+      sources: z.array(schemaSource).min(1),
+      ...relisible,
+    }),
+    z.strictObject({
+      etat: z.literal('non_publiee'),
+      candidat: slug,
+      chercheLe: jour,
+      ...relisible,
+    }),
+  ])
+  .superRefine((c, ctx) => verifierRelecture(c, ctx));
+
+export const schemaPosition = z
+  .strictObject({ theme: slug, point: slug, cases: z.array(schemaCase).min(1) })
+  .superRefine((position, ctx) => {
+    if (new Set(position.cases.map((c) => c.candidat)).size !== position.cases.length)
+      ctx.addIssue({ code: 'custom', message: 'un candidat apparaît deux fois sur ce point', path: ['cases'] });
+  });
+
+/* ---------- Candidats ---------- */
+
+export const STATUTS_JURIDIQUES = [
+  'enquete_en_cours',
+  'mise_en_examen',
+  'renvoi_devant_le_tribunal',
+  'classement_sans_suite',
+  'non_lieu',
+  'relaxe',
+  'condamnation_non_definitive',
+  'condamnation_definitive',
+] as const;
+
+export const schemaAffaire = z
+  .strictObject({
+    titre: texte(120),
+    statutJuridique: z.enum(STATUTS_JURIDIQUES),
+    resume: texte(800),
+    sources: z.array(schemaSource).min(1),
+    controleLe: jour,
+    ...relisible,
+  })
+  .superRefine((affaire, ctx) => {
+    verifierRelecture(affaire, ctx);
+    const officielle = affaire.sources.some((s) => s.type === 'primaire');
+    const presse = editeurs(affaire.sources.filter((s) => s.type === 'presse')).size;
+    if (!officielle && presse < 2)
+      ctx.addIssue({ code: 'custom', message: 'il faut une source officielle ou deux médias différents', path: ['sources'] });
+  });
+
+const fait = z
+  .strictObject({ titre: texte(140), detail: texte(600).optional(), date: texte(40).optional(), sources: z.array(schemaSource).min(1), ...relisible })
+  .superRefine((f, ctx) => verifierRelecture(f, ctx));
+
+export const schemaCandidat = z
+  .strictObject({
+    prenom: texte(60),
+    nom: texte(60),
+    parti: texte(80),
+    sigle: texte(12),
+    candidature: z.enum(['declaree', 'officielle', 'retiree']),
+    echiquier: z.strictObject({
+      /** 0 : le plus à gauche, 10 : le plus à droite. */
+      position: z.number().min(0).max(10),
+      /** Vrai quand aucune enquête ne couvre le parti et que la place vient de la nuance officielle. */
+      estimation: z.boolean(),
+      sources: z.array(schemaSource).min(1),
+      seDit: z.strictObject({ citation: texte(200), source: schemaSource }).optional(),
+    }),
+    portrait: z
+      .strictObject({ fichier: texte(200), auteurPhoto: texte(120), licence: texte(60), urlPhoto: adresse, methode: z.enum(['script', 'ia']) })
+      .optional(),
+    parcours: z.array(fait).default([]),
+    votes: z
+      .array(
+        z
+          .strictObject({
+            texte: texte(200),
+            date: jour,
+            chambre: z.enum(['assemblee', 'senat', 'parlement_europeen']),
+            vote: z.enum(['pour', 'contre', 'abstention', 'absence']),
+            voteDuGroupe: z.enum(['pour', 'contre', 'abstention', 'partage']).optional(),
+            scrutin: adresse,
+            ...relisible,
+          })
+          .superRefine((v, ctx) => verifierRelecture(v, ctx)),
+      )
+      .default([]),
+    changements: z
+      .array(
+        z
+          .strictObject({
+            sujet: texte(120),
+            avant: z.strictObject({ annee: z.int().min(1970).max(2027), position: texte(300), source: schemaSource }),
+            apres: z.strictObject({ annee: z.int().min(1970).max(2027), position: texte(300), source: schemaSource }),
+            explication: texte(400).optional(),
+            ...relisible,
+          })
+          .superRefine((c, ctx) => {
+            verifierRelecture(c, ctx);
+            if (c.avant.annee >= c.apres.annee)
+              ctx.addIssue({ code: 'custom', message: 'la position d’avant doit être antérieure', path: ['avant', 'annee'] });
+          }),
+      )
+      .default([]),
+    affaires: z.array(schemaAffaire).default([]),
+    resultats: z
+      .array(
+        z
+          .strictObject({ scrutin: texte(120), annee: z.int().min(1970).max(2027), tour: z.enum(['1', '2']), score: z.number().min(0).max(100), sources: z.array(schemaSource).min(1), ...relisible })
+          .superRefine((r, ctx) => verifierRelecture(r, ctx)),
+      )
+      .default([]),
+    patrimoine: z.array(fait).default([]),
+    equipe: z.array(fait).default([]),
+    textes: z.array(fait).default([]),
+    ...relisible,
+  })
+  .superRefine((candidat, ctx) => verifierRelecture(candidat, ctx));
+
+/* ---------- Interviews ---------- */
+
+export const schemaInterview = z
+  .strictObject({
+    media: texte(80),
+    emission: texte(120).optional(),
+    date: jour,
+    invite: texte(120),
+    candidat: slug,
+    url: adresse,
+    video: z.strictObject({ plateforme: z.literal('youtube'), id: z.string().regex(/^[\w-]{11}$/), integrable: z.boolean() }).optional(),
+    ...relisible,
+  })
+  .superRefine((i, ctx) => verifierRelecture(i, ctx));
+
+/* ---------- Vérifications ---------- */
+
+export const VERDICTS = ['vrai', 'plutot_vrai', 'trompeur', 'faux', 'inverifiable'] as const;
+
+export const schemaVerification = z
+  .strictObject({
+    date: jour,
+    candidat: slug,
+    auteur: texte(120),
+    interview: slug.optional(),
+    /** Mots exacts, retrouvés dans la page `pageCitation` par le contrôle automatique. */
+    citation: texte(600),
+    pageCitation: adresse,
+    minutage: z.int().min(0).optional(),
+    verdict: z.enum(VERDICTS),
+    /** Analyse refaite sans voir le premier verdict. */
+    secondAvis: z.strictObject({ verdict: z.enum(VERDICTS), remarque: texte(600).optional() }),
+    resume: texte(300),
+    explication: texte(3000),
+    sources: z.array(schemaSource).min(1),
+    corrections: z.array(z.strictObject({ date: jour, texte: texte(600) })).default([]),
+    ...relisible,
+  })
+  .superRefine((v, ctx) => {
+    verifierRelecture(v, ctx);
+    if (v.verdict === 'inverifiable') return;
+    if (editeurs(v.sources).size < 2)
+      ctx.addIssue({ code: 'custom', message: 'il faut deux sources indépendantes', path: ['sources'] });
+    if (!v.sources.some((s) => s.type === 'primaire'))
+      ctx.addIssue({ code: 'custom', message: 'il faut au moins une source primaire', path: ['sources'] });
+  });
+
+export type Theme = z.infer<typeof schemaTheme>;
+export type Position = z.infer<typeof schemaPosition>;
+export type Candidat = z.infer<typeof schemaCandidat>;
+export type Interview = z.infer<typeof schemaInterview>;
+export type Verification = z.infer<typeof schemaVerification>;
+
+export const SCHEMAS = {
+  candidats: schemaCandidat,
+  themes: schemaTheme,
+  positions: schemaPosition,
+  interviews: schemaInterview,
+  verifications: schemaVerification,
+} as const;
+export type NomCollection = keyof typeof SCHEMAS;

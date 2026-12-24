@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+/*
+ * Jetons communs aux trois directions graphiques. Les polices et la palette
+ * définitives arrivent avec le choix de la direction. Les couleurs politiques
+ * ne sont pas ici : elles se calculent depuis la position (src/lib/echiquier.ts).
+ */
+@theme {
+  --color-papier: #f8f2e2;
+  --color-carte: #fffcf3;
+  --color-encre: #1b1a17;
+  --color-encre-douce: #57523f;
+  --color-surligneur: #fbe08f;
+  --color-vrai: #1e6b3a;
+  --color-plutot-vrai: #4f6412;
+  --color-trompeur: #8f4a00;
+  --color-faux: #a3132a;
+  --color-inverifiable: #57523f;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-encre);
+    outline-offset: 3px;
+  }
+}
