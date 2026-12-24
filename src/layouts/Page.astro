@@ -46,7 +46,8 @@ const PIED = [
     }
     <div class="mx-auto flex max-w-[1200px] flex-col gap-10 px-5 pt-5 pb-28 sm:px-10">
       <header class="flex flex-col gap-2">
-        <div class:list={['flex flex-wrap items-end justify-between gap-x-7 gap-y-1', une && 'flex-row-reverse']}>
+        <!-- Au-dessus du grand titre : ses lettres débordent de leur ligne et capteraient les clics. -->
+        <div class:list={['relative z-1 flex flex-wrap items-end justify-between gap-x-7 gap-y-1', une && 'flex-row-reverse']}>
           {
             !une && (
               <a href="/" class="font-titre text-bleu hover:text-bleu block text-[clamp(2.4rem,4.6vw,3.6rem)] leading-[0.9] font-extrabold tracking-[-0.045em] whitespace-nowrap no-underline [text-shadow:0.035em_0.03em_0_var(--color-rouge-pale)]">

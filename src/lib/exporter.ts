@@ -8,11 +8,12 @@ export function relativiser(html: string, fichier: string): string {
   const base = posix.dirname(fichier);
   const relatif = (adresse: string) => {
     const [chemin = '', ancre] = adresse.split('#');
-    const cible = chemin === '/' ? 'index.html' : chemin.slice(1) + (extname(chemin) ? '' : '.html');
+    const cible = chemin === '/' ? 'accueil.html' : chemin.slice(1) + (extname(chemin) ? '' : '.html');
     return (posix.relative(base, cible) || posix.basename(cible)) + (ancre === undefined ? '' : `#${ancre}`);
   };
   const racine = posix.relative(base, '.');
   return html
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8"><script src="${relatif('/apercu.js')}" data-page="${fichier}"></script>`)
     .replace(/\b(href|src|component-url|renderer-url)="(\/(?!\/)[^"]*)"/g, (_, attribut: string, adresse: string) => {
       const r = relatif(adresse);
       return `${attribut}="${attribut.endsWith('-url') && !r.startsWith('.') ? `./${r}` : r}"`;
@@ -21,4 +22,4 @@ export function relativiser(html: string, fichier: string): string {
 }
 
 /** Les feuilles de style et leurs polices sont dans le même dossier. */
-export const relativiserCss = (css: string) => css.replace(/url\((["']?)\/_astro\//g, 'url($1./');
+export const relativiserCss = (css: string) => css.replace(/url\((["']?)\/fichiers\//g, 'url($1./');

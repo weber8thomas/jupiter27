@@ -27,6 +27,14 @@ for (const chemin of PAGES)
     expect(vues).toEqual([]);
   });
 
+test('le menu de l’accueil mène à chaque rubrique', async ({ page }) => {
+  for (const [nom, titre] of [['Candidats', 'Les candidats, de gauche à droite'], ['Comparer', 'Comparer'], ['Thèmes', '15 thèmes, 90 questions'], ['Vérifications', 'Vrai ou faux ?'], ['Interviews', 'Les interviews']] as const) {
+    await page.goto('/');
+    await page.getByRole('navigation', { name: 'Rubriques' }).getByRole('link', { name: nom }).click();
+    await expect(page.getByRole('heading', { level: 1, name: titre })).toBeVisible();
+  }
+});
+
 test('comparer trois candidats, filtrer, partager, revenir', async ({ page }) => {
   await page.goto('/candidats/exemple');
   await page.getByRole('button', { name: 'Ajouter à mon carnet' }).click();

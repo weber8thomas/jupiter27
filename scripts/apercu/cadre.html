@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Le Carnet 27</title>
+    <meta name="claude:search" content="Préversion privée d'un site sur la présidentielle 2027. On y compare les programmes point par point, on lit la fiche de chaque candidat et des vérifications de propos, avec les sources. Style de journal imprimé en deux encres, rouge et bleue." />
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #f3f4ef; }
+      iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+      iframe[hidden] { display: block; visibility: hidden; }
+    </style>
+  </head>
+  <body>
+    <noscript>La préversion a besoin de JavaScript.</noscript>
+    <script>
+      {
+        // Nom court d'une page dans l'adresse : lettres, chiffres et tirets seulement.
+        const PAGES = new Map(/*PAGES*/);
+        const NOMS = new Map([...PAGES].map(([nom, page]) => [page, nom]));
+        const versNom = (adresse) => {
+          const [page, ancre] = adresse.split('#');
+          return (NOMS.get(page) ?? 'accueil') + (ancre ? `---${ancre}` : '');
+        };
+        const versPage = (nom) => {
+          const [debut, ...ancre] = nom.split('---');
+          return (PAGES.get(debut) ?? 'accueil.html') + (ancre.length ? `#${ancre.join('---')}` : '');
+        };
+        let affiche = '';
+        let cadre;
+        const ouvrir = (adresse) => {
+          affiche = versNom(adresse);
+          const suivant = document.createElement('iframe');
+          suivant.title = 'Le Carnet 27';
+          suivant.hidden = Boolean(cadre);
+          suivant.src = versPage(affiche);
+          const ancien = cadre;
+          suivant.addEventListener('load', () => {
+            suivant.hidden = false;
+            ancien?.remove();
+          }, { once: true });
+          document.body.append(suivant);
+          cadre = suivant;
+        };
+        const noter = () => {
+          if (location.hash.slice(1) !== affiche) location.hash = affiche;
+        };
+        addEventListener('message', (e) => {
+          if (e.source !== cadre?.contentWindow || !e.data?.carnet) return;
+          if (e.data.carnet === 'aller') ouvrir(String(e.data.page));
+          else affiche = versNom(String(e.data.page));
+          noter();
+        });
+        addEventListener('hashchange', () => {
+          const nom = location.hash.slice(1) || 'accueil';
+          if (nom !== affiche) ouvrir(versPage(nom));
+        });
+        ouvrir(versPage(location.hash.slice(1) || 'accueil'));
+      }
+    </script>
+  </body>
+</html>

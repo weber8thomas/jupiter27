@@ -143,13 +143,13 @@ describe('état de la page Comparer', () => {
 
 describe('préversion', () => {
   it('rend les liens relatifs depuis n’importe quel dossier', () => {
-    const page = '<html data-racine="/" data-ext=""><a href="/">x</a><a href="/themes/sante#a">x</a><a href="https://a.example/b">x</a><img src="/portraits/un.webp"><i component-url="/_astro/c.js"></i>';
-    expect(relativiser(page, 'candidats/un.html')).toBe('<html data-racine="../" data-ext=".html" data-video="lien"><a href="../index.html">x</a><a href="../themes/sante.html#a">x</a><a href="https://a.example/b">x</a><img src="../portraits/un.webp"><i component-url="../_astro/c.js"></i>');
+    const page = '<html data-racine="/" data-ext=""><a href="/">x</a><a href="/themes/sante#a">x</a><a href="https://a.example/b">x</a><img src="/portraits/un.webp"><i component-url="/fichiers/c.js"></i>';
+    expect(relativiser(page, 'candidats/un.html')).toBe('<html data-racine="../" data-ext=".html" data-video="lien"><a href="../accueil.html">x</a><a href="../themes/sante.html#a">x</a><a href="https://a.example/b">x</a><img src="../portraits/un.webp"><i component-url="../fichiers/c.js"></i>');
     expect(relativiser(page, 'comparer.html')).toContain('data-racine="" data-ext=".html"');
-    expect(relativiser(page, 'comparer.html')).toContain('component-url="./_astro/c.js"');
+    expect(relativiser(page, 'comparer.html')).toContain('component-url="./fichiers/c.js"');
   });
   it('trouve les polices à côté de la feuille de style', () => {
-    expect(relativiserCss('src:url(/_astro/a.woff2)')).toBe('src:url(./a.woff2)');
+    expect(relativiserCss('src:url(/fichiers/a.woff2)')).toBe('src:url(./a.woff2)');
   });
 });
 
