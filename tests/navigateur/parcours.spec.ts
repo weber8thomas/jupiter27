@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 
-const PAGES = ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes', '/themes/theme-1', '/verifications', '/verifications/2027-01-05/propos-1', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales'];
+const PAGES = ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes', '/themes/theme-1', '/verifications', '/verifications/2027-01-05/propos-1', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales', '/404'];
 
 const externes = (page: Page) => {
   const vues: string[] = [];
@@ -46,7 +46,7 @@ test('sur téléphone, le menu reste au pouce et compte la sélection', async ({
     const cadre = (await lien.boundingBox())!;
     expect(Math.min(cadre.width, cadre.height)).toBeGreaterThanOrEqual(44);
   }
-  await page.getByRole('button', { name: 'Ajouter à mon carnet' }).click();
+  await page.getByRole('button', { name: 'Ajouter à ma sélection' }).click();
   await expect(page.locator('#barre-carnet')).toBeHidden();
   await expect(menu.locator('[data-badge]')).toHaveText('1');
   await menu.getByRole('link', { name: /Comparer/ }).click();
@@ -83,9 +83,9 @@ test('une carte d’interview est un seul grand lien', async ({ page }) => {
 
 test('comparer trois candidats, filtrer, partager, revenir', async ({ page }) => {
   await page.goto('/candidats/exemple');
-  await page.getByRole('button', { name: 'Ajouter à mon carnet' }).click();
+  await page.getByRole('button', { name: 'Ajouter à ma sélection' }).click();
   await page.goto('/candidats/temoin');
-  await page.getByRole('button', { name: 'Ajouter à mon carnet' }).click();
+  await page.getByRole('button', { name: 'Ajouter à ma sélection' }).click();
   await page.locator('a[data-comparer]:visible').last().click();
 
   await expect(page).toHaveURL(/#choix--exemple--temoin$/);
@@ -116,6 +116,29 @@ test('un geste fait pendant le chargement n’est pas perdu', async ({ page }) =
   await page.getByRole('button', { name: 'Exemple' }).click();
   await page.getByRole('button', { name: 'Témoin' }).click();
   await expect(page).toHaveURL(/--exemple--temoin$/);
+});
+
+test('l’accueil suit la date du jour, même si le site n’a pas été reconstruit', async ({ page }) => {
+  const lire = async (date: string) => {
+    await page.clock.setFixedTime(new Date(date));
+    await page.goto('/');
+    return { theme: await page.getByLabel('Choisir un thème').inputValue(), duel: await page.getByLabel('Premier candidat').inputValue() };
+  };
+  const veille = await lire('2027-04-10T10:00:00Z');
+  await expect(page.getByText('Premier tour demain')).toBeVisible();
+  await expect(page.locator('[data-question]:not([hidden])')).toHaveCount(1);
+  const jourMeme = await lire('2027-04-11T10:00:00Z');
+  await expect(page.getByText('Premier tour aujourd’hui')).toBeVisible();
+  expect(jourMeme).not.toEqual(veille);
+  await lire('2027-05-10T10:00:00Z');
+  await expect(page.locator('[data-rebours]')).toHaveCount(0);
+});
+
+test('une adresse inconnue mène à une page utile', async ({ page }) => {
+  const reponse = await page.goto('/candidats/personne');
+  expect(reponse?.status()).toBe(404);
+  await page.getByRole('link', { name: 'Revenir à l’accueil' }).click();
+  await expect(page).toHaveURL(/\/$/);
 });
 
 test('le titre d’une question n’est pas caché par la barre du thème', async ({ page }) => {

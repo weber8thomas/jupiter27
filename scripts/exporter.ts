@@ -9,6 +9,8 @@ import { relativiser, relativiserCss } from '../src/lib/exporter';
 const [depuis = 'dist', vers = 'preversion'] = process.argv.slice(2);
 rmSync(vers, { recursive: true, force: true });
 cpSync(depuis, vers, { recursive: true });
+// Réglages d'hébergeur et de moteur de recherche : sans objet dans une page privée.
+for (const f of ['_headers', 'robots.txt', 'plan-du-site.xml', 'partage.png', 'icone.png', '404.html']) rmSync(join(vers, f), { force: true });
 renameSync(join(vers, 'index.html'), join(vers, 'accueil.html'));
 
 const pages: [nom: string, page: string][] = [];

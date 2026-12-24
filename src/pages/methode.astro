@@ -3,6 +3,7 @@ import Echiquier from '../components/Echiquier.astro';
 import Page from '../layouts/Page.astro';
 import { lireCandidats, lireVerifications } from '../lib/contenu';
 import { equilibre } from '../lib/equite';
+import { NOM } from '../lib/site';
 import { VERDICTS } from '../lib/schemas';
 import { dateLongue } from '../lib/texte';
 import { NOMS_VERDICTS, SENS_VERDICTS } from '../lib/verdicts';
@@ -17,9 +18,9 @@ const SIGNAUX = { ok: '', trop: 'plus que les autres', trop_peu: 'moins que les 
 const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight';
 ---
 
-<Page titre="Méthode" description="Comment Le Carnet 27 choisit, vérifie et présente ses informations.">
+<Page titre="Méthode" description={`Comment ${NOM} choisit, vérifie et présente ses informations.`}>
   <section class="flex max-w-3xl flex-col gap-5">
-    <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Comment ce carnet est fait</h1>
+    <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Comment ce site est fait</h1>
     <p class="text-xl">Des intelligences artificielles écrivent les textes à partir de sources publiques. D’autres les contrôlent. Aucune personne ne les relit : des erreurs restent possibles. La source est toujours à côté, pour vérifier vous-même.</p>
   </section>
 
@@ -97,9 +98,18 @@ const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabo
   </section>
 
   <section class="rubrique">
+    <h2 class={H2}>D’où vient le nom</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      <p>Du face-à-face télévisé du 28 avril 1988, entre les deux tours. Jacques Chirac demande à François Mitterrand s’il peut contester sa version « en me regardant dans les yeux ». Réponse : « Dans les yeux, je la conteste. »</p>
+      <p>Deux personnes affirment le contraire, avec la même assurance. Le ton ne dit pas qui a raison : il faut aller voir les sources.</p>
+      <p><a href="https://www.elysee.fr/francois-mitterrand/1988/04/28/face-a-face-televise-entre-mm-francois-mitterrand-et-jacques-chirac-lors-de-la-campagne-electorale-pour-le-second-tour-de-lelection-presidentielle-paris-jeudi-28-avril-1988">Lire le débat en entier sur le site de l’Élysée</a></p>
+    </div>
+  </section>
+
+  <section class="rubrique">
     <h2 class={H2}>Votre vie privée</h2>
     <div class="flex max-w-[68ch] flex-col gap-4">
-      <p>« Mon carnet » reste dans votre navigateur. Il n’est envoyé à personne. Le site n’a ni compte, ni publicité, ni mesure d’audience.</p>
+      <p>Votre sélection de candidats reste dans votre navigateur. Elle n’est envoyée à personne. Le site n’a ni compte, ni publicité, ni mesure d’audience.</p>
       <p>Une vidéo ne contacte YouTube qu’après votre clic.</p>
     </div>
   </section>

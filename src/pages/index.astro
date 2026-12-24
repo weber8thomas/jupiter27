@@ -8,13 +8,14 @@ import Titre from '../components/Titre.astro';
 import Verdict from '../components/Verdict.astro';
 import Page from '../layouts/Page.astro';
 import { faceAFace, questions, rang } from '../lib/accueil';
-import { ECHEANCES, joursAvantVote } from '../lib/calendrier';
+import { compteARebours, ECHEANCES } from '../lib/calendrier';
 import { casePubliee, groupes, lireCandidats, lireInterviews, lirePositions, lireThemes, lireVerifications } from '../lib/contenu';
 import { BLOCS } from '../lib/echiquier';
+import { NOM } from '../lib/site';
 import { dateCourte, soude, typo } from '../lib/texte';
 
 const maintenant = new Date();
-const vote = joursAvantVote(maintenant);
+const vote = compteARebours(maintenant);
 const jour = rang(maintenant);
 const candidats = await lireCandidats();
 const themes = await lireThemes();
@@ -26,18 +27,18 @@ const verifications = (await lireVerifications()).slice(0, 5);
 const interviews = (await lireInterviews()).slice(0, 4);
 ---
 
-<Page une titre="Le Carnet 27" description="Présidentielle 2027 : comparer les programmes et vérifier les propos des candidats.">
+<Page une titre={NOM} description="Présidentielle 2027 : comparer les programmes et vérifier les propos des candidats.">
   {
     vote && (
-      <p slot="date" class="font-titre text-base leading-tight font-bold md:order-last md:basis-full md:pb-1">
-        {vote.tour === 1 ? 'Premier' : 'Second'} tour dans {vote.jours} jours
+      <p slot="date" data-rebours class="font-titre text-base leading-tight font-bold mt-2 md:order-last md:basis-full md:pb-1">
+        {vote}
       </p>
     )
   }
 
   {
     liste.length > 0 ? (
-      <section data-questions class="-mt-8 flex flex-col md:-mt-10">
+      <section data-questions data-jour={jour} class="-mt-8 flex flex-col md:-mt-10">
         <div class="pleine-largeur text-carte flex flex-wrap items-center justify-between gap-x-8 gap-y-3 pt-5 [--aplat:var(--color-bleu)] md:pt-8">
           <h1 class="font-titre text-xl leading-tight font-bold md:text-2xl">Qui propose quoi ?</h1>
           <div class="font-titre flex min-w-0 flex-[1_1_18rem] gap-2 md:max-w-md">
@@ -118,7 +119,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
 
   {
     duel && (
-      <section data-duel class="rubrique">
+      <section data-duel data-jour={jour} class="rubrique">
         <Titre>Face à face</Titre>
         <div class="grid grid-cols-2">
           {duel.map((choisi, i) => (

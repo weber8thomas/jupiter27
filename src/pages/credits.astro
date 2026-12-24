@@ -1,6 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 import { lireCandidats } from '../lib/contenu';
+import { NOM } from '../lib/site';
 
 const portraits = (await lireCandidats()).filter((c) => c.portrait);
 /** Le texte des licences courantes : les Creative Commons demandent d’en donner le lien. */
@@ -12,7 +13,7 @@ const LICENCES: Record<string, string> = {
 const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight';
 ---
 
-<Page titre="Crédits" description="Photos, données et polices utilisées par Le Carnet 27.">
+<Page titre="Crédits" description={`Photos, données et polices utilisées par ${NOM}.`}>
   <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Crédits</h1>
   {
     portraits.length > 0 && (

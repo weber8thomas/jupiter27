@@ -1,0 +1,6 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+
+/fichiers/*
+  Cache-Control: public, max-age=31536000, immutable
