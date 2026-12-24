@@ -1,3 +1,5 @@
+import { faceAFace, rang } from '../lib/accueil';
+import { compteARebours } from '../lib/calendrier';
 import { basculer, ecrireCarnet, lien, lireCarnet, suivreCarnet } from './carnet';
 
 const NOMS: Record<string, string> = {};
@@ -72,6 +74,15 @@ if (onglets) {
   montrer();
 }
 
+/* Accueil : le site n'est pas reconstruit tous les jours, mais ce qui dépend de la date doit rester juste. */
+const jour = rang(new Date());
+const rebours = document.querySelector<HTMLElement>('[data-rebours]');
+if (rebours) {
+  const texte = compteARebours(new Date());
+  if (texte) rebours.textContent = texte;
+  else rebours.remove();
+}
+
 /* Accueil : une question à la fois, et la réponse de la personne touchée. */
 const zone = document.querySelector<HTMLElement>('[data-questions]');
 if (zone) {
@@ -81,6 +92,7 @@ if (zone) {
     for (const c of cartes) c.hidden = c.dataset['question'] !== id;
     choix.value = id;
   };
+  if (zone.dataset['jour'] !== String(jour)) montrer(cartes[jour % cartes.length]!.dataset['question']!);
   choix.addEventListener('change', () => montrer(choix.value));
   zone.querySelector('[data-suivante]')!.addEventListener('click', () => {
     const i = cartes.findIndex((c) => !c.hidden);
@@ -110,6 +122,8 @@ if (zone) {
 const duel = document.querySelector<HTMLElement>('[data-duel]');
 if (duel) {
   const cotes = [...duel.querySelectorAll<HTMLSelectElement>('select')];
+  const duJour = faceAFace([...cotes[0]!.options].map((o) => o.value), jour);
+  if (duJour && duel.dataset['jour'] !== String(jour)) cotes.forEach((s, i) => (s.value = duJour[i]!));
   const accorder = () => {
     cotes.forEach((s, i) => {
       for (const o of s.options) o.disabled = o.value === cotes[1 - i]!.value;

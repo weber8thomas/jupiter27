@@ -1,5 +1,5 @@
 /**
- * « Mon carnet » : les candidats que la personne garde pour les comparer.
+ * « Ma sélection » : les candidats que la personne garde pour les comparer.
  * Ce choix peut révéler une opinion politique. Il reste dans son navigateur et n'est jamais envoyé.
  */
 export const MAX = 4;

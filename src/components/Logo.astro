@@ -1,0 +1,19 @@
+---
+/** Le nom en deux lignes de même longueur : les deux « yeux » se font face, un par encre. */
+interface Props {
+  /** À la une, le nom prend toute la largeur du téléphone. */
+  une?: boolean;
+}
+const { une } = Astro.props;
+---
+
+<a
+  href="/"
+  class:list={[
+    'font-titre text-bleu hover:text-bleu block leading-[0.86] font-extrabold tracking-[-0.045em] whitespace-nowrap no-underline',
+    une ? 'text-[clamp(2.6rem,13.6vw,5.4rem)]' : 'text-[clamp(1.7rem,7.6vw,2.7rem)]',
+  ]}
+>
+  <span class="text-rouge block [text-shadow:0.035em_0.03em_0_var(--color-filet)]">Les yeux dans</span>
+  <span class="block tracking-[-0.027em] [text-shadow:0.035em_0.03em_0_var(--color-rouge-pale)]">les yeux 2027</span>
+</a>

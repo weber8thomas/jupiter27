@@ -37,3 +37,11 @@ export function joursAvantVote(instant: Date): { tour: 1 | 2; jours: number } | 
   }
   return null;
 }
+
+/** Le compte à rebours de l'accueil, calculé à la construction puis à chaque visite. */
+export function compteARebours(instant: Date): string | null {
+  const vote = joursAvantVote(instant);
+  if (!vote) return null;
+  const quand = vote.jours === 0 ? 'aujourd’hui' : vote.jours === 1 ? 'demain' : `dans ${vote.jours} jours`;
+  return `${vote.tour === 1 ? 'Premier' : 'Second'} tour ${quand}`;
+}

@@ -1,14 +1,26 @@
 ---
 import Page from '../layouts/Page.astro';
+import { EDITION, NOM } from '../lib/site';
 
 const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight';
 ---
 
-<Page titre="Mentions légales" description="Éditeur, hébergeur et données personnelles du site Le Carnet 27.">
+<Page titre="Mentions légales" description={`Éditeur, hébergeur et données personnelles du site ${NOM}.`}>
   <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Mentions légales</h1>
   <section class="rubrique">
     <h2 class={H2}>Éditeur et hébergeur</h2>
-    <p class="max-w-[68ch]">Le site n’est pas ouvert au public. Le nom de l’éditeur, celui de la personne responsable de la publication, une adresse de contact et l’hébergeur seront indiqués ici avant l’ouverture, comme la loi l’exige.</p>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      {!EDITION.ouvert && <p>Le site n’est pas encore ouvert au public. L’adresse de contact sera ajoutée ici avant l’ouverture.</p>}
+      <p>Ce site est tenu par un particulier, sans but professionnel. Comme la loi le permet dans ce cas (loi du 21 juin 2004 pour la confiance dans l’économie numérique), son nom n’est pas affiché : l’hébergeur le connaît.</p>
+      <p>Hébergeur : Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis. <a href="https://www.cloudflare.com/fr-fr/">cloudflare.com</a></p>
+      {
+        EDITION.contact && (
+          <p>
+            Signaler une erreur ou demander un droit de réponse : <a href={EDITION.contact}>nous écrire</a>.
+          </p>
+        )
+      }
+    </div>
   </section>
   <section class="rubrique">
     <h2 class={H2}>Données personnelles</h2>
@@ -16,6 +28,6 @@ const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabo
   </section>
   <section class="rubrique">
     <h2 class={H2}>Indépendance</h2>
-    <p class="max-w-[68ch]">Le Carnet 27 n’est lié à aucun candidat, parti ou institut. Il ne donne pas de consigne de vote.</p>
+    <p class="max-w-[68ch]">{NOM} n’est lié à aucun candidat, parti ou institut. Il ne donne pas de consigne de vote.</p>
   </section>
 </Page>

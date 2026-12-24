@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Le nom doit être le même dans Cloudflare, sinon la mise en ligne échoue.
+  "name": "lesyeuxdanslesyeux2027",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./dist",
+    // Les adresses du site n'ont pas de « / » final.
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

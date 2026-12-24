@@ -13,6 +13,7 @@ createServer(async (requete, reponse) => {
     const corps = await readFile(join(dossier, fichier));
     reponse.writeHead(200, { 'content-type': TYPES[extname(fichier)] ?? 'application/octet-stream' }).end(corps);
   } catch {
-    reponse.writeHead(404).end('Introuvable');
+    const absente = await readFile(join(dossier, '404.html')).catch(() => 'Introuvable');
+    reponse.writeHead(404, { 'content-type': TYPES['.html'] }).end(absente);
   }
 }).listen(Number(port));

@@ -1,4 +1,4 @@
-# Le Carnet 27
+# Les yeux dans les yeux 2027
 
 Site grand public sur la présidentielle 2027 : comparer les programmes point par point et vérifier les propos des candidats. En préparation.
 
@@ -19,6 +19,12 @@ pnpm apercu     # préversion privée dans preversion/, avec un bandeau sur chaq
 ```
 
 Les brouillons vivent dans un dossier hors du dépôt, donné par `CONTENU=/chemin`. `MONTRER_BROUILLONS=oui pnpm dev` et `pnpm apercu` les affichent. `pnpm build`, celui du site public, ne les contient jamais.
+
+## Mise en ligne
+
+Le site est fait de fichiers statiques, servis par Cloudflare (`wrangler.jsonc`). Cloudflare suit la branche `main` : chaque fusion reconstruit le site avec `pnpm build`, puis le met en ligne avec `npx wrangler deploy`. Aucune clé n'est gardée dans le dépôt.
+
+Pour ouvrir le site aux moteurs de recherche, renseigner l'adresse et le contact dans `src/lib/site.ts`, puis passer `ouvert` à `true`. La construction échoue si l'un des deux manque.
 
 ## Direction graphique
 

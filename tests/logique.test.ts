@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { ECHEANCES, enReserve, joursAvantVote } from '../src/lib/calendrier';
+import { compteARebours, ECHEANCES, enReserve, joursAvantVote } from '../src/lib/calendrier';
 import { citationPresente } from '../src/lib/citations';
 import { BLOCS, parts, position, rayonPoint } from '../src/lib/echiquier';
 import { accord, ecrireEtat, lireEtat } from '../src/lib/etat-comparer';
@@ -12,6 +12,7 @@ import { faceAFace } from '../src/lib/accueil';
 import type { Fichier } from '../src/lib/lire-dossier';
 import { appliquer, type Avis, decouper, lireAvis, nonRelus, SIGNATURE } from '../src/lib/relecture';
 import { LISTES_FICHE } from '../src/lib/schemas';
+import { EDITION, manques } from '../src/lib/site';
 
 describe('publication', () => {
   const relu = { statut: 'relu', relecture: { par: 'x', le: '2027-01-05' } };
@@ -122,6 +123,12 @@ describe('calendrier', () => {
     expect(joursAvantVote(new Date('2027-04-12T08:00:00Z'))).toEqual({ tour: 2, jours: 13 });
     expect(joursAvantVote(new Date('2027-04-26T08:00:00Z'))).toBeNull();
   });
+  it('écrit le compte à rebours, y compris la veille, le jour même et après', () => {
+    expect(compteARebours(new Date('2027-01-05T12:00:00Z'))).toBe('Premier tour dans 96 jours');
+    expect(compteARebours(new Date('2027-04-10T12:00:00Z'))).toBe('Premier tour demain');
+    expect(compteARebours(new Date('2027-04-25T08:00:00Z'))).toBe('Second tour aujourd’hui');
+    expect(compteARebours(new Date('2027-04-26T08:00:00Z'))).toBeNull();
+  });
   it('déduit les échéances du premier tour', () => {
     expect(ECHEANCES.map((e) => e.date)).toEqual(['2027-03-05', '2027-03-19', '2027-03-29', '2027-04-11', '2027-04-25']);
   });
@@ -210,5 +217,15 @@ describe('typographie', () => {
 
   it('garde un signe ou une unité avec son mot', () => {
     expect(typo('« Oui » : 20 % et 1 200 euros ?')).toBe('«\u00a0Oui\u00a0»\u00a0: 20\u00a0% et 1\u00a0200\u00a0euros\u00a0?');
+  });
+});
+
+describe('ouverture du site', () => {
+  it('demande une adresse et un contact, seulement le jour où le site ouvre', () => {
+    expect(manques({ ouvert: false })).toEqual([]);
+    expect(manques({ ouvert: true })).toHaveLength(2);
+    expect(manques({ ouvert: true, adresse: 'https://exemple.fr/', contact: 'mailto:a@exemple.fr' })).toHaveLength(1);
+    expect(manques({ ouvert: true, adresse: 'https://exemple.fr', contact: 'mailto:a@exemple.fr' })).toEqual([]);
+    expect(manques(EDITION)).toEqual([]);
   });
 });
