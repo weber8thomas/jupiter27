@@ -63,7 +63,7 @@ test('comparer trois candidats, filtrer, partager, revenir', async ({ page }) =>
 
 test('tout le monde sur un point', async ({ page }) => {
   await page.goto('/themes/theme-2#point-3');
-  await page.getByRole('link', { name: "Vue d'ensemble" }).nth(2).click();
+  await page.getByRole('link', { name: 'Vue d’ensemble' }).nth(2).click();
   await expect(page).toHaveURL(/#theme-2--point--point-3$/);
   await expect(page.getByText('Faut-il changer le point 3')).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Rien trouvé à ce stade' })).toBeVisible();

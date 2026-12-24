@@ -21,7 +21,7 @@ const depart = themes[0] && tableau(themes[0], await lirePositions(), candidats)
         candidats={candidats.map((c) => ({ id: c.id, prenom: c.prenom, nom: c.nom, portrait: Boolean(c.portrait) && casePortrait(c.id) }))}
       />
     ) : (
-      <p>Aucun programme n'est encore ouvert à la comparaison.</p>
+      <p>Aucun programme n’est encore ouvert à la comparaison.</p>
     )
   }
   <p class="text-encre-douce text-base">

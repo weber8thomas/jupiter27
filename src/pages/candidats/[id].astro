@@ -81,7 +81,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
   </section>
 
   <section aria-labelledby="place" class="flex flex-col gap-4">
-    <h2 id="place" class="sr-only">Place sur l'échiquier</h2>
+    <h2 id="place" class="sr-only">Place sur l’échiquier</h2>
     <Echiquier ici={c.echiquier.bloc} />
     <details class="group">
       <summary class="font-titre py-2 font-bold">Pourquoi cette place, et qui la conteste</summary>
@@ -219,7 +219,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="changements" class="flex flex-col gap-6">
         <h2 class={H2}>Changements de position</h2>
-        {c.changements.length === 0 && <p>Aucun changement documenté par deux sources datées pour l'instant.</p>}
+        {c.changements.length === 0 && <p>Aucun changement documenté par deux sources datées pour l’instant.</p>}
         {
           c.changements.map((x) => (
             <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
@@ -242,9 +242,9 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
         <h2 class={H2}>Affaires judiciaires</h2>
         {
           c.affaires.length === 0 ? (
-            <p>Aucune procédure visant personnellement {nom} n'a été trouvée dans les sources consultées.</p>
+            <p>Aucune procédure visant personnellement {nom} n’a été trouvée dans les sources consultées.</p>
           ) : (
-            <p>Toute personne mise en cause est présumée innocente tant qu'elle n'est pas condamnée définitivement.</p>
+            <p>Toute personne mise en cause est présumée innocente tant qu’elle n’est pas condamnée définitivement.</p>
           )
         }
         {

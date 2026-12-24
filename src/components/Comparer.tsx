@@ -38,7 +38,7 @@ function Texte({ r }: { r: Reponse | undefined }) {
     <>
       <p className="leading-snug">{typo(r.resume)}</p>
       <details className="text-base">
-        <summary className="py-1.5">Le texte d'origine</summary>
+        <summary className="py-1.5">Le texte d’origine</summary>
         <div className="flex flex-col gap-2 pt-1 pb-2">
           <blockquote className="border-filet border-l-4 pl-3 italic">{typo(`« ${r.citation} »`)}</blockquote>
           {r.detail && <p>{typo(r.detail)}</p>}
@@ -165,7 +165,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
             </div>
           </div>
 
-          {echec && <p role="alert">Ce thème n'a pas pu se charger. Vérifiez la connexion, puis choisissez-le de nouveau.</p>}
+          {echec && <p role="alert">Ce thème n’a pas pu se charger. Vérifiez la connexion, puis choisissez-le de nouveau.</p>}
           {!table && !echec && <p role="status">Chargement…</p>}
 
           {table && etat.vue === 'cote' && choisis.length < 2 && <p className="text-xl">Il faut au moins deux candidats. Touchez leurs portraits, juste au-dessus.</p>}

@@ -5,7 +5,7 @@ import { PREVERSION } from '../lib/contenu';
 interface Props {
   titre: string;
   description: string;
-  /** Grand titre de journal, réservé à l'accueil. */
+  /** Grand titre de journal, réservé à l’accueil. */
   une?: boolean;
 }
 const { titre, description, une = false } = Astro.props;
@@ -30,7 +30,7 @@ const PIED = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Retiré le jour de l'ouverture. -->
+    <!-- Retiré le jour de l’ouverture. -->
     <meta name="robots" content="noindex" />
     <meta name="description" content={description} />
     <title>{une ? titre : `${titre} · Le Carnet 27`}</title>

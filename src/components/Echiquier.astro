@@ -1,7 +1,7 @@
 ---
 import { BLOCS, type Bloc, NOMS_BLOCS, parts, position, rayonPoint } from '../lib/echiquier';
 
-/** L'axe en cinq zones égales, imprimé en deux encres. `ici` désigne la zone d'une personne. */
+/** L’axe en cinq zones égales, imprimé en deux encres. `ici` désigne la zone d’une personne. */
 interface Props {
   ici?: Bloc;
 }
@@ -10,7 +10,7 @@ const MAILLE = 8;
 const base = `e${Math.random().toString(36).slice(2, 7)}`;
 ---
 
-<div class="grid grid-cols-5" role="img" aria-label={ici ? `Place sur l'échiquier : ${NOMS_BLOCS[ici]}` : "L'échiquier, de l'extrême gauche à l'extrême droite"}>
+<div class="grid grid-cols-5" role="img" aria-label={ici ? `Place sur l’échiquier : ${NOMS_BLOCS[ici]}` : "L’échiquier, de l’extrême gauche à l’extrême droite"}>
   {
     BLOCS.map((bloc) => {
       const { rouge, bleu } = parts(position(bloc));

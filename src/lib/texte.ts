@@ -1,6 +1,7 @@
-/** Espaces insécables à la française, pour qu'un signe ou une unité ne passe jamais seul à la ligne. */
+/** Typographie française : apostrophe courbe, et espaces insécables pour qu'un signe ou une unité ne passe jamais seul à la ligne. */
 export const typo = (texte: string) =>
   texte
+    .replace(/(?<=\p{L})'(?=[\p{L}\d«])/gu, '’')
     .replace(/« ?/g, '«\u00a0')
     .replace(/ ?»/g, '\u00a0»')
     .replace(/ ([?!;:%€])/g, '\u00a0$1')

@@ -32,7 +32,7 @@ const auteur = une && candidats.find((c) => c.id === une.candidat);
     !une && (
       <section class="flex max-w-2xl flex-col gap-4">
         <h1 class="font-titre text-[clamp(2.4rem,5vw,4rem)] leading-none font-extrabold tracking-tight">{candidats.length ? 'Comparer avant de choisir' : 'Site en préparation'}</h1>
-        <p class="text-xl">Comparer les programmes point par point, et vérifier les propos des candidats, sources à l'appui.</p>
+        <p class="text-xl">Comparer les programmes point par point, et vérifier les propos des candidats, sources à l’appui.</p>
       </section>
     )
   }
@@ -57,7 +57,7 @@ const auteur = une && candidats.find((c) => c.id === une.candidat);
   }
 
   <section class="rubrique">
-    <Titre suite={candidats.length ? { href: '/candidats', texte: 'Toutes les fiches' } : undefined}>{candidats.length === 12 ? 'Douze candidats, deux encres' : "Deux encres pour l'échiquier"}</Titre>
+    <Titre suite={candidats.length ? { href: '/candidats', texte: 'Toutes les fiches' } : undefined}>{candidats.length === 12 ? 'Douze candidats, deux encres' : "Deux encres pour l’échiquier"}</Titre>
     <p class="-mt-2">Plus de rouge, plus à gauche. Plus de bleu, plus à droite.</p>
     {
       candidats.length ? (
@@ -168,7 +168,7 @@ const auteur = une && candidats.find((c) => c.id === une.candidat);
       }
     </ol>
     <p class="text-encre-douce text-base">
-      Dates des deux tours : <a href="https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1">communiqué de l'Élysée du 23 décembre 2026</a>. Certains territoires d'outre-mer votent la veille. Les trois autres dates sont calculées à partir des règles habituelles et seront confirmées par décret.
+      Dates des deux tours : <a href="https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1">communiqué de l’Élysée du 23 décembre 2026</a>. Certains territoires d’outre-mer votent la veille. Les trois autres dates sont calculées à partir des règles habituelles et seront confirmées par décret.
     </p>
   </section>
 </Page>

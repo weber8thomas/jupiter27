@@ -13,7 +13,7 @@ const corrections = (await lireVerifications()).flatMap((v) => v.corrections.map
   </section>
   <section class="rubrique">
     <h2 class="font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight">Déjà corrigé</h2>
-    {corrections.length === 0 && <p>Aucune correction pour l'instant.</p>}
+    {corrections.length === 0 && <p>Aucune correction pour l’instant.</p>}
     <ul class="flex flex-col">
       {
         corrections.map((c) => (
@@ -30,7 +30,7 @@ const corrections = (await lireVerifications()).flatMap((v) => v.corrections.map
     <h2 class="font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight">Signaler une erreur, répondre</h2>
     <div class="flex max-w-[68ch] flex-col gap-4">
       <p>Indiquez la page, la phrase concernée et, si possible, une source. Toute personne citée peut demander un droit de réponse.</p>
-      <p>L'adresse de contact sera affichée ici avant l'ouverture du site au public.</p>
+      <p>L’adresse de contact sera affichée ici avant l’ouverture du site au public.</p>
     </div>
   </section>
 </Page>

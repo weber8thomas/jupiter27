@@ -37,7 +37,7 @@ const positions = await lirePositions();
               <h2 class="font-titre text-[clamp(2rem,5vw,3rem)] leading-none font-extrabold tracking-tight">{typo(p.titre)}</h2>
               <p class="text-xl">{typo(p.question)}</p>
             </div>
-            <a href={`/comparer#${theme.id}--point--${p.id}`} class="bouton">Vue d'ensemble</a>
+            <a href={`/comparer#${theme.id}--point--${p.id}`} class="bouton">Vue d’ensemble</a>
           </div>
           {reponses.map(({ titre, qui }) => (
             <div class="grid gap-x-8 gap-y-3 lg:grid-cols-[13rem_1fr]">
@@ -52,7 +52,7 @@ const positions = await lirePositions();
                         <a href={`/candidats/${c.id}`} class="text-encre font-titre self-start text-lg leading-tight font-bold no-underline hover:underline">{c.prenom} {c.nom}</a>
                         <p class="leading-snug">{typo(r.resume)}</p>
                         <details class="text-base">
-                          <summary class="py-1.5">Le texte d'origine et sa source</summary>
+                          <summary class="py-1.5">Le texte d’origine et sa source</summary>
                           <div class="flex flex-col gap-2 pt-1 pb-2">
                             <blockquote class="border-filet border-l-4 pl-3 italic">{typo(`« ${r.citation} »`)}</blockquote>
                             {r.detail && <p>{typo(r.detail)}</p>}

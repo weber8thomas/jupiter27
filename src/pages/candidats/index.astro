@@ -13,10 +13,10 @@ const zones = BLOCS.map((bloc) => ({ bloc, qui: candidats.filter((c) => c.echiqu
 <Page titre="Candidats" description="Les candidats à la présidentielle 2027, de gauche à droite : parcours, programme, votes et sources.">
   <section class="flex max-w-3xl flex-col gap-4">
     <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Les candidats, de gauche à droite</h1>
-    <p class="text-xl">Le rangement suit les blocs du ministère de l'Intérieur, puis l'ordre alphabétique. Ces blocs sont parfois contestés : chaque fiche dit par qui.</p>
+    <p class="text-xl">Le rangement suit les blocs du ministère de l’Intérieur, puis l’ordre alphabétique. Ces blocs sont parfois contestés : chaque fiche dit par qui.</p>
   </section>
 
-  {candidats.length === 0 && <p>Aucune fiche n'est encore ouverte.</p>}
+  {candidats.length === 0 && <p>Aucune fiche n’est encore ouverte.</p>}
   {
     zones.map(({ bloc, qui }) => (
       <section class="rubrique">
