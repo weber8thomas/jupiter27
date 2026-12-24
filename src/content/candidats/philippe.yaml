@@ -1,0 +1,619 @@
+prenom: Édouard
+nom: Philippe
+parti: Horizons
+sigle: HOR
+candidature: declaree
+resume: Maire du Havre, président de la communauté urbaine Le Havre Seine Métropole et président d'Horizons, parti fondé en 2021. Issu du Conseil d'État, il a dirigé les services de l'UMP et travaillé chez Areva. Il a été député de la Seine-Maritime de 2012 à 2017, puis Premier ministre de mai 2017 à juillet 2020.
+naissance: 1970
+fonctions:
+  - Maire du Havre
+  - Président de la communauté urbaine Le Havre Seine Métropole
+  - Président d'Horizons
+site: https://www.edouardphilippe.fr/
+programme: https://www.edouardphilippe.fr/programme
+echiquier:
+  bloc: centre
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Horizons » dans le bloc « centre ».
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Je suis un homme de droite dont l'ensemble de la stratégie repose sur le rassemblement de la droite et du centre
+    source:
+      titre: "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles, fin des 35 heures, aides pour les familles : Edouard Philippe présente son projet « massif et sérieux »"
+      editeur: Public Sénat
+      url: https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et
+      type: presse
+      publieLe: 2026-11-18
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: En mai 2026, la politologue Virginie Martin range Édouard Philippe et Gabriel Attal dans un bloc de centre droit au sein de « la droite républicaine ».
+      source:
+        titre: "Présidentielle 2027 : le macronisme survivra-t-il sans son créateur ?"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-05-14/presidentielle-2027-le-macronisme-survivra-t-il-sans-son-createur-1856231
+        type: presse
+        publieLe: 2026-05-14
+        consulteLe: 2026-12-24
+    - texte: L'Encyclopédie Universalis note qu'il a dirigé un gouvernement « ni de droite ni de gauche » tout en affirmant son appartenance à « la droite ».
+      source:
+        titre: Biographie d'ÉDOUARD PHILIPPE (1970- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/edouard-philippe/
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+    - texte: Dans une note de décembre 2026, le chercheur Luc Rouban (Cevipof) le range parmi les « post-macronistes ». Selon lui, les enquêtés tentés par ce vote sont « bien moins libéraux » sur le budget que ceux tentés par David Lisnard, Bruno Retailleau ou Marine Le Pen.
+      source:
+        titre: La convergence des électorats de droite et du RN autour d'un libéralisme économique et autoritaire
+        editeur: Cevipof, Sciences Po
+        url: https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/FF_LR_convdroites_decembre2026.pdf
+        type: primaire
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Entrée au Conseil d'État
+    detail: Il est diplômé de Sciences Po et de l'École nationale d'administration.
+    date: "1997"
+    sources:
+      - titre: Biographie d'ÉDOUARD PHILIPPE (1970- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/edouard-philippe/
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+      - titre: "Édouard Philippe : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-dedouard-philippe
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Adjoint au maire du Havre
+    detail: Il est élu sur la liste d'Antoine Rufenacht et chargé des affaires juridiques.
+    date: "2001"
+    sources:
+      - titre: "Biographie d'ÉDOUARD PHILIPPE (1970- ) : Carrière politique et incursions dans le privé"
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/edouard-philippe/2-carriere-politique-et-incursions-dans-le-prive/
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Directeur général des services de l'UMP
+    detail: Il participe à la fondation du parti avec Alain Juppé. Il quitte ce poste en 2004.
+    date: "2002"
+    sources:
+      - titre: "Biographie d'ÉDOUARD PHILIPPE (1970- ) : Carrière politique et incursions dans le privé"
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/edouard-philippe/2-carriere-politique-et-incursions-dans-le-prive/
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+      - titre: "Édouard Philippe : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-dedouard-philippe
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Directeur des affaires publiques d'Areva
+    detail: Il occupe ce poste dans le groupe nucléaire jusqu'en 2010. Il avait auparavant travaillé dans un cabinet d'avocats.
+    date: "2007"
+    sources:
+      - titre: "Biographie d'ÉDOUARD PHILIPPE (1970- ) : Carrière politique et incursions dans le privé"
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/edouard-philippe/2-carriere-politique-et-incursions-dans-le-prive/
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+      - titre: "Édouard Philippe : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-dedouard-philippe
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Maire du Havre
+    detail: Le conseil municipal le choisit après la démission d'Antoine Rufenacht. Il avait été conseiller régional de Haute-Normandie à partir de 2004, puis conseiller général de la Seine-Maritime à partir de 2008.
+    date: Octobre 2010
+    sources:
+      - titre: "Biographie d'ÉDOUARD PHILIPPE (1970- ) : Carrière politique et incursions dans le privé"
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/edouard-philippe/2-carriere-politique-et-incursions-dans-le-prive/
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu député de la Seine-Maritime
+    detail: Il siège dans le groupe UMP, devenu Les Républicains. Son mandat s'achève le 15 juin 2017.
+    date: Juin 2012
+    sources:
+      - titre: "Biographie d'ÉDOUARD PHILIPPE (1970- ) : Carrière politique et incursions dans le privé"
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/edouard-philippe/2-carriere-politique-et-incursions-dans-le-prive/
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+      - titre: Fonctions de M. Édouard Philippe, Seine-Maritime (7e circonscription)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/deputes/PA345619/fonctions
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Premier ministre
+    detail: Emmanuel Macron le nomme à la tête du gouvernement. Il était alors député LR.
+    date: 15 mai 2017
+    sources:
+      - titre: Biographie d'ÉDOUARD PHILIPPE (1970- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/edouard-philippe/
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+      - titre: "Édouard Philippe : « Un homme d'État » mais des « réformes inachevées »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/edouard-philippe-un-homme-d-etat-mais-des-reformes-inachevees-183645
+        type: presse
+        publieLe: 2020-07-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Départ de Matignon
+    detail: Jean Castex lui succède. Le 28 juin, la liste d'Édouard Philippe avait remporté le second tour des municipales au Havre.
+    date: 3 juillet 2020
+    sources:
+      - titre: "Édouard Philippe : « Un homme d'État » mais des « réformes inachevées »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/edouard-philippe-un-homme-d-etat-mais-des-reformes-inachevees-183645
+        type: presse
+        publieLe: 2020-07-03
+        consulteLe: 2026-12-24
+      - titre: "Municipales en France: le Premier ministre Philippe réélu, Aubry d'un cheveu à Lille, Hidalgo triomphe à Paris, de grandes villes pour les écologistes"
+        editeur: La Libre
+        url: https://www.lalibre.be/international/europe/2020/06/28/municipales-en-france-le-premier-ministre-philippe-reelu-aubry-dun-cheveu-a-lille-hidalgo-triomphe-a-paris-de-grandes-villes-pour-les-ecologistes-DXCJ6UGAOVBEVJVZEL7STK36QY/
+        type: presse
+        publieLe: 2020-06-28
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Fondation du parti Horizons
+    detail: Le parti est lancé au Havre.
+    date: 9 octobre 2021
+    sources:
+      - titre: "Retraite : Edouard Philippe souhaite repousser l'âge de départ jusqu'à 67 ans"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2021-09-30/retraite-edouard-philippe-souhaite-repousser-lage-de-depart-jusqua-67-ans-1132352
+        type: presse
+        publieLe: 2021-09-30
+        consulteLe: 2026-12-24
+      - titre: "Édouard Philippe : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-dedouard-philippe
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa candidature à la présidentielle
+    detail: Il l'annonce dans un entretien au Point.
+    date: 3 septembre 2024
+    sources:
+      - titre: "France: Edouard Philippe annonce sa candidature à la prochaine élection présidentielle"
+        editeur: L'Avenir
+        url: https://www.lavenir.net/actu/monde/2024/09/03/france-edouard-philippe-annonce-sa-candidature-a-la-prochaine-election-presidentielle-ZATVOWYJWBBPPDRN2E3OGDRAUE
+        type: presse
+        publieLe: 2024-09-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Réélu au Havre
+    detail: Sa liste arrive en tête du second tour des municipales, devant celle du député communiste Jean-Paul Lecoq.
+    date: 22 mars 2026
+    sources:
+      - titre: "Municipales: Édouard Philippe réélu maire du Havre"
+        editeur: LCP
+        url: https://lcp.fr/actualites/municipales-edouard-philippe-reelu-maire-du-havre-434013
+        type: presse
+        publieLe: 2026-03-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Projet de loi ouvrant le mariage aux couples de personnes de même sexe (deuxième lecture)
+    date: 2013-04-23
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/511
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi relatif à la transparence de la vie publique
+    date: 2013-09-17
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/594
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi garantissant l'avenir et la justice du système de retraites (nouvelle lecture)
+    date: 2013-11-26
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/726
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi relatif à la transition énergétique pour la croissance verte (première lecture)
+    date: 2014-10-14
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/914
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi relatif au renseignement (première lecture)
+    date: 2015-05-05
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1109
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi constitutionnelle de protection de la Nation (première lecture)
+    date: 2016-02-10
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: partage
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1237
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements: []
+affaires:
+  - titre: Cité numérique du Havre
+    statutJuridique: temoin_assiste
+    resume: Il est témoin assisté et n'est pas mis en examen. Une information judiciaire est ouverte à Paris depuis mai 2026, après la plainte d'une ancienne directrice générale adjointe de la communauté urbaine du Havre. Elle porte notamment sur l'animation de la Cité numérique, confiée en juillet 2020 à une association. Les infractions examinées sont le détournement de fonds publics, le favoritisme, la prise illégale d'intérêts, la concussion et le harcèlement moral. Deux juges d'instruction l'ont entendu le 29 octobre 2026. Son statut peut changer si des éléments nouveaux apparaissent. Son avocat parle d'une « décision favorable qui confirme qu'il n'y a rien à lui reprocher dans cette affaire ». Devant les juges, il a défendu des « pratiques explicables », loin de toute infraction.
+    sources:
+      - titre: Communiqué de presse du procureur de la République financier du 19 mai 2026
+        editeur: Tribunal judiciaire de Paris, parquet national financier
+        url: https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-05/20260519-CP%20LH%20FRENCH%20TECH_0.pdf
+        type: primaire
+        publieLe: 2026-05-19
+        consulteLe: 2026-12-24
+      - titre: "Soupçons de détournement de fonds publics: Édouard Philippe placé sous le statut de témoin assisté, une 'décision favorable' réagit son avocat"
+        editeur: LCP
+        url: https://lcp.fr/actualites/soupcons-de-detournement-de-fonds-publics-edouard-philippe-place-sous-le-statut-de
+        type: presse
+        publieLe: 2026-10-30
+        consulteLe: 2026-12-24
+      - titre: Détournement de fonds publics, favoritisme, prise illégale d'intérêts… Ce que l'on sait de l'enquête visant Edouard Philippe, candidat à la présidentielle 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/edouard-philippe/detournement-de-fonds-publics-favoritisme-prise-illegale-d-interets-ce-que-l-on-sait-de-l-enquete-a-venir-au-havre-visant-edouard-philippe-candidat-a-la-presidentielle-2027_8016002.html
+        type: presse
+        publieLe: 2026-05-20
+        consulteLe: 2026-12-24
+      - titre: "Affaire du Havre : Philippe défend sa gestion face aux juges"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/affaire-du-havre-ce-quont-dit-aux-juges-edouard-philippe-et-la-plaignante
+        type: presse
+        publieLe: 2026-12-07
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Gestion de l'épidémie de Covid-19
+    statutJuridique: non_lieu
+    resume: La Cour de justice de la République a rendu un non-lieu le 7 juillet 2025 en faveur d'Édouard Philippe, d'Agnès Buzyn et d'Olivier Véran. L'information judiciaire était ouverte depuis juillet 2020, après des plaintes de médecins, de syndicats et de particuliers. Elle portait sur l'abstention volontaire de combattre un sinistre et la mise en danger de la vie d'autrui. Il avait le statut de témoin assisté. Le procureur général près la Cour de cassation avait requis ce non-lieu en mai 2025. Il relevait que le gouvernement avait pris « de nombreuses initiatives » contre l'épidémie.
+    sources:
+      - titre: "Gestion du Covid-19 : la CJR prononce un non-lieu à l'encontre de Edouard Philippe, Agnès Buzyn et Olivier Véran"
+        editeur: Le Club des juristes
+        url: https://www.leclubdesjuristes.com/en-bref/gestion-du-covid-19-la-cjr-prononce-un-non-lieu-a-lencontre-de-edouard-philippe-agnes-buzyn-et-olivier-veran-11443/
+        type: presse
+        publieLe: 2025-07-07
+        consulteLe: 2026-12-24
+      - titre: "France: Edouard Philippe obtient un non-lieu dans l'affaire du Covid-19"
+        editeur: H24info avec AFP
+        url: https://h24info.ma/monde/france-edouard-philippe-covid-19/
+        type: presse
+        publieLe: 2025-07-07
+        consulteLe: 2026-12-24
+      - titre: "Gestion du Covid-19 par le gouvernement : non-lieu requis pour Edouard Philippe, Agnès Buzyn et Olivier Véran"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/sante/maladie/coronavirus/gestion-du-covid-19-par-le-gouvernement-non-lieu-requis-pour-edouard-philippe-agnes-buzyn-et-olivier-veran_7263195.html
+        type: presse
+        publieLe: 2025-05-21
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+resultats:
+  - scrutin: Élections législatives, Seine-Maritime (7e circonscription)
+    annee: 2012
+    tour: "1"
+    score: 39.12
+    sources:
+      - titre: Élections législatives 2012, résultats
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-legislatives-2012-resultats-572077/b0a41623-d375-428d-b988-75f336b37361/20140507-035944/7e916e0ab5bf0dc817a679c838dae7c2db500c1f8e831f09a6d157078860c9.xls
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Seine-Maritime (7e circonscription)
+    annee: 2012
+    tour: "2"
+    score: 50.81
+    sources:
+      - titre: Élections législatives 2012, résultats
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-legislatives-2012-resultats-572077/b0a41623-d375-428d-b988-75f336b37361/20140507-035944/7e916e0ab5bf0dc817a679c838dae7c2db500c1f8e831f09a6d157078860c9.xls
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Le Havre
+    annee: 2014
+    tour: "1"
+    score: 52.04
+    sources:
+      - titre: Élections municipales 2014, résultats du premier tour, communes de 1 000 habitants et plus
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2014-resultats-1er-tour/936f6d38-5969-46e5-8b9d-c7646d6390ec/20140507-035954/muni-2014-resultats-com-1000-et-plus-t1.txt
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Le Havre
+    annee: 2020
+    tour: "1"
+    score: 43.6
+    sources:
+      - titre: Élections municipales 2020, résultats du premier tour, communes de 1 000 habitants et plus
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2020-resultats/20200525-133704/2020-05-18-resultats-communes-de-1000-et-plus.txt
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Le Havre
+    annee: 2020
+    tour: "2"
+    score: 58.83
+    sources:
+      - titre: Municipales 2020, résultats du second tour par bureau de vote
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/municipales-2020-resultats-2nd-tour/20200629-192438/resultats-par-niveau-burvot-t2-france-entiere.txt
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: "Municipales en France: le Premier ministre Philippe réélu, Aubry d'un cheveu à Lille, Hidalgo triomphe à Paris, de grandes villes pour les écologistes"
+        editeur: La Libre
+        url: https://www.lalibre.be/international/europe/2020/06/28/municipales-en-france-le-premier-ministre-philippe-reelu-aubry-dun-cheveu-a-lille-hidalgo-triomphe-a-paris-de-grandes-villes-pour-les-ecologistes-DXCJ6UGAOVBEVJVZEL7STK36QY/
+        type: presse
+        publieLe: 2020-06-28
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Le Havre
+    annee: 2026
+    tour: "1"
+    score: 43.76
+    sources:
+      - titre: Élections municipales 2026, résultats du premier tour par commune
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2026-resultats-du-premier-tour/20260320-164339/municipales-2026-resultats-communes-2026-03-20.csv
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Le Havre
+    annee: 2026
+    tour: "2"
+    score: 47.71
+    sources:
+      - titre: Élections municipales 2026, résultats du second tour par commune
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2026-resultats-du-scond-tour/20260323-180124/municipales-2026-resultats-communes-2026-03-23-16h14.csv
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+patrimoine:
+  - titre: Déclarations d'intérêts de maire et de président de communauté urbaine
+    detail: La Haute Autorité indique que ses déclarations sont déposées et que leur publication est à venir. Leur contenu n'est pas encore public.
+    sources:
+      - titre: Fiche d'Édouard Philippe
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/philippe-edouard
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Déclarations de situation patrimoniale
+    detail: La Haute Autorité ne publie en ligne que celles des membres du gouvernement et de son propre collège. Le contenu des siennes n'est donc pas publié à ce jour.
+    sources:
+      - titre: Fiche d'Édouard Philippe
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/philippe-edouard
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: "Direction de campagne : Christophe Béchu, Gilles Boyer et Marie Guévenoux"
+    detail: Christophe Béchu est maire d'Angers, Gilles Boyer député européen et Marie Guévenoux ancienne ministre des Outre-mer.
+    date: Novembre 2026
+    sources:
+      - titre: "Présidentielle 2027 : Edouard Philippe présente les «grandes voix» de sa campagne ce mercredi"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-11-18/presidentielle-2027-edouard-philippe-presente-les-grandes-voix-de-sa-campagne-ce
+        type: presse
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+      - titre: L'équipe
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/a-propos
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Porte-parole : sept « grandes voix »"
+    detail: Ce sont Grégory Allione, Nathalie Loiseau, Charlotte Parmentier-Lecocq, Jérémie Patrier-Leitus, Maël de Calan, Julie Boillot et Kadir Mebarek.
+    date: Novembre 2026
+    sources:
+      - titre: "Présidentielle 2027 : Edouard Philippe présente les «grandes voix» de sa campagne ce mercredi"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-11-18/presidentielle-2027-edouard-philippe-presente-les-grandes-voix-de-sa-campagne-ce
+        type: presse
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+      - titre: L'équipe
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/a-propos
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: Dans l'ombre
+    detail: Roman écrit avec Gilles Boyer, paru chez J.-C. Lattès.
+    date: "2011"
+    sources:
+      - titre: "Dans l'ombre : roman"
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb42420627j
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Des hommes qui lisent
+    detail: Essai paru chez JC Lattès.
+    date: "2017"
+    sources:
+      - titre: Des hommes qui lisent
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb45316221v
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Des lieux qui disent
+    detail: Livre paru chez JC Lattès.
+    date: "2023"
+    sources:
+      - titre: Des lieux qui disent
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb473274752
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Le prix de nos mensonges
+    detail: Livre paru chez JC Lattès.
+    date: "2025"
+    sources:
+      - titre: Le prix de nos mensonges
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb48539474w
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Le pari de la vérité
+    detail: Livre consacré à son projet présidentiel.
+    date: Décembre 2026
+    sources:
+      - titre: Édouard Philippe sort son livre-programme pour un second souffle
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: philippe.svg
+  auteurPhoto: Maxime Davaine, 2025
+  licence: CC BY 4.0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Edouard_Philippe_en_2025.png
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24
+incomplet:
+  - affaires

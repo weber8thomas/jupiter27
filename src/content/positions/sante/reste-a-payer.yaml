@@ -1,0 +1,130 @@
+theme: sante
+point: reste-a-payer
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Supprimer les franchises médicales et rembourser à 100 % les soins prescrits, en intégrant les complémentaires à la Sécurité sociale.
+    citation: "Supprimer les franchises médicales et les participations forfaitaires sur les soins […] Instaurer le « 100 % Sécu » : intégrer les complémentaires privées à la Sécurité sociale et utiliser l'argent ainsi récupéré pour rembourser à 100 % les soins de santé prescrits"
+    groupe: Rembourser à 100 % les soins prescrits
+    sources:
+      - titre: "Plan thématique : Comment nous allons reconstruire notre système de santé"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/plans-thematiques/sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Faire prendre en charge 100 % des soins prescrits par la Sécurité sociale.
+    citation: Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits.
+    groupe: Rembourser à 100 % les soins prescrits
+    sources:
+      - titre: Remboursement des soins à 100 %
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/pages/3JOQPnRQWyoq8pfnsMmX1h/remboursement-des-soins-a-100
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Ne pas augmenter le reste à charge et ne pas faire de déremboursement général.
+    detail: Les médicaments les plus anciens seraient réévalués plus régulièrement, pour être remboursés selon ce qu'ils apportent aux patients.
+    citation: Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge.
+    groupe: Ne pas augmenter le reste à charge
+    sources:
+      - titre: "Le programme : santé"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/sante
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Fixer un plafond annuel au reste à charge, selon le revenu de l'assuré.
+    citation: Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu et clarifier les rôles de l'assurance maladie et des complémentaires.
+    groupe: Plafonner le reste à charge selon le revenu
+    sources:
+      - titre: "Projet France 2027, chapitre 13 : La santé en partage"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Fixer un panier de soins que tout organisme doit rembourser, et laisser chaque assuré choisir son organisme.
+    citation: "David Lisnard propose de mettre la Sécurité sociale en concurrence sur le modèle des Pays-Bas : un panier de soins obligatoire, qu'aucun organisme ne peut refuser de rembourser, et le libre choix de son organisme par l'assuré."
+    groupe: Mettre les organismes en concurrence
+    sources:
+      - titre: David Lisnard veut-il supprimer la Sécurité sociale ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-supprimer-la-securite-sociale/
+        type: candidat
+        publieLe: 2026-10-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

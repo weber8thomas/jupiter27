@@ -1,0 +1,169 @@
+theme: securite-justice
+point: justice-mineurs
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Revenir sur les mesures qui rapprochent la justice des mineurs de celle des adultes et faire passer l'éducation avant la sanction.
+    detail: Le programme prévoit aussi des moyens pour la protection judiciaire de la jeunesse.
+    citation: Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes, rétablir les principes de l’ordonnance de février 1945 de primauté de l’action éducative sur l’action répressive
+    groupe: Donner la priorité à l'éducation
+    sources:
+      - titre: "L'Avenir en commun : égalité réelle et droits nouveaux"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Mettre fin au caractère automatique de l'excuse de minorité et permettre la comparution immédiate des mineurs.
+    detail: L'excuse de minorité réduit la peine encourue par un mineur. Gabriel Attal se dit prêt à modifier la Constitution si nécessaire.
+    citation: Mettre fin au caractère automatique de l'excuse de minorité, qui atténue la peine encourue par un mineur.
+    groupe: Limiter ou supprimer l'excuse de minorité
+    sources:
+      - titre: L'excuse de minorité ne sera plus automatique
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Instaurer la comparution immédiate pour les mineurs
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Lever l'excuse de minorité et permettre la comparution immédiate des mineurs pour les faits liés au trafic de drogue.
+    detail: Il propose aussi des établissements de réinsertion et de soin pour les mineurs condamnés.
+    citation: Pour les faits liés au trafic de drogue, il veut lever l’excuse de minorité et permettre la comparution immédiate des mineurs.
+    groupe: Limiter ou supprimer l'excuse de minorité
+    sources:
+      - titre: "Le programme : sécurité"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/securite
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Abaisser la majorité pénale à 16 ans et inverser le principe de l'excuse de minorité dès 13 ans.
+    detail: Le programme prévoit aussi des internats disciplinaires fermés et la comparution immédiate dès 13 ans pour les cas graves.
+    citation: Nous voulons abaisser la majorité pénale à 16 ans, inverser le principe de l’excuse de minorité dès 13 ans
+    groupe: Abaisser la majorité pénale
+    sources:
+      - titre: "Sécurité : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/securite/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Abaisser la majorité pénale à 15 ans, après une révision de la Constitution.
+    detail: La révision inscrirait le droit à la sécurité dans la Constitution et serait soumise à référendum.
+    citation: C'est cette inscription qui rendra possibles des réformes aujourd'hui hors d'atteinte […] l'abaissement de la majorité pénale à quinze ans
+    groupe: Abaisser la majorité pénale
+    sources:
+      - titre: Inscrire le droit à la sécurité dans la Constitution
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Abaisser la majorité pénale à 16 ans.
+    detail: Le projet prévoit aussi de supprimer la période de césure, qui sépare la décision sur la culpabilité et celle sur la sanction, et de suspendre les aides sociales des familles de mineurs délinquants.
+    citation: Baisser la majorité pénale à 16 ans. Supprimer la période de césure pour les mineurs.
+    groupe: Abaisser la majorité pénale
+    sources:
+      - titre: "Notre projet : justice"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/justice/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Communiqué : Nicolas Dupont-Aignan à Limoges"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/
+        type: candidat
+        publieLe: 2026-10-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Abaisser la majorité pénale à 16 ans et réformer l'excuse de minorité.
+    detail: Son tract prévoit aussi des peines courtes et immédiates, en centre éducatif fermé, pour les mineurs violents.
+    citation: Abaissement de la majorité pénale à 16 ans […] Réforme de l’excuse de minorité
+    groupe: Abaisser la majorité pénale
+    sources:
+      - titre: "Tract « Défendons la République » : nos mesures pour protéger les Français"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer l'excuse de minorité.
+    citation: Fin des aménagements de peine et de l’excuse de minorité.
+    groupe: Limiter ou supprimer l'excuse de minorité
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Site de campagne d'Éric Zemmour
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,13 @@
+media: BFMTV
+date: 2026-12-05
+invite: Bruno Retailleau
+candidat: retailleau
+url: https://www.youtube.com/watch?v=t6IIPSo9dpM
+video:
+  plateforme: youtube
+  id: t6IIPSo9dpM
+  integrable: true
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

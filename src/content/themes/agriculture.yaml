@@ -1,0 +1,25 @@
+nom: Agriculture
+ordre: 9
+points:
+  - id: pesticides
+    titre: Pesticides
+    question: Quelles règles pour les pesticides ?
+  - id: revenu-agriculteurs
+    titre: Revenu des agriculteurs
+    question: Comment améliorer le revenu des agriculteurs ?
+  - id: libre-echange
+    titre: Accords de libre-échange
+    question: Quelle position sur les accords de libre-échange, comme celui avec le Mercosur ?
+  - id: conditions-elevage
+    titre: Conditions d'élevage
+    question: Quelles règles pour les élevages ?
+  - id: retenues-eau
+    titre: Retenues d'eau
+    question: Faut-il construire de nouvelles retenues d'eau pour l'agriculture ?
+  - id: aides-europeennes
+    titre: Aides européennes
+    question: Que changer dans les aides européennes à l'agriculture (PAC) ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

@@ -1,0 +1,206 @@
+theme: immigration
+point: expulsions
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Fermer les centres de rétention et les remplacer par un accompagnement juridique et un hébergement ouvert.
+    detail: Le programme refuse aussi l'application du règlement européen sur le retour.
+    citation: Fermer les centres de rétention administrative (CRA) en les remplaçant par des alternatives plus humaines et efficaces fondées sur l’accompagnement juridique, l’hébergement ouvert et le respect des libertés fondamentales
+    groupe: Fermer les centres de rétention
+    sources:
+      - titre: "L'Avenir en commun : politique migratoire et coopération"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun : se libérer du libéralisme en Europe"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Appliquer les obligations de quitter le territoire (OQTF) délivrées, sans objectif chiffré, et négocier les retours avec les pays d'origine.
+    detail: Cette mesure figure dans le projet de Place publique, le parti de Raphaël Glucksmann.
+    citation: passer des accords bilatéraux […] et la réadmission […] Mettre fin au système de la politique du chiffre sur […] les OQTF, et appliquer celles délivrées.
+    groupe: Obtenir la coopération des pays d'origine
+    sources:
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Créer 3 000 places de rétention supplémentaires d'ici 2030.
+    detail: Son site écarte les centres de renvoi installés dans des pays tiers.
+    citation: Gabriel Attal veut créer 3 000 places de rétention supplémentaires d'ici 2030. Une décision d'expulsion doit être exécutée.
+    groupe: Augmenter la rétention
+    sources:
+      - titre: 3 000 places de rétention en plus d'ici 2030
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/places-de-retention-3-000-en-plus-2030
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Définir des quotas migratoires révisés tous les deux ans
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/quotas-migratoires-revises
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Utiliser des centres de retour à l'étranger, prévus par le nouveau règlement européen.
+    detail: Il veut aussi rétablir la double peine pour les étrangers délinquants.
+    citation: Il propose d’utiliser les centres de retour prévus par le nouveau règlement européen pour que les décisions d’éloignement soient enfin exécutées.
+    groupe: Ouvrir des centres de retour hors de France
+    sources:
+      - titre: "Le programme : immigration"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/immigration
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Signer des traités avec les pays d'origine, liant visas et retours, et expulser en priorité les personnes qui troublent l'ordre public.
+    detail: La moitié des centres de rétention serait réservée à ces personnes.
+    citation: augmenter fortement la réadmission de personnes sous OQTF par les pays d’origine à travers la conclusion de traités bilatéraux d’équilibre, articulant la délivrance réciproque de visas et de laissez-passer consulaires, en priorisant l’expulsion des personnes sous OQTF considérées comme représentant un Trouble à l’Ordre Public
+    groupe: Obtenir la coopération des pays d'origine
+    sources:
+      - titre: "Programme, chapitre 6 : La République courageuse"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Construire plus de centres de rétention et porter la durée de rétention à 24 mois.
+    detail: Le programme prévoit aussi des mesures sur les visas et l'aide au développement pour les pays qui refusent les retours.
+    citation: Construire plus de centres de rétention administrative et allonger la durée de la rétention administrative à 24 mois
+    groupe: Augmenter la rétention
+    sources:
+      - titre: "Immigration : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/immigration/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ouvrir des centres de retour dans des pays tiers, d'abord pour Mayotte et la Guyane.
+    detail: Il veut aussi que le départ forcé et immédiat devienne la règle. La rétention irait jusqu'à 24 mois pour les sortants de prison et les profils jugés dangereux.
+    citation: Ouvrir des centres de retour vers des pays tiers […] Négocier un premier centre en Afrique de l'Est pour Mayotte et un deuxième pour la Guyane dans les cent premiers jours
+    groupe: Ouvrir des centres de retour hors de France
+    sources:
+      - titre: Ouvrir des centres de retour vers des pays tiers
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/ouvrir-des-centres-de-retour-vers-des-pays-tiers-comme-d
+        type: candidat
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+      - titre: Faire du départ forcé et immédiat la règle
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Obtenir des pays d'origine tous les laissez-passer demandés, sous peine de suspendre aides, transferts d'argent et visas.
+    detail: Le projet rétablit aussi le délit de séjour irrégulier.
+    citation: Renforcer la coopération avec les autorités des pays d’origine, pour atteindre un taux de délivrance des laissez-passer consulaires de 100 %. Si ce taux n’est pas respecté, les aides financières et les transferts financiers vers ces pays, ainsi que la délivrance de visas, seront suspendus.
+    groupe: Obtenir la coopération des pays d'origine
+    sources:
+      - titre: "Notre projet : immigration et assimilation"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Expulser les étrangers en situation irrégulière et les délinquants étrangers, dans son projet pour les outre-mer.
+    detail: Phrase rapportée par Outremers 360, lors de la présentation de ce projet par Marine Le Pen et Jordan Bardella en novembre 2026. Un tract de sa campagne prévoit aussi l'expulsion systématique des criminels et délinquants étrangers.
+    citation: nous procéderons à l'expulsion des clandestins et des délinquants étrangers, et bien sûr à la suppression de l'aide au développement versée aux Comores, tant qu'elles ne reprendront pas leurs ressortissants.
+    groupe: Expulser aussi d'autres catégories d'étrangers
+    sources:
+      - titre: Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime
+        editeur: Outremers 360
+        url: https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime
+        type: presse
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+      - titre: "Tract « Défendons la République » : nos mesures pour protéger les Français"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Renvoyer les étrangers en situation irrégulière, les délinquants étrangers et les étrangers au chômage de longue durée.
+    detail: Selon l'AFP, il fixe à un an la durée de chômage après laquelle un étranger devrait partir, même en situation régulière.
+    citation: Remigrer les étrangers en situation irrégulière, délinquants et chômeurs de longue durée.
+    groupe: Expulser aussi d'autres catégories d'étrangers
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Site de campagne d'Éric Zemmour
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Zemmour confirme qu'il sera candidat à l'élection présidentielle en France et durcit encore son discours sur l'immigration
+        editeur: L'Avenir
+        url: https://www.lavenir.net/actu/monde/2026/09/18/zemmour-confirme-quil-sera-candidat-a-lelection-presidentielle-en-france-et-durcit-encore-son-discours-sur-limmigration-5OFMOVM6CVCDFHY4B3GI5QID3Q/
+        type: presse
+        publieLe: 2026-09-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

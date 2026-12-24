@@ -1,0 +1,122 @@
+theme: sante
+point: fin-de-vie
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Inscrire dans la Constitution le droit de mourir dans la dignité, y compris avec assistance, et l'accès aux soins palliatifs.
+    citation: Ajouter dans la Constitution le droit de mourir dans la dignité (y compris avec assistance) et l'accès garanti à des soins palliatifs
+    groupe: Maintenir l'aide à mourir
+    sources:
+      - titre: "Programme, chapitre 2 : Une République de l'égalité réelle et des droits nouveaux"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    statut: relu
+    resume: Soutenir et mettre en œuvre la loi qui crée l'aide à mourir, et développer les soins palliatifs.
+    citation: "C'est la consécration d'un droit nouveau et d'une liberté nouvelle pour les Français. […] Le vote d'aujourd'hui ne clôt pas le travail. Il ouvre une nouvelle phase, celle de la mise en œuvre : décrets d'application, formation des équipes médicales, déploiement des moyens pour les soins palliatifs."
+    groupe: Maintenir l'aide à mourir
+    sources:
+      - titre: "Fin de vie : Gabriel Attal salue la consécration d'un nouveau droit et d'une liberté"
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau
+        type: candidat
+        publieLe: 2026-07-15
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    statut: relu
+    resume: Envisager de revenir, par un référendum, sur la loi qui crée l'aide à mourir.
+    detail: Position rapportée par l'agence Reuters le 10 décembre 2026. Selon son parti, il « a exprimé ses réserves et évoqué la possibilité de soumettre la question aux Français par référendum ».
+    citation: Elu président, il envisage de revenir, par référendum, sur la loi sur la fin de vie votée en juillet 2026.
+    groupe: Envisager un référendum sur la loi
+    sources:
+      - titre: David Lisnard brigue l'Élysée en antidote aux extrêmes
+        editeur: Boursorama avec Reuters
+        url: https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1
+        type: presse
+        publieLe: 2026-12-10
+        consulteLe: 2026-12-24
+      - titre: "L'Heure de vérité : sortir des impasses, retrouver la maîtrise de notre destin"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/
+        type: candidat
+        publieLe: 2026-12-11
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Abolir la loi qui crée l'aide à mourir, par un vote du Parlement ou des Français.
+    detail: Il propose de garantir l'accès aux soins palliatifs dans tous les départements.
+    citation: Nous sommes opposés à la légalisation de l'euthanasie et du suicide assisté, qui sera abolie soit par le Parlement, soit par les Français.
+    groupe: Supprimer l'aide à mourir
+    sources:
+      - titre: "Projet : santé"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

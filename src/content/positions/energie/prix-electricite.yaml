@@ -1,0 +1,202 @@
+theme: energie
+point: prix-electricite
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Rétablir des tarifs réglementés, calculés à partir des coûts de production, pour les particuliers et les entreprises.
+    citation: Remettre en place des tarifs réglementés de l'énergie, calculés à partir des coûts de production, pour les particuliers comme pour les entreprises
+    groupe: Fixer les prix selon les coûts de production
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Baisser les prix de 30 % en sortant du marché européen et en réduisant la TVA.
+    citation: Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie.
+    groupe: Fixer les prix selon les coûts de production
+    sources:
+      - titre: Diminution de 30 % des prix du gaz et de l'électricité
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Garantir que le prix ne monte pas plus vite que l'inflation et ne plus augmenter les taxes.
+    citation: Nous adopterons un moratoire sur les hausses de taxes sur l'électricité, et nous garantirons que son prix n'augmente pas plus vite que l'inflation.
+    groupe: Limiter ou bloquer les hausses
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Garantir des prix stables pendant cinq ans.
+    detail: Son plan énergie vise 75 euros le mégawattheure pour les ménages et moins de 50 euros pour les entreprises.
+    citation: Gabriel Attal prend un engagement de stabilité des prix de l'électricité pour les cinq prochaines années.
+    groupe: Limiter ou bloquer les hausses
+    sources:
+      - titre: Prix de l'électricité stables pendant cinq ans
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/stabilite-prix-electricite
+        type: candidat
+        publieLe: 2026-06-17
+        consulteLe: 2026-12-24
+      - titre: "Indépendance énergétique : plan Messmer II"
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/plan-messmer-2
+        type: candidat
+        publieLe: 2026-09-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    statut: relu
+    resume: Baisser le prix de l'électricité pour les industriels.
+    detail: Son site met cette mesure en avant, sans donner de montant ni de méthode.
+    citation: Baisse du prix de l’électricité pour les industriels
+    groupe: Baisser le prix pour les industriels
+    sources:
+      - titre: Le programme
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme
+        type: candidat
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Garantir pour 95 % de la facture un prix proche du coût de production français.
+    citation: grâce à des “contrats pour différence” (CfD) permettant de garantir aux consommateurs pour 95 % de leur facture électrique des prix proches du coût de production du parc électrique français, nucléaire et renouvelable
+    groupe: Fixer les prix selon les coûts de production
+    sources:
+      - titre: Réussir à nouveau, chapitre 12
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer la part de la taxe sur l'électricité (accise) qui revient à l'État.
+    detail: Il propose aussi des contrats d'énergie de trois à cinq ans pour les entreprises.
+    citation: Il veut également diviser par deux les impôts de production et supprimer la part de l'accise sur l'électricité revenant à l'État.
+    groupe: Baisser les taxes
+    sources:
+      - titre: À Lyon, David Lisnard défend sa « candidature de rupture » pour 2027
+        editeur: Lyon Mag
+        url: https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027
+        type: presse
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
+      - titre: Face à France Industrie, David Lisnard présente ses propositions
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/
+        type: candidat
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Fixer un prix de référence lié aux coûts de production et compenser les écarts avec le marché.
+    detail: Il prévoit aussi de supprimer les certificats d'économies d'énergie sur l'électricité, soit selon lui 5 % de baisse des factures.
+    citation: quand les prix de marché dépassent le prix de référence fixé par la CRE, les excédents sont reversés aux consommateurs ; quand ils sont inférieurs, EDF reçoit une compensation.
+    groupe: Fixer les prix selon les coûts de production
+    sources:
+      - titre: Stabiliser le prix de l'électricité
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+      - titre: Réduire les charges sur l'électricité et revoir le DPE
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Diviser le prix par deux la première année en sortant du marché européen et en fixant un tarif national.
+    detail: Il prévoit aussi de rétablir le monopole d'EDF.
+    citation: "Diviser par 2 le prix de l'électricité dès la première année en : […] Sortant du marché européen de fixation du prix de l'électricité. […] Fixant un tarif réglementé national (un tarif de 11 centimes d'euro/ kWh, soit 110 € le MWh, sera garanti contractuellement)."
+    groupe: Fixer les prix selon les coûts de production
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Fixer un prix propre à la France, en négociant avec les autres pays européens, et baisser la TVA à 5,5 %.
+    detail: Son tract sur l'énergie parle d'un prix fondé sur la production nucléaire et hydraulique française.
+    citation: elle précise vouloir renégocier avec les autres États membres les règles de fixation des prix afin que la France puisse déterminer son propre prix intérieur de l'électricité. Elle souhaite également appliquer un taux réduit de TVA de 5,5 % à l'énergie
+    groupe: Fixer les prix selon les coûts de production
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+      - titre: Une énergie moins chère (tract de campagne)
+        editeur: Marine Le Pen 2027 (marinelepen.com)
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-79f3-8970-2f0504345a23/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

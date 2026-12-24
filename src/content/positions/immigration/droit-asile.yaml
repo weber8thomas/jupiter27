@@ -1,0 +1,163 @@
+theme: immigration
+point: droit-asile
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Garantir le droit d'asile, supprimer la liste des pays d'origine sûrs et refuser le pacte européen sur la migration et l'asile.
+    detail: Le programme prévoit aussi des structures d'accueil sur tout le territoire et l'indépendance de l'Ofpra.
+    citation: Refuser l’application du pacte européen sur la migration et l’asile Assumer notre devoir d’humanité envers les réfugiés en garantissant sans concession le droit d’asile […] Supprimer la liste des pays d’origine sûrs
+    groupe: Élargir l'accueil
+    sources:
+      - titre: "L'Avenir en commun : politique migratoire et coopération"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Harmoniser les procédures d'asile dans l'Union, répartir les demandes entre pays et refuser leur traitement hors d'Europe.
+    detail: Cette mesure figure dans le projet de Place publique, le parti de Raphaël Glucksmann. Le système de Dublin prendrait fin.
+    citation: Harmoniser au sein de l’Union Européenne les procédures d’asile et établir un mécanisme européen de répartition cohérent qui mettra fin au système de Dublin, refuser l’externalisation de nos politiques migratoires et d’asile.
+    groupe: Harmoniser les règles en Europe
+    sources:
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Faire voter chaque année la liste des pays sûrs par le Parlement et mettre fin à l'asile à vie.
+    detail: Les demandes seraient suspendues à Mayotte et en Guyane pendant le quinquennat.
+    citation: Le Parlement voterait chaque année la liste des pays considérés comme sûrs, et l’asile à vie serait supprimé.
+    groupe: Restreindre les conditions
+    sources:
+      - titre: "Le programme : immigration"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/immigration
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Traiter les demandes d'asile dans les consulats français à l'étranger.
+    detail: Selon LCP, il veut réserver l'asile aux « combattants de la liberté ».
+    citation: Traiter les demandes d’asiles au sein de nos consulats à l’étranger
+    groupe: Traiter les demandes hors de France
+    sources:
+      - titre: "Immigration : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/immigration/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : que propose le candidat David Lisnard ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Transférer les demandes vers des pays tiers sûrs, accélérer les procédures et réexaminer les protections accordées.
+    citation: Accélérer les procédures d'asile, limiter les réexamens payants, héberger là où l'État le décide, instaurer un réexamen permanent des protections, resserrer la protection subsidiaire, et transférer les demandes vers les pays tiers sûrs
+    groupe: Traiter les demandes hors de France
+    sources:
+      - titre: Mettre fin au dévoiement du droit d'asile
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Réserver l'asile aux personnes qui le demandent directement aux frontières et qui sont menacées individuellement.
+    detail: Le projet prévoit aussi l'assignation à résidence des demandeurs d'asile.
+    citation: Limiter le droit d’asile aux personnes le demandant directement aux frontières et refuser toute attribution sur le territoire national ou après plusieurs semaines de clandestinité.
+    groupe: Restreindre les conditions
+    sources:
+      - titre: "Notre projet : immigration et assimilation"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Permettre à la loi d'imposer que les demandes d'asile soient déposées hors du territoire national.
+    detail: La mesure figure dans une proposition de loi constitutionnelle déposée par Marine Le Pen en janvier 2024. Selon Public Sénat (mai 2025), le RN prévoit de soumettre ce texte à référendum.
+    citation: La loi fixe les conditions de présentation des demandes d’asile. Elle peut prévoir qu’elles doivent être déposées exclusivement en dehors du territoire national
+    groupe: Traiter les demandes hors de France
+    sources:
+      - titre: Proposition de loi constitutionnelle Citoyenneté-Identité-Immigration (n° 2120)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf
+        type: primaire
+        publieLe: 2024-01-25
+        consulteLe: 2026-12-24
+      - titre: "Immigration : comment une proposition de loi des sénateurs PS tente de déjouer les plans de Marine Le Pen"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/immigration-comment-une-proposition-de-loi-des-senateurs-ps-tente-de-dejouer-les-plans-de-marine-le-pen
+        type: presse
+        publieLe: 2025-05-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,222 @@
+theme: institutions
+point: pouvoirs-collectivites
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Supprimer les métropoles, remplacer les régions par des éco-régions et laisser les communes s'associer librement.
+    detail: Les éco-régions seraient tracées selon des critères comme les bassins-versants ou les massifs. Elles seraient chargées de la planification écologique.
+    citation: Supprimer les métropoles technocratiques […] et restituer aux communes leur libre choix d’association […] Créer des éco-régions pour remplacer les régions actuelles
+    groupe: Supprimer ou redessiner un échelon
+    sources:
+      - titre: "L'Avenir en commun, partie 5, chapitre 3 : une France sans déserts de droits"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Donner aux territoires plus de responsabilités et des ressources autonomes, l'État se concentrant sur ses grandes missions.
+    detail: Elle cite parmi ces missions la défense, la sécurité, les grands services publics et les infrastructures.
+    citation: Je propose une réorganisation des rôles entre l'État et les collectivités locales. […] Les territoires auront les moyens d'agir par des ressources autonomes.
+    groupe: Donner plus de pouvoirs aux élus locaux
+    sources:
+      - titre: "Priorités : la République terrestre"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/priorites/la-republique-terrestre/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Voter une nouvelle loi de décentralisation, qui clarifie qui fait quoi entre l'État et les collectivités.
+    detail: Son programme prévoit aussi une loi sur plusieurs années pour les finances locales et plus de pouvoir d'imposition pour les collectivités.
+    citation: Le programme prévoit une nouvelle loi de décentralisation et de clarification des compétences, élaborée après concertation avec les élus et les habitants.
+    groupe: Donner plus de pouvoirs aux élus locaux
+    sources:
+      - titre: Raphaël Glucksmann veut que le maire ne soit plus « l'obligé du préfet »
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/
+        type: presse
+        publieLe: 2026-12-10
+        consulteLe: 2026-12-24
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Supprimer un échelon de collectivités et confier chaque compétence à un seul niveau, qui la finance.
+    detail: L'échelon à supprimer n'est pas encore choisi, selon Maire-info. Le maire aurait un droit de veto sur la fermeture d'un service public dans sa commune.
+    citation: Gabriel Attal veut supprimer une strate de collectivités. […] Chaque compétence sera confiée à un seul niveau de collectivité. Celui qui décide assume le financement.
+    groupe: Supprimer ou redessiner un échelon
+    sources:
+      - titre: "Supprimer un échelon : qui décide paie"
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/big-bang-territorial
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faire du maire l'élu le plus puissant de France
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: En réponse aux propositions de plusieurs candidats, les élus régionaux rejettent tout nouveau « big bang territorial »
+        editeur: Maire-info
+        url: https://www.maire-info.com/imprimer2.php?param=31360
+        type: presse
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Confier aux maires l'encadrement des loyers, l'attribution des logements sociaux et les aides à la rénovation et à la construction.
+    detail: Il veut aussi reverser aux maires la TVA sur les logements neufs construits dans leur commune.
+    citation: Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l’encadrement des loyers, d’attribuer les logements sociaux, de distribuer les aides à la rénovation énergétique et les aides à la pierre.
+    groupe: Donner plus de pouvoirs aux élus locaux
+    sources:
+      - titre: "Le programme : logement"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/logement
+        type: candidat
+        publieLe: 2026-11-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Donner plus d'autonomie fiscale aux collectivités et contrôler l'action des maires après coup plutôt qu'avant.
+    detail: Il veut aussi confier l'aménagement du territoire aux régions et créer un Conseil des communes auprès de l'Élysée.
+    citation: Redonner de la liberté aux collectivités territoriales par une autonomie fiscale renforcée […] en passant d’une logique de contrôle ex ante à une logique de responsabilité ex post pour l’action des maires
+    groupe: Donner plus de pouvoirs aux élus locaux
+    sources:
+      - titre: "Réussir à nouveau, chapitre 8 : la démocratie de consentement"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Réunir les départements et les régions en une cinquantaine de provinces et garder la commune comme base.
+    detail: La réforme serait soumise à un référendum. Chaque décision serait prise au niveau le plus proche de ceux qu'elle concerne.
+    citation: Départements et régions seront réunis en une cinquantaine de provinces, aux compétences claires et entières […] La commune restera le socle.
+    groupe: Supprimer ou redessiner un échelon
+    sources:
+      - titre: Discours de David Lisnard à Bayeux
+        editeur: Nouvelle Énergie
+        url: https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf
+        type: candidat
+        publieLe: 2026-06-17
+        consulteLe: 2026-12-24
+      - titre: "Notre programme : générer un renouveau civique"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Donner la décision aux maires plutôt qu'aux services de l'État, y compris pour l'attribution des logements sociaux.
+    detail: Propos tenus au congrès des maires, en novembre 2026.
+    citation: Je veux remettre la mairie au milieu du village. Je ne veux pas que ce soit la Deal qui commande aux maires, même pour l’affectation des logements sociaux
+    groupe: Donner plus de pouvoirs aux élus locaux
+    sources:
+      - titre: Fustigeant « l'Etat profond » et la « bureaucratie », Bruno Retailleau veut « remettre la mairie au milieu du village »
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/fustigeant-letat-profond-et-la-bureaucratie-bruno-retailleau-veut-remettre-la-mairie-au-milieu-du-village
+        type: presse
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer les régions et partager leurs compétences entre les départements et l'État.
+    detail: Les communes choisiraient librement d'appartenir ou non à une intercommunalité.
+    citation: Supprimer les grandes régions désincarnées et les conseils régionaux. Leurs compétences seront réparties entre les départements et l’État.
+    groupe: Supprimer ou redessiner un échelon
+    sources:
+      - titre: "Notre projet : équilibre du territoire"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Notre projet : refonder et moraliser notre démocratie"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Fusionner les conseils départementaux et régionaux et laisser les maires choisir d'adhérer ou non à une intercommunalité.
+    detail: Elle reprendrait la réforme du conseiller territorial, qui date de la présidence de Nicolas Sarkozy. Selon Maire-info, elle a aussi annoncé en octobre 2026 vouloir supprimer les intercommunalités.
+    citation: Je laisserai aux maires le choix d’adhérer ou non […] à des intercommunalités. […] Nous engagerons la simplification du mille-feuille territorial en réinstaurant la fusion du conseil départemental et régional à partir de la réforme Sarkozy du conseiller territorial.
+    groupe: Supprimer ou redessiner un échelon
+    sources:
+      - titre: Lettre de Marine Le Pen aux maires de France
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-662a-79be-ade6-1a02188a90c7/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: En réponse aux propositions de plusieurs candidats, les élus régionaux rejettent tout nouveau « big bang territorial »
+        editeur: Maire-info
+        url: https://www.maire-info.com/imprimer2.php?param=31360
+        type: presse
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    statut: relu
+    resume: Fusionner les départements et les régions en 47 provinces.
+    citation: Éric Zemmour annonce la fusion des départements et des régions « en 47 provinces » et la suppression de la loi SRU.
+    groupe: Supprimer ou redessiner un échelon
+    sources:
+      - titre: En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission « Objectif Élysée 2027 » avec Éric Zemmour
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24

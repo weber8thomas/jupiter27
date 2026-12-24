@@ -1,0 +1,201 @@
+theme: pouvoir-achat
+point: smic-bas-salaires
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Porter tout de suite le Smic à 1 700 euros net par mois et indexer les salaires sur l'inflation, dans le privé et le public.
+    citation: Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l'inflation dans le privé comme dans la fonction publique
+    groupe: Relever le Smic
+    sources:
+      - titre: "L'Avenir en commun, chapitre 2 : Partager les richesses"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Porter le Smic à 2 200 euros brut par mois et indexer les salaires sur les prix.
+    citation: Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois.
+    groupe: Relever le Smic
+    sources:
+      - titre: Smic à 2 200 € brut par mois
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Indexation des salaires et des retraites sur l'inflation
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/pages/3y5HsW7NY2yUhNpYEyb1xa/indexation-des-salaires-et-des-retraites-sur-l-inflation
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Relever le Smic et baisser la CSG au 1er septembre 2027, puis réunir une conférence sur les salaires.
+    detail: Son équipe annonce de 85 à 150 euros net de plus par mois sous 4 000 euros net. Après impôt, son simulateur indique 92 euros de plus pour une personne seule payée 2 000 euros net et 62 euros pour 3 000 euros net. La mesure serait financée par une hausse des impôts sur les très gros héritages.
+    citation: Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann
+    groupe: Relever le Smic
+    sources:
+      - titre: Simulateur de salaire
+        editeur: Glucksmann 2027
+        url: https://monsalaire.glucks2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Cahier de Noël : produire en France et vivre de son travail"
+        editeur: Glucksmann 2027
+        url: https://cahierdenoel.glucks2027.fr/produire-en-france/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Supprimer la CSG sur les 3 000 premiers euros bruts de salaire, pour tous les salariés.
+    detail: Son programme annonce un gain allant jusqu'à 270 euros net par mois et un coût de 40 milliards d'euros, financé par des économies.
+    citation: Gabriel Attal veut supprimer la CSG sur les revenus d'activité de tous les salariés, sur les 3 000 premiers euros bruts de leur salaire.
+    groupe: Baisser les cotisations ou la CSG
+    sources:
+      - titre: "Droit au brut : supprimer la CSG sur les revenus d'activité"
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/droit-au-brut
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: "Ne pas relever le Smic : il juge cette solution illusoire. Permettre aux salariés de gagner plus en travaillant plus."
+    detail: Son programme chiffre à plus de 1 000 euros par an le gain d'un salarié au Smic qui travaille deux heures de plus par semaine.
+    citation: Augmenter le Smic alors que l'économie française a un énorme problème de compétitivité, alors que la croissance est en berne, ça me paraît une solution illusoire
+    groupe: Pas de hausse du Smic décidée par l'État
+    sources:
+      - titre: Édouard Philippe écarte la proposition de Gabriel Attal
+        editeur: L'Express, via Orange Actu
+        url: https://actu.orange.fr/france/presidentielle-2027-une-primaire-de-la-division-edouard-philippe-ecarte-la-proposition-de-gabriel-attal-l-express-via-6medias-CNT000002tuZdH.html
+        type: presse
+        publieLe: 2026-11-01
+        consulteLe: 2026-12-24
+      - titre: "Programme : travail"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/travail
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Transférer plus de 200 milliards d'euros de cotisations vers la CSG en dix ans, pour augmenter les salaires nets.
+    detail: Dans le même chapitre, il écrit que les hausses du Smic, « aussi souhaitables qu'elles puissent être », peuvent avoir des effets indésirables.
+    citation: avec pour effet d'augmenter à terme de 200 euros les salaires mensuels nets moyens et de plus de 100 euros les salaires mensuels au salaire minimum
+    groupe: Baisser les cotisations ou la CSG
+    sources:
+      - titre: Réussir à nouveau, chapitre 12, proposition 106
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html#proposition-106
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Baisser les cotisations des salariés et des employeurs, après avoir réduit la dépense publique.
+    detail: Il annonce 250 euros net de plus par mois pour un revenu médian de 2 500 euros. La mesure serait financée par 60 % des économies qu'il prévoit.
+    citation: David Lisnard propose de baisser les cotisations patronales et salariales
+    groupe: Baisser les cotisations ou la CSG
+    sources:
+      - titre: Que propose David Lisnard pour le pouvoir d'achat ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-pour-le-pouvoir-d-achat/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Baisser les cotisations de 30 milliards d'euros par an, dont la moitié pour les salariés.
+    citation: Baisser les cotisations de 30 milliards d'euros par an. La moitié revient directement aux salariés, soit environ 500 euros nets par an au salaire médian
+    groupe: Baisser les cotisations ou la CSG
+    sources:
+      - titre: Rendre 500 euros par an à tous les salariés
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Porter le Smic à 1 600 euros net par mois, en baissant d'autant les cotisations des salariés.
+    citation: Augmenter le SMIC à 1600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises.
+    groupe: Relever le Smic
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Ne pas imposer de hausse du Smic. Exonérer de cotisations patronales, pendant cinq ans, les hausses de salaire de 10 %.
+    detail: Elle a présenté cette position le 5 novembre 2026, en réponse à la CGT qui demande une hausse du Smic de 10 %. L'exonération concernerait les salaires allant jusqu'à trois Smic.
+    citation: Si vous augmentez les salaires de 10 %, eh bien durant 5 ans vous serez exonéré des charges afférentes
+    groupe: Pas de hausse du Smic décidée par l'État
+    sources:
+      - titre: Marine Le Pen s'oppose à une hausse des salaires imposée par l'État
+        editeur: Econostrum
+        url: https://econostrum.info/marine-le-pen-soppose-hausse-salaires-imposee/
+        type: presse
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer la CSG, ce qui augmenterait selon lui de 10 % les revenus de tous les actifs.
+    citation: 10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG
+    groupe: Baisser les cotisations ou la CSG
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Éric Zemmour 2027
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

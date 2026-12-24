@@ -1,0 +1,25 @@
+nom: Société et numérique
+ordre: 15
+points:
+  - id: signes-religieux
+    titre: Signes religieux
+    question: Faut-il changer les règles sur le port de signes religieux ?
+  - id: gpa
+    titre: Gestation pour autrui
+    question: Faut-il autoriser la gestation pour autrui (GPA), aujourd'hui interdite ?
+  - id: audiovisuel-public
+    titre: Audiovisuel public
+    question: Que faire de l'audiovisuel public et de son financement ?
+  - id: reseaux-sociaux-mineurs
+    titre: Réseaux sociaux et mineurs
+    question: Que faire pour les mineurs face aux réseaux sociaux et aux écrans ?
+  - id: discriminations
+    titre: Lutte contre les discriminations
+    question: Quelles mesures contre les discriminations et le racisme ?
+  - id: intelligence-artificielle
+    titre: Intelligence artificielle
+    question: Quelle politique pour l'intelligence artificielle (IA) ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

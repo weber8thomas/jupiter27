@@ -42,7 +42,9 @@ console.log(`${unites.length} texte(s) : ${gardes.size} gardé(s), ${unites.leng
 for (const u of unites) {
   if (gardes.has(u.cle)) continue;
   const d = decisions.get(u.cle);
-  console.log(`  ${nommer(u)} ${u.cle} : ${d?.objection ? `${d.objection.choix}, ${d.objection.note}` : d?.accords ? 'pas assez d’avis, ou en attente d’un autre texte' : 'aucun avis'}`);
+  const motif = d?.objection ? `${d.objection.choix}, ${d.objection.note}` : !d ? 'aucun avis' : u.liste === 'affaires' && d.accords < 2 ? 'un seul accord, il en faut deux' : undefined;
+  // Sans motif propre, le texte attend une fiche ou un thème, nommé plus bas.
+  if (motif) console.log(`  ${nommer(u)} ${u.cle} : ${motif}`);
 }
 for (const attend of new Set(retenus.map((r) => r.attend))) console.log(`  En attente de ${attend} : ${retenus.filter((r) => r.attend === attend).length} texte(s)`);
 

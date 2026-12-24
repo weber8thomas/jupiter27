@@ -1,0 +1,206 @@
+theme: impots-dette
+point: depenses-publiques
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Investir 22 milliards d'euros dans les services publics dès les premiers mois du quinquennat.
+    citation: Jean-Luc Mélenchon, lui, promet d'investir 22 milliards d'euros dans les services publics dès les premiers mois de son quinquennat.
+    groupe: Augmenter des dépenses de services publics
+    sources:
+      - titre: "Santé, justice, éducation : que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Recruter près de 500 000 fonctionnaires en cinq ans et augmenter leur point d'indice de 10 %.
+    detail: Le point d'indice sert à calculer le salaire des fonctionnaires.
+    citation: Fabien Roussel propose de recruter près de 500 000 fonctionnaires en cinq ans et d'augmenter immédiatement de 10 % le point d'indice
+    groupe: Augmenter des dépenses de services publics
+    sources:
+      - titre: "Santé, justice, éducation : que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Économiser 150 milliards d'euros en cinq ans, dont deux tiers sur les dépenses sociales.
+    detail: Il prévoit 100 000 postes en moins dans l'État et les collectivités, sans toucher à l'Éducation nationale, aux Armées, à la Justice et à l'Intérieur.
+    citation: "L'effort de 150 milliards d'euros porte aux deux tiers sur les dépenses sociales : année blanche en 2028 avec les petites retraites protégées, réforme de l'assurance chômage, nouvelle réforme des retraites"
+    groupe: Baisser les dépenses et le nombre d'agents publics
+    sources:
+      - titre: Zéro déficit public en 2037
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/zero-deficit-2037
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Cent mille postes en moins
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: "Économiser près de 150 milliards d'euros : la moitié de l'effort sur les dépenses sociales, un quart sur l'État et les collectivités."
+    detail: Le dernier quart viendrait de la croissance. Il prévoit 250 000 postes de fonctionnaires en moins en cinq ans, par des départs à la retraite non remplacés dans les bureaux.
+    citation: l'effort portera pour moitié sur les dépenses sociales, pour un quart sur l'État et les collectivités, et pour un quart sur la croissance
+    groupe: Baisser les dépenses et le nombre d'agents publics
+    sources:
+      - titre: "Programme : comptes publics"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/comptes-publics
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Baisser la dépense publique surtout en supprimant les niches fiscales et sociales, estimées à environ 175 milliards d'euros par an.
+    detail: Un tiers des sommes irait à la réduction du déficit, le reste à des compensations et à d'autres politiques publiques.
+    citation: La baisse de la dépense publique fera l’essentiel de cet effort, à travers l’abolition des niches fiscales qui sont des dépenses fiscales largement inefficaces
+    groupe: Supprimer les niches fiscales et sociales
+    sources:
+      - titre: "Big bang : la règle républicaine"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html
+        type: candidat
+        publieLe: 2026-08-28
+        consulteLe: 2026-12-24
+      - titre: Réussir à nouveau, chapitre 5, proposition 47
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html#proposition-47
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Économiser 80 milliards d'euros la première année, puis au moins 200 milliards par an à la fin du quinquennat.
+    detail: Il prévoit 400 000 fonctionnaires en moins et la suppression d'agences de l'État.
+    citation: il vise 80 milliards d'euros d'économies dès la première année, puis au moins 200 milliards par an à la fin du quinquennat
+    groupe: Baisser les dépenses et le nombre d'agents publics
+    sources:
+      - titre: Que propose David Lisnard face à la dette publique ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-face-a-la-dette-publique/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+      - titre: David Lisnard brigue l'Élysée
+        editeur: Reuters, via Boursorama
+        url: https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1
+        type: presse
+        publieLe: 2026-12-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ne pas remplacer 400 000 départs à la retraite d'agents publics en cinq ans et supprimer des agences de l'État.
+    detail: Son projet vise 197 milliards d'euros d'économies en 2032.
+    citation: 400 000 départs en retraite non remplacés sur le quinquennat sans licenciement, suppression ou rapatriement des 1 153 agences et opérateurs
+    groupe: Baisser les dépenses et le nombre d'agents publics
+    sources:
+      - titre: "Faire mieux : le fonctionnement de l'État revu"
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/faire-mieux-le-fonctionnement-de-l-etat-revu-ses-agences
+        type: candidat
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+      - titre: La trajectoire financière du projet
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/la-trajectoire-financiere-du-projet-197-md-dont-146-md-pour
+        type: candidat
+        publieLe: 2026-10-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Économiser 40 milliards d'euros par an sur les agences de l'État et l'organisation administrative.
+    detail: Il prévoit 100 milliards d'euros d'économies par an en tout, à terme. Il compte aussi sur l'arrêt de la contribution à l'Union européenne et sur la lutte contre la fraude sociale.
+    citation: Supprimer le millefeuille administratif et les agences d'État inutiles. Sur les 1 700 milliards d'euros formant la dépense publique, il est possible d'économiser 40 milliards par an au terme de 5 ans
+    groupe: Baisser les dépenses, dont la contribution à l'Union européenne
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Économiser 140 milliards d'euros d'ici 2032.
+    detail: Public Sénat cite 29 milliards d'euros par an sur l'immigration, 9 milliards sur la contribution à l'Union européenne et 15 à 20 milliards sur les retraites.
+    citation: la députée du Pas-de-Calais ambitionne de réaliser 140 milliards d'euros d'économies d'ici 2032
+    groupe: Baisser les dépenses, dont la contribution à l'Union européenne
+    sources:
+      - titre: "140 milliards d'euros d'économies d'ici 2032 : le plan proposé par Marine Le Pen"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f
+        type: presse
+        publieLe: 2026-10-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer 800 000 postes publics en cinq ans, sauf les enseignants, les policiers, les militaires et les soignants.
+    citation: un objectif de 800 000 suppressions de postes en cinq ans, tout en sanctuarisant les enseignants, policiers, militaires et soignants
+    groupe: Baisser les dépenses et le nombre d'agents publics
+    sources:
+      - titre: "Santé, justice, éducation : que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

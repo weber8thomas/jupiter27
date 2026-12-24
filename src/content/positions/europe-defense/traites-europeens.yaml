@@ -1,0 +1,220 @@
+theme: europe-defense
+point: traites-europeens
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Négocier de nouveaux traités soumis à référendum et, en attendant, ne pas appliquer les règles qui bloquent son programme.
+    detail: Son programme prévoit que la France reste dans l'Union et dans la zone euro, selon Toute l'Europe.
+    citation: Tant qu’un accord de changement des traités n’est pas acquis, nous négocions avec nos partenaires et désobéissons aux règles bloquantes en parallèle. En cas d’accord, il sera soumis à un référendum.
+    groupe: Changer les traités
+    sources:
+      - titre: "L'Avenir en commun : se libérer du libéralisme en Europe"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Remettre en cause les traités et construire une Europe « à géométrie choisie », faite de peuples souverains et associés.
+    detail: Position du cahier « Paix et défense nationale » du Parti communiste français, que Fabien Roussel dirige. En août 2026, il a dit ne pas partager le choix d'une Europe fédérale.
+    citation: une Europe à géométrie choisie […] dans le cadre d’une union de peuples souverains et associés. C’est le moyen de remettre en cause les traités […] et de rompre avec leur logique libérale et atlantiste
+    groupe: Changer les traités
+    sources:
+      - titre: "Les cahiers thématiques des Jours heureux : paix et défense nationale"
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Université d'été 2026 : discours de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/ue_26_discours_fr
+        type: candidat
+        publieLe: 2026-08-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Supprimer le droit de veto des États au sein de l'Union européenne.
+    detail: Il parle d'une avancée fédérale. Selon lui, chaque pays garderait la décision d'engager ses troupes.
+    citation: l’affirmation réelle du projet européen, qui passe notamment par la suppression du droit de veto.
+    groupe: Avancer sans l'accord de tous les pays
+    sources:
+      - titre: Comment Raphaël Glucksmann veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Bâtir des « États-Unis d'Europe » avec un noyau de pays volontaires, sans attendre l'unanimité des 27.
+    detail: Les pays volontaires rapprocheraient leurs impôts, leur droit du travail et leurs banques. Les compétences régaliennes resteraient aux États.
+    citation: "Gabriel Attal veut engager ce chantier dès le premier jour de son mandat, avec un noyau de quelques pays […] Il ne s'agit pas de créer un nouveau pays : les compétences régaliennes restent aux États."
+    groupe: Avancer sans l'accord de tous les pays
+    sources:
+      - titre: Bâtir les États-Unis d'Europe
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/etats-unis-d-europe
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Retour du Royaume-Uni dans l'UE : la proposition"
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Respecter totalement le droit européen, sauf s'il limite la capacité de la France à se défendre.
+    detail: Il veut aussi que la France agisse plus tôt dans l'écriture des règles européennes.
+    citation: "pas de désobéissance à quelque disposition des traités que ce soit […] je pose tout de même une exception : la souveraineté de la défense française."
+    groupe: Appliquer les traités actuels
+    sources:
+      - titre: Comment Édouard Philippe veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Conclure un pacte entre cinq grands pays, qui voteraient en commun sur les enjeux de souveraineté européenne.
+    detail: Ce conseil de sécurité européen réunirait la France, l'Allemagne, l'Espagne, l'Italie et la Pologne. Deux d'entre eux pourraient demander un veto commun.
+    citation: Conclure un Pacte de souveraineté européen pour créer un conseil de sécurité européen avec les États membres volontaires et en principe l’Allemagne, l’Espagne, l’Italie et la Pologne
+    groupe: Avancer sans l'accord de tous les pays
+    sources:
+      - titre: "Réussir à nouveau, chapitre 10 : retrouvons notre levier d'Archimède européen"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Négocier un « Traité de démocratisation de l'Europe » pour revoir la répartition des pouvoirs entre institutions.
+    detail: Le Conseil européen et le Parlement auraient plus de pouvoirs. En cas de blocage dû à une règle européenne, les citoyens pourraient trancher par référendum.
+    citation: Traité de démocratisation de l’Europe permettra de revoir la répartition des compétences entre les institutions européennes, et de renforcer les prérogatives des institutions ayant la plus forte légitimité démocratique
+    groupe: Changer les traités
+    sources:
+      - titre: "Notre programme : être maître de notre destin"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Placer le droit européen au-dessous de la Constitution, et l'écarter quand il dépasse les compétences de l'Union.
+    detail: Il prévoit une révision de la Constitution soumise à référendum. Il exclut une sortie de l'Union.
+    citation: "Le droit de l'Union restera au-dessus de nos lois […] Il sera seulement placé en dessous de notre Constitution, à deux conditions : la respecter, et respecter la subsidiarité."
+    groupe: Faire primer la Constitution française
+    sources:
+      - titre: Écarter le droit européen lorsqu'il excède ses compétences
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/
+        type: presse
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+      - titre: Comment Bruno Retailleau veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Organiser un référendum sur l'appartenance de la France à l'Union européenne.
+    detail: Le projet veut remplacer l'Union par une coopération entre États volontaires. Sa page sur l'économie compte sur une sortie pour économiser 15 milliards d'euros.
+    citation: Organiser un référendum sur l’appartenance de la France à l’Union européenne.
+    groupe: Voter sur la sortie de l'Union
+    sources:
+      - titre: "Notre projet : affaires européennes"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/affaires-europeennes/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Notre projet : économie et finances"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Écarter les règles européennes qui sont contraires à la Constitution française.
+    detail: Selon Toute l'Europe, elle ne propose pas de sortir de l'Union. Elle dit qu'il peut être utile de renégocier certains traités.
+    citation: La Constitution est supérieure aux traités et aux jurisprudences européennes. Cela signifie que les jurisprudences et les réglementations européennes s’appliquent directement en droit national, sauf si elles sont contraires à la Constitution.
+    groupe: Faire primer la Constitution française
+    sources:
+      - titre: Comment Marine Le Pen veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

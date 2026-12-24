@@ -1,0 +1,153 @@
+theme: sante
+point: sante-mentale
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Rembourser à 100 % les séances avec un psychologue conventionné et permettre plus de 12 séances par an.
+    detail: Il propose aussi 2 500 postes de psychologues dans les centres médico-psychologiques et au moins 360 lits en pédopsychiatrie.
+    citation: Élargir le conventionnement de psychologues par la Sécurité sociale, au-delà de 12 séances par an et avec un remboursement à 100 %
+    groupe: Mieux rembourser les psychologues
+    sources:
+      - titre: "Programme, chapitre 4 : Faire de la santé un enjeu global"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Plan thématique : Comment nous allons reconstruire notre système de santé"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/plans-thematiques/sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Dépister tôt les troubles psychiques des jeunes et assurer un suivi continu, notamment pendant la scolarité.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: Faire de la santé mentale des jeunes une priorité nationale, avec dépistage précoce des troubles psychiques et addictologiques et suivi continu, notamment durant la scolarité.
+    groupe: Dépister et suivre les jeunes
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Faire au moins deux bilans de santé mentale avec un professionnel avant 18 ans.
+    detail: Il propose aussi le remboursement des psychologues.
+    citation: "Un accès aux soins de santé mentale pour tous : un bilan auprès d'un professionnel au moins deux fois avant 18 ans"
+    groupe: Dépister et suivre les jeunes
+    sources:
+      - titre: Programme de Gabriel Attal
+        editeur: Site de campagne de Gabriel Attal
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Faire à l'école un bilan de santé mentale pour chaque enfant, à six et à douze ans.
+    citation: Un bilan de santé mentale à l'école pour chaque enfant, à six et à douze ans.
+    groupe: Dépister et suivre les jeunes
+    sources:
+      - titre: "Le programme : santé"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/sante
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Prévoir pour les jeunes un rendez-vous annuel chez un psychologue, à des âges clés.
+    citation: Adopter un plan santé mentale pour la jeunesse avec un rendez-vous annuel à des âges clés chez un psychologue scolaire ou homologué
+    groupe: Dépister et suivre les jeunes
+    sources:
+      - titre: "Projet France 2027, chapitre 15 : Une politique des âges de la vie et de la responsabilité personnelle"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Dépister tôt les troubles, faciliter l'accès aux soins psychiques et renforcer la pédopsychiatrie.
+    citation: "santé mentale : dépistage précoce, accès […] simplifié aux soins psychiques, renforcement […] massif de la pédopsychiatrie"
+    groupe: Renforcer la pédopsychiatrie
+    sources:
+      - titre: Livret Santé
+        editeur: Nouvelle Énergie
+        url: https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Donner la priorité à la santé mentale et à la pédopsychiatrie, avec plus de moyens de prise en charge des enfants et des adolescents.
+    citation: Faire de la santé mentale et de la pédopsychiatrie une priorité. Renforcer les capacités de prise en charge des enfants et des adolescents souffrant de troubles psychiques.
+    groupe: Renforcer la pédopsychiatrie
+    sources:
+      - titre: "Projet : santé"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

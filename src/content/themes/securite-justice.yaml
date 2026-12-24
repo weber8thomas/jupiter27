@@ -1,0 +1,25 @@
+nom: Sécurité et justice
+ordre: 11
+points:
+  - id: effectifs-police
+    titre: Effectifs de police
+    question: Faut-il augmenter les effectifs de police et de gendarmerie ?
+  - id: places-prison
+    titre: Places de prison
+    question: Faut-il construire des places de prison ou limiter le nombre de détenus ?
+  - id: peines-minimales
+    titre: Peines minimales
+    question: Faut-il instaurer des peines minimales, dites peines planchers ?
+  - id: justice-mineurs
+    titre: Justice des mineurs
+    question: Quelles règles de justice pénale appliquer aux mineurs ?
+  - id: execution-peines
+    titre: Exécution des peines
+    question: Faut-il garder les aménagements de peine et le juge de l'application des peines ?
+  - id: reconnaissance-faciale
+    titre: Reconnaissance faciale
+    question: Faut-il autoriser la reconnaissance faciale ou l'analyse vidéo par IA dans l'espace public ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

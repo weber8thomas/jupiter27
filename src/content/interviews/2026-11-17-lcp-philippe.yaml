@@ -1,0 +1,14 @@
+media: LCP - Assemblée nationale
+emission: Brevet présidentiel
+date: 2026-11-17
+invite: Édouard Philippe
+candidat: philippe
+url: https://lcp.fr/actualites/j-ai-deja-fait-des-erreurs-bien-sur-beaucoup-edouard-philippe-passe-le-brevet
+video:
+  plateforme: youtube
+  id: Z8JbqHbTSGs
+  integrable: true
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

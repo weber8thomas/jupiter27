@@ -1,0 +1,210 @@
+theme: immigration
+point: immigration-travail
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Régulariser les travailleurs sans papiers et faire de la carte de séjour de dix ans le titre de référence.
+    detail: La régularisation concernerait aussi les étudiants et les parents d'enfants scolarisés.
+    citation: Faciliter l’accès aux visas et instituer la carte de séjour de dix ans comme titre de séjour de référence […] Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers
+    groupe: Faciliter l'accès au séjour
+    sources:
+      - titre: "L'Avenir en commun : politique migratoire et coopération"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Régulariser les travailleurs sans papiers qui ont travaillé au moins six mois sur les deux dernières années.
+    detail: Cette mesure reprend une proposition de loi des députés socialistes. Le projet de Place publique, son parti, prévoit aussi des voies légales d'immigration de travail et des accords avec les pays d'origine. En mai 2026, il a aussi proposé une convention citoyenne sur l'immigration.
+    citation: Le texte concerne "tout étranger qui justifierait de l'occupation d'une activité professionnelle sur le territoire français d'une durée d'au moins 6 mois, consécutifs ou non, au cours des 24 derniers mois". C'est une mesure reprise par Raphaël Glucksmann dans son programme de campagne.
+    groupe: Faciliter l'accès au séjour
+    sources:
+      - titre: "« Il faut sortir de l'hypocrisie » : les députés PS défendent un texte pour régulariser 300.000 travailleurs sans-papiers"
+        editeur: LCP
+        url: https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000
+        type: presse
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle : Raphaël Glucksmann dévoile les premières lignes de son possible programme"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme
+        type: presse
+        publieLe: 2026-05-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Fixer des quotas par métier, par origine géographique et par nationalité, votés tous les deux ans par le Parlement.
+    detail: Les entreprises et les partenaires sociaux définiraient les besoins. Un système à points, inspiré du Canada, compléterait ces quotas.
+    citation: Le Parlement votera ensuite des quotas limitatifs, fixés par métier, par origine géographique et par nationalité.
+    groupe: Fixer des quotas ou des objectifs annuels
+    sources:
+      - titre: Définir des quotas migratoires révisés tous les deux ans
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/quotas-migratoires-revises
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Instaurer un système à points pour l'immigration
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/immigration-systeme-a-points
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Choisir l'immigration de travail par des quotas, avec l'objectif de diviser l'immigration légale par deux.
+    citation: Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans. Des quotas pour choisir l’immigration de travail.
+    groupe: Fixer des quotas ou des objectifs annuels
+    sources:
+      - titre: "Le programme : immigration"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/immigration
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Fixer des objectifs annuels par catégorie, dont le travail, dans une loi de programmation de l'immigration.
+    detail: Cette loi suivrait un livre blanc préparé pendant un an avec des experts, les partenaires sociaux, une convention citoyenne et le Parlement.
+    citation: une loi de programmation pluriannuelle de l’immigration […] avec des objectifs annuels glissants par catégorie (travail, regroupement familial, étudiants) publiés et évalués
+    groupe: Fixer des quotas ou des objectifs annuels
+    sources:
+      - titre: "Programme, chapitre 6 : La République courageuse"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Fixer des quotas de main-d'œuvre qualifiée et diviser par huit le nombre de titres de séjour délivrés.
+    citation: Diviser par huit la délivrance de titres de séjour Fixer des quotas de main-d’œuvre qualifiée
+    groupe: Fixer des quotas ou des objectifs annuels
+    sources:
+      - titre: "Immigration : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/immigration/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : que propose le candidat David Lisnard ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Limiter l'immigration de travail aux talents et aux saisonniers, avec un système à points et des titres temporaires.
+    detail: Les régularisations par le travail prendraient fin. La loi fixerait des quotas de visas et de titres de séjour.
+    citation: Limiter strictement l'immigration de travail aux talents et saisonniers, instaurer un système à points comme au Canada, délivrer des titres temporaires n'ouvrant aucun droit à l'installation
+    groupe: La limiter selon les profils ou l'emploi
+    sources:
+      - titre: Limiter strictement l'immigration de travail à nos besoins
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/limiter-strictement-l-immigration-de-travail-a-nos-besoins
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+      - titre: Faire fixer par la loi des quotas migratoires
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires
+        type: candidat
+        publieLe: 2026-09-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: "Lier l'immigration économique au taux de chômage : elle resterait exceptionnelle si le chômage est élevé."
+    citation: "Conditionner l’immigration économique au taux de chômage : si le chômage est élevé, cette immigration doit rester exceptionnelle."
+    groupe: La limiter selon les profils ou l'emploi
+    sources:
+      - titre: "Notre projet : immigration et assimilation"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Faire payer 1 000 euros par an pour l'embauche d'un étranger venu d'un pays hors de l'Union européenne.
+    detail: Un tract de sa campagne prévoit aussi la fin des « 500 000 entrées légales par an », sans objectif propre au travail.
+    citation: Sur l’immigration de travail, la candidate prévoit que l’embauche d’un étranger extracommunautaire coûte 1 000 euros par an
+    groupe: La rendre plus coûteuse
+    sources:
+      - titre: "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement
+        type: candidat
+        publieLe: 2026-11-19
+        consulteLe: 2026-12-24
+      - titre: "Tract « Défendons la République » : nos mesures pour protéger les Français"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Arrêter l'immigration légale et illégale.
+    detail: Sa page de priorités ne prévoit pas de règle propre à l'immigration de travail.
+    citation: Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières.
+    groupe: L'arrêter
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Site de campagne d'Éric Zemmour
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

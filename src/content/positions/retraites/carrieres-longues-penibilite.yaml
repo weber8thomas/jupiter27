@@ -1,0 +1,163 @@
+theme: retraites
+point: carrieres-longues-penibilite
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Mieux reconnaître la pénibilité dans le calcul des trimestres et mieux prendre en compte les carrières hachées.
+    citation: Nous améliorerons la reconnaissance de la pénibilité au travail dans le calcul des trimestres de retraite et la prise en compte des carrières hachées et des emplois à temps partiel majoritairement occupés par des femmes.
+    groupe: Compter la pénibilité dans le calcul des droits
+    sources:
+      - titre: "Les accords de coalition : La France insoumise et Les Écologistes"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/les-accords-de-coalition/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Permettre un départ plus tôt aux personnes qui ont une carrière hachée ou un métier difficile.
+    detail: Il précise que les personnes qui vivent plus longtemps en bonne santé, comme les cadres, devraient partir plus tard.
+    citation: L'équité exige que ceux qui ont les carrières les plus hachées et les métiers les plus difficiles puissent partir à la retraite plus tôt. Mais ceux qui ont une espérance de vie en bonne santé plus longue - les cadres - devront en revanche partir plus tard
+    groupe: Permettre un départ plus tôt
+    sources:
+      - titre: Raphaël Glucksmann dévoile les premières lignes de son possible programme
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme
+        type: presse
+        publieLe: 2026-05-26
+        consulteLe: 2026-12-24
+      - titre: "Reculer ou avancer l'âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites
+        type: presse
+        publieLe: 2026-09-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Prévoir une protection pour les carrières longues, les carrières hachées et la pénibilité dans un système sans âge légal.
+    citation: "Les plus fragiles seront protégés : les mères célibataires, les carrières hachées, la pénibilité et les carrières longues."
+    groupe: Prévoir une protection dans un système sans âge légal
+    sources:
+      - titre: "Retraites : supprimer l'âge légal au profit de la durée de cotisation"
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/retraite-duree-cotisation
+        type: candidat
+        publieLe: 2026-08-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Garder les départs anticipés pour carrière longue et négocier les critères de pénibilité avec les partenaires sociaux.
+    detail: L'âge resterait de 55 ans en cas de handicap, 60 ans en cas d'incapacité permanente et 62 ans en cas d'invalidité.
+    citation: Les départs anticipés pour carrières longues sont maintenus, et la pénibilité sera négociée avec les partenaires sociaux.
+    groupe: Permettre un départ plus tôt
+    sources:
+      - titre: "Programme : retraites"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/retraites
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Donner des points de retraite en plus pour la pénibilité et les écarts d'espérance de vie entre métiers.
+    citation: La pénibilité, les écarts d'espérance de vie suivant les voies professionnelles sont pris en compte de façon transparente par des points additionnels
+    groupe: Compter la pénibilité dans le calcul des droits
+    sources:
+      - titre: Réussir à nouveau, chapitre 16, proposition 162
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-162
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Confier la pénibilité aux branches professionnelles, avec l'argent qui finance aujourd'hui les carrières longues.
+    detail: Les branches financeraient des fins de carrière aménagées à partir de 63 ans. Le départ à 62 ans en cas d'inaptitude ou d'invalidité serait gardé.
+    citation: La totalité de l'enveloppe aujourd'hui consacrée aux carrières longues sera confiée aux partenaires sociaux. Chaque branche négociera ses priorités avec les financements qui vont avec.
+    groupe: Confier la question à chaque branche professionnelle
+    sources:
+      - titre: Traiter la pénibilité métier par métier
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/traiter-la-penibilite-metier-par-metier
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer les critères de pénibilité et tenir compte de l'âge du premier emploi pour fixer l'âge de départ.
+    detail: Le dispositif « carrières longues » serait gardé quand il est plus favorable.
+    citation: "Plus un travailleur aura commencé à travailler précocement, plus il pourra partir à la retraite tôt […] Conséquence directe : les critères de pénibilité au travail seront supprimés, remplacés par ce nouveau système."
+    groupe: Remplacer les critères de pénibilité par l'âge du premier emploi
+    sources:
+      - titre: "Réforme des retraites : pourquoi le RN veut supprimer les critères de pénibilité du travail"
+        editeur: LCP
+        url: https://lcp.fr/actualites/reforme-des-retraites-pourquoi-le-rn-veut-supprimer-les-criteres-de-penibilite-du
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen présente sa réforme pour réparer le système de retraites
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites
+        type: candidat
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

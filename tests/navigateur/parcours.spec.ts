@@ -118,6 +118,18 @@ test('un geste fait pendant le chargement n’est pas perdu', async ({ page }) =
   await expect(page).toHaveURL(/--exemple--temoin$/);
 });
 
+test('le titre d’une question n’est pas caché par la barre du thème', async ({ page }) => {
+  await page.goto('/themes/theme-2');
+  const barre = page.getByRole('navigation', { name: 'Questions du thème' });
+  await barre.getByRole('link').nth(3).click();
+  const titre = page.locator('#point-4').getByRole('heading').first();
+  await expect(titre).toBeInViewport({ ratio: 1 });
+  await expect.poll(() => titre.evaluate((h) => {
+    const { left, top, height } = h.getBoundingClientRect();
+    return h.contains(document.elementFromPoint(left + 5, top + height / 2));
+  })).toBe(true);
+});
+
 test('tout le monde sur un point', async ({ page }) => {
   await page.goto('/themes/theme-2#point-3');
   await page.getByRole('link', { name: 'Vue d’ensemble' }).nth(2).click();

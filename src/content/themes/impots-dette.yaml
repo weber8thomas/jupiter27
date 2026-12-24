@@ -1,0 +1,25 @@
+nom: Impôts et dette
+ordre: 2
+points:
+  - id: impot-revenu
+    titre: Impôt sur le revenu
+    question: Quel changement pour l'impôt sur le revenu ?
+  - id: grandes-fortunes
+    titre: Impôt sur les grandes fortunes
+    question: Faut-il un impôt particulier sur les grandes fortunes ?
+  - id: impots-entreprises
+    titre: Impôts des entreprises
+    question: Quel changement pour les impôts et les cotisations des entreprises ?
+  - id: droits-succession
+    titre: Droits de succession
+    question: Quel changement pour les droits de succession et de donation ?
+  - id: deficit-dette
+    titre: Déficit et dette publique
+    question: Que faire face au déficit et à la dette publique ?
+  - id: depenses-publiques
+    titre: Dépenses publiques
+    question: Faut-il baisser ou augmenter les dépenses publiques, et lesquelles ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

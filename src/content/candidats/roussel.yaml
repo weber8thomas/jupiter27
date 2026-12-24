@@ -1,0 +1,442 @@
+prenom: Fabien
+nom: Roussel
+parti: Parti communiste français
+sigle: PCF
+candidature: declaree
+resume: Secrétaire national du Parti communiste français depuis novembre 2018 et maire de Saint-Amand-les-Eaux, dans le Nord, depuis janvier 2025. Il a été député du Nord de 2017 à 2024. Candidat à l'élection présidentielle de 2022, il a obtenu 2,28 % des voix. Les adhérents du PCF ont approuvé sa deuxième candidature le 6 septembre 2026.
+naissance: 1969
+fonctions:
+  - Secrétaire national du Parti communiste français
+  - Maire de Saint-Amand-les-Eaux
+site: https://www.fabienroussel2027.fr/
+echiquier:
+  bloc: gauche
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Parti communiste français » dans le bloc « gauche ».
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: J'insiste toujours, dans le Parti communiste français, sur « français ».
+    source:
+      titre: "« À l'EHPAD ! » : « Comment peut-on être communiste aujourd'hui ? », Fabien Roussel face aux questions des résidents"
+      editeur: Public Sénat
+      url: https://www.publicsenat.fr/actualites/politique/a-lehpad-comment-peut-on-etre-communiste-aujourdhui-fabien-roussel-face-aux-questions-des-residents
+      type: presse
+      publieLe: 2026-12-10
+      consulteLe: 2026-12-24
+parcours:
+  - titre: Adhésion au Parti communiste français
+    detail: Il a d'abord milité au Mouvement des jeunes communistes de France.
+    date: "1986"
+    sources:
+      - titre: "Fabien Roussel : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-fabien-roussel
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Conseiller au cabinet de la secrétaire d'État au Tourisme
+    detail: Il est chargé de la communication auprès de Michelle Demessine. Il est ensuite attaché parlementaire de plusieurs élus communistes du Nord.
+    date: "1997"
+    sources:
+      - titre: "Fabien Roussel : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-fabien-roussel
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Responsable de la fédération du PCF du Nord
+    date: "2010"
+    sources:
+      - titre: "Fabien Roussel : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-fabien-roussel
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Conseiller municipal de Saint-Amand-les-Eaux
+    date: "2014"
+    sources:
+      - titre: "Fabien Roussel : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-fabien-roussel
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Député du Nord
+    detail: Il est élu dans la 20e circonscription. Il est réélu en juin 2022.
+    date: Juin 2017
+    sources:
+      - titre: Fonctions (archives), M. Fabien Roussel, Nord (20e circonscription)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/deputes/PA720692/fonctions?archive=oui
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Secrétaire national du Parti communiste français
+    detail: Il succède à Pierre Laurent. Il est reconduit en 2023.
+    date: Novembre 2018
+    sources:
+      - titre: La transition entre Pierre Laurent et Fabien Roussel au cœur du Congrès du PCF
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/la-transition-entre-pierre-laurent-et-fabien-roussel-au-coeur-du-congres-du-pcf
+        type: presse
+        publieLe: 2018-11-22
+        consulteLe: 2026-12-24
+      - titre: "Fabien Roussel : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-fabien-roussel
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Première candidature à l'élection présidentielle
+    detail: Il obtient 2,28 % des voix au premier tour.
+    date: "2022"
+    sources:
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+      - titre: "Fabien Roussel : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-fabien-roussel
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Fin de son mandat de député
+    detail: Son mandat prend fin avec la dissolution de l'Assemblée nationale. Il est battu au premier tour des élections législatives.
+    date: Juin 2024
+    sources:
+      - titre: Fonctions (archives), M. Fabien Roussel, Nord (20e circonscription)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/deputes/PA720692/fonctions?archive=oui
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: Guillaume Florquin, député de la 20e circonscription du Nord
+        editeur: Datan
+        url: https://datan.fr/deputes/nord-59/depute_guillaume-florquin
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Maire de Saint-Amand-les-Eaux
+    detail: Il est élu par le conseil municipal après la démission d'Alain Bocquet. Sa liste l'emporte au premier tour des élections municipales de mars 2026.
+    date: 30 janvier 2025
+    sources:
+      - titre: "Nord : Fabien Roussel (PCF) succède au maire de Saint-Amand-les-Eaux"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/269204
+        type: presse
+        publieLe: 2025-01-30
+        consulteLe: 2026-12-24
+      - titre: Résultats des élections municipales 2026, Saint-Amand-les-Eaux
+        editeur: Ministère de l'Intérieur
+        url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/32/59/59526/
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Réélu secrétaire national du PCF
+    detail: Il obtient 70,1 % des voix au congrès de Lille.
+    date: 5 juillet 2026
+    sources:
+      - titre: Fabien Roussel réélu à la tête du Parti communiste
+        editeur: Brut
+        url: https://www.brut.media/fr/articles/france/politique/fabien-roussel-reelu-a-la-tete-du-parti-communiste
+        type: presse
+        publieLe: 2026-07-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Candidat du PCF à l'élection présidentielle de 2027
+    detail: Les adhérents ont approuvé sa candidature à 72 %.
+    date: 6 septembre 2026
+    sources:
+      - titre: Fabien Roussel officiellement candidat du PCF à l'élection présidentielle de 2027
+        editeur: LCP
+        url: https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389
+        type: presse
+        publieLe: 2026-09-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Projet de loi confortant le respect des principes de la République (première lecture)
+    date: 2021-02-16
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: partage
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3421
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (première lecture)
+    date: 2021-05-04
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3738
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Motion de censure déposée par Bertrand Pancher lors de la réforme des retraites
+    date: 2023-03-20
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/1240
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi sur l'accélération des procédures liées à la construction de nouvelles installations nucléaires (texte de la commission mixte paritaire)
+    date: 2023-05-16
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: partage
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/1533
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi « contrôler l'immigration, améliorer l'intégration » (texte de la commission mixte paritaire)
+    date: 2023-12-19
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3213
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi constitutionnelle sur la liberté de recourir à l'interruption volontaire de grossesse (première lecture)
+    date: 2024-01-30
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3289
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements:
+  - sujet: L'alliance avec La France insoumise
+    avant:
+      annee: 2022
+      position: "En mai 2022, il annonce l'accord du PCF avec La France insoumise pour les élections législatives : « nous nous rassemblons au sein d'une Nouvelle Union Populaire Écologique et Sociale »."
+      source:
+        titre: "Élections législatives : le Parti communiste officialise son accord avec La France insoumise"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/elections-legislatives-le-parti-communiste-officialise-son-accord-avec-la-france-insoumise-4109317
+        type: presse
+        publieLe: 2022-05-03
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2023
+      position: "En novembre 2023, il annonce le départ du PCF de la Nupes : « nous quittons ce rassemblement »."
+      source:
+        titre: Le patron du PCF, Fabien Roussel, a définitivement enterré hier sur LCI sa participation à la Nupes
+        editeur: Jeanmarcmorandini.com
+        url: https://www.jeanmarcmorandini.com/node/553360
+        type: presse
+        publieLe: 2023-11-13
+        consulteLe: 2026-12-24
+    explication: Il a déclaré que la Nupes était « tombée dans une impasse, y compris à cause des prises de position de Jean-Luc Mélenchon ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires: []
+resultats:
+  - scrutin: Élections législatives, 20e circonscription du Nord
+    annee: 2017
+    tour: "2"
+    score: 63.9
+    sources:
+      - titre: Fabien Roussel, historique de la 15e législature
+        editeur: Datan
+        url: https://datan.fr/deputes/nord-59/depute_fabien-roussel/legislature-15
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2022
+    tour: "1"
+    score: 2.28
+    sources:
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 20e circonscription du Nord
+    annee: 2022
+    tour: "2"
+    score: 54.5
+    sources:
+      - titre: Fabien Roussel, activité parlementaire (16e législature)
+        editeur: Datan
+        url: https://datan.fr/deputes/nord-59/depute_fabien-roussel
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 20e circonscription du Nord
+    annee: 2024
+    tour: "1"
+    score: 31.2
+    sources:
+      - titre: Guillaume Florquin, député de la 20e circonscription du Nord
+        editeur: Datan
+        url: https://datan.fr/deputes/nord-59/depute_guillaume-florquin
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Saint-Amand-les-Eaux (tête de liste)
+    annee: 2026
+    tour: "1"
+    score: 51.06
+    sources:
+      - titre: Résultats des élections municipales 2026, Saint-Amand-les-Eaux
+        editeur: Ministère de l'Intérieur
+        url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/32/59/59526/
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: Ian Brossat, directeur de campagne
+    date: Septembre 2026
+    sources:
+      - titre: « Qu'on n'attende pas de nous qu'on tape sur les autres candidats de gauche », prévient Ian Brossat, directeur de campagne de Fabien Roussel
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-lundi-07-septembre-2026_8167895.html
+        type: presse
+        publieLe: 2026-09-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Léon Deffontaines, porte-parole du PCF
+    detail: Il était la tête de liste du PCF aux élections européennes de 2024.
+    date: Septembre 2026
+    sources:
+      - titre: "Présidentielle : à la Fête de l'Huma, Fabien Roussel au défi de prouver l'utilité d'une candidature communiste"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-a-la-fete-de-l-huma-fabien-roussel-au-defi-de-prouver-l-utilite-d-une
+        type: presse
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Soutien du Parti communiste français
+    detail: Les adhérents ont approuvé sa candidature à 72 %.
+    date: 6 septembre 2026
+    sources:
+      - titre: Fabien Roussel officiellement candidat du PCF à l'élection présidentielle de 2027
+        editeur: LCP
+        url: https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389
+        type: presse
+        publieLe: 2026-09-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: Ma France. Heureuse, solidaire et digne
+    detail: Éditions du Cherche Midi.
+    date: "2021"
+    sources:
+      - titre: Les « bases théoriques branlantes » de Fabien Roussel
+        editeur: Initiative communiste
+        url: https://www.initiative-communiste.fr/?p=52025
+        type: presse
+        publieLe: 2021-09-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Le Parti pris du travail
+    detail: Éditions du Cherche Midi.
+    date: "2025"
+    sources:
+      - titre: Avec Fabien Roussel, secrétaire national du PCF
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-413
+        type: presse
+        publieLe: 2025-04-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: roussel.svg
+  auteurPhoto: Zouhaïr Nakara, 2021
+  licence: CC BY-SA 4.0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Fabien_Roussel_2022_(cropped).jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24
+patrimoine: []
+incomplet:
+  - affaires

@@ -1,0 +1,25 @@
+nom: Pouvoir d'achat
+ordre: 1
+points:
+  - id: smic-bas-salaires
+    titre: Smic et bas salaires
+    question: Que faire pour le Smic et les bas salaires ?
+  - id: prix-energie
+    titre: Prix des carburants et de l'énergie
+    question: Comment agir sur le prix des carburants et de l'énergie ?
+  - id: tva-produits-essentiels
+    titre: TVA sur les produits essentiels
+    question: Faut-il baisser la TVA sur les produits essentiels, dont l'énergie ?
+  - id: prix-alimentaires
+    titre: Prix alimentaires
+    question: Comment agir sur les prix de l'alimentation ?
+  - id: allocations-familiales
+    titre: Allocations familiales
+    question: Quel changement pour les allocations familiales ?
+  - id: rsa-minima-sociaux
+    titre: RSA et minima sociaux
+    question: Quel changement pour le RSA et les minima sociaux ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

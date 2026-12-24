@@ -1,0 +1,14 @@
+media: France 2
+emission: L'Heure de vérité
+date: 2026-12-10
+invite: David Lisnard
+candidat: lisnard
+url: https://www.francetvpro.fr/contenu-de-presse/79541494
+video:
+  plateforme: youtube
+  id: pyY5BPgxbXA
+  integrable: true
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

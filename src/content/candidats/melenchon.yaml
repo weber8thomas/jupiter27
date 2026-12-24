@@ -1,0 +1,599 @@
+prenom: Jean-Luc
+nom: Mélenchon
+parti: La France insoumise
+sigle: LFI
+candidature: declaree
+resume: Il a lancé La France insoumise en 2016. Il a été sénateur de l'Essonne, ministre délégué à l'Enseignement professionnel de 2000 à 2002, député européen de 2009 à 2017, puis député des Bouches-du-Rhône de 2017 à 2022. Il a été candidat à l'élection présidentielle en 2012, 2017 et 2022. Il a annoncé sa quatrième candidature le 3 mai 2026.
+naissance: 1951
+fonctions:
+  - Coprésident de l'Institut La Boétie
+site: https://melenchon2027.fr/
+programme: https://melenchon2027.fr/programme/laec/
+echiquier:
+  bloc: extreme_gauche
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « La France insoumise » dans le bloc « extrême gauche ». Le parti conteste ce classement.
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Non je ne suis pas d'extrême gauche
+    source:
+      titre: "Mélenchon : « Je ne suis pas d'extrême gauche »"
+      editeur: Public Sénat
+      url: https://www.publicsenat.fr/actualites/politique/melenchon-je-ne-suis-pas-d-extreme-gauche-58808
+      type: presse
+      publieLe: 2017-04-16
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: "En février 2026, le coordinateur de LFI, Manuel Bompard, conteste ce classement : l'extrême gauche « considère les élections comme une tribune et non pas comme un moyen de conquête du pouvoir, ce qui n'est pas le cas de La France insoumise »."
+      source:
+        titre: "Municipales 2026 : la décision du ministère de l'Intérieur de classer la France insoumise à l'extrême gauche peut-elle être fondée ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/municipales-2026-la-decision-du-ministere-de-linterieur-de-classer-la-france-insoumise-a-lextreme-gauche-peut-elle-etre-fondee
+        type: presse
+        publieLe: 2026-02-06
+        consulteLe: 2026-12-24
+    - texte: Le 27 février 2026, le Conseil d'État a rejeté le recours de LFI. Il a jugé que ce classement, fait pour les élections municipales de 2026, n'était pas entaché d'une « erreur manifeste d'appréciation ».
+      source:
+        titre: "Élections municipales 2026 : le Conseil d'État rejette les recours de LFI et de l'UDR contre la circulaire attribuant des nuances politiques"
+        editeur: Conseil d'État
+        url: https://conseil-etat.fr/site/actualites/elections-municipales-2026-le-conseil-d-etat-rejette-les-recours-de-lfi-et-de-l-udr-contre-la-circulaire-attribuant-des-nuances-politiques-pour-l
+        type: primaire
+        publieLe: 2026-02-27
+        consulteLe: 2026-12-24
+    - texte: Le Club des Juristes rappelle qu'en 2024 le Conseil d'État s'était prononcé en faveur d'un rattachement de LFI au bloc de la gauche.
+      source:
+        titre: "Nuances politiques : LFI conteste son classement à l'« extrême gauche » par le ministère de l'Intérieur"
+        editeur: Le Club des Juristes
+        url: https://www.leclubdesjuristes.com/en-bref/nuances-politiques-lfi-conteste-son-classement-a-l-extreme-gauche-par-le-ministere-de-linterieur-14162/
+        type: presse
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Sénateur de l'Essonne
+    detail: Il est élu en septembre 1986, puis réélu deux fois.
+    date: "1986"
+    sources:
+      - titre: Biographie de Jean-Luc Mélenchon (1951- )
+        editeur: Encyclopædia Universalis
+        url: https://www.universalis.fr/encyclopedie/jean-luc-melenchon/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Jean-Luc Mélenchon quitte l'Assemblée : retour sur trente ans de mandats parlementaires"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/non-classe/jean-luc-melenchon-quitte-l-assemblee-retour-sur-trente-ans-de-mandats
+        type: presse
+        publieLe: 2022-05-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Ministre délégué à l'Enseignement professionnel
+    detail: Il est membre du gouvernement de Lionel Jospin jusqu'en 2002.
+    date: Mars 2000
+    sources:
+      - titre: Biographie de Jean-Luc Mélenchon (1951- )
+        editeur: Encyclopædia Universalis
+        url: https://www.universalis.fr/encyclopedie/jean-luc-melenchon/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Jean-Luc Mélenchon
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/wd/185944
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Départ du Parti socialiste et création du Parti de gauche
+    detail: Il quitte le Parti socialiste après le congrès de Reims. Le Parti de gauche est fondé officiellement au début de 2009.
+    date: Novembre 2008
+    sources:
+      - titre: Jean-Luc Mélenchon
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/wd/185944
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Jean-Luc Mélenchon quitte l'Assemblée : retour sur trente ans de mandats parlementaires"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/non-classe/jean-luc-melenchon-quitte-l-assemblee-retour-sur-trente-ans-de-mandats
+        type: presse
+        publieLe: 2022-05-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Député européen
+    detail: Il est tête de liste dans la circonscription Sud-Ouest. Il est réélu en 2014 et siège jusqu'en 2017.
+    date: "2009"
+    sources:
+      - titre: "Jean-Luc Mélenchon quitte l'Assemblée : retour sur trente ans de mandats parlementaires"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/non-classe/jean-luc-melenchon-quitte-l-assemblee-retour-sur-trente-ans-de-mandats
+        type: presse
+        publieLe: 2022-05-13
+        consulteLe: 2026-12-24
+      - titre: "Affaire des assistants parlementaires européens : pourquoi Jean-Luc Mélenchon était-il visé par la justice ?"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/pourquoi-jean-luc-melenchon-est-lui-aussi-vise-par-une-enquete-concernant-ses-assistants-au-parlement-europeen/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Première candidature à l'élection présidentielle
+    detail: Il est candidat du Front de gauche, qui réunit notamment le Parti de gauche et le Parti communiste français.
+    date: "2012"
+    sources:
+      - titre: Mélenchon, leader de la gauche radicale devenu le meilleur ennemi de Macron
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/melenchon-leader-de-la-gauche-radicale-devenu-le-meilleur-ennemi-de-macron-77692
+        type: presse
+        publieLe: 2017-09-23
+        consulteLe: 2026-12-24
+      - titre: Jean-Luc Mélenchon
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/wd/185944
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Lancement de La France insoumise
+    detail: Il annonce en février 2016 sa candidature à l'élection présidentielle de 2017 et fonde La France insoumise la même année.
+    date: "2016"
+    sources:
+      - titre: Qui sommes-nous ?
+        editeur: Institut La Boétie
+        url: https://institutlaboetie.fr/qui-sommes-nous/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Jean-Luc Mélenchon
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/wd/185944
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Député des Bouches-du-Rhône
+    detail: Il est élu dans la 4e circonscription. Son mandat prend fin en juin 2022.
+    date: Juin 2017
+    sources:
+      - titre: M. Jean-Luc Mélenchon, mandat clos, Bouches-du-Rhône (4e circonscription)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/deputes/PA2150
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: "Jean-Luc Mélenchon quitte l'Assemblée : retour sur trente ans de mandats parlementaires"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/non-classe/jean-luc-melenchon-quitte-l-assemblee-retour-sur-trente-ans-de-mandats
+        type: presse
+        publieLe: 2022-05-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Troisième candidature à l'élection présidentielle
+    detail: Il termine à la troisième place du premier tour.
+    date: "2022"
+    sources:
+      - titre: "Présidentielle : Jean-Luc Mélenchon officialise sa candidature pour 2027"
+        editeur: LCP
+        url: https://lcp.fr/index%2Ephp/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851
+        type: presse
+        publieLe: 2026-05-03
+        consulteLe: 2026-12-24
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Coprésident de l'Institut La Boétie
+    detail: Il partage cette fonction avec la députée Clémence Guetté. L'institut est la fondation de La France insoumise.
+    date: "2023"
+    sources:
+      - titre: Qui sommes-nous ?
+        editeur: Institut La Boétie
+        url: https://institutlaboetie.fr/qui-sommes-nous/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa quatrième candidature à l'élection présidentielle
+    detail: Il l'annonce sur TF1.
+    date: 3 mai 2026
+    sources:
+      - titre: "Présidentielle : Jean-Luc Mélenchon officialise sa candidature pour 2027"
+        editeur: LCP
+        url: https://lcp.fr/index%2Ephp/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851
+        type: presse
+        publieLe: 2026-05-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Projet de loi renforçant la sécurité intérieure et la lutte contre le terrorisme (première lecture)
+    date: 2017-10-03
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/138
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)
+    date: 2018-04-22
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/578
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi autorisant la ratification de l'accord économique et commercial entre l'Union européenne et le Canada (CETA)
+    date: 2019-07-23
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/2059
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi confortant le respect des principes de la République (première lecture)
+    date: 2021-02-16
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3421
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (première lecture)
+    date: 2021-05-04
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3738
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi relatif à la bioéthique, qui ouvre la procréation médicalement assistée aux couples de femmes et aux femmes seules (lecture définitive)
+    date: 2021-06-29
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3855
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements:
+  - sujet: Le traité de Maastricht
+    avant:
+      annee: 1992
+      position: Sénateur socialiste, il appelle à voter oui au référendum sur le traité.
+      source:
+        titre: Jean-Luc Mélenchon (biographie, en espagnol)
+        editeur: CIDOB
+        url: https://www.cidob.org/lider-politico/jean-luc-melenchon
+        type: presse
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2012
+      position: Il regrette son vote et estime que c'est Jean-Pierre Chevènement, opposé au traité, « qui avait raison ».
+      source:
+        titre: Seul Dupont-Aignan a « célébré » les vingt ans de Maastricht
+        editeur: Slate
+        url: https://www.slate.fr/france/49637/france-presidentielle-2012-maastricht-dupont-aignan-melenchon-sarkozy
+        type: presse
+        publieLe: 2012-02-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - sujet: Être candidat à l'élection présidentielle de 2027
+    avant:
+      annee: 2024
+      position: "En mars 2024, il écrit : « Je répète : je souhaite être remplacé. » La même semaine, il dit aussi : « je fais partie des hypothèses »."
+      source:
+        titre: "Présidentielle 2027 : Mélenchon se dit prêt à « être remplacé »"
+        editeur: 24matins
+        url: https://www.24matins.fr/presidentielle-2027-melenchon-se-dit-pret-a-etre-remplace-1373239
+        type: presse
+        publieLe: 2024-03-22
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2026
+      position: Le 3 mai 2026, il annonce qu'il est candidat.
+      source:
+        titre: "Présidentielle : Jean-Luc Mélenchon officialise sa candidature pour 2027"
+        editeur: LCP
+        url: https://lcp.fr/index%2Ephp/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851
+        type: presse
+        publieLe: 2026-05-03
+        consulteLe: 2026-12-24
+    explication: "Il a expliqué : « C'est le contexte et l'urgence qui ont fixé la décision insoumise ». Il a ajouté que son expérience plaidait pour lui."
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires:
+  - titre: Assistants parlementaires européens
+    statutJuridique: enquete_close
+    resume: "Une information judiciaire a été ouverte en France en 2018. La question est de savoir si des assistants payés par le Parlement européen ont travaillé pour l'activité politique nationale de Jean-Luc Mélenchon, alors député européen. Les juges d'instruction ont clos leur enquête le 7 mai 2026 sans aucune mise en examen. Deux anciens assistants ont le statut de témoin assisté. Le parquet doit rendre son réquisitoire, puis les juges décideront. Faute de mise en examen, un non-lieu est l'issue la plus probable, selon BFMTV et Le Monde. Au 24 décembre 2026, nous n'avons trouvé aucune décision publiée. La France insoumise affirme : « à aucun moment, il ne pouvait nous être reproché la moindre infraction »."
+    sources:
+      - titre: "Affaire des assistants parlementaires européens : pourquoi Jean-Luc Mélenchon était-il visé par la justice ?"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/pourquoi-jean-luc-melenchon-est-lui-aussi-vise-par-une-enquete-concernant-ses-assistants-au-parlement-europeen/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Les investigations dans l'affaire des assistants d'eurodéputés LFI sont terminées, la menace d'un procès s'éloigne
+        editeur: BFMTV, sur Yahoo Actualités
+        url: https://fr.news.yahoo.com/investigations-laffaire-assistants-deurod%C3%A9put%C3%A9s-lfi-203712599.html
+        type: presse
+        publieLe: 2026-05-26
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Perquisition au siège de La France insoumise
+    statutJuridique: condamnation_definitive
+    resume: "Le 16 octobre 2018, une perquisition a lieu au siège de son mouvement. Il lui était reproché d'avoir bousculé un représentant du parquet et un policier et d'avoir appelé à « enfoncer la porte ». Le 9 décembre 2019, le tribunal correctionnel de Bobigny l'a condamné pour rébellion et provocation à trois mois de prison avec sursis et 8 000 euros d'amende. Il n'a pas fait appel : la condamnation est définitive. En principe, une peine avec sursis est considérée comme « non avenue » si aucune nouvelle infraction entraînant sa révocation n'est commise dans les cinq ans. Nous n'avons trouvé aucune information sur une révocation. Au procès, il s'était défendu d'avoir voulu user de la violence physique. Il a parlé d'« un jugement politique »."
+    sources:
+      - titre: Mélenchon condamné à trois mois avec sursis pour la perquisition houleuse à LFI
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/melenchon-condamne-a-trois-mois-avec-sursis-pour-la-perquisition-houleuse-a-lfi
+        type: presse
+        publieLe: 2019-12-09
+        consulteLe: 2026-12-24
+      - titre: "Vrai ou faux : Jean-Luc Mélenchon a-t-il été condamné pour sédition ?"
+        editeur: BFMTV, sur Yahoo Actualités
+        url: https://fr.news.yahoo.com/vrai-faux-jean-luc-m%C3%A9lenchon-172729571.html
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Sursis
+        editeur: Service Public, Direction de l'information légale et administrative
+        url: https://www.service-public.gouv.fr/particuliers/vosdroits/F32312
+        type: primaire
+        publieLe: 2025-10-31
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Poursuites de Marine Le Pen pour injure
+    statutJuridique: relaxe
+    resume: "Le 5 mars 2011, il avait employé le mot « fasciste » à propos de Marine Le Pen, qui l'a poursuivi pour injure. Le tribunal correctionnel de Paris l'a relaxé en avril 2014. La cour d'appel de Paris a ensuite débouté Marine Le Pen. Le 28 février 2017, la Cour de cassation a rejeté son pourvoi : elle a jugé que ces propos, tenus dans un débat politique, « ne dépassaient pas les limites admissibles de la liberté d'expression ». La relaxe est définitive."
+    sources:
+      - titre: "« Fasciste » : Marine Le Pen définitivement déboutée contre Jean-Luc Mélenchon"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/fasciste-marine-le-pen-definitivement-deboutee-contre-jean-luc-melenchon-56342
+        type: presse
+        publieLe: 2017-02-28
+        consulteLe: 2026-12-24
+      - titre: Peut-on qualifier Marine Le Pen de « fasciste » ? Oui, répond la Cour de cassation en relaxant Mélenchon
+        editeur: Konbini
+        url: https://www.konbini.com/archive/qualifier-marine-pen-de-fasciste-cour-de-cassation-relaxe-melenchon/
+        type: presse
+        publieLe: 2017-02-28
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+resultats:
+  - scrutin: Élections européennes, circonscription Sud-Ouest (tête de liste)
+    annee: 2009
+    tour: "1"
+    score: 8.15
+    sources:
+      - titre: "Jean-Luc Mélenchon quitte l'Assemblée : retour sur trente ans de mandats parlementaires"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/non-classe/jean-luc-melenchon-quitte-l-assemblee-retour-sur-trente-ans-de-mandats
+        type: presse
+        publieLe: 2022-05-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2012
+    tour: "1"
+    score: 11.1
+    sources:
+      - titre: Décision n° 2012-152 PDR du 25 avril 2012
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm
+        type: primaire
+        publieLe: 2012-04-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2017
+    tour: "1"
+    score: 19.58
+    sources:
+      - titre: Décision n° 2017-169 PDR du 26 avril 2017
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm
+        type: primaire
+        publieLe: 2017-04-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 4e circonscription des Bouches-du-Rhône
+    annee: 2017
+    tour: "2"
+    score: 59.9
+    sources:
+      - titre: Jean-Luc Mélenchon, activité parlementaire (15e législature)
+        editeur: Datan
+        url: https://datan.fr/deputes/bouches-du-rhone-13/depute_jeanluc-melenchon/legislature-15
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2022
+    tour: "1"
+    score: 21.95
+    sources:
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: Manuel Bompard, directeur de campagne
+    detail: Il est aussi coordinateur de La France insoumise.
+    date: Juin 2026
+    sources:
+      - titre: "Présidentielle 2027 : pourquoi Jean-Luc Mélenchon lance-t-il sa campagne à Saint-Denis ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-pourquoi-jean-luc-melenchon-lance-t-il-sa-campagne-a-saint-denis
+        type: presse
+        publieLe: 2026-06-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Soutien du Nouveau Parti anticapitaliste (NPA)
+    detail: Le parti a décidé de ne pas présenter de candidat et de se rallier à sa candidature.
+    date: 28 juin 2026
+    sources:
+      - titre: "Présidentielle 2027 : Philippe Poutou renonce à se présenter et se range derrière Jean-Luc Mélenchon"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-philippe-poutou-renonce-a-se-presenter-et-se-range-derriere-jean-luc
+        type: presse
+        publieLe: 2026-06-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Soutien des Écologistes
+    detail: Les adhérents ont approuvé à 67 % un accord de coalition avec La France insoumise.
+    date: 13 décembre 2026
+    sources:
+      - titre: "Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france
+        type: presse
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: L'Ère du peuple
+    detail: Éditions Pluriel. L'Institut La Boétie le présente comme le livre où il développe sa « théorie de la Révolution citoyenne ».
+    date: "2014"
+    sources:
+      - titre: Qui sommes-nous ?
+        editeur: Institut La Boétie
+        url: https://institutlaboetie.fr/qui-sommes-nous/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Le Choix de l'insoumission
+    detail: Éditions du Seuil, avec Marc Endeweld.
+    date: "2016"
+    sources:
+      - titre: Le choix de l'insoumission
+        editeur: Fondation Jean-Jaurès
+        url: https://www.jean-jaures.org/publication/le-choix-de-linsoumission/
+        type: presse
+        publieLe: 2016-11-28
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: De la vertu
+    detail: Éditions de l'Observatoire.
+    date: "2017"
+    sources:
+      - titre: Qui sommes-nous ?
+        editeur: Institut La Boétie
+        url: https://institutlaboetie.fr/qui-sommes-nous/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Faites mieux ! Vers la révolution citoyenne
+    detail: Éditions Robert Laffont.
+    date: "2023"
+    sources:
+      - titre: "Faites mieux ! : vers la révolution citoyenne"
+        editeur: Livres Hebdo
+        url: https://www.livreshebdo.fr/livres/faites-mieux-vers-la-revolution-citoyenne-r-laffont-9782221271377
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: melenchon.svg
+  auteurPhoto: jlm2017.fr, 2026
+  licence: CC BY 4.0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Portrait_JLM_03-05-2026.jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24
+patrimoine: []
+incomplet:
+  - affaires

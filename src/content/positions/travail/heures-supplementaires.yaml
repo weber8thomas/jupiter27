@@ -1,0 +1,142 @@
+theme: travail
+point: heures-supplementaires
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Payer les heures supplémentaires 25 % de plus pour les quatre premières et 50 % de plus au-delà.
+    citation: en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières et 50 % au-delà
+    groupe: Fixer la majoration à 25 %, puis à 50 %
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Supprimer le plafond légal d'heures supplémentaires.
+    detail: Faute d'accord collectif, ce plafond est de 220 heures par an et par salarié.
+    citation: Gabriel Attal propose de supprimer le plafond d'heures supplémentaires fixé par le Code du travail.
+    groupe: Supprimer le plafond légal
+    sources:
+      - titre: Supprimer le plafond légal d'heures supplémentaires
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires
+        type: candidat
+        publieLe: 2026-09-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Supprimer l'impôt et les cotisations salariales sur les heures au-delà de 35 heures par semaine.
+    detail: L'entreprise ne paierait plus de cotisations patronales au-delà de la 37e heure.
+    citation: les heures au-delà de 35 heures seront exonérées d'impôt et de cotisations salariales, et l'entreprise ne paiera plus de cotisations patronales au-delà de la 37e heure
+    groupe: Alléger les cotisations ou l'impôt sur ces heures
+    sources:
+      - titre: "Programme : travail et salaires"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/travail
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Payer les heures supplémentaires 10 % de plus, sauf accord différent, sans cotisation patronale en plus.
+    citation: Les heures supplémentaires seraient majorées de 10 % par défaut, sans supplément de charges patronales.
+    groupe: Fixer la majoration à 10 % par défaut
+    sources:
+      - titre: Quel candidat veut assouplir les 35 heures ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/
+        type: candidat
+        publieLe: 2026-10-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer toutes les cotisations sociales sur les heures travaillées au-delà de 1 623 heures par an.
+    detail: La CSG et la CRDS resteraient dues. L'exonération d'impôt sur ces heures serait gardée.
+    citation: Instaurer un seuil « zéro cotisation » à partir de 1 623 heures par an, au lieu de 1 607. Au-delà, plus aucune cotisation sociale, ni salariale ni patronale
+    groupe: Alléger les cotisations ou l'impôt sur ces heures
+    sources:
+      - titre: Exonérer totalement les heures supplémentaires de cotisations sociales
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer les cotisations salariales sur les heures supplémentaires, dans la limite de 300 heures par an.
+    citation: "Défiscaliser les heures supplémentaires : au-delà de 1 607 h/an pour un temps plein, chaque heure effectuée sera défiscalisée dans la limite de 300 heures/an. Cette défiscalisation concernera les cotisations salariales (le net sera égal au brut)."
+    groupe: Alléger les cotisations ou l'impôt sur ces heures
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,193 @@
+theme: societe-numerique
+point: intelligence-artificielle
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Créer une autorité qui autorise, avant leur mise sur le marché, les systèmes d'IA à haut risque.
+    detail: Il veut interdire certains usages, comme l'identification biométrique ou la police prédictive.
+    citation: Créer une autorité nationale de l'intelligence artificielle qui délivre aux systèmes d'IA définis comme à haut risque une autorisation de mise sur le marché
+    groupe: Encadrer par une autorité ou des règles
+    sources:
+      - titre: "Programme, chapitre 7 : Démocratiser la révolution numérique"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Réguler l'IA et appliquer les règles européennes pour protéger les œuvres.
+    citation: La France, pays des Lumières, doit être à l'avant-garde de la bataille pour réguler l'intelligence artificielle. Sans attendre, elle doit mettre en œuvre tout ce que permet déjà la réglementation européenne pour stopper le pillage des œuvres d'art et des productions intellectuelles
+    groupe: Encadrer par une autorité ou des règles
+    sources:
+      - titre: Nature, paysages et cadre de vie
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/priorites/la-beaute-pour-vivre-mieux/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Lancer un plan européen pour maîtriser toute la chaîne de l'IA, des puces au cloud.
+    detail: L'« Acte I », projet présenté en juin 2025, propose aussi un traité international sur les usages à très haut risque.
+    citation: Il évoquait en octobre 2026 un "plan IA européen" visant à "maîtriser toute la chaîne, des puces au cloud, de l'énergie aux compétences".
+    groupe: Développer l'IA en France ou en Europe
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Investir 200 milliards d'euros publics et privés d'ici 2040 dans l'IA et l'innovation.
+    detail: Il propose aussi une politique européenne commune de l'IA et une formation obligatoire pour tous.
+    citation: Deux cents milliards d'euros pour l'intelligence artificielle et l'innovation d'ici 2040, à parts égales entre financement public et privé.
+    groupe: Développer l'IA en France ou en Europe
+    sources:
+      - titre: Intelligence artificielle
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/intelligence-artificielle
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Construire une IA européenne indépendante et faire de la France le premier pays d'Europe pour la puissance de calcul.
+    detail: Il veut simplifier les règles européennes, tout en gardant une régulation qui protège les enfants.
+    citation: Il propose de bâtir une infrastructure d'IA européenne souveraine, faire de la France le leader européen de la puissance de calcul, d'acheter européen grâce à un « Buy European Tech Act » et d'instaurer un droit à la reconversion des salariés exerçant des métiers menacés.
+    groupe: Développer l'IA en France ou en Europe
+    sources:
+      - titre: "Le programme : intelligence artificielle"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/intelligence-artificielle
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Créer un consortium européen pour développer des modèles d'IA et une autorité qui contrôle leur sûreté.
+    detail: Les IA les plus avancées seraient évaluées de façon indépendante avant leur mise en service.
+    citation: Créer un consortium européen de modèles frontières pour une Intelligence artificielle souveraine, sûre et sobre […] Créer une autorité de sûreté de l'Intelligence Artificielle
+    groupe: Encadrer par une autorité ou des règles
+    sources:
+      - titre: Projet France 2027, chapitre 4
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-4.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Confier à l'IA une partie du traitement des dossiers dans l'administration.
+    detail: Il refuse que la France et l'Europe dépendent des États-Unis et de la Chine dans ce domaine.
+    citation: il annonce qu'il confiera à l'IA générative « l'instruction des dossiers, la vérification des pièces, la rédaction des actes », dans un État qui numérise ses démarches
+    groupe: S'en servir dans l'administration
+    sources:
+      - titre: Quel candidat à la présidentielle 2027 a une vision sur l'intelligence artificielle ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-a-une-vision-sur-l-intelligence-artificielle/
+        type: candidat
+        publieLe: 2026-10-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Permettre à des projets stratégiques de déroger pendant trois ans aux règles européennes sur les données et sur l'IA.
+    detail: Le RGPD protège les données personnelles et l'AI Act encadre l'IA en Europe. Il veut aussi porter la puissance de calcul du pays à environ 1 gigawatt d'ici 2030.
+    citation: j'instaure un régime expérimental de trois ans de dérogation au RGPD et à l'AI Act pour les projets stratégiques.
+    groupe: Alléger les règles
+    sources:
+      - titre: L'intelligence artificielle
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/theme/l-ia
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Créer un fonds souverain de plusieurs milliards d'euros pour l'IA.
+    citation: Créer un Fonds Souverain IA doté de plusieurs milliards d'euros (dans l'esprit des fonds nationaux norvégiens), financé par l'État, la BPI et des investisseurs privés.
+    groupe: Développer l'IA en France ou en Europe
+    sources:
+      - titre: "Projet : intelligence artificielle"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/intelligence-artificielle/
+        type: candidat
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    statut: relu
+    resume: Développer la robotisation et l'IA pour produire plus, créer des emplois et augmenter les salaires.
+    citation: Nous le ferons par la robotisation et l’IA, développées, non pour remplacer l’Homme, mais au contraire pour créer des emplois, augmenter les salaires et améliorer les conditions de travail et l’efficacité des politiques publiques.
+    groupe: Développer l'IA en France ou en Europe
+    sources:
+      - titre: Discours de Marine Le Pen à Orléans
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Réserver le surplus d'électricité nucléaire à l'IA, former davantage et faciliter la création d'entreprises françaises.
+    citation: "Il annonce quatre priorités : réserver le surplus nucléaire français aux infrastructures d'IA, relancer massivement le nucléaire, renforcer la formation à l'intelligence artificielle et faciliter la création d'entreprises françaises dans ce secteur."
+    groupe: Développer l'IA en France ou en Europe
+    sources:
+      - titre: "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027"
+        editeur: Boulevard Voltaire
+        url: https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/
+        type: presse
+        publieLe: 2026-09-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,153 @@
+theme: retraites
+point: duree-cotisation
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Demander 40 ans de cotisation pour une retraite à taux plein.
+    detail: Il veut aussi supprimer la décote, c'est-à-dire la baisse de pension quand il manque des trimestres.
+    citation: restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations
+    groupe: Demander 40 ans de cotisation
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Faire de la durée de cotisation la seule règle, à la place de l'âge légal.
+    detail: Les syndicats et le patronat fixeraient cette durée, à condition que le système reste à l'équilibre.
+    citation: "l'âge légal de départ serait supprimé au profit d'une durée de cotisation décidée par les partenaires sociaux, avec une règle impérative : garantir l'équilibre financier du système"
+    groupe: Calculer la pension selon la carrière, sans âge légal
+    sources:
+      - titre: Gabriel Attal débat avec les Français à Blois et à Bourges
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges
+        type: candidat
+        publieLe: 2026-10-05
+        consulteLe: 2026-12-24
+      - titre: "Retraites : supprimer l'âge légal au profit de la durée de cotisation"
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/retraite-duree-cotisation
+        type: candidat
+        publieLe: 2026-08-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Porter progressivement la durée de cotisation à 45 ans, en moins de dix ans.
+    citation: Porter progressivement l'âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans.
+    groupe: Demander 45 ans de cotisation
+    sources:
+      - titre: "Programme : retraites"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/retraites
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Calculer la pension avec un nombre de points acquis pendant la carrière, dont la valeur serait fixée chaque année.
+    citation: une formule de calcul universelle intégrant le nombre de points acquis, la valeur du point au moment du départ et l'espérance de vie à l'âge donné en fonction du métier exercé. Chaque année les partenaires sociaux fixent la valeur du point
+    groupe: Calculer la pension selon la carrière, sans âge légal
+    sources:
+      - titre: Réussir à nouveau, chapitre 16, proposition 162
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-162
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Garantir le taux plein à 65 ans quelle que soit la durée de cotisation, qui continuerait de fixer le montant de la pension.
+    citation: À 65 ans, le taux plein sera garanti à tous, quels que soient les trimestres cotisés ou validés. […] La durée de cotisation fixe le montant de la pension. Avec 41 années cotisées sur 43, on touche 41/43e de sa pension
+    groupe: Garantir le taux plein à 65 ans, quelle que soit la durée
+    sources:
+      - titre: Pouvoir partir dès 63 ans, à 65 ans pour un taux plein garanti
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/d
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Demander de 40 à 42 ans de cotisation, selon l'âge du premier emploi.
+    detail: La pension baisserait de 2,5 % par trimestre manquant. Le taux plein automatique à 67 ans serait gardé.
+    citation: Il faudrait avoir cotisé 40 annuités pour ceux qui ont commencé à travailler avant 20 ans, contre 42 pour ceux entrés dans la vie active après 23 ans.
+    groupe: Demander de 40 à 42 ans, selon l'âge du premier emploi
+    sources:
+      - titre: Que contient la réforme des retraites présentée par Marine Le Pen ?
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen présente sa réforme pour réparer le système de retraites
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites
+        type: candidat
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

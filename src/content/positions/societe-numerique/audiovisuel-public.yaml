@@ -1,0 +1,175 @@
+theme: societe-numerique
+point: audiovisuel-public
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Financer l'audiovisuel public par une contribution dédiée et progressive, payée par tous.
+    detail: Les présidents de France Télévisions et de Radio France seraient élus par le Parlement.
+    citation: Garantir l'indépendance, le pluralisme et le financement de l'audiovisuel public en instaurant une contribution audiovisuelle dédiée, universelle et progressive
+    groupe: Le renforcer ou garantir son financement
+    sources:
+      - titre: "Programme, chapitre 1 : Le pouvoir au peuple"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Donner à France Télévisions et Radio France un financement plus important et garanti dans la durée.
+    citation: Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée, qui ne dépende plus des choix budgétaires de chaque année
+    groupe: Le renforcer ou garantir son financement
+    sources:
+      - titre: "Défendre l'audiovisuel public : sanctuariser les budgets et l'indépendance des médias publics"
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/pages/XRvM6DhVKLRek6jmxHS0n/defendre-l-audiovisuel-public-sanctuariser-les-budgets-et-l-independance-des-medias-publics
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Renforcer le service public de l'audiovisuel.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: Renforcer le service public de l'audiovisuel
+    groupe: Le renforcer ou garantir son financement
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Garder un audiovisuel public fort.
+    citation: "Pour la création : défendre l'exception culturelle française et assumer un audiovisuel public fort."
+    groupe: Garder un service public
+    sources:
+      - titre: Programme de Gabriel Attal
+        editeur: Site de campagne de Gabriel Attal
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Garder un service public de l'information, qui doit être exigeant avec lui-même.
+    citation: Il critique également les propositions visant à supprimer l'audiovisuel public, estimant qu'il est « légitime » qu'un pays comme la France dispose d'un service public de l'information, à condition que celui-ci soit « exigeant avec lui-même ».
+    groupe: Garder un service public
+    sources:
+      - titre: "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer
+        type: presse
+        publieLe: 2026-12-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Réserver chaque année 4 % de l'impôt sur le revenu à l'audiovisuel public.
+    detail: Une commission citoyenne examinerait les choix éditoriaux de Radio France, de France Télévisions et de l'audiovisuel extérieur.
+    citation: Allouer une fraction constante de 4 % de l'impôt sur le revenu au financement de l'audiovisuel public pour permettre des budgets stabilisés, durables et suffisants
+    groupe: Le renforcer ou garantir son financement
+    sources:
+      - titre: Projet France 2027, chapitre 3
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Faire des économies sur la culture et l'audiovisuel public.
+    detail: Ces économies font partie d'un ensemble de 23 milliards d'euros. La part de l'audiovisuel public n'est pas précisée.
+    citation: 23 milliards d'euros d'économies sont aussi prévues, en agrégé, sur […] de gros efforts dans la culture et l'audiovisuel public
+    groupe: Réduire sa taille ou son budget
+    sources:
+      - titre: "Présidentielle 2027 : Bruno Retailleau s'engage sur un plan d'économies de près de 200 milliards d'euros, s'il est élu"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu
+        type: presse
+        publieLe: 2026-10-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Avoir un audiovisuel public moins important qu'aujourd'hui.
+    detail: Le contre-budget de son groupe à l'Assemblée, présenté en octobre 2025, prévoyait de baisser la dotation de l'audiovisuel public.
+    citation: Marine Le Pen considère « qu'une grande démocratie n'a pas besoin d'avoir un service audiovisuel public qui soit aussi pléthorique que celui que nous avons ».
+    groupe: Réduire sa taille ou son budget
+    sources:
+      - titre: "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer
+        type: presse
+        publieLe: 2026-12-07
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2026 du groupe Rassemblement national
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Privatiser tout l'audiovisuel public et supprimer l'Arcom, l'autorité qui contrôle les médias audiovisuels.
+    citation: Le candidat Reconquête ! est pour la « privatisation totale du service public ». […] Avec cette privatisation, il souhaite aussi supprimer l'ARCOM
+    groupe: Le privatiser
+    sources:
+      - titre: "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer
+        type: presse
+        publieLe: 2026-12-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

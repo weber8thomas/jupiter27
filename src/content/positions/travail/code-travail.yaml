@@ -1,0 +1,166 @@
+theme: travail
+point: code-travail
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Abroger la loi El Khomri et les ordonnances Pénicaud et donner la priorité à la règle la plus favorable au salarié.
+    detail: La loi El Khomri date de 2016 et les ordonnances Pénicaud de 2017.
+    citation: "Abroger les ordonnances dites « Pénicaud » ainsi que la loi dite « El Khomri », et rétablir le principe de faveur : un accord d'entreprise doit être plus favorable qu'un accord de branche, lui-même plus favorable que la loi"
+    groupe: Revenir sur des réformes du droit du travail
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Abroger la loi Travail et rétablir les CHSCT et les délégués du personnel.
+    detail: Les CHSCT étaient des comités chargés de l'hygiène, de la sécurité et des conditions de travail.
+    citation: Nous abrogerons la loi Travail […] et nous rétablirons les CHSCT et les délégués du personnel.
+    groupe: Revenir sur des réformes du droit du travail
+    sources:
+      - titre: Discours de Fabien Roussel à la Fête de l'Humanité
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+        type: candidat
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Redonner la priorité aux accords de branche par rapport aux accords d'entreprise.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: "Protéger les salariés : redonner la priorité aux accords […] de branches professionnelles par rapport aux accords […] d'entreprise."
+    groupe: Revenir sur des réformes du droit du travail
+    sources:
+      - titre: Projet Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Remplacer le Code du travail par une « Constitution du travail » de quelques pages, écrite par les partenaires sociaux.
+    detail: Le reste serait négocié dans les branches et les entreprises.
+    citation: remplacer le Code du travail par une Constitution du travail de quelques pages, dont l'écriture est confiée aux partenaires sociaux. Elle pose les grands principes et rien d'autre.
+    groupe: Réduire le Code aux grands principes
+    sources:
+      - titre: Remplacer le Code du travail par une Constitution du travail
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/constitution-du-travail
+        type: candidat
+        publieLe: 2026-08-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Inscrire dans la Constitution une charte des droits sociaux, avec un domaine réservé aux partenaires sociaux.
+    citation: Inscrire une Charte des droits sociaux dans la Constitution et y sanctuariser un périmètre réservé aux partenaires sociaux dans le domaine du droit du travail et des relations sociales
+    groupe: Donner un domaine réservé aux partenaires sociaux
+    sources:
+      - titre: Réussir à nouveau, chapitre 16, proposition 153
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-153
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Limiter le droit du travail aux principes généraux et laisser plus de place aux accords d'entreprise.
+    detail: Son programme prévoit aussi un contrat de travail unique pour les nouveaux emplois, à la place du CDI et du CDD, avec des indemnités de licenciement progressives.
+    citation: David Lisnard propose de recentrer le droit du travail « uniquement sur les principes généraux du droit », dans l'esprit du rapport Badinter
+    groupe: Réduire le Code aux grands principes
+    sources:
+      - titre: Quel candidat veut assouplir les 35 heures ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/
+        type: candidat
+        publieLe: 2026-10-03
+        consulteLe: 2026-12-24
+      - titre: "Notre programme : réussir une nouvelle ambition française"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Limiter le Code du travail à 50 principes et laisser le reste à la négociation collective.
+    citation: un socle de 50 principes fondamentaux rendu indépassable, et pour le reste un code devenu supplétif, qui ne s'applique qu'en l'absence d'accord collectif
+    groupe: Réduire le Code aux grands principes
+    sources:
+      - titre: Refonder le code du travail sur 50 principes, rendre le reste à la négociation collective
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/refonder-le-code-du-travail-sur-50-principes-rendre-le
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    statut: relu
+    resume: Simplifier les normes, mais garder un Code du travail qui protège les salariés.
+    citation: "\"Je crois qu'il y a certes beaucoup trop de normes, je crois qu'il faut simplifier tout cela\", mais \"si on passe le code du travail à la broyeuse, alors on laisse les travailleurs totalement démunis\"."
+    groupe: Le garder et simplifier les normes
+    sources:
+      - titre: Marine Le Pen critique David Lisnard sur le code du travail
+        editeur: Sud Radio avec AFP
+        url: https://www.sudradio.fr/societe/le-pen-attaque-lisnard-et-son-projet-de-broyer-le-code-du-travail
+        type: presse
+        publieLe: 2026-11-22
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

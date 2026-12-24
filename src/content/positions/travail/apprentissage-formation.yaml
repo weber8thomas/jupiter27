@@ -1,0 +1,202 @@
+theme: travail
+point: apprentissage-formation
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Donner à chaque salarié un droit à 36 heures de formation par an, dans le domaine de son choix.
+    detail: Il veut aussi augmenter la rémunération des apprentis et des alternants.
+    citation: Donner à chaque salarié le droit à 36 heures de formation par an, librement utilisables dans le domaine de son choix
+    groupe: Donner un droit à la formation ou à la reconversion
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun, chapitre 2 : Partager les richesses"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Créer un capital de formation pour tous, une allocation utilisable à tout moment de la vie.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: créer un capital […] formation universel, allocation activable à tout moment […] de la vie.
+    groupe: Donner un droit à la formation ou à la reconversion
+    sources:
+      - titre: Projet Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Former 20 millions de salariés à l'intelligence artificielle.
+    citation: former 20 millions de salariés à l'IA, à tous les niveaux de qualification, y compris dans les TPE et les PME
+    groupe: Former les salariés à l'intelligence artificielle
+    sources:
+      - titre: Former tous les salariés à l'IA
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia
+        type: candidat
+        publieLe: 2026-06-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Développer l'apprentissage et créer un droit à la reconversion pour les salariés dont le métier est menacé par l'intelligence artificielle.
+    citation: Développer l'apprentissage. […] adapter l'enseignement, le recrutement et la formation continue à l'intelligence artificielle, avec notamment un véritable droit à la reconversion pour les salariés dont le métier est menacé
+    groupe: Développer l'apprentissage et la voie professionnelle
+    sources:
+      - titre: "Programme : travail et salaires"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/travail
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Garantir un revenu de transition de deux ans au plus et un droit à la requalification aux personnes en reconversion.
+    citation: Garantir un revenu de transition jusqu'à deux ans pour les personnes en reconversion et un droit à la requalification adossé au Compte Personnel de Formation.
+    groupe: Donner un droit à la formation ou à la reconversion
+    sources:
+      - titre: "Justice sociale : 20 propositions de Dominique de Villepin"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/justice-sociale.html
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Réussir à nouveau, chapitre 16, proposition 158
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-158
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Renforcer les lycées professionnels et les centres de formation d'apprentis, en lien avec les entreprises.
+    citation: Nous renforcerons les lycées professionnels et les CFA, en les liant étroitement aux entreprises et aux besoins de l'économie locale.
+    groupe: Développer l'apprentissage et la voie professionnelle
+    sources:
+      - titre: "Notre programme : éducation"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/education/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Notre programme : réussir une nouvelle ambition française"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Réduire les aides à l'apprentissage dans les services après le bac et les augmenter jusqu'à bac + 2.
+    detail: Les aides seraient gardées pour l'industrie et la technologie, jusqu'au master.
+    citation: Éteindre progressivement les aides à l'embauche et les niveaux de prise en charge dans les filières tertiaires du supérieur […] Revaloriser de 10 à 15 % le financement des formations jusqu'à Bac+2
+    groupe: Recentrer les aides à l'apprentissage
+    sources:
+      - titre: Recentrer l'apprentissage sur les secteurs et les niveaux qui en ont le plus besoin
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/donner-priorite-a-l-apprentissage-jusqu-a-bac-2-et-a-l
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Proposer à chaque jeune sans diplôme une formation intensive, avec un emploi dans les secteurs qui recrutent.
+    detail: Il annonce aussi un « retour aux avantages de l'alternance ».
+    citation: Avoir zéro jeune sans formation d'avenir en proposant à chaque jeune sans diplôme une formation qualifiante intensive aux métiers manuels, aux métiers du numérique ou aux métiers des secteurs en demande, assortie d'un emploi à la clé dans les secteurs en pénurie de main-d'œuvre
+    groupe: Former les jeunes sans diplôme
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+      - titre: "Communiqué : Nicolas Dupont-Aignan à Limoges"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/
+        type: candidat
+        publieLe: 2026-10-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Défendre l'apprentissage et revaloriser les filières manuelles.
+    detail: L'annonce a été faite par Jordan Bardella, président du Rassemblement national. Marine Le Pen veut augmenter la rémunération des apprentis. Sa réforme des retraites réorienterait la moitié de la contribution des entreprises à la formation professionnelle vers la capitalisation.
+    citation: Nous défendrons l'apprentissage et nous revaloriserons les filières manuelles.
+    groupe: Développer l'apprentissage et la voie professionnelle
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans, site de campagne de Marine Le Pen
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+      - titre: "Pauvreté, pouvoir d'achat, logement : cinq candidats confrontent leurs visions aux Restos du Cœur"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen présente sa réforme pour réparer le système de retraites
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites
+        type: candidat
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

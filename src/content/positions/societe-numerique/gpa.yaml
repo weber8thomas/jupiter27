@@ -1,0 +1,147 @@
+theme: societe-numerique
+point: gpa
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Refuser la gestation pour autrui.
+    citation: refuser la gestation pour autrui (GPA), faire prévaloir l'intérêt supérieur de l'enfant comme principe premier, en toutes circonstances
+    groupe: Garder l'interdiction
+    sources:
+      - titre: "Programme, chapitre 2 : Une République de l'égalité réelle et des droits nouveaux"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Refuser la gestation pour autrui.
+    citation: Et menons ce combat pour une République féministe en refusant la marchandisation du corps des femmes, en refusant la prostitution, en refusant la GPA.
+    groupe: Garder l'interdiction
+    sources:
+      - titre: "Fête de l'Humanité 2026 : discours de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+        type: candidat
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Rouvrir le débat sur la légalisation de la GPA.
+    detail: Il rappelle que, sur les sujets de bioéthique, les partis laissent la liberté de vote.
+    citation: l'ancien Premier ministre a évoqué dimanche 24 mai dans Le Parisien son souhait de remettre sur la table son projet de légalisation de la GPA, aujourd'hui interdite en France.
+    groupe: Rouvrir le débat sur l'autorisation
+    sources:
+      - titre: "GPA : la porte-parole du gouvernement en total désaccord avec Gabriel Attal"
+        editeur: Aleteia avec AFP
+        url: https://fr.aleteia.org/2026/05/26/gpa-la-porte-parole-du-gouvernement-en-total-desaccord-avec-gabriel-attal/
+        type: presse
+        publieLe: 2026-05-26
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : face au duel Attal-Philippe, Bruno Retailleau cherche à se distinguer"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/presidentielle-2027-face-au-duel-attal-philippe-bruno-retailleau-cherche-a-se-distinguer-938546
+        type: presse
+        publieLe: 2026-05-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Refuser la légalisation de la GPA.
+    citation: si Gabriel Attal ouvre la porte à la légalisation de la GPA, le patron des Républicains en fait une ligne rouge.
+    groupe: Garder l'interdiction
+    sources:
+      - titre: "Présidentielle 2027 : face au duel Attal-Philippe, Bruno Retailleau cherche à se distinguer"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/presidentielle-2027-face-au-duel-attal-philippe-bruno-retailleau-cherche-a-se-distinguer-938546
+        type: presse
+        publieLe: 2026-05-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Refuser la gestation pour autrui.
+    citation: Refuser catégoriquement la gestation pour autrui (GPA).
+    groupe: Garder l'interdiction
+    sources:
+      - titre: "Projet : famille"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/famille/
+        type: candidat
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    statut: relu
+    resume: Refuser la gestation pour autrui.
+    citation: Elle explique avoir craint que cette ouverture conduise à la gestation pour autrui (GPA), à laquelle elle reste opposée.
+    groupe: Garder l'interdiction
+    sources:
+      - titre: "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »"
+        editeur: LCP
+        url: https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel
+        type: presse
+        publieLe: 2026-11-15
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

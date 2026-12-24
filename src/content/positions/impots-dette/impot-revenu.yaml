@@ -1,0 +1,171 @@
+theme: impots-dette
+point: impot-revenu
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Porter de 5 à 14 le nombre de tranches de l'impôt sur le revenu, pour le rendre plus progressif.
+    detail: Il prévoit aussi de mettre fin au quotient conjugal et d'imposer les revenus du capital comme ceux du travail.
+    citation: Rendre l'impôt sur le revenu plus progressif avec un barème à 14 tranches contre 5 aujourd'hui
+    groupe: Rendre le barème plus progressif
+    sources:
+      - titre: "L'Avenir en commun, chapitre 2 : Partager les richesses"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: N'augmenter aucun impôt pendant le quinquennat.
+    citation: Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat, alors qu'il propose 150 milliards d'euros d'économies.
+    groupe: Aucune hausse d'impôt
+    sources:
+      - titre: Aucune hausse d'impôts pendant cinq ans
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/aucune-hausse-impots
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Supprimer l'impôt sur le revenu des classes moyennes pendant les trois premières années de l'enfant.
+    detail: Les familles plus aisées qui travaillent auraient 3 000 euros de réduction d'impôt par an sur la même période. Il s'engage à ne créer aucun nouvel impôt pendant cinq ans.
+    citation: Supprimer l'impôt sur le revenu des classes moyennes les trois premières années de l'enfant.
+    groupe: Alléger l'impôt des familles
+    sources:
+      - titre: "Programme : famille"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/famille
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Passer de plus de 400 taxes à neuf impôts, dont un impôt sur le revenu progressif.
+    detail: Il prévoit de supprimer les niches fiscales en cinq ans et de garder le quotient familial.
+    citation: "Simplifier la fiscalité dans le cadre du big bang fiscal et passer de plus de 400 taxes à seulement neuf impôts : un impôt sur le revenu progressif ; un impôt unique sur le patrimoine"
+    groupe: Réduire le nombre d'impôts
+    sources:
+      - titre: Réussir à nouveau, chapitre 5, proposition 48
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html#proposition-48
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Big bang : la règle républicaine"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html
+        type: candidat
+        publieLe: 2026-08-28
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer le plafond du quotient familial, qui réduit l'impôt des familles.
+    citation: "la France doit relancer sa politique familiale dans ses trois dimensions : des allocations financières, notamment par le déplafonnement du quotient familial"
+    groupe: Alléger l'impôt des familles
+    sources:
+      - titre: "Notre programme : réussir une nouvelle ambition française"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer le quotient familial et déduire de l'impôt, chaque mois, un « Revenu familial » de 240 euros par enfant.
+    detail: Si l'impôt est trop faible, la somme serait versée sur le compte des parents. Il faudrait résider régulièrement en France et exercer une activité professionnelle depuis au moins cinq ans.
+    citation: Les dispositifs supprimés, allocations familiales, majoration pour âge, complément familial et quotient familial, représentent 41 milliards d'euros […] Chaque mois, pour chaque enfant mineur, les 240 euros seront automatiquement déduits de l'impôt
+    groupe: Remplacer le quotient familial
+    sources:
+      - titre: Verser 240 euros par mois par enfant mineur
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur
+        type: candidat
+        publieLe: 2026-09-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Relever l'avantage fiscal du quotient familial à 3 000 euros par demi-part.
+    citation: En revalorisant le quotient familial à 3 000 € par demi-part.
+    groupe: Alléger l'impôt des familles
+    sources:
+      - titre: "Projet : famille"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/famille/
+        type: candidat
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Accorder une part fiscale entière dès le deuxième enfant.
+    citation: Nous offrirons les conditions matérielles pour accueillir les Français de demain, notamment grâce à la part fiscale pleine dès le deuxième enfant
+    groupe: Alléger l'impôt des familles
+    sources:
+      - titre: "Congrès du RN à Orléans : ce qu'il faut retenir du premier discours de campagne de Marine Le Pen"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/congres-du-rn-a-orleans-ce-quil-faut-retenir-du-premier-discours-de-campagne-de-marine-le-pen-1181118
+        type: presse
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2026 du groupe Rassemblement national à l'Assemblée nationale
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

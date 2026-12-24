@@ -1,0 +1,232 @@
+theme: energie
+point: solaire
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Soutenir la filière du solaire pour atteindre 100 % d'énergies renouvelables en 2060.
+    detail: Engagement de l'accord entre La France insoumise et Les Écologistes pour 2027. Son programme interdit les installations solaires et éoliennes qui exigent des coupes rases en forêt.
+    citation: le passage planifié au 100 % renouvelables en 2060, par le soutien aux filières de l’éolien, du solaire et des énergies marines
+    groupe: Le développer davantage
+    sources:
+      - titre: "Les accords de coalition : La France insoumise et Les Écologistes"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/les-accords-de-coalition/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun, 5e édition : eau et biodiversité"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Garder le rythme actuel d'installation de panneaux solaires, pour atteindre 82 gigawatts en 2050.
+    detail: Mesure du plan climat du PCF, qu'il a présenté en décembre 2026.
+    citation: Les rythmes actuels d'installations de panneaux photovoltaïques et d'éoliennes seront maintenus pour atteindre en 2050 82 GW de panneaux photovoltaïques
+    groupe: Le développer davantage
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Respecter les contrats solaires déjà signés et garder l'avantage fiscal de l'autoconsommation collective.
+    detail: Elle réagit à la résiliation de 220 000 contrats d'achat d'électricité solaire prévue par le budget 2027.
+    citation: On peut débattre des mécanismes de soutien aux énergies renouvelables et de leurs évolutions, mais pas les remettre en cause de façon unilatérale. Je dénonce également la suppression du mécanisme d'exonération d'accise pour les projets d'autoconsommation collective.
+    groupe: Favoriser l'autoconsommation
+    sources:
+      - titre: "Énergies renouvelables : l'État doit respecter ses engagements"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/energies-renouvelables-letat-doit-respecter-ses-engagements/
+        type: candidat
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+      - titre: "Priorités : la sécurité climatique et la paix"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Au moins doubler d'ici 2035 les capacités d'énergies renouvelables et créer plus d'heures creuses en journée.
+    citation: au moins doubler, d'ici 2035, compte tenu du retard pris, les capacités installées de production d'énergie renouvelable. […] Pour profiter au mieux de la production d'énergie solaire, nous multiplierons les heures creuses en journée
+    groupe: Le développer davantage
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Accélérer le solaire, en plus du nucléaire et des autres énergies renouvelables.
+    citation: L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.
+    groupe: Le développer davantage
+    sources:
+      - titre: "Indépendance énergétique : plan Messmer II"
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/plan-messmer-2
+        type: candidat
+        publieLe: 2026-09-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Obliger les projets solaires à prévoir du stockage.
+    detail: Son programme prévoit de développer les énergies renouvelables là où elles sont efficaces.
+    citation: Être plus exigeant sur le soutien aux énergies renouvelables (obligation de stockage pour les projets photovoltaïques).
+    groupe: Poser des conditions aux projets
+    sources:
+      - titre: Comparateur de programmes, présidentielle 2027
+        editeur: Fondation iFRAP
+        url: https://www.ifrap.org/comparateurs/presidentielle-2027
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Programme : énergie"
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme/energie
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Choisir les projets solaires localement, pour l'autoconsommation.
+    citation: Il dit n'avoir rien contre les éoliennes et le solaire, à choisir localement, en subsidiarité, pour de l'autoconsommation.
+    groupe: Favoriser l'autoconsommation
+    sources:
+      - titre: Quel candidat défend une écologie pragmatique et non punitive ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: David Lisnard dévoile sa vision de l'énergie, et l'éolien en mer en fait les frais
+        editeur: Les Énergies Renouvelables
+        url: https://www.les-energies-renouvelables.eu/article/actualites/energies/david-lisnard-devoile-sa-vision-de-lenergie-et-leolien-en-mer-en-fait-les-frais-2461/
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer les aides et les avantages fiscaux pour les nouvelles installations solaires.
+    detail: Les projets rentables sans aide pourraient encore être autorisés.
+    citation: Supprimer les avantages fiscaux et tarifaires pour toute installation photovoltaïque mise en service après la promulgation de la loi.
+    groupe: Supprimer ou réduire les aides publiques
+    sources:
+      - titre: Cesser de subventionner les éoliennes qui font monter la facture
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer les aides de l'État à l'installation de panneaux solaires.
+    citation: Supprimer les aides de l'État à l'installation des éoliennes et des panneaux solaires en annulant le décret sur la PPE3 (10 milliards d'euros économisés).
+    groupe: Supprimer ou réduire les aides publiques
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer les tarifs d'achat préférentiels de l'électricité intermittente, comme celle du solaire.
+    detail: Mesure du contre-budget 2026 du groupe Rassemblement national, qu'elle présidait alors à l'Assemblée nationale. Selon un site spécialisé, son parti propose aussi un moratoire sur l'éolien et le solaire (novembre 2026).
+    citation: Suppression des tarifs préférentiels de rachat d'électricité (énergies intermittentes)
+    groupe: Supprimer ou réduire les aides publiques
+    sources:
+      - titre: Contre-budget 2026 du groupe Rassemblement national
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+      - titre: David Lisnard dévoile sa vision de l'énergie, et l'éolien en mer en fait les frais
+        editeur: Les Énergies Renouvelables
+        url: https://www.les-energies-renouvelables.eu/article/actualites/energies/david-lisnard-devoile-sa-vision-de-lenergie-et-leolien-en-mer-en-fait-les-frais-2461/
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer les aides publiques aux énergies renouvelables.
+    citation: Supprimer l'ensemble des soutiens publics aux énergies renouvelables.
+    groupe: Supprimer ou réduire les aides publiques
+    sources:
+      - titre: Comparateur de programmes, présidentielle 2027
+        editeur: Fondation iFRAP
+        url: https://www.ifrap.org/comparateurs/presidentielle-2027
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Budget 2027 : le plan de Sarah Knafo"
+        editeur: Reconquête
+        url: https://www.budget2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    detail: La Fondation iFRAP lui attribue cette mesure. Elle figure dans le plan de budget publié par Sarah Knafo, vice-présidente de son parti, Reconquête.
+    relecture:
+      par: agents IA
+      le: 2026-12-24

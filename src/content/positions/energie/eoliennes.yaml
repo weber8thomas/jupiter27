@@ -1,0 +1,216 @@
+theme: energie
+point: eoliennes
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Développer l'éolien en mer pour atteindre au moins 45 gigawatts en 2050.
+    citation: Nous conforterons ainsi le développement de l'éolien en mer, posé et flottant, pour atteindre au moins 45 GW de puissance installée en 2050
+    groupe: En installer davantage
+    sources:
+      - titre: "Plan thématique : mer"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/plans-thematiques/mer/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Garder le rythme actuel d'installation d'éoliennes sur terre et en mer jusqu'en 2050.
+    detail: Mesure du plan climat du PCF, qu'il a présenté en décembre 2026.
+    citation: Les rythmes actuels d'installations de panneaux photovoltaïques et d'éoliennes seront maintenus pour atteindre en 2050 82 GW de panneaux photovoltaïques, 53 GW d'éolien terrestre et 33 GW d'éolien en mer.
+    groupe: En installer davantage
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Au moins doubler d'ici 2035 les capacités d'énergies renouvelables, dont le vent.
+    detail: Le livret ne fixe pas d'objectif propre aux éoliennes.
+    citation: Elle dispose gratuitement de soleil, de vent, de biomasse, de l'énergie de l'eau et du sous-sol en abondance. […] au moins doubler, d'ici 2035, compte tenu du retard pris, les capacités installées de production d'énergie renouvelable.
+    groupe: En installer davantage
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Accélérer l'éolien, en plus du nucléaire et des autres énergies renouvelables.
+    citation: L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.
+    groupe: En installer davantage
+    sources:
+      - titre: "Indépendance énergétique : plan Messmer II"
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/plan-messmer-2
+        type: candidat
+        publieLe: 2026-09-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Développer l'éolien en mer à l'échelle industrielle.
+    citation: 6 EPR2, éolien en mer industrialisé, électrification massive des usages, pour les ménages comme pour l'industrie.
+    groupe: En installer davantage
+    sources:
+      - titre: Programme économique
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/economie.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Ne pas financer le dernier appel d'offres pour des parcs éoliens en mer.
+    detail: Il dit ne pas être contre les éoliennes, à choisir localement et pour l'autoconsommation.
+    citation: il a annoncé qu'une fois élu, il ne financerait pas le dernier appel d'offres lancé par le gouvernement, un projet qui, selon lui, « peut coûter 82 milliards d'euros sur sa durée de vie ».
+    groupe: Supprimer ou réduire les aides publiques
+    sources:
+      - titre: David Lisnard dévoile sa vision de l'énergie, et l'éolien en mer en fait les frais
+        editeur: Les Énergies Renouvelables
+        url: https://www.les-energies-renouvelables.eu/article/actualites/energies/david-lisnard-devoile-sa-vision-de-lenergie-et-leolien-en-mer-en-fait-les-frais-2461/
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-24
+      - titre: Quel candidat défend une écologie pragmatique et non punitive ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ne plus donner d'argent public aux nouveaux projets éoliens.
+    detail: Les projets rentables sans aide pourraient encore être autorisés.
+    citation: "Plus un euro public pour de nouveaux projets éoliens et solaires : l'électricité moins chère."
+    groupe: Supprimer ou réduire les aides publiques
+    sources:
+      - titre: Cesser de subventionner les éoliennes qui font monter la facture
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Arrêter les projets éoliens.
+    detail: Il propose aussi de supprimer les aides de l'État à l'installation des éoliennes.
+    citation: Stopper les projets éoliens qui produisent une énergie intermittente
+    groupe: Arrêter les projets
+    sources:
+      - titre: "Projet : équilibre du territoire et monde rural"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer une exonération d'impôt sur les éoliennes et augmenter la taxe sur l'éolien en mer.
+    detail: Selon un site spécialisé, son parti propose aussi un moratoire sur l'éolien et le solaire (novembre 2026). Elle a cosigné en janvier 2026 un amendement qui réduit des trois quarts les crédits de l'éolien en mer.
+    citation: Supprimer l'exonération de taxe foncière sur l'éolien et augmenter la taxe éolienne en mer.
+    groupe: Supprimer ou réduire les aides publiques
+    sources:
+      - titre: Comparateur de programmes, présidentielle 2027
+        editeur: Fondation iFRAP
+        url: https://www.ifrap.org/comparateurs/presidentielle-2027
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Projet de loi de finances pour 2026, amendement n° 1822
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/amendements/2247/AN/1822.pdf
+        type: primaire
+        publieLe: 2026-01-09
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2026 du groupe Rassemblement national
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+      - titre: David Lisnard dévoile sa vision de l'énergie, et l'éolien en mer en fait les frais
+        editeur: Les Énergies Renouvelables
+        url: https://www.les-energies-renouvelables.eu/article/actualites/energies/david-lisnard-devoile-sa-vision-de-lenergie-et-leolien-en-mer-en-fait-les-frais-2461/
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer les aides publiques aux énergies renouvelables.
+    citation: Supprimer l'ensemble des soutiens publics aux énergies renouvelables.
+    groupe: Supprimer ou réduire les aides publiques
+    sources:
+      - titre: Comparateur de programmes, présidentielle 2027
+        editeur: Fondation iFRAP
+        url: https://www.ifrap.org/comparateurs/presidentielle-2027
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Budget 2027 : le plan de Sarah Knafo"
+        editeur: Reconquête
+        url: https://www.budget2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    detail: La Fondation iFRAP lui attribue cette mesure. Elle figure dans le plan de budget publié par Sarah Knafo, vice-présidente de son parti, Reconquête.
+    relecture:
+      par: agents IA
+      le: 2026-12-24

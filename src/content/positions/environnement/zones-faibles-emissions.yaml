@@ -1,0 +1,131 @@
+theme: environnement
+point: zones-faibles-emissions
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Suspendre les zones à faibles émissions dans leur forme actuelle.
+    citation: Décréter un moratoire sur les zones à faibles émissions (ZFE) dans leur conception actuelle, dont les critères induisent des inégalités sociales et une trop grande tolérance à l’égard de certains véhicules, notamment les SUV, qualifiés à tort de non-polluants
+    groupe: Suspendre les zones à faibles émissions
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer les zones à faibles émissions par une loi.
+    citation: David Lisnard s'engage à supprimer les zones à faibles émissions par une loi dès son arrivée au pouvoir, après la censure d'une première suppression pour cavalier législatif.
+    groupe: Supprimer les zones à faibles émissions
+    sources:
+      - titre: Quel candidat veut supprimer les zones à faibles émissions (ZFE) ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-zones-a-faibles-emissions-zfe/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Abroger les zones à faibles émissions.
+    citation: Les ZFE pénalisent les Français qui travaillent, qui n'ont pas les moyens de changer de voiture. […] Si je suis élu en 2027, je les abrogerai.
+    groupe: Supprimer les zones à faibles émissions
+    sources:
+      - titre: "Suppression des ZFE par le Conseil constitutionnel : une grande partie de la classe politique révoltée"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/suppression-des-zfe-par-le-conseil-constitutionnel-une-grande-partie-de-la-classe-politique-revoltee-937349
+        type: presse
+        publieLe: 2026-05-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer les zones à faibles émissions.
+    citation: les ZFE seront supprimées, tout comme le seuil minimal de DPE pour louer un logement
+    groupe: Supprimer les zones à faibles émissions
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Abroger les zones à faibles émissions.
+    detail: Marine Le Pen a cosigné cette proposition de loi du groupe Rassemblement national, déposée en juin 2026.
+    citation: PROPOSITION DE LOI visant à abroger les zones à faibles émissions-mobilités
+    groupe: Supprimer les zones à faibles émissions
+    sources:
+      - titre: Proposition de loi visant à abroger les zones à faibles émissions-mobilités, n° 2970
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b2970_proposition-loi.pdf
+        type: primaire
+        publieLe: 2026-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

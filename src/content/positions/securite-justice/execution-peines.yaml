@@ -1,0 +1,173 @@
+theme: securite-justice
+point: execution-peines
+cases:
+  - etat: non_publiee
+    candidat: melenchon
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Supprimer le juge de l'application des peines, ainsi que les aménagements de peine pour les multirécidivistes.
+    detail: Selon son site, 450 postes de magistrat seraient affectés à d'autres missions. Il veut aussi supprimer les remises de peine.
+    citation: Gabriel Attal veut supprimer le juge de l'application des peines. La décision rendue par la juridiction de jugement deviendra la décision appliquée. Les aménagements de peine seront supprimés pour les multirécidivistes.
+    groupe: Supprimer le juge de l'application des peines
+    sources:
+      - titre: Supprimer le juge de l'application des peines
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/suppression-juge-application-peines
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Supprimer les remises de peine et les aménagements des multirécidivistes
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/supprimer-juge-application-peines
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Supprimer le juge de l'application des peines, pour que la peine prononcée soit la peine exécutée.
+    citation: "La suppression du juge d’application des peines : une peine prononcée sera une peine exécutée."
+    groupe: Supprimer le juge de l'application des peines
+    sources:
+      - titre: "Le programme : justice"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/justice
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Exécuter toutes les peines, avec des incarcérations courtes, la semi-liberté et le bracelet électronique en complément.
+    citation: Assurer qu’il n’y ait plus de peine sans exécution […] en ouvrant des places en centres de semi-liberté et en développant le bracelet électronique comme complément à l’incarcération de courte durée.
+    groupe: Développer la semi-liberté et le bracelet
+    sources:
+      - titre: "Programme, chapitre 3 : Allons à l'essentiel !"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer les réductions de peine automatiques et mettre fin aux aménagements décidés dès l'audience.
+    citation: supprimer les réductions de peine automatiques, mettre fin aux aménagements dès l’audience
+    groupe: Supprimer ou réduire les aménagements
+    sources:
+      - titre: "Sécurité : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/securite/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer les juges de l'application des peines.
+    detail: Il veut aussi soumettre à référendum les grandes orientations de la politique pénale.
+    citation: Il veut supprimer les juges d’application des peines et soumettre les grandes orientations de la politique pénale à référendum.
+    groupe: Supprimer le juge de l'application des peines
+    sources:
+      - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Mettre fin aux aménagements de peine pour les multirécidivistes et revoir le rôle du juge de l'application des peines.
+    detail: Les remises de peine pour bonne conduite seraient maintenues après les trois quarts de la peine.
+    citation: Mettre fin aux aménagements de peine pour les multirécidivistes ; maintenir les remises de peine pour bonne conduite après les trois quarts de la sanction.
+    groupe: Supprimer ou réduire les aménagements
+    sources:
+      - titre: "Notre projet : sécurité"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/securite/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Notre projet : justice"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/justice/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer les aménagements de peine pour les violences aggravées et exécuter les peines sans délai.
+    citation: Exécution sans délai des peines prononcées […] Suppression des aménagements de peine pour les violences aggravées
+    groupe: Supprimer ou réduire les aménagements
+    sources:
+      - titre: "Tract « Défendons la République » : nos mesures pour protéger les Français"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »"
+        editeur: LCP
+        url: https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel
+        type: presse
+        publieLe: 2026-11-15
+        consulteLe: 2026-12-24
+    statut: relu
+    detail: Sur LCP, en novembre 2026, elle a dit vouloir empêcher les aménagements de peine au-delà de six mois de condamnation pour les atteintes à l'intégrité physique.
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer les aménagements de peine.
+    citation: Fin des aménagements de peine et de l’excuse de minorité.
+    groupe: Supprimer ou réduire les aménagements
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Site de campagne d'Éric Zemmour
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

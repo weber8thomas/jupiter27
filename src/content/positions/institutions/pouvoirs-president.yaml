@@ -1,0 +1,187 @@
+theme: institutions
+point: pouvoirs-president
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Passer à une 6e République, avec un régime parlementaire.
+    detail: Une Assemblée constituante écrirait la nouvelle Constitution. Un référendum lancerait ce travail et un autre porterait sur le projet.
+    citation: Le président de la République concentre beaucoup trop de pouvoirs […] Passer à une 6e République, qui soit un régime parlementaire stable et d’intervention citoyenne
+    groupe: Réduire les pouvoirs du président
+    sources:
+      - titre: "L'Avenir en commun, partie 5, chapitre 1 : le pouvoir au peuple"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Mettre fin à la concentration des pouvoirs entre les mains du président et donner plus de place au Parlement et aux citoyens.
+    detail: Sa page ne précise pas quelles règles de la Constitution changeraient.
+    citation: Je veux abolir la concentration des pouvoirs par le présidentialisme, vestige hérité de la monarchie.
+    groupe: Réduire les pouvoirs du président
+    sources:
+      - titre: "Priorités : la République terrestre"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/priorites/la-republique-terrestre/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Limiter le pouvoir du président et obliger tout nouveau gouvernement à obtenir la confiance de l'Assemblée.
+    detail: Il garde l'élection du président au suffrage universel. Le projet de Place publique, son parti, supprime l'article 16, qui donne des pouvoirs exceptionnels au président.
+    citation: "le président doit limiter son pouvoir. […] Je proposerai donc un paquet de réformes en plus du changement immédiat du mode de scrutin : le vote de confiance obligatoire pour tout nouveau gouvernement"
+    groupe: Réduire les pouvoirs du président
+    sources:
+      - titre: Comment Raphaël Glucksmann veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Réformer les nominations aux hautes fonctions de l'État, pour que les responsables appliquent le projet du président élu.
+    detail: Ce changement passerait par une révision de la Constitution.
+    citation: Gabriel Attal veut réformer les règles de nomination aux plus hautes fonctions de l'État […] « Le Président élu doit nommer (...) des responsables avec le mandat politique d'appliquer le projet politique sur lequel il a été élu. »
+    groupe: Changer les règles de nomination
+    sources:
+      - titre: Réformer les nominations aux hautes fonctions de l'État
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/reforme-nominations-hautes-fonctions
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Garder les pouvoirs fixés par la Constitution, avec un président qui préside et un gouvernement qui gouverne.
+    detail: Il cite comme tâches du président les nominations, la politique internationale, les armées et l'unité de la Nation.
+    citation: Il faut accepter l’idée que le président préside et que le gouvernement gouverne. […] Il faut que le président se concentre sur ce qui est effectivement et exclusivement sa tâche, d’ailleurs fixée par la Constitution, qui est assez bien faite de ce point de vue.
+    groupe: Garder l'équilibre de la Ve République
+    sources:
+      - titre: Comment Édouard Philippe veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Rester fidèle à l'équilibre voulu en 1958, avec un président au-dessus des partis et du travail quotidien du gouvernement.
+    detail: Texte publié sur le site de son mouvement, La France humaniste.
+    citation: une forme de loyauté à l’intention originelle des auteurs de la Constitution, aux équilibres qu’ils ont su trouver […] le président de la République doit se placer au-dessus des partis, et au-dessus de l’exercice quotidien des politiques gouvernementales.
+    groupe: Garder l'équilibre de la Ve République
+    sources:
+      - titre: Le chemin gaulliste
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/chemin-gaulliste.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Rétablir un mandat présidentiel de sept ans et soumettre certaines nominations au vote de l'Assemblée.
+    detail: Les nominations concernées seraient par exemple celles de la présidence du Conseil constitutionnel et de la Banque de France. Elles devraient réunir une majorité qualifiée.
+    citation: Le septennat sera rétabli. […] Ces nominations ne pourront prendre effet qu’approuvées par l’Assemblée à une majorité qualifiée.
+    groupe: Septennat proposé ou envisagé
+    sources:
+      - titre: Discours de David Lisnard à Bayeux
+        editeur: Nouvelle Énergie
+        url: https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf
+        type: candidat
+        publieLe: 2026-06-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ne pas revenir sur le quinquennat et respecter l'équilibre des pouvoirs de la Ve République.
+    detail: Il rappelle qu'il avait voté contre le quinquennat, mais juge difficile de revenir en arrière.
+    citation: Je serai un président qui préside, avec un Premier ministre et un gouvernement qui gouvernent. […] Il me paraît aujourd’hui difficile de revenir en arrière […] Je tiens à respecter l’équilibre des pouvoirs tel que les fondateurs de la Ve République l’ont conçu.
+    groupe: Garder l'équilibre de la Ve République
+    sources:
+      - titre: Comment Bruno Retailleau veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Revenir à un mandat de sept ans, avec un référendum possible à mi-mandat pour révoquer le président.
+    detail: Ce référendum serait lancé par les citoyens.
+    citation: Revenir au septennat avec la possibilité d’un référendum révocatoire d’initiative citoyenne à mi-mandat.
+    groupe: Septennat proposé ou envisagé
+    sources:
+      - titre: "Notre projet : refonder et moraliser notre démocratie"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Envisager un retour au mandat de sept ans ; elle n'a pas tranché s'il serait renouvelable.
+    detail: Interrogée sur le septennat unique en décembre 2026, elle a répondu que cela faisait partie de ses réflexions.
+    citation: Cela fait partie de nos réflexions. […] Le débat qui demeure au sein de notre mouvement porte sur le caractère unique ou non du septennat.
+    groupe: Septennat proposé ou envisagé
+    sources:
+      - titre: Comment Marine Le Pen veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

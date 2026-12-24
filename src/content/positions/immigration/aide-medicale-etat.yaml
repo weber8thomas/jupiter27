@@ -1,0 +1,147 @@
+theme: immigration
+point: aide-medicale-etat
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Intégrer l'AME au régime général de la Sécurité sociale et élargir sa couverture.
+    detail: Les restrictions d'accès décidées en 2026 seraient supprimées.
+    citation: Intégrer l’aide médicale d’État (AME) au régime général de la Sécurité sociale, abroger les restrictions d’accès instaurées en 2026 et renforcer sa couverture
+    groupe: L'intégrer à la Sécurité sociale
+    sources:
+      - titre: "L'Avenir en commun : santé et protection sociale"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer l'AME et la remplacer par une aide d'urgence.
+    detail: Son programme en attend 700 millions d'euros d'économies.
+    citation: "Supprimer l’Aide Médicale d’État (AME) et la remplacer par une aide d’urgence : 700 millions d’euros d’économies"
+    groupe: La remplacer par une aide d'urgence
+    sources:
+      - titre: "Immigration : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/immigration/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer l'AME.
+    detail: La mesure fait partie d'un ensemble qui réduit les aides sociales ouvertes aux étrangers.
+    citation: fermer les droits au départ durable, supprimer l'AME
+    groupe: La supprimer
+    sources:
+      - titre: Réduire les aides sociales accessibles aux étrangers
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer l'AME et ouvrir dans chaque département un dispensaire d'urgence.
+    citation: Supprimer l’Aide Médicale d’État (AME) et mettre en place dans chaque département un dispensaire d’urgence pour les étrangers en situation irrégulière, avant leur expulsion.
+    groupe: La remplacer par une aide d'urgence
+    sources:
+      - titre: "Notre projet : immigration et assimilation"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Transformer l'AME en aide médicale d'urgence.
+    detail: Mesure du contre-budget 2026 du groupe Rassemblement national, qu'elle présidait alors à l'Assemblée nationale. Il en attend 1,3 milliard d'euros.
+    citation: La transformation de l’Aide médicale d’Etat (AME) en Aide médicale d’urgence (AMU) doit rapporter 1,3 milliard.
+    groupe: La remplacer par une aide d'urgence
+    sources:
+      - titre: "Contre-budget du RN : « Des propositions qui manquent de crédibilité économique, mais trahissent une véritable cohérence doctrinale »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale
+        type: presse
+        publieLe: 2025-10-24
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2026 du groupe Rassemblement national
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer l'AME.
+    citation: Supprimer l’AME qui soigne les clandestins avec votre argent.
+    groupe: La supprimer
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Site de campagne d'Éric Zemmour
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

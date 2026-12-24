@@ -1,0 +1,547 @@
+prenom: Gabriel
+nom: Attal
+parti: Renaissance
+sigle: RE
+candidature: declaree
+resume: Député des Hauts-de-Seine, secrétaire général de Renaissance et président du groupe Ensemble pour la République à l'Assemblée nationale. Il a été secrétaire d'État à la Jeunesse, porte-parole du Gouvernement, ministre des Comptes publics puis ministre de l'Éducation nationale. Il a été Premier ministre de janvier à septembre 2024.
+naissance: 1989
+fonctions:
+  - Député des Hauts-de-Seine (10e circonscription)
+  - Président du groupe Ensemble pour la République à l'Assemblée nationale
+  - Secrétaire général de Renaissance
+  - Conseiller municipal de Vanves
+site: https://attalpresident.fr/
+programme: https://attalpresident.fr/programme
+echiquier:
+  bloc: centre
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Renaissance » dans le bloc « centre ».
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Je garde le dépassement politique qui ne veut pas dire le 'en même temps'
+    source:
+      titre: "Présidentielle: Nouveaux visages, 'optimisme'... Comment Gabriel Attal veut 'réveiller la campagne' et s'imposer dans le bloc central"
+      editeur: LCP
+      url: https://lcp.fr/actualites/presidentielle-gabriel-attal-presente-son-equipe-de-campagne-et-promet-de-ne-pas-faire
+      type: presse
+      publieLe: 2026-09-03
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: En mai 2026, la politologue Virginie Martin range Gabriel Attal et Édouard Philippe dans un bloc de centre droit au sein de « la droite républicaine ».
+      source:
+        titre: "Présidentielle 2027 : le macronisme survivra-t-il sans son créateur ?"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-05-14/presidentielle-2027-le-macronisme-survivra-t-il-sans-son-createur-1856231
+        type: presse
+        publieLe: 2026-05-14
+        consulteLe: 2026-12-24
+    - texte: En septembre 2026, LCP rapporte que Gabriel Attal « rejette le clivage droite-gauche ».
+      source:
+        titre: "Présidentielle: Nouveaux visages, 'optimisme'... Comment Gabriel Attal veut 'réveiller la campagne' et s'imposer dans le bloc central"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-gabriel-attal-presente-son-equipe-de-campagne-et-promet-de-ne-pas-faire
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-24
+    - texte: Dans une note de décembre 2026, le chercheur Luc Rouban (Cevipof) le range parmi les « post-macronistes ». Selon lui, les enquêtés tentés par ce vote sont « bien moins libéraux » sur le budget que ceux tentés par David Lisnard, Bruno Retailleau ou Marine Le Pen.
+      source:
+        titre: La convergence des électorats de droite et du RN autour d'un libéralisme économique et autoritaire
+        editeur: Cevipof, Sciences Po
+        url: https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/FF_LR_convdroites_decembre2026.pdf
+        type: primaire
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Conseiller au ministère de la Santé
+    detail: Il entre au cabinet de Marisol Touraine, chargé des relations avec le Parlement. Il avait adhéré au Parti socialiste à 17 ans.
+    date: "2012"
+    sources:
+      - titre: Qui est Gabriel Attal, le plus jeune membre d'un gouvernement de la Ve République?
+        editeur: 20 Minutes
+        url: https://www.20minutes.fr/societe/2355071-20181016-gabriel-attal-plus-jeune-membre-gouvernement-ve-republique
+        type: presse
+        publieLe: 2018-10-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu conseiller municipal de Vanves
+    detail: Il est réélu en 2020 et en 2026, dans la majorité municipale.
+    date: "2014"
+    sources:
+      - titre: Biographie de Gabriel Attal, candidat pour 2027
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/gabriel-attal
+        type: candidat
+        publieLe: 2026-05-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu député des Hauts-de-Seine
+    detail: Il a rejoint En marche en 2016. Il devient porte-parole de La République en marche fin 2017.
+    date: Juin 2017
+    sources:
+      - titre: Qui est Gabriel Attal, le plus jeune membre d'un gouvernement de la Ve République?
+        editeur: 20 Minutes
+        url: https://www.20minutes.fr/societe/2355071-20181016-gabriel-attal-plus-jeune-membre-gouvernement-ve-republique
+        type: presse
+        publieLe: 2018-10-16
+        consulteLe: 2026-12-24
+      - titre: Biographie de Gabriel Attal, candidat pour 2027
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/gabriel-attal
+        type: candidat
+        publieLe: 2026-05-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Secrétaire d'État chargé de la jeunesse
+    detail: Il est chargé du service national universel auprès du ministre de l'Éducation nationale.
+    date: 16 octobre 2018
+    sources:
+      - titre: Qui est Gabriel Attal, le plus jeune membre d'un gouvernement de la Ve République?
+        editeur: 20 Minutes
+        url: https://www.20minutes.fr/societe/2355071-20181016-gabriel-attal-plus-jeune-membre-gouvernement-ve-republique
+        type: presse
+        publieLe: 2018-10-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Porte-parole du Gouvernement
+    detail: Il occupe cette fonction dans le gouvernement de Jean Castex.
+    date: Juillet 2020
+    sources:
+      - titre: Biographie de Gabriel Attal, candidat pour 2027
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/gabriel-attal
+        type: candidat
+        publieLe: 2026-05-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Ministre chargé des Comptes publics
+    detail: Il est réélu député en juin 2022.
+    date: Mai 2022
+    sources:
+      - titre: Biographie de Gabriel Attal, candidat pour 2027
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/gabriel-attal
+        type: candidat
+        publieLe: 2026-05-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Ministre de l'Éducation nationale
+    detail: Il était jusque-là ministre délégué au Budget. Thomas Cazenave le remplace à ce poste.
+    date: 20 juillet 2023
+    sources:
+      - titre: "Remaniement : Gabriel Attal promu à l'Éducation nationale, Aurélien Rousseau nommé à la Santé"
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/articles/remaniement-gabriel-attal-promu-a-leducation-nationale-aurelien-rousseau-nomme-a-la-sante
+        type: presse
+        publieLe: 2023-07-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Premier ministre
+    detail: Il succède à Élisabeth Borne. Sa démission est acceptée le 16 juillet 2024, après les élections législatives. Michel Barnier lui succède le 5 septembre 2024.
+    date: 9 janvier 2024
+    sources:
+      - titre: Gabriel Attal
+        editeur: CIDOB, Barcelona Centre for International Affairs
+        url: https://www.cidob.org/ca/lider-politico/gabriel-attal
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Nouveau Premier ministre : ce qu'il faut retenir de la passation de pouvoir entre Michel Barnier et Gabriel Attal"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/239132
+        type: presse
+        publieLe: 2024-09-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu président du groupe de son parti à l'Assemblée nationale
+    detail: Seul candidat, il obtient 84 voix sur 98 inscrits. Il préside le groupe Ensemble pour la République depuis le 19 juillet 2024.
+    date: 13 juillet 2024
+    sources:
+      - titre: "Assemblée nationale : Gabriel Attal, seul candidat en lice, élu à la présidence du groupe Renaissance"
+        editeur: LCP
+        url: https://lcp.fr/actualites/assemblee-nationale-gabriel-attal-seul-candidat-en-lice-elu-a-la-presidence-du-groupe
+        type: presse
+        publieLe: 2024-07-13
+        consulteLe: 2026-12-24
+      - titre: Fonctions de M. Gabriel Attal, Hauts-de-Seine (10e circonscription)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/deputes/PA722190/fonctions
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Secrétaire général de Renaissance
+    detail: Sa liste, seule en lice après un accord avec Élisabeth Borne, obtient 93,18 % des voix au congrès de novembre 2024.
+    date: 8 décembre 2024
+    sources:
+      - titre: "Congrès de Renaissance : la liste Attal, seule en lice, obtient 93% des voix"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/153012
+        type: presse
+        publieLe: 2024-11-24
+        consulteLe: 2026-12-24
+      - titre: Fiche de Gabriel Attal
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/attal-gabriel
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa candidature à la présidentielle
+    detail: Il l'annonce à Mur-de-Barrez, dans l'Aveyron.
+    date: 22 mai 2026
+    sources:
+      - titre: "Présidentielle 2027: Gabriel Attal officialise sa candidature"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721
+        type: presse
+        publieLe: 2026-05-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches (première lecture)
+    date: 2025-02-20
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/881
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission mixte paritaire)
+    date: 2025-04-29
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/1473
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Proposition de loi relative au droit à l'aide à mourir (première lecture)
+    date: 2025-05-27
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/2107
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur (texte de la commission mixte paritaire)
+    date: 2025-07-08
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/2957
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi de financement de la sécurité sociale pour 2026 (lecture définitive)
+    date: 2025-12-16
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/4758
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi actualisant la programmation militaire pour les années 2024 à 2030 (texte de la commission mixte paritaire)
+    date: 2026-07-01
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/7905
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements:
+  - sujet: Âge légal de départ à la retraite
+    avant:
+      annee: 2023
+      position: Ministre des Comptes publics, il confirme la piste d'un recul de l'âge légal de départ de 62 à 64 ans, dans la réforme préparée par le gouvernement.
+      source:
+        titre: "Réforme des retraites : Gabriel Attal confirme la piste d'un recul de l'âge légal de départ à 64 ans et tend la main aux Républicains"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/reforme-des-retraites-gabriel-attal-confirme-la-piste-d-un-report-de-l-age-legal-de-depart-a-64-ans-et-tend-la-main-aux-republicains_5589165.html
+        type: presse
+        publieLe: 2023-01-08
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2025
+      position: Il propose un système sans âge légal de départ, fondé « uniquement sur une durée de cotisation ».
+      source:
+        titre: Gabriel Attal propose de réformer le système des retraites sans âge légal de départ
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/gabriel-attal-propose-de-reformer-le-systeme-des-retraites-sans-age-legal-de-depart_7345485.html
+        type: presse
+        publieLe: 2025-06-29
+        consulteLe: 2026-12-24
+    explication: Il défend un système « universel, libre et productif ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires: []
+resultats:
+  - scrutin: Élections législatives, Hauts-de-Seine (10e circonscription)
+    annee: 2017
+    tour: "1"
+    score: 44.04
+    sources:
+      - titre: Élections législatives des 11 et 18 juin 2017, résultats du premier tour
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-legislatives-des-11-et-18-juin-2017-resultats-du-1er-tour/20170613-095447/Leg_2017_Resultats_T1_c.xlsx
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Hauts-de-Seine (10e circonscription)
+    annee: 2017
+    tour: "2"
+    score: 60.94
+    sources:
+      - titre: Élections législatives des 11 et 18 juin 2017, résultats du second tour
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-legislatives-des-11-et-18-juin-2017-resultats-du-2nd-tour/20170620-101625/Leg_2017_Resultats_T2_c.xlsx
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Hauts-de-Seine (10e circonscription)
+    annee: 2022
+    tour: "1"
+    score: 48.06
+    sources:
+      - titre: Élections législatives des 12 et 19 juin 2022, résultats définitifs du premier tour
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-legislatives-des-12-et-19-juin-2022-resultats-definitifs-du-premier-tour/20220614-192511/resultats-par-niveau-cirlg-t1-france-entiere.txt
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Hauts-de-Seine (10e circonscription)
+    annee: 2022
+    tour: "2"
+    score: 59.85
+    sources:
+      - titre: Élections législatives des 12 et 19 juin 2022, résultats définitifs du second tour
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-legislatives-des-12-et-19-juin-2022-resultats-definitifs-du-second-tour/20220621-175613/resultats-par-niveau-cirlg-t2-france-entiere.txt
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Hauts-de-Seine (10e circonscription)
+    annee: 2024
+    tour: "1"
+    score: 43.85
+    sources:
+      - titre: Élections législatives des 30 juin et 7 juillet 2024, résultats définitifs du premier tour
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour/20240710-171413/resultats-definitifs-par-circonscriptions-legislatives.csv
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Hauts-de-Seine (10e circonscription)
+    annee: 2024
+    tour: "2"
+    score: 58.23
+    sources:
+      - titre: Élections législatives des 30 juin et 7 juillet 2024, résultats définitifs du second tour
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-2nd-tour/20240710-170728/resultats-definitifs-par-circonscription.csv
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+patrimoine:
+  - titre: Déclaration d'intérêts et d'activités de député
+    detail: Modification d'une déclaration du 9 septembre 2024. Elle mentionne 11 % des parts d'une société civile immobilière, pour une valeur de 130 000 €. Elle cite aussi la coprésidence de la Fondation Faire Face, le secrétariat général de Renaissance et ses anciennes fonctions au gouvernement.
+    date: 24 janvier 2025
+    sources:
+      - titre: Fiche de Gabriel Attal
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/attal-gabriel
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Déclarations de situation patrimoniale de député
+    detail: La Haute Autorité signale des déclarations déposées le 9 septembre 2024, le 24 janvier 2025 et le 31 mars 2026. Elles sont consultables à la préfecture des Hauts-de-Seine. Leur contenu n'est pas publié en ligne.
+    date: 2024 à 2026
+    sources:
+      - titre: Fiche de Gabriel Attal
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/attal-gabriel
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: "Direction de campagne : Maxime Cordier, Fanny Anor et Franck Riester"
+    detail: Maxime Cordier est directeur général de Renaissance, Fanny Anor ancienne préfète et Franck Riester député.
+    date: 3 septembre 2026
+    sources:
+      - titre: "Présidentielle: Nouveaux visages, 'optimisme'... Comment Gabriel Attal veut 'réveiller la campagne' et s'imposer dans le bloc central"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-gabriel-attal-presente-son-equipe-de-campagne-et-promet-de-ne-pas-faire
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Communication et porte-parolat : Céline Géraud"
+    detail: Les porte-parole sont Violette Spillebout, Jean-Charles Orsucci, Rachel-Flore Pardo, Jad Zahab et Abdoulaye Kante.
+    date: 3 septembre 2026
+    sources:
+      - titre: "Présidentielle: Nouveaux visages, 'optimisme'... Comment Gabriel Attal veut 'réveiller la campagne' et s'imposer dans le bloc central"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-gabriel-attal-presente-son-equipe-de-campagne-et-promet-de-ne-pas-faire
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Mobilisation et territoires : Prisca Thévenot"
+    detail: Le comité des maires est présidé par Thomas Cazenave, maire de Bordeaux.
+    date: 3 septembre 2026
+    sources:
+      - titre: "Présidentielle: Nouveaux visages, 'optimisme'... Comment Gabriel Attal veut 'réveiller la campagne' et s'imposer dans le bloc central"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-gabriel-attal-presente-son-equipe-de-campagne-et-promet-de-ne-pas-faire
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Soutien de Renaissance
+    detail: Le conseil national du parti adopte une motion qui l'appelle à être candidat, par 221 voix contre 22, avec 10 abstentions.
+    date: 12 mai 2026
+    sources:
+      - titre: "Présidentielle 2027 : Gabriel Attal se rapproche d'une candidature après un vote interne de soutien"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gabriel-attal/presidentielle-2027-gabriel-attal-se-rapproche-d-une-candidature-apres-un-vote-interne-de-soutien_8000732.html
+        type: presse
+        publieLe: 2026-05-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: En homme libre
+    detail: Livre paru aux Éditions de l'Observatoire.
+    date: "2026"
+    sources:
+      - titre: En homme libre
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb488779326
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : Gabriel Attal écrit son premier livre pour conquérir le coeur des Français"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/927497
+        type: presse
+        publieLe: 2026-04-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Préface de « Ils avaient de 11 à 18 ans : les 44 plus jeunes Compagnons de la Libération »"
+    detail: Livre de Vladimir Trouplin, paru aux éditions Elytis.
+    date: "2024"
+    sources:
+      - titre: "Ils avaient de 11 à 18 ans : les 44 plus jeunes Compagnons de la Libération"
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb47455518t
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Postface de « Engagée : une citoyenne à l'Assemblée »"
+    detail: Livre de Lysiane Métayer, paru chez Groix éditions.
+    date: "2025"
+    sources:
+      - titre: "Engagée : une citoyenne à l'Assemblée"
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb48661320j
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: attal.svg
+  auteurPhoto: Ismail Aissoub, 2025
+  licence: CC BY 4.0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24

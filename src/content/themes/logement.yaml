@@ -1,0 +1,25 @@
+nom: Logement
+ordre: 10
+points:
+  - id: encadrement-des-loyers
+    titre: Encadrement des loyers
+    question: Que faire de l'encadrement des loyers ?
+  - id: logement-social
+    titre: Logement social
+    question: "Quelle politique pour le logement social : construction, quotas par commune, attribution ?"
+  - id: aide-a-l-achat
+    titre: Aide à l'achat
+    question: Comment aider les ménages à acheter leur logement ?
+  - id: renovation-energetique
+    titre: Rénovation énergétique
+    question: Quelles aides et quelles obligations pour la rénovation énergétique des logements ?
+  - id: locations-touristiques
+    titre: Locations touristiques
+    question: Quelles règles pour les locations touristiques de type Airbnb ?
+  - id: sans-abri-et-logements-vides
+    titre: Sans-abri, logements et bureaux vides
+    question: Que faire pour les personnes sans abri, et pour les logements et bureaux vides ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

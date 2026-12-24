@@ -67,7 +67,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
               <p class="text-encre-douce pt-1 pb-3">Touchez un visage pour lire sa réponse.</p>
               <div class="flex flex-col gap-x-5 gap-y-5 md:flex-row md:flex-wrap">
                 {rangs.map(({ titre, qui, muet }) => (
-                  <section data-groupe-reponse class="border-bleu flex min-w-0 flex-col gap-3 border-t-3 pt-2.5 md:min-w-28" style={`flex:${qui.length} 1 ${qui.length * 4.9}rem`}>
+                  <section data-groupe-reponse class="border-bleu flex min-w-0 flex-col gap-3 border-t-3 pt-2.5 md:min-w-28 md:[flex:var(--n)_1_calc(var(--n)*4.9rem)]" style={`--n:${qui.length}`}>
                     <h3 class:list={['font-titre text-[1.3rem] leading-tight font-bold md:min-h-[4.6em] md:text-[1.15rem]', muet && 'text-encre-douce']}>{typo(titre)}</h3>
                     <ul class="grid grid-cols-4 gap-x-2 gap-y-3 min-[480px]:grid-cols-6 md:flex md:flex-wrap md:gap-x-0.5">
                       {qui.map((c) => (

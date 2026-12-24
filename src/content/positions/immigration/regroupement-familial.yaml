@@ -1,0 +1,170 @@
+theme: immigration
+point: regroupement-familial
+cases:
+  - etat: non_publiee
+    candidat: melenchon
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Exiger 24 mois de présence au lieu de 18, la maîtrise du français et des conditions de logement et de ressources renforcées.
+    citation: "Durcir le regroupement familial : 24 mois de présence au lieu de 18, maîtrise du français, conditions de logement et de ressources renforcées."
+    groupe: Durcir les conditions
+    sources:
+      - titre: Durcir les règles du regroupement familial
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/durcir-regroupement-familial
+        type: candidat
+        publieLe: 2026-05-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Suspendre le regroupement familial pendant tout le quinquennat.
+    citation: Édouard Philippe veut-il supprimer le regroupement familial ? Pas définitivement. Édouard Philippe propose de le suspendre pendant toute la durée du quinquennat.
+    groupe: Le suspendre
+    sources:
+      - titre: "Le programme : immigration"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/immigration
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Fixer des objectifs annuels par catégorie, dont le regroupement familial, dans une loi de programmation de l'immigration.
+    citation: une loi de programmation pluriannuelle de l’immigration […] avec des objectifs annuels glissants par catégorie (travail, regroupement familial, étudiants) publiés et évalués
+    groupe: Fixer des objectifs annuels
+    sources:
+      - titre: "Programme, chapitre 6 : La République courageuse"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Soumettre le regroupement familial à des critères de ressources et à des tests d'intégration.
+    citation: conditionner le regroupement familial à des critères de ressources et des tests d’intégration
+    groupe: Durcir les conditions
+    sources:
+      - titre: "Immigration : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/immigration/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : que propose le candidat David Lisnard ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Exiger deux ans de présence et des ressources plus élevées avant de faire venir sa famille.
+    detail: Chaque membre de la famille devrait obtenir un « passeport républicain ». Les conjoints de Français seraient soumis aux mêmes règles.
+    citation: Porter la présence requise à deux ans avant de faire venir sa famille, relever les ressources exigées, exiger le passeport républicain pour tout membre de famille
+    groupe: Durcir les conditions
+    sources:
+      - titre: Rendre l'immigration familiale exceptionnelle
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Limiter le regroupement familial, avec des conditions de revenu, de logement, d'assimilation et de langue.
+    detail: Le régime particulier accordé aux Algériens serait supprimé.
+    citation: Limiter strictement le regroupement familial […] en conditionnant le rapprochement des conjoints au revenu, au logement, à l’assimilation des principes républicains et à la maîtrise de la langue
+    groupe: Durcir les conditions
+    sources:
+      - titre: "Notre projet : immigration et assimilation"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Permettre à la loi de limiter ou d'interdire le regroupement familial, par une révision de la Constitution.
+    detail: La mesure figure dans une proposition de loi constitutionnelle déposée par Marine Le Pen en janvier 2024. Selon Public Sénat (mai 2025), le RN prévoit de soumettre ce texte à référendum.
+    citation: Le regroupement familial des étrangers peut être limité ou interdit.
+    groupe: Permettre de le limiter ou de l'interdire
+    sources:
+      - titre: Proposition de loi constitutionnelle Citoyenneté-Identité-Immigration (n° 2120)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf
+        type: primaire
+        publieLe: 2024-01-25
+        consulteLe: 2026-12-24
+      - titre: "Immigration : comment une proposition de loi des sénateurs PS tente de déjouer les plans de Marine Le Pen"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/immigration-comment-une-proposition-de-loi-des-senateurs-ps-tente-de-dejouer-les-plans-de-marine-le-pen
+        type: presse
+        publieLe: 2025-05-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer le regroupement familial.
+    detail: Position rapportée par franceinfo, dans sa présentation des propositions du candidat pour 2027.
+    citation: Il milite pour la suppression du droit du sol et du regroupement familial
+    groupe: Le supprimer
+    sources:
+      - titre: Eric Zemmour - Candidat à l'élection présidentielle 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

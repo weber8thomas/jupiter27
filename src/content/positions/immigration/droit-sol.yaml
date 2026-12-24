@@ -1,0 +1,173 @@
+theme: immigration
+point: droit-sol
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Garantir le droit du sol à tous les enfants nés en France et le rétablir sur l'ensemble du territoire.
+    detail: Le plan pour les outre-mer prévoit de le garantir à Mayotte.
+    citation: Garantir le droit du sol intégral à tous les enfants nés en France, le rétablir sur l’ensemble du territoire national et faciliter l’accès à la nationalité française
+    groupe: Le garantir partout
+    sources:
+      - titre: "L'Avenir en commun : nationalité et lutte contre les discriminations"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Plan thématique : les outre-mer"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/plans-thematiques/outre-mer/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Garder le droit du sol, sans acquisition automatique de la nationalité, et le suspendre à Mayotte.
+    citation: Mayotte est en état de saturation migratoire. Édouard Philippe propose d’y suspendre le droit du sol […] Sans revenir sur le droit du sol, Édouard Philippe veut que l’acquisition de la nationalité française ne soit plus jamais automatique.
+    groupe: Mettre fin à l'acquisition automatique
+    sources:
+      - titre: "Le programme : immigration"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/immigration
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Mettre fin au caractère automatique du droit du sol.
+    citation: Mettre fin à l’automaticité du droit du sol
+    groupe: Mettre fin à l'acquisition automatique
+    sources:
+      - titre: "Immigration : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/immigration/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : que propose le candidat David Lisnard ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer le droit du sol et garder le droit du sang.
+    detail: La nationalité s'obtiendrait par décret, après dix ans de vie en France.
+    citation: Supprimer le droit du sol sous toutes ses formes, préserver le droit du sang, mettre fin aux déclarations de plein droit
+    groupe: Le supprimer
+    sources:
+      - titre: Supprimer le droit du sol
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer le droit du sol par référendum et garder la naturalisation.
+    detail: La naturalisation demanderait au moins dix ans de résidence en France.
+    citation: Supprimer le droit du sol via un référendum, tout en maintenant la possibilité de devenir Français par naturalisation.
+    groupe: Le supprimer
+    sources:
+      - titre: "Notre projet : immigration et assimilation"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Communiqué : Nicolas Dupont-Aignan à Limoges"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/
+        type: candidat
+        publieLe: 2026-10-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer le droit du sol par une révision de la Constitution soumise à référendum.
+    detail: Marine Le Pen a rappelé cette mesure à Mayotte en décembre 2026. Elle figure dans sa proposition de loi constitutionnelle de janvier 2024.
+    citation: un grand référendum constitutionnel sur l'immigration […] A cela s'ajoute la suppression du droit du sol
+    groupe: Le supprimer
+    sources:
+      - titre: "Frégate en mer, fin du droit du sol, plus de crise de l'eau dans 18 mois : les annonces de Marine Le Pen lors de son meeting à Bouéni"
+        editeur: Mayotte La 1ère
+        url: https://la1ere.franceinfo.fr/mayotte/fregate-en-mer-fin-du-droit-du-sol-plus-de-crise-de-l-eau-dans-18-mois-les-annonces-de-marine-le-pen-lors-de-son-meeting-a-boueni-1767023.html
+        type: presse
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
+      - titre: Proposition de loi constitutionnelle Citoyenneté-Identité-Immigration (n° 2120)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf
+        type: primaire
+        publieLe: 2024-01-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer le droit du sol.
+    detail: Position rapportée par franceinfo, dans sa présentation des propositions du candidat pour 2027.
+    citation: Il milite pour la suppression du droit du sol et du regroupement familial
+    groupe: Le supprimer
+    sources:
+      - titre: Eric Zemmour - Candidat à l'élection présidentielle 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

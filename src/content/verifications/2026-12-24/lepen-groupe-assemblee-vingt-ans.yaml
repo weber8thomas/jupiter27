@@ -1,0 +1,55 @@
+date: 2026-12-24
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+citation: En 2002, Jean-Marie Le Pen est arrivé au second tour de l'élection présidentielle, et il faudra attendre vingt ans pour avoir ne serait-ce qu'un groupe de députés à l'Assemblée nationale pour porter les idées de nos électeurs.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Elle précise que le groupe de 2022 a été constitué le 28 juin 2022, et que l'ancien groupe Front national a siégé de 1986 à 1988.
+resume: C'est exact. Jean-Marie Le Pen était au second tour en 2002, et le Rassemblement national a formé un groupe en juin 2022. Le parti en avait déjà eu un après les élections de 1986.
+chiffres:
+  - valeur: 5 525 032
+    libelle: voix pour Jean-Marie Le Pen au second tour de 2002 (Élysée)
+  - valeur: "8"
+    libelle: députés du Front national élus en 2017, pour 15 nécessaires à un groupe (Public Sénat)
+  - valeur: "89"
+    libelle: députés du Rassemblement national élus en 2022 (LCP)
+explication: |-
+  Marine Le Pen dit que son parti a attendu vingt ans, après le second tour de 2002, pour avoir un groupe à l'Assemblée nationale. Elle parle à ce moment du scrutin majoritaire à deux tours.
+
+  Les résultats officiels de 2002 confirment le premier point. Jean-Marie Le Pen a obtenu 5 525 032 voix au second tour, contre 25 537 956 pour Jacques Chirac.
+
+  La durée est exacte aussi. En 2017, le Front national avait huit députés. Il en fallait 15 pour former un groupe, et ses élus ont siégé parmi les non-inscrits. En juin 2022, le Rassemblement national a eu 89 députés et a formé un groupe. De 2002 à 2022, il y a bien vingt ans.
+
+  Une précision : ce groupe n'était pas le premier. LCP rappelle que c'était la deuxième fois, après 1986, que le parti pouvait en former un. En 1986, 35 députés du Front national avaient été élus, mais à la proportionnelle intégrale. La phrase porte sur la période qui suit 2002, donc ce point ne la contredit pas.
+sources:
+  - titre: Proclamation des résultats du scrutin du 8 mai 2002
+    editeur: Élysée
+    url: https://www.elysee.fr/la-presidence/proclamation-des-resultats-du-scrutin-du-8-mai-200
+    type: primaire
+    consulteLe: 2026-12-24
+  - titre: Les députés Rassemblement national font leur entrée à l'Assemblée nationale
+    editeur: LCP - Assemblée nationale
+    url: https://lcp.fr/actualites/les-deputes-rassemblement-national-font-leur-entree-a-l-assemblee-nationale-123187
+    type: presse
+    publieLe: 2022-06-22
+    consulteLe: 2026-12-24
+  - titre: Les dix groupes politiques de l'Assemblée nationale à la loupe
+    editeur: LCP - Assemblée nationale
+    url: https://lcp.fr/actualites/les-dix-groupes-politiques-de-l-assemblee-nationale-a-la-loupe-123978
+    type: presse
+    publieLe: 2022-06-29
+    consulteLe: 2026-12-24
+  - titre: Avec huit députés, le FN échoue à constituer un groupe à l'Assemblée
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/non-classe/avec-huit-deputes-le-fn-echoue-a-constituer-un-groupe-a-l-assemblee-74688
+    type: presse
+    publieLe: 2017-06-18
+    consulteLe: 2026-12-24
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

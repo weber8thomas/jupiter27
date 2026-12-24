@@ -1,0 +1,207 @@
+theme: logement
+point: aide-a-l-achat
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Développer l'achat du logement sans le terrain et le crédit aidé, avec des clauses contre la spéculation.
+    detail: Le bail réel solidaire permet d'acheter les murs sans acheter le terrain, ce qui baisse le prix.
+    citation: Nous allons développer l'accession à la propriété non spéculative, notamment à travers le mécanisme du « bail réel solidaire » […] le pôle public bancaire sera aussi mobilisé pour permettre l'accès au crédit aidé pour acheter son logement, mais toujours associé de clauses anti-spéculatives.
+    groupe: Développer l'achat du logement sans le terrain
+    sources:
+      - titre: "Plan d'investissement : BTP et logement"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/plans-investissement/btp-logement/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Proposer des prêts à taux zéro et augmenter les salaires.
+    citation: « Avant, un ouvrier qui travaillait à l'usine pouvait acheter sa maison » […] Pour redonner aux travailleurs cette possibilité, il défend une hausse généralisée des salaires et des prêts à taux zéro.
+    groupe: Proposer plus de prêts à taux zéro
+    sources:
+      - titre: Au Grand Oral de la FNAIM, Fabien Roussel s'est engagé à construire deux millions de logements en cinq ans
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : quelles sont les propositions des candidats pour relancer l'immobilier ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Développer à grande échelle l'achat du logement sans le terrain, pour réduire les prix.
+    detail: Proposition du projet de Place publique, son parti, présenté en juin 2025.
+    citation: Développer les logements en Bail Réel Solidaire […] (BRS) pour en faire une offre de masse pour […] que les ménages accèdent à la propriété
+    groupe: Développer l'achat du logement sans le terrain
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Créer une banque nationale du logement qui achète une partie du bien avec le ménage.
+    detail: Cette banque pourrait financer jusqu'à 50 % du prix. Le ménage rachèterait cette part ensuite, ou la rembourserait à la revente.
+    citation: "Accéder à la propriété pour moins cher grâce à une Banque nationale pour le logement : l'État achète une partie de votre logement avec vous pour que vous payiez des mensualités plus basses."
+    groupe: Créer une banque publique du logement
+    sources:
+      - titre: Programme de Gabriel Attal
+        editeur: Site de campagne de Gabriel Attal
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Gabriel Attal veut permettre à tous les Français de devenir propriétaire
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement
+        type: candidat
+        publieLe: 2026-11-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Supprimer les « frais de notaire » au premier achat des moins de 35 ans et créer un prêt à taux zéro à chaque naissance.
+    detail: La suppression porterait sur les taxes payées lors de l'achat. Les autres frais resteraient à la charge de l'acheteur.
+    citation: Il propose de supprimer les « frais de notaire » pour le premier achat des moins de 35 ans, de créer un prêt à taux zéro famille après une naissance
+    groupe: Proposer plus de prêts à taux zéro
+    sources:
+      - titre: "Programme : logement"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/logement
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : quelles sont les propositions d'Édouard Philippe pour le logement ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1414930-presidentielle-2027-quelles-sont-les-propositions-dedouard-philippe-pour-le-logement
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Créer une banque publique du logement, avec des prêts pour ceux qui achètent pour la première fois.
+    citation: Faciliter le financement des projets immobiliers par la création d'une Banque publique du logement pour assurer les services spécialisés permettant de fluidifier la production de logements (prêts viagers hypothécaires, prêts hypothécaires sur la nue-propriété pour primo-accédants)
+    groupe: Créer une banque publique du logement
+    sources:
+      - titre: Projet France 2027, chapitre 12
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Assouplir les conditions d'accès au crédit immobilier.
+    citation: Le candidat plaide notamment pour un assouplissement des conditions d'accès au crédit immobilier, qui pénalisent selon lui les ménages souhaitant devenir propriétaires
+    groupe: Assouplir l'accès au crédit immobilier
+    sources:
+      - titre: "Présidentielle 2027 : quelles sont les propositions de David Lisnard pour le logement ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1414680-presidentielle-2027-quelles-sont-les-propositions-de-david-lisnard-pour-le-logement
+        type: presse
+        publieLe: 2026-11-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ouvrir le prêt à taux zéro à tous ceux qui achètent pour la première fois, dans le neuf comme dans l'ancien.
+    detail: Les familles pourraient aussi déduire de leur impôt une partie des intérêts d'emprunt, selon le nombre d'enfants, avec un plafond.
+    citation: "Refonder le prêt à taux zéro : réservé aux primo-accédants, ouvert sans distinction au neuf et à l'ancien, aux appartements comme aux maisons, et débarrassé de tout zonage."
+    groupe: Proposer plus de prêts à taux zéro
+    sources:
+      - titre: Faciliter l'achat de son logement
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/faciliter-l-achat-de-son-logement
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Baisser le coût du crédit immobilier des familles
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/baisser-le-cout-du-credit-immobilier-des-familles
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Élargir le prêt à taux zéro et créer un prêt à taux réduit pour l'achat du premier logement.
+    citation: Élargir les conditions d'accès du Prêt à Taux Zéro (PTZ) […] Créer un Prêt Accession à la Propriété (PAP) à taux d'intérêt préférentiel et de longue durée pour aider les classes moyennes à acheter leur premier logement.
+    groupe: Proposer plus de prêts à taux zéro
+    sources:
+      - titre: "Projet : logement"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/logement/
+        type: candidat
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Revoir les critères d'accès au crédit immobilier, allonger la durée des prêts et permettre de les transférer d'un bien à l'autre.
+    detail: Elle souhaite aussi vendre une partie des logements HLM à des Français.
+    citation: La candidate souhaite revoir les critères d'accès au crédit immobilier, augmenter la durée maximale des prêts et rendre obligatoire la portabilité des crédits immobiliers.
+    groupe: Assouplir l'accès au crédit immobilier
+    sources:
+      - titre: "Présidentielle 2027 : quelles sont les propositions de Marine Le Pen sur le logement ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1413717-presidentielle-2027-quelles-sont-les-propositions-de-marine-le-pen-sur-le-logement
+        type: presse
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+      - titre: "Logement : les premières propositions de Marine Le Pen pour 2027"
+        editeur: Batiweb
+        url: https://www.batiweb.com/actualites/legislation/marine-le-pen-propositions-logement-2027-49281
+        type: presse
+        publieLe: 2026-09-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

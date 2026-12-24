@@ -104,6 +104,8 @@ export const LISTES_FICHE = ['parcours', 'votes', 'changements', 'affaires', 're
 
 export const STATUTS_JURIDIQUES = [
   'enquete_en_cours',
+  // Les juges ont fini d’enquêter : non-lieu ou procès, la décision n’est pas encore connue.
+  'enquete_close',
   'temoin_assiste',
   'mise_en_examen',
   'renvoi_devant_le_tribunal',

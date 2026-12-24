@@ -1,0 +1,25 @@
+nom: Énergie
+ordre: 8
+points:
+  - id: nouveaux-reacteurs
+    titre: Nouveaux réacteurs nucléaires
+    question: Faut-il construire de nouveaux réacteurs nucléaires, et combien ?
+  - id: centrales-actuelles
+    titre: Centrales nucléaires actuelles
+    question: Combien de temps faire fonctionner les centrales nucléaires actuelles ?
+  - id: eoliennes
+    titre: Éoliennes
+    question: Faut-il installer de nouvelles éoliennes ?
+  - id: solaire
+    titre: Solaire
+    question: Quelle place donner à l'énergie solaire ?
+  - id: prix-electricite
+    titre: Prix de l'électricité
+    question: Comment agir sur le prix de l'électricité ?
+  - id: petrole-gaz
+    titre: Pétrole et gaz
+    question: Quelle politique mener pour le pétrole et le gaz ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

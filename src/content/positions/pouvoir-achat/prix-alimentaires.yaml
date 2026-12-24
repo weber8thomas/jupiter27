@@ -1,0 +1,143 @@
+theme: pouvoir-achat
+point: prix-alimentaires
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Encadrer les prix des produits alimentaires de première nécessité et interdire de réduire les quantités vendues au même prix.
+    citation: Encadrer le prix des produits alimentaires de première nécessité et interdire la pratique commerciale trompeuse de la « réduflation » (réduction des quantités pour le même prix)
+    groupe: Encadrer les prix ou les marges
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun, chapitre 2 : Partager les richesses"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    statut: relu
+    resume: Faire intervenir l'État pour réguler les marges, notamment celles de la grande distribution.
+    citation: L'inflation alimentaire n'est pas inévitable. L'État doit intervenir pour réguler les marges, notamment de la grande distribution
+    groupe: Encadrer les prix ou les marges
+    sources:
+      - titre: Lors du Grand Oral BFMTV Le Figaro, Fabien Roussel a défendu ses propositions contre la vie chère
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/posts/5jeDlPg3nzwLdqR7cNCsV7/lors-du-grand-oral-bfmtv-le-figaro-fabien-roussel-a-defendu-ses-propositions-contre-la-vie-chere
+        type: candidat
+        publieLe: 2026-12-01
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Vendre 100 produits du quotidien à prix coûtant et rendre publiques les marges de l'agroalimentaire.
+    citation: Transparence totale sur les marges de l'agroalimentaire et 100 produits du quotidien à prix coûtant.
+    groupe: Encadrer les prix ou les marges
+    sources:
+      - titre: "Cahier de Noël : produire en France et vivre de son travail"
+        editeur: Glucksmann 2027
+        url: https://cahierdenoel.glucks2027.fr/produire-en-france/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Réunir producteurs, industriels et distributeurs autour de contrats de long terme qui fixent les volumes et les prix.
+    citation: l'État réunira pour chaque grande filière les producteurs, coopératives, industriels et distributeurs autour de contrats de long terme fixant volumes et prix en tenant compte des coûts de production et des risques climatiques
+    groupe: Fixer les prix par contrats de filière
+    sources:
+      - titre: Réussir à nouveau, chapitre 12, proposition 120
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html#proposition-120
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer la TVA sur une liste de 50 produits de première nécessité.
+    citation: TVA à zéro sur une liste de 50 produits de première nécessité
+    groupe: Supprimer la TVA sur une liste de produits
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer la TVA sur cent produits de première nécessité.
+    citation: Nous vous rendrons du pouvoir d'achat, en supprimant la TVA sur un panier de cent produits de première nécessité.
+    groupe: Supprimer la TVA sur une liste de produits
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans, site de campagne de Marine Le Pen
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

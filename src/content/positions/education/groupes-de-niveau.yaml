@@ -1,0 +1,156 @@
+theme: education
+point: groupes-de-niveau
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Abroger le « choc des savoirs », la réforme qui prévoyait des groupes de niveau.
+    detail: Les groupes de niveau en français et en mathématiques faisaient partie du « choc des savoirs », selon le site de Gabriel Attal, qui a lancé cette réforme.
+    citation: Abroger le « choc des savoirs »
+    groupe: Ne pas faire de groupes de niveau
+    sources:
+      - titre: "Programme, chapitre 2 : école, formation et enseignement supérieur"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Rétablir les groupes de niveau au collège
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/groupes-de-niveau-college
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Rétablir dès 2027 les groupes de niveau en français et en mathématiques au collège.
+    citation: Rétablir dès 2027 les groupes de niveau en français et en mathématiques au collège.
+    groupe: Faire des groupes ou des classes de niveau
+    sources:
+      - titre: Rétablir les groupes de niveau au collège
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/groupes-de-niveau-college
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    statut: relu
+    resume: Garder le collège unique et mêler davantage les élèves.
+    citation: L’heure n’est pas à détruire le collège unique, mais au contraire de bâtir davantage de commun dans la vie des élèves, ainsi que de continuité, de mélange et d’ouverture
+    groupe: Garder le collège unique
+    sources:
+      - titre: Refonder l'école pour refaire société
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+        type: candidat
+        publieLe: 2026-09-01
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    statut: relu
+    resume: Revenir sur le collège unique et travailler sur l'orientation des élèves.
+    detail: Propos tenus sur Europe 1 le 27 octobre 2026.
+    citation: La vraie question est de revenir sur le collège unique et de travailler sur l’orientation, en montrant qu’il existe plusieurs formes d’intelligence
+    groupe: Revoir ou supprimer le collège unique
+    sources:
+      - titre: "David Lisnard dans « Objectif Élysée 2027 » : ce qu'il faut retenir"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/en-direct-emeutes-parcoursup-primaire-a-droite-ce-quil-faut-retenir-de-linterview-de-david-lisnard-dans-objectif-elysee-2027-1186743
+        type: presse
+        publieLe: 2026-10-27
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Répartir les collégiens dans des groupes de niveau, après un examen d'entrée en sixième.
+    detail: Les groupes seraient revus régulièrement, avec des passerelles de la sixième à la troisième.
+    citation: Instaurer un examen d'entrée en sixième qui déterminera l'affectation du collégien dans des groupes de niveau, pour y acquérir vraiment, consolider ou approfondir les acquis du primaire.
+    groupe: Faire des groupes ou des classes de niveau
+    sources:
+      - titre: Tourner la page du collège unique
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/mettre-l-intelligence-artificielle-au-service-des
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Organiser des classes de niveau, avec des passages possibles de l'une à l'autre.
+    citation: Organiser des classes de niveau tout en garantissant leur porosité.
+    groupe: Faire des groupes ou des classes de niveau
+    sources:
+      - titre: "Projet : instruction publique"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/instruction-publique/
+        type: candidat
+        publieLe: 2026-10-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Mettre fin au collège unique et orienter des élèves vers l'enseignement professionnel dès la quatrième.
+    citation: Éric Zemmour propose, lui, de mettre fin au collège unique et d'orienter les élèves vers l'enseignement professionnel dès la quatrième.
+    groupe: Revoir ou supprimer le collège unique
+    sources:
+      - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,176 @@
+theme: europe-defense
+point: budget-defense
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Refuser l'objectif de 5 % du PIB demandé par les États-Unis.
+    citation: Rejeter le tribut, exigé par les États-Unis, de 5 % du PIB consacré aux dépenses de défense
+    groupe: Refuser l'objectif de 5 % du PIB
+    sources:
+      - titre: "L'Avenir en commun : une France indépendante au service de la paix"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Geler les budgets militaires.
+    citation: Fabien Roussel propose de geler les budgets militaires.
+    groupe: Le geler
+    sources:
+      - titre: Gel des budgets militaires
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Augmenter le budget de la défense.
+    detail: Communiqué signé par Delphine Batho avant un vote de l'Assemblée nationale en décembre 2025. Il ne donne pas de montant.
+    citation: « Approuvez-vous le principe d’une augmentation du budget de la défense pour soutenir une montée en puissance plus rapide de nos forces armées dès 2026 ? », nous répondrons oui, sans la moindre hésitation.
+    groupe: L'augmenter
+    sources:
+      - titre: Oui à la défense contre les menaces du nouveau Yalta des prédateurs
+        editeur: Génération écologie
+        url: https://www.generationecologie.fr/2025/12/10/oui-la-defense-contre-les-menaces-du-nouveau-yalta-des-predateurs/
+        type: candidat
+        publieLe: 2025-12-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Créer un fonds européen de défense de 500 milliards d'euros, financé par un emprunt commun.
+    detail: Cette mesure figure dans le projet de Place publique, le parti de Raphaël Glucksmann. Les achats iraient à des productions européennes.
+    citation: mise en place rapide d’un fonds européen de défense de 500 milliards d’euros via un emprunt commun.
+    groupe: Créer un fonds européen
+    sources:
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Porter le budget de la défense à 3 % du PIB d'ici 2032, puis à 3,5 % en 2035.
+    citation: Porter le budget de la défense à 3 % du PIB d'ici 2032 puis à 3,5 % en 2035.
+    groupe: L'augmenter
+    sources:
+      - titre: Porter l'effort de défense à 3 % du PIB en 2032 puis 3,5 % en 2035
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Adopter une nouvelle loi de programmation militaire, avec plus de soldats, de réservistes, de drones, de munitions et de navires.
+    detail: Sa page ne donne pas de montant total. Le nombre de réservistes passerait de 45 000 à 250 000.
+    citation: Édouard Philippe veut-il augmenter le budget de l’armée ? Édouard Philippe veut une nouvelle loi de programmation militaire (LPM), celle de la massification. […] il veut aller plus loin, avec plus de soldats, plus de réservistes, plus de drones, plus de munitions et plus de navires.
+    groupe: L'augmenter
+    sources:
+      - titre: "Le programme : défense"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/defense
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Viser 3,5 % du PIB dans la loi de programmation militaire 2031-2036, selon la croissance et l'état des comptes publics.
+    citation: préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense, conditionné dans son déroulement dans le temps à l’évolution de la croissance et à la restauration de la crédibilité et de la sincérité des comptes publics.
+    groupe: L'augmenter
+    sources:
+      - titre: "Programme, chapitre 6 : La République courageuse"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Augmenter le budget de la défense.
+    detail: Il ne donne pas de montant. Il veut recentrer les dépenses de l'État sur ses missions régaliennes.
+    citation: « il faut augmenter le budget de la défense en tout cas. Oui c’est incontournable »
+    groupe: L'augmenter
+    sources:
+      - titre: Quel candidat à la présidentielle 2027 veut renforcer l'armée ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Porter le budget de la défense à 2,5 % du PIB.
+    citation: nous nous engageons à augmenter notre budget de défense pour atteindre le chiffre raisonnable de 2,5% du PIB
+    groupe: L'augmenter
+    sources:
+      - titre: "Notre projet : défense"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/defense/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Respecter les engagements budgétaires déjà votés pour la défense.
+    detail: Elle dit vouloir une armée « puissante et moderne », sans donner de montant.
+    citation: La sécurité extérieure sera une préoccupation majeure avec le respect des engagements budgétaires que nous avons soutenus et votés.
+    groupe: Tenir les engagements déjà votés
+    sources:
+      - titre: Discours de Marine Le Pen à Orléans
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

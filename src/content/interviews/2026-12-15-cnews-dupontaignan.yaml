@@ -1,0 +1,14 @@
+media: CNews
+emission: Objectif Élysée 2027
+date: 2026-12-15
+invite: Nicolas Dupont-Aignan
+candidat: dupontaignan
+url: https://www.youtube.com/watch?v=c5M1AxA_lK0
+video:
+  plateforme: youtube
+  id: c5M1AxA_lK0
+  integrable: true
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

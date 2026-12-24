@@ -31,7 +31,7 @@ const positions = await lirePositions();
       const cle = `${theme.id}/${p.id}`;
       const { reponses, vides, attente } = groupes(positions, cle, candidats);
       return (
-        <section id={p.id} class="rubrique !gap-7">
+        <section id={p.id} class="rubrique scroll-mt-14 !gap-7 md:scroll-mt-0">
           <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
             <div class="flex min-w-0 flex-col gap-2">
               <h2 class="font-titre text-[clamp(2rem,5vw,3rem)] leading-none font-extrabold tracking-tight">{typo(p.titre)}</h2>

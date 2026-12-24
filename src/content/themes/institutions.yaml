@@ -1,0 +1,25 @@
+nom: Institutions
+ordre: 14
+points:
+  - id: referendum
+    titre: Référendum
+    question: Quelle place donner au référendum ?
+  - id: scrutin-legislatif
+    titre: Mode de scrutin aux législatives
+    question: Faut-il élire les députés à la proportionnelle ?
+  - id: pouvoirs-president
+    titre: Pouvoirs du président
+    question: Faut-il modifier les pouvoirs ou le mandat du président de la République ?
+  - id: article-49-3
+    titre: Article 49.3
+    question: Faut-il supprimer l'article 49.3, qui permet d'adopter un texte sans vote des députés, sauf si le gouvernement est renversé ?
+  - id: pouvoirs-collectivites
+    titre: Pouvoirs des régions et communes
+    question: Faut-il changer les pouvoirs des communes, des départements et des régions ?
+  - id: conseil-constitutionnel
+    titre: Conseil constitutionnel
+    question: Faut-il changer le rôle ou la composition du Conseil constitutionnel ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

@@ -1,0 +1,215 @@
+theme: environnement
+point: partage-eau
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Ne pas prélever plus d'eau que ce que la nature peut reconstituer.
+    citation: "Consacrer une « règle bleue » sur le principe de la « règle verte » : ne pas prélever, ni transformer, ni polluer le cycle de l'eau au-delà de ce que la nature peut reconstituer"
+    groupe: Planifier ou encadrer la répartition de l'eau
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : eau et biodiversité"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+      - titre: "Plan thématique : eau"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/plans-thematiques/eau/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: En période de sécheresse, répartir l'eau équitablement entre les usages, en maîtrisant la consommation et en stockant l'eau.
+    detail: Mesure du plan climat du PCF, qu'il a présenté en décembre 2026.
+    citation: Lors de ces épisodes, Empreinte 2050 vise à assurer une répartition équitable de la ressource en eau entre les différents usages. Pour ce faire, il agira sur le double levier de la maîtrise des consommations et sur le stockage de l’eau.
+    groupe: Planifier ou encadrer la répartition de l'eau
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Créer des conseils citoyens de l'eau dans les territoires.
+    detail: Ces conseils veilleraient à la qualité et à la quantité d'eau potable.
+    citation: Nous devons retenir l'eau par tous les moyens par le génie rural et l'hydrologie régénérative, agir à la source des pollutions et créer dans les territoires des conseils citoyens de l'eau
+    groupe: Créer des conseils citoyens de l'eau
+    sources:
+      - titre: "Priorités : la pleine santé"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/priorites/la-pleine-sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Rééquilibrer les usages de l'eau et planifier les prélèvements.
+    detail: Position du projet présenté en juin 2025 avec son parti, Place publique. Le volet de son programme de 2027 sur l'eau, l'agriculture et la biodiversité n'est pas encore publié.
+    citation: Faire de l'eau un enjeu démocratique en rééquilibrant […] ses usages- agriculture, industrie, énergie- en planifiant […] les prélèvements, en modernisant les infrastructures.
+    groupe: Planifier ou encadrer la répartition de l'eau
+    sources:
+      - titre: Projet de Place publique, acte I (juin 2025)
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Engager sept chantiers, dont la réparation des réseaux, la réutilisation des eaux usées, des retenues agricoles et un ministère de l'Eau.
+    citation: "Le plan Eau engage sept chantiers à la fois : réparation des 500 réseaux les plus vétustes, bouclier tarifaire, réutilisation des eaux usées, retenues agricoles, dépistage des PFAS, sanctions sécheresse, ministère de l'Eau."
+    groupe: Stocker ou réutiliser davantage d'eau
+    sources:
+      - titre: "Plan Eau : sept chantiers sans impôt nouveau"
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant
+        type: candidat
+        publieLe: 2026-08-10
+        consulteLe: 2026-12-24
+      - titre: Ministère de l'Eau
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/ministere-de-l-eau
+        type: candidat
+        publieLe: 2026-08-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Stocker plus vite l'eau agricole et réutiliser 10 % des eaux usées traitées.
+    citation: Contre le manque d'eau, il veut accélérer le stockage de l'eau agricole et réutiliser 10 % des eaux usées traitées, contre moins de 1 % aujourd'hui.
+    groupe: Stocker ou réutiliser davantage d'eau
+    sources:
+      - titre: "Programme : adaptation climatique"
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme/adaptation-climatique
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Bâtir un plan de partage de l'eau à l'horizon 2050, avec des quantités attribuées chaque année collectivement aux agriculteurs d'un même point de captage.
+    citation: Construire un plan de partage des ressources en eau à l'horizon 2050 conduisant à la distribution d'allocations collectives non transférables de ressources réunissant les exploitants agricoles d'un point de captage donné, chaque année en fonction des capacités
+    groupe: Planifier ou encadrer la répartition de l'eau
+    sources:
+      - titre: Réussir à nouveau, chapitre 22
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Décider de la gestion de l'eau au niveau local et accepter les bassines quand elles sont techniquement justifiées.
+    citation: "par une gestion de l'eau fondée sur la subsidiarité : oui aux bassines, lorsqu'elles sont techniquement justifiées et localement décidées"
+    groupe: Confier davantage de décisions au niveau local
+    sources:
+      - titre: "Notre programme : agriculture"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Faciliter le stockage de l'eau pour l'agriculture, reconnu d'intérêt général majeur, et planifier la gestion de l'eau bassin par bassin.
+    citation: Reconnaître les projets de stockage d'eau à usage agricole comme relevant de l'intérêt général majeur. Supprimer les Projets de territoire pour la gestion de l'eau et les remplacer par une planification opposable, bassin par bassin
+    groupe: Stocker ou réutiliser davantage d'eau
+    sources:
+      - titre: Permettre aux agriculteurs de stocker l'eau
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/permettre-aux-agriculteurs-de-stocker-l-eau
+        type: candidat
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Laisser aux communes le choix de gérer elles-mêmes l'eau.
+    citation: Annuler notamment le transfert obligatoire de la compétence « eau » aux intercommunalités.
+    groupe: Confier davantage de décisions au niveau local
+    sources:
+      - titre: "Projet : équilibre du territoire et monde rural"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Dans les outre-mer, lancer un plan d'urgence pour réparer les réseaux et créer des retenues et des usines de dessalement.
+    citation: L'État pilotera un plan d'urgence pour l'eau, évalué chaque année devant le Parlement. Il prévoit de réparer les réseaux, de moderniser les usines et de créer les retenues et les unités de dessalement nécessaires.
+    groupe: Stocker ou réutiliser davantage d'eau
+    sources:
+      - titre: "La France au grand large : une vision pour l'outre-mer"
+        editeur: Marine Le Pen 2027 (marinelepen.com)
+        url: https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    statut: relu
+    resume: Augmenter les capacités de stockage d'eau des exploitations agricoles.
+    detail: Propos tenus au Sommet de l'élevage en octobre 2026, rapportés par Agra Presse.
+    citation: Il s’agirait aussi d’augmenter la compétitivité en réduisant les impôts et les normes et en augmentant les capacités de stockage en eau et en fourrages.
+    groupe: Stocker ou réutiliser davantage d'eau
+    sources:
+      - titre: "Présidentielle : Zemmour veut « remettre la production au cœur du système »"
+        editeur: Agra Presse
+        url: https://www.agra.fr/articles/presidentielle-zemmour-veut-remettre-la-production-au-coeur-du-systeme
+        type: presse
+        publieLe: 2026-10-15
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24

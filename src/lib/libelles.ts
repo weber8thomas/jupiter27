@@ -3,6 +3,7 @@ import type { STATUTS_JURIDIQUES } from './schemas';
 /** Les mots affichés pour les valeurs codées des fiches. */
 export const NOMS_STATUTS: Record<(typeof STATUTS_JURIDIQUES)[number], string> = {
   enquete_en_cours: 'Enquête en cours',
+  enquete_close: 'Enquête close, décision attendue',
   temoin_assiste: 'Témoin assisté, pas mis en examen',
   mise_en_examen: 'Mise en examen',
   renvoi_devant_le_tribunal: 'Procès à venir',

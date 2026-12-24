@@ -1,0 +1,13 @@
+media: BFMTV
+date: 2026-12-18
+invite: Gabriel Attal
+candidat: attal
+url: https://www.youtube.com/watch?v=Cx63fVke7Gk
+video:
+  plateforme: youtube
+  id: Cx63fVke7Gk
+  integrable: true
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

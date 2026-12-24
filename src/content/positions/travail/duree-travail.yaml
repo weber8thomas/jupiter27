@@ -1,0 +1,164 @@
+theme: travail
+point: duree-travail
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Rétablir la durée légale de 35 heures, puis aller vers les 32 heures, d'abord dans les métiers pénibles ou de nuit.
+    citation: Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures […] passer aux 32 heures dans les métiers pénibles ou de nuit et favoriser leur généralisation par la négociation collective
+    groupe: Appliquer les 35 heures et aller vers les 32 heures
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: S'opposer à la fin des 35 heures.
+    citation: Fabien Roussel a répondu à David Lisnard, qui veut en finir avec les 35 heures. Avec ce projet, les salariés devront « travailler plus sans gagner plus ».
+    groupe: Garder les 35 heures
+    sources:
+      - titre: Site de campagne, actualités
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Encourager la semaine en quatre jours là où c'est possible, sans changer le nombre d'heures par mois.
+    citation: Encourager la semaine en quatre jours là où c'est possible, à nombre d'heures mensuelles constant.
+    groupe: Permettre la semaine en quatre jours, sans changer la durée
+    sources:
+      - titre: Encourager la semaine en quatre jours
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/semaine-quatre-jours
+        type: candidat
+        publieLe: 2026-09-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Laisser chaque entreprise fixer son temps de travail par un accord.
+    citation: Édouard Philippe veut permettre aux entreprises de fixer librement leur temps de travail, par accord d'entreprise, de la manière la plus adaptée à leur activité, pour sortir des 35 heures.
+    groupe: Fixer la durée du travail par la négociation
+    sources:
+      - titre: "Programme : travail et salaires"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/travail
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Réserver la durée du travail à la négociation entre syndicats et patronat.
+    detail: Ce principe serait inscrit dans la Constitution.
+    citation: sanctuariser un périmètre réservé aux partenaires sociaux dans le domaine du droit du travail et des relations sociales […] Ce périmètre doit intégrer notamment la durée du travail et la fixation des salaires
+    groupe: Fixer la durée du travail par la négociation
+    sources:
+      - titre: Réussir à nouveau, chapitre 16, proposition 153
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-153
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Justice sociale : 20 propositions de Dominique de Villepin"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/justice-sociale.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Permettre à tout accord d'entreprise de s'écarter de la durée légale, à la hausse comme à la baisse.
+    citation: Nouvelle Énergie, le mouvement présidé par David Lisnard, propose de permettre à tout accord d'entreprise de déroger à la durée légale du travail, à la hausse comme à la baisse
+    groupe: Fixer la durée du travail par la négociation
+    sources:
+      - titre: Quel candidat veut assouplir les 35 heures ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/
+        type: candidat
+        publieLe: 2026-10-03
+        consulteLe: 2026-12-24
+      - titre: "Retraites, immigration, santé : que propose David Lisnard ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Compter le temps de travail à l'année et le porter de 1 607 à 1 623 heures, soit deux jours de plus, rémunérés.
+    citation: Il propose d'annualiser le temps de travail, en passant de 1607 heures (les 35 heures hebdomadaires) à 1623 heures, soit « pousser à 2 jours en plus, soit 16 heures en plus, mais rémunérés »
+    groupe: Augmenter la durée annuelle du travail
+    sources:
+      - titre: Bruno Retailleau veut supprimer les 35 heures, inciter à la reprise d'activité et plafonner les aides sociales
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi
+        type: presse
+        publieLe: 2026-01-07
+        consulteLe: 2026-12-24
+      - titre: Exonérer totalement les heures supplémentaires de cotisations sociales
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

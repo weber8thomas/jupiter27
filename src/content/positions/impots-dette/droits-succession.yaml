@@ -1,0 +1,233 @@
+theme: impots-dette
+point: droits-succession
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Augmenter les droits sur les plus hauts patrimoines, fixer un héritage maximal de 12 millions d'euros et exonérer les héritages de moins de 150 000 euros.
+    citation: Augmenter les droits de succession sur les plus hauts patrimoines en comptabilisant l'ensemble des dons et héritages reçus tout au long de la vie ; créer un héritage maximal de 12 millions d'euros […] Exonérer de droits de succession les héritages inférieurs à 150 000 euros
+    groupe: Taxer davantage les plus grosses successions
+    sources:
+      - titre: "L'Avenir en commun, chapitre 2 : Partager les richesses"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Taxer les héritages les plus élevés et exonérer ceux de moins de 200 000 euros.
+    citation: Oui, nous taxerons les héritages les plus riches et nous exonérerons les héritages des classes populaires, nous exonérerons les héritages en dessous de 200 000 €
+    groupe: Taxer davantage les plus grosses successions
+    sources:
+      - titre: Discours de Fabien Roussel à la Fête de l'Humanité
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+        type: candidat
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Augmenter la taxation des héritages de plus de 2 millions d'euros.
+    detail: Il veut aussi rendre dégressif le pacte Dutreil, qui réduit les droits sur la transmission d'entreprise. La recette financerait une baisse de la CSG sur les salaires.
+    citation: Hausse de la taxation des héritages supérieurs à 2 millions d'euros, notamment par des taux marginaux plus élevés.
+    groupe: Taxer davantage les plus grosses successions
+    sources:
+      - titre: Simulateur de salaire, financement de la mesure
+        editeur: Glucksmann 2027
+        url: https://monsalaire.glucks2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Ne pas augmenter l'impôt sur l'héritage et faciliter les donations, surtout vers les petits-enfants.
+    detail: Chaque grand-parent pourrait donner 100 000 euros sans impôt à chaque petit-enfant, contre 31 865 euros aujourd'hui.
+    citation: Gabriel Attal s'engage à ne pas augmenter la fiscalité sur l'héritage. […] veut faciliter les donations du vivant pour que le patrimoine se transmette plus tôt.
+    groupe: Faciliter les donations du vivant
+    sources:
+      - titre: Aucune hausse d'impôt sur l'héritage
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faciliter les donations aux nouvelles générations
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/faciliter-donations
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Doubler pendant trois ans les plafonds de donation aux enfants et aux petits-enfants.
+    detail: Il veut garder le pacte Dutreil, qui réduit les droits sur la transmission d'entreprise.
+    citation: Édouard Philippe veut doubler les plafonds de donation du vivant aux enfants et aux petits-enfants pendant les trois premières années du quinquennat.
+    groupe: Faciliter les donations du vivant
+    sources:
+      - titre: "Programme : famille"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/famille
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+      - titre: "Programme : entreprises"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/entreprises
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Exonérer les successions en ligne directe jusqu'à un million d'euros, puis taxer davantage les plus élevées, avec des taux de 50 à 60 %.
+    citation: En exonérant jusqu'à un million d'euros les successions en ligne directe puis en assurant une forte progressivité à partir d'un million puis de cinq millions, de 50 à 60 %
+    groupe: Taxer davantage les plus grosses successions
+    sources:
+      - titre: Réussir à nouveau, chapitre 1, proposition 9
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html#proposition-9
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer les droits de succession en ligne directe.
+    detail: Il veut aussi supprimer ces droits pour la transmission des entreprises.
+    citation: Le 10 novembre 2026, il écrit proposer de supprimer les droits de succession en ligne directe.
+    groupe: Supprimer les droits de succession
+    sources:
+      - titre: Quel candidat veut supprimer les droits de succession ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Exonérer pendant trois ans les dons familiaux, jusqu'à 150 000 euros avant 30 ans et 100 000 euros avant 40 ans.
+    detail: Pour une entreprise transmise, les droits ne seraient dus qu'au moment de sa vente.
+    citation: "Instaurer un choc de transmission patrimoniale, pendant trois ans : don familial exonéré jusqu'à 150 000 euros par donateur pour un bénéficiaire de moins de 30 ans, et 100 000 euros pour un bénéficiaire de moins de 40 ans."
+    groupe: Faciliter les donations du vivant
+    sources:
+      - titre: Débloquer la transmission entre générations
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/debloquer-la-transmission-entre-generations
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Libérer et faciliter la transmission des entreprises
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/liberer-et-faciliter-la-transmission-des-entreprises
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer les droits de succession sur la résidence principale et doubler les plafonds de donation.
+    detail: La transmission d'une entreprise serait exonérée à 90 %, contre 75 % aujourd'hui.
+    citation: Supprimer les droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles, doubler les plafonds d'exonération des donations
+    groupe: Exonérer la résidence principale
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Exonérer la résidence principale des droits de succession et de donation, jusqu'à 850 000 euros.
+    citation: Marine Le Pen entend alléger la fiscalité des donations et des successions en excluant de l'assiette la résidence principale à hauteur de 850 000 euros.
+    groupe: Exonérer la résidence principale
+    sources:
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer les droits de succession.
+    detail: LCP précise que la mesure vise les successions des parents aux enfants.
+    citation: la fin des droits de succession et de l'impôt sur la fortune.
+    groupe: Supprimer les droits de succession
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Éric Zemmour 2027
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

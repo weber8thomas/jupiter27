@@ -1,0 +1,137 @@
+theme: sante
+point: grand-age
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Créer 10 000 places d'Ehpad publics par an pendant cinq ans et sortir les Ehpad du secteur à but lucratif.
+    citation: Créer 10 000 places par an en établissement d'hébergement pour personnes âgées dépendantes (EHPAD) publics pendant cinq ans […] Collectiviser les EHPAD privés à but lucratif et les confier à des associations, coopératives, etc.
+    groupe: Créer des places en établissement
+    sources:
+      - titre: "Programme, chapitre 2 : Une République de l'égalité réelle et des droits nouveaux"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Réserver les Ehpad aux personnes très dépendantes et développer d'autres logements, comme les résidences autonomie.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025. Dans une lettre d'août 2026, il écrit aussi vouloir « démarchandiser » les Ehpad.
+    citation: Réinventer l'hébergement des personnes âgées en […] recentrer les EHPAD […] sur les personnes très dépendantes, développer […] les résidences autonomie, les maisons de retraite […] ouvertes
+    groupe: Développer d'autres formes de logement
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+      - titre: "Raphaël Glucksmann : sa lettre aux Français"
+        editeur: Place publique
+        url: https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais
+        type: candidat
+        publieLe: 2026-08-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Donner à chaque personne âgée une équipe de soins coordonnée par son médecin traitant, pour rester chez elle le plus longtemps possible.
+    citation: Édouard Philippe veut garantir à chaque personne âgée ou en situation de handicap une équipe de soins traitante, coordonnée par son médecin traitant […] pour permettre le maintien à domicile le plus longtemps possible.
+    groupe: Favoriser le maintien à domicile
+    sources:
+      - titre: "Le programme : santé"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/sante
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Construire 100 000 places d'Ehpad et de logements intermédiaires en dix ans.
+    citation: Construire 100 000 places d'EHPAD et de logements intermédiaires pour le grand âge, programmées sur dix ans
+    groupe: Créer des places en établissement
+    sources:
+      - titre: "Projet France 2027, chapitre 15 : Une politique des âges de la vie et de la responsabilité personnelle"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Privilégier le maintien à domicile quand il est possible et souhaité, et soutenir davantage les aidants familiaux.
+    citation: Le maintien à domicile, lorsqu'il est médicalement possible et souhaité par la personne, doit être privilégié. […] Renforcer également le soutien aux aidants familiaux, notamment par des solutions de répit et un meilleur accompagnement des situations de dépendance.
+    groupe: Favoriser le maintien à domicile
+    sources:
+      - titre: "Projet : santé"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/sante/
+        type: candidat
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

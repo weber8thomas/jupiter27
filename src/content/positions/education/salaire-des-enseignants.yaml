@@ -1,0 +1,178 @@
+theme: education
+point: salaire-des-enseignants
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Rattraper le gel du point d'indice depuis 2010 et négocier une hausse des grilles de salaire.
+    detail: Le point d'indice sert à calculer le salaire de base des fonctionnaires.
+    citation: Rattraper le gel du point d'indice depuis 2010 et revaloriser les grilles salariales en engageant une négociation avec les organisations syndicales
+    groupe: Relever le point d'indice et les grilles
+    sources:
+      - titre: "Programme, chapitre 2 : école, formation et enseignement supérieur"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Dégeler le point d'indice, rattraper le retard des salaires et revaloriser les grilles tout au long de la carrière.
+    citation: dégel du point d'indice, rattrapage salariale et revalorisation des grilles tout au long de leur carrière.
+    groupe: Relever le point d'indice et les grilles
+    sources:
+      - titre: Plan jeunesse 2027-2032
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf
+        type: candidat
+        publieLe: 2026-10-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Augmenter tous les enseignants de 10 %, et jusqu'à 25 % en milieu de carrière.
+    citation: Raphaël Glucksmann propose une hausse de 10 % des rémunérations, pouvant atteindre 25 % en milieu de carrière.
+    groupe: Augmenter d'un pourcentage fixé
+    sources:
+      - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Augmenter les enseignants de 200 euros nets par mois dès 2027, et jusqu'à 500 euros en milieu de carrière.
+    detail: La mesure serait financée notamment par des économies sur les dépenses sociales.
+    citation: Une revalorisation de 200 euros nets par mois pour les enseignants dès 2027, qui peut atteindre 500 euros nets en milieu de carrière.
+    groupe: Augmenter d'un montant fixe par mois
+    sources:
+      - titre: Revalorisation des enseignants dès 2027
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/revalorisation-salaires-professeurs
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Augmenter le salaire des enseignants de 20 % en moyenne sur le quinquennat.
+    citation: Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat.
+    groupe: Augmenter d'un pourcentage fixé
+    sources:
+      - titre: "Le programme : école"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/ecole
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Augmenter d'au moins 10 % l'ensemble des personnels scolaires.
+    detail: Il prévoit aussi une conférence sociale sur les métiers de l'enseignement.
+    citation: une revalorisation salariale d'au moins 10% pour l'ensemble des personnels scolaires, enseignants y compris.
+    groupe: Augmenter d'un pourcentage fixé
+    sources:
+      - titre: Refonder l'école pour refaire société
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+        type: candidat
+        publieLe: 2026-09-01
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Augmenter les enseignants de 20 % en cinq ans, en échange d'une nouvelle organisation du travail.
+    citation: "Nous proposons une augmentation de 20 % des rémunérations en cinq ans, conditionnée à une réorganisation profonde : autonomie accrue, présence renforcée dans l'établissement, formation continue obligatoire, évaluation régulière."
+    groupe: Augmenter d'un pourcentage fixé
+    sources:
+      - titre: "Éducation : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/education/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Augmenter les enseignants de 135 euros nets par mois en début de carrière et d'environ 300 euros au milieu.
+    detail: La mesure serait financée par la baisse du nombre d'élèves.
+    citation: Aligner intégralement le début de carrière sur la moyenne européenne, soit 135 euros nets de plus chaque mois, et combler au moins la moitié de l'écart au cœur de la carrière, soit environ 300 euros nets supplémentaires.
+    groupe: Augmenter d'un montant fixe par mois
+    sources:
+      - titre: Mieux payer les professeurs, sur la fiche de paie
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Augmenter de 15 % en quatre ans les salaires nets des professeurs.
+    citation: Augmenter de 15 % en 4 ans les salaires nets des professeurs.
+    groupe: Augmenter d'un pourcentage fixé
+    sources:
+      - titre: "Projet : instruction publique"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/instruction-publique/
+        type: candidat
+        publieLe: 2026-10-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    statut: relu
+    resume: Augmenter les salaires des professeurs, sans préciser de montant.
+    detail: Annonce de Jordan Bardella, président du Rassemblement national, publiée sur le site de campagne de Marine Le Pen.
+    citation: nous revaloriserons les salaires des professeurs, à la hauteur de leurs qualifications et de leurs responsabilités
+    groupe: Augmenter, sans montant précisé
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

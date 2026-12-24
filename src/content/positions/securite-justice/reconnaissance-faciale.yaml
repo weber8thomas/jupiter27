@@ -1,0 +1,131 @@
+theme: securite-justice
+point: reconnaissance-faciale
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Interdire la reconnaissance faciale et la surveillance biométrique généralisée dans les espaces publics.
+    citation: Interdire la reconnaissance faciale et les dispositifs de « technopolice » reposant sur une surveillance biométrique généralisée dans les espaces publics
+    groupe: L'interdire
+    sources:
+      - titre: "L'Avenir en commun : libertés publiques et sûreté"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Rendre permanente la vidéoprotection algorithmique testée pendant les Jeux olympiques de Paris.
+    detail: Selon son site, ces outils repèrent des situations comme un mouvement de foule ou un colis abandonné et ne reconnaissent pas les visages.
+    citation: Pérenniser la vidéoprotection algorithmique testée pendant les Jeux olympiques de Paris.
+    groupe: Autoriser l'analyse vidéo par IA
+    sources:
+      - titre: Pérenniser la vidéoprotection algorithmique
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/perenniser-videoprotection-algorithmique
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Autoriser la reconnaissance faciale de façon ciblée, dans le cadre de l'état d'urgence contre le narcotrafic et en cas d'émeutes.
+    citation: Édouard Philippe est-il pour la reconnaissance faciale ? Oui, de façon ciblée. Édouard Philippe l’envisage dans le cadre de l’état d’urgence contre le narcotrafic et en cas d’émeutes
+    groupe: Autoriser la reconnaissance faciale ciblée
+    sources:
+      - titre: "Le programme : sécurité"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/securite
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    detail: Son programme prévoit aussi la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels.
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Généraliser l'analyse vidéo par intelligence artificielle pour faciliter les interpellations lors de violences.
+    citation: Il souhaite également généraliser l’analyse vidéo par intelligence artificielle pour faciliter les interpellations lors de violences.
+    groupe: Autoriser l'analyse vidéo par IA
+    sources:
+      - titre: À Lyon, David Lisnard défend sa « candidature de rupture » pour 2027
+        editeur: Lyon Mag
+        url: https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027
+        type: presse
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Autoriser l'analyse d'images par ordinateur dans un cadre légal, et interdire la reconnaissance faciale en temps réel à des fins de surveillance de masse.
+    citation: Autoriser dans un cadre légal et contrôlé l'usage de la vision par ordinateur pour la sécurité intérieure, avec interdiction expresse de la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse.
+    groupe: Autoriser l'analyse vidéo par IA
+    sources:
+      - titre: Répondre à la guerre informationnelle
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle
+        type: candidat
+        publieLe: 2026-10-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

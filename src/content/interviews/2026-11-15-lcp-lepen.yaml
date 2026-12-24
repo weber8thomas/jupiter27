@@ -1,0 +1,14 @@
+media: LCP - Assemblée nationale
+emission: Brevet présidentiel
+date: 2026-11-15
+invite: Marine Le Pen
+candidat: lepen
+url: https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel
+video:
+  plateforme: youtube
+  id: FNviqw2z17A
+  integrable: true
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

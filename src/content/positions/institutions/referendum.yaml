@@ -1,0 +1,199 @@
+theme: institutions
+point: referendum
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Créer un référendum d'initiative citoyenne pour proposer ou abroger une loi, révoquer un élu ou modifier la Constitution.
+    detail: Un référendum serait aussi obligatoire pour modifier la Constitution ou adopter un nouveau traité européen.
+    citation: Instaurer le référendum d’initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution
+    groupe: Référendum lancé par les citoyens
+    sources:
+      - titre: "L'Avenir en commun, partie 5, chapitre 1 : le pouvoir au peuple"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Créer un droit d'initiative citoyenne qui permet de déclencher des référendums locaux ou nationaux.
+    detail: Cette mesure figure aussi dans le projet de Place publique, son parti. Le nombre de signatures n'est pas précisé.
+    citation: Il prévoit notamment un droit d’initiative citoyenne permettant de déclencher des référendums locaux ou nationaux
+    groupe: Référendum lancé par les citoyens
+    sources:
+      - titre: Raphaël Glucksmann veut que le maire ne soit plus « l'obligé du préfet »
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/
+        type: presse
+        publieLe: 2026-12-10
+        consulteLe: 2026-12-24
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Organiser chaque année, à date fixe, une journée de référendum sur les grands choix du pays.
+    detail: Les questions seraient préparées avec les citoyens, les partis politiques et les partenaires sociaux. Il veut aussi faciliter les référendums locaux.
+    citation: Gabriel Attal propose d'instaurer chaque année, à date fixe, une journée référendaire sur les grands choix du pays. Les Français y répondront à plusieurs questions à choix multiples
+    groupe: Consulter les Français chaque année
+    sources:
+      - titre: Instaurer une journée référendaire par an
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faciliter les référendums locaux
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/referendums-locaux-facilites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Créer des « votations », par exemple chaque année, pour donner des orientations aux pouvoirs publics, sans valeur de loi.
+    detail: Le Parlement traduirait ensuite ces orientations dans la loi. Il envisage aussi des référendums sur des lois-cadres.
+    citation: la possibilité d’organiser des votations qui, cette fois, n’auraient pas de valeur législative, mais qui permettraient de trancher clairement des options et de donner régulièrement des orientations aux pouvoirs publics. Je serais même assez favorable à une forme de récurrence de ces votations, avec chaque année une journée de la démocratie.
+    groupe: Consulter les Français chaque année
+    sources:
+      - titre: Comment Édouard Philippe veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Créer un référendum citoyen sur pétition d'électeurs, sur les sujets de l'article 11 et hors révision de la Constitution.
+    detail: Le vote serait précédé d'au moins un an de débats, avec des experts, une convention citoyenne et le Parlement.
+    citation: Créer le dispositif du référendum citoyen en permettant sur pétition d’une proportion significative d’électeurs validés par le Conseil Constitutionnel la tenue d’un référendum sur le périmètre de l’article 11 de la Constitution, hors révision de la Constitution.
+    groupe: Référendum lancé par les citoyens
+    sources:
+      - titre: "Réussir à nouveau, chapitre 8 : la démocratie de consentement"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Ouvrir le référendum à tous les sujets et créer un référendum d'initiative populaire avec un vote garanti.
+    detail: Il veut que la Constitution puisse, à terme, être révisée directement par référendum.
+    citation: "L’article 11 sera libéré de ses limites thématiques : tout sujet pourra être soumis au pays […] Le référendum d’initiative populaire sera vraiment institué et rendu praticable, avec un seuil de signatures atteignable et, au terme du délai, un vote garanti."
+    groupe: Référendum lancé par les citoyens
+    sources:
+      - titre: Discours de David Lisnard à Bayeux
+        editeur: Nouvelle Énergie
+        url: https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf
+        type: candidat
+        publieLe: 2026-06-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ouvrir le référendum à tous les sujets de loi, sauf la révision de la Constitution.
+    detail: Il veut aussi abaisser le seuil du référendum d'initiative partagée à environ 2,5 millions de citoyens, contre près de 5 millions aujourd'hui.
+    citation: Ouvrir le référendum législatif à tout sujet, sans exception. Seule la révision constitutionnelle restera hors de sa portée et continuera de suivre la procédure de l'article 89.
+    groupe: Élargir le référendum actuel
+    sources:
+      - titre: Ouvrir le référendum à toute la matière législative
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+      - titre: Abaisser le seuil du référendum d'initiative partagée
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/abaisser-le-seuil-du-referendum-d-initiative-partagee
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Créer un référendum d'initiative citoyenne sur la loi ou la Constitution, à partir d'un million d'électeurs.
+    detail: Le vote serait précédé de six mois de débat. Le référendum serait obligatoire pour modifier la Constitution.
+    citation: Les Français pourront soumettre au référendum une modification de la loi ou de la Constitution dès qu’un million d’inscrits sur les listes électorales soutiendra leur pétition.
+    groupe: Référendum lancé par les citoyens
+    sources:
+      - titre: "Notre projet : refonder et moraliser notre démocratie"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Créer un référendum d'initiative populaire sur les lois, à partir d'environ deux millions de signatures.
+    detail: Ce référendum ne pourrait pas modifier la Constitution. Le président pourrait, lui, proposer une révision directement par référendum.
+    citation: Il faut cantonner le référendum d’initiative populaire au domaine législatif […] Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum.
+    groupe: Référendum lancé par les citoyens
+    sources:
+      - titre: Comment Marine Le Pen veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Organiser un référendum sur la politique migratoire.
+    detail: Propos tenus sur TF1 le 10 novembre 2026.
+    citation: Éric Zemmour a évoqué le vote d'une nouvelle loi et l'organisation d'un référendum sur la politique migratoire.
+    groupe: Référendum sur l'immigration
+    sources:
+      - titre: "Présidentielle 2027 : Zemmour confirme sa candidature sur TF1 et détaille ses premières mesures"
+        editeur: Politique Matin
+        url: https://www.politiquematin.fr/zemmour-presidentielle-2027-confirme-candidature-tf1-programme-101126-2055
+        type: presse
+        publieLe: 2026-11-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

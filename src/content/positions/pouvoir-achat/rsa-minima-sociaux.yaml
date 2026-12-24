@@ -1,0 +1,197 @@
+theme: pouvoir-achat
+point: rsa-minima-sociaux
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Remplacer le RSA par une garantie d'autonomie d'au moins 1 337 euros par mois pour une personne seule, dès 18 ans.
+    citation: Une personne seule qui perçoit aujourd'hui le RSA voit son allocation remplacée par la garantie d'autonomie et dispose de 1 337 euros par mois
+    groupe: Relever les montants
+    sources:
+      - titre: "Plan thématique : abolir la pauvreté"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/plans-thematiques/pauvrete/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Aller vers un minimum social unique, ouvert aussi aux moins de 25 ans.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: Ouvrir une grande conférence sociale pour aller vers […] un minimum social unique, accessible à toutes et tous, […] y compris pour les moins de 25 ans
+    groupe: Créer un minimum social unique
+    sources:
+      - titre: Projet Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Ne pas augmenter les prestations sociales en 2028, avec une exception pour les petites retraites.
+    citation: Il souligne la nécessité, pour le premier budget de 2028, d'une année blanche sur l'ensemble des prestations sociales
+    groupe: Geler les montants
+    sources:
+      - titre: Gabriel Attal propose 100 000 fonctionnaires de moins
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/articles/gabriel-attal-propose-100-000-fonctionnaires-en-moins-et-limpunite-zero-pour-les-ministres-depensiers/
+        type: presse
+        publieLe: 2026-07-03
+        consulteLe: 2026-12-24
+      - titre: Zéro déficit en 2037
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/zero-deficit-2037
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Réduire de 30 % le nombre d'allocataires du RSA, par un suivi individuel, l'accès aux métiers en tension et la lutte contre les abus.
+    detail: Il veut aussi suspendre automatiquement le RSA des délinquants condamnés, sauf avis contraire du maire.
+    citation: diminuer de 30 % le nombre d'allocataires du RSA en intensifiant le suivi individuel, en améliorant l'insertion dans les métiers en tension et en luttant contre les abus
+    groupe: Réduire le nombre d'allocataires
+    sources:
+      - titre: "Programme : comptes publics"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/comptes-publics
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+      - titre: "Programme : sécurité"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/securite
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Regrouper les aides sociales en une allocation unique, plafonnée à un pourcentage du Smic.
+    detail: Il ne précise pas le niveau du plafond. Il veut aussi exiger cinq ans de résidence en France pour toucher une allocation sans avoir cotisé.
+    citation: David Lisnard propose de regrouper l'ensemble des aides en une allocation unique plafonnée à un pourcentage du SMIC, pour que le travail rapporte toujours plus que l'assistance.
+    groupe: Fusionner les aides et les plafonner
+    sources:
+      - titre: Quel candidat veut regrouper les aides sociales en une allocation unique ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-regrouper-les-aides-sociales-en-une-allocation-unique/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+      - titre: Le programme de David Lisnard est-il chiffré ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/le-programme-de-david-lisnard-est-il-chiffre/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Remplacer le RSA, la prime d'activité et l'allocation de solidarité spécifique par un seul revenu, et plafonner les aides à 70 % du Smic net.
+    detail: Le plafond s'appliquerait par adulte, hors handicap, dépendance et vieillesse.
+    citation: "Créer un Revenu d'incitation à l'activité en remplacement du RSA, de la prime d'activité et de l'allocation de solidarité spécifique. Sans activité ni revenu : 300 euros par mois, complétés par 250 euros dès quinze heures de formation ou de recherche d'emploi."
+    groupe: Fusionner les aides et les plafonner
+    sources:
+      - titre: Permettre à ceux qui reprennent un emploi de gagner plus
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Plafonner les aides sociales à 70 % du Smic
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/plafonner-les-aides-sociales-a-70-du-smic
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Exiger cinq ans de résidence des étrangers avant de leur verser les aides sociales qui ne dépendent pas de cotisations.
+    citation: conditionner les aides sociales non contributives à 5 ans de résidence pour tout étranger
+    groupe: Limiter l'accès des étrangers
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Exiger des étrangers cinq ans de travail à temps plein avant de leur verser les prestations de solidarité.
+    detail: La mesure figure au chapitre « Immigration » du contre-budget présenté en octobre 2025 par le groupe Rassemblement national, qu'elle présidait alors à l'Assemblée nationale.
+    citation: Réserver le bénéfice des prestations de solidarités aux étrangers ayant au moins 5 ans ETP travaillés en France
+    groupe: Limiter l'accès des étrangers
+    sources:
+      - titre: Contre-budget 2026 du groupe Rassemblement national
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Réserver aux Français les aides sociales qui ne dépendent pas de cotisations.
+    citation: Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français.
+    groupe: Limiter l'accès des étrangers
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Éric Zemmour 2027
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

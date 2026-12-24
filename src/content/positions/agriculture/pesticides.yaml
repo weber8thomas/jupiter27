@@ -1,0 +1,167 @@
+theme: agriculture
+point: pesticides
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Interdire tout de suite les plus dangereux, dont le glyphosate, et réduire peu à peu les doses des autres.
+    citation: Planifier la réduction progressive des doses d'engrais et de pesticides, interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes) et l'importation de productions qui en contiennent
+    groupe: Interdire les plus dangereux ou en sortir
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : eau et biodiversité"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+      - titre: "Plan thématique : eau"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/plans-thematiques/eau/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    statut: relu
+    resume: Sortir peu à peu des pesticides, avec un plan et une garantie de revenu pour chaque agriculteur.
+    detail: Position de son parti, le PCF, dans une déclaration du 22 juillet 2026.
+    citation: bâtir des plans individualisés de sortie progressive des produits phytosanitaires. […] Ces contrats devraient être négociés avec chaque exploitant, financés sur plusieurs années et assortis d’une garantie de revenu.
+    groupe: Interdire les plus dangereux ou en sortir
+    sources:
+      - titre: Déclaration du PCF sur la loi d'urgence agricole
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/42662/attachments/original/1784722015/Declaration-finale-loi-agricole22072026.pdf
+        type: candidat
+        publieLe: 2026-07-22
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Sortir des pesticides en cinq ans et retirer tout de suite l'autorisation de ceux qui provoquent des cancers.
+    detail: Le retrait immédiat viserait aussi les pesticides mutagènes, toxiques pour la reproduction et perturbateurs endocriniens.
+    citation: Sauver notre agriculture et sortir des pesticides en cinq ans […] Les autorisations des pesticides cancérigènes, mutagènes, reprotoxiques et perturbateurs endocriniens seront retirées immédiatement.
+    groupe: Interdire les plus dangereux ou en sortir
+    sources:
+      - titre: "Priorités : la pleine santé"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/priorites/la-pleine-sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Interdire les pesticides les plus nocifs, dont le glyphosate et les néonicotinoïdes.
+    detail: Position du projet présenté en juin 2025 avec son parti, Place publique. Le volet de son programme de 2027 sur l'eau, l'agriculture et la biodiversité n'est pas encore publié.
+    citation: interdisant les pesticides les plus néfastes, glyphosate, […] néonicotinoïdes tueurs d'abeilles
+    groupe: Interdire les plus dangereux ou en sortir
+    sources:
+      - titre: Projet de Place publique, acte I (juin 2025)
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Réduire de moitié l'usage des pesticides d'ici 2030.
+    citation: Réduire de moitié l'usage des phytosanitaires d'ici 2030 et restaurer haies, bandes enherbées et mares
+    groupe: Fixer un objectif chiffré de baisse
+    sources:
+      - titre: Réussir à nouveau, chapitre 22
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Permettre un usage raisonné des pesticides, sur une base scientifique.
+    citation: Enfin, nous plaidons pour l'autorisation des nouvelles techniques génomiques (NTG), l'usage raisonné des phytosanitaires sur base scientifique
+    groupe: Décider produit par produit ou sur une base scientifique
+    sources:
+      - titre: "Notre programme : agriculture"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Abandonner l'objectif de réduire de 50 % l'usage des pesticides et décider au cas par cas.
+    detail: Il propose aussi d'autoriser de nouveau certains néonicotinoïdes, dont l'acétamipride, s'ils sont autorisés dans le marché européen.
+    citation: Abandonner sur les produits phytosanitaires les trajectoires arbitraires, à commencer par l'objectif uniforme de réduction de 50 % fixé par Ecophyto 2030, au profit d'une logique d'autorisation au cas par cas, fondée sur l'analyse scientifique des risques et des bénéfices.
+    groupe: Décider produit par produit ou sur une base scientifique
+    sources:
+      - titre: Supprimer le principe de précaution par référendum
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/supprimer-le-principe-de-precaution-par-referendum
+        type: candidat
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-24
+      - titre: Cesser d'évaluer deux fois par l'ANSES ce qui l'a déjà été ailleurs
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/ne-plus-jamais-evaluer-deux-fois-ce-qui-l-a-deja-ete
+        type: candidat
+        publieLe: 2026-09-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

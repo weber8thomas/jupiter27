@@ -1,0 +1,179 @@
+theme: agriculture
+point: revenu-agriculteurs
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Fixer des prix planchers pour les agriculteurs.
+    citation: Garantir des prix rémunérateurs aux producteurs en instaurant des prix planchers pour les agriculteurs
+    groupe: Fixer des prix planchers ou garantis
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Fixer des prix planchers dans certaines filières.
+    detail: Propos tenus au Salon de l'agriculture en février 2025.
+    citation: "Le maire de Saint-Amand-les-Eaux a énoncé ses priorités pour les agriculteurs : des « engagements plus fermes » pour les protéger des effets du Mercosur, cet accord commercial entre l'Union européenne et plusieurs pays latino-américains, et des « prix planchers » dans certains secteurs."
+    groupe: Fixer des prix planchers ou garantis
+    sources:
+      - titre: « Pour l'agriculture, la première menace, c'est l'Ukraine », affirme Fabien Roussel
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/economie/pour-lagriculture-la-premiere-menace-cest-lukraine-affirme-fabien-roussel
+        type: presse
+        publieLe: 2025-02-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Fixer des prix planchers et mettre fin aux contournements de la loi Egalim.
+    detail: Position du projet présenté en juin 2025 avec son parti, Place publique. Le volet de son programme de 2027 sur l'eau, l'agriculture et la biodiversité n'est pas encore publié.
+    citation: Garantir le revenu des agriculteurs par la mise en place de prix […] planchers rémunérateurs, et en mettant fin aux contournements […] de la Loi EGALIM.
+    groupe: Fixer des prix planchers ou garantis
+    sources:
+      - titre: Projet de Place publique, acte I (juin 2025)
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Fixer des prix planchers calculés sur les coûts de production pour le lait, la viande et les céréales.
+    citation: Des prix planchers indexés sur les coûts réels de production pour le lait, la viande et les céréales, et une loi Egalim européenne contre les contournements.
+    groupe: Fixer des prix planchers ou garantis
+    sources:
+      - titre: Prix planchers agricoles indexés sur les coûts
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/prix-planchers-agricoles
+        type: candidat
+        publieLe: 2026-06-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Remplacer les négociations commerciales annuelles par des accords sur plusieurs années.
+    citation: créer un cadre pluriannuel de partage de la valeur agricole, en supprimant l'obligation de négociations commerciales annuelles qui joue en défaveur des agriculteurs, au profit d'accords-cadres pluriannuels
+    groupe: Changer les négociations avec la distribution
+    sources:
+      - titre: "Programme : entreprises"
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme/entreprises
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Garantir un revenu minimum annuel aux agriculteurs des exploitations familiales.
+    detail: Il se dit aussi prêt à ouvrir la question des prix planchers, sans augmenter le total des aides.
+    citation: Créer un statut d'exploitations familiales visant à maintenir 400 000 exploitations agricoles familiales à la fin du quinquennat. […] la mise en place de plans de revenus individualisés visant à assurer un revenu minimum annuel aux agriculteurs.
+    groupe: Garantir un revenu minimum
+    sources:
+      - titre: Réussir à nouveau, chapitre 22
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Pour la souveraineté agricole et alimentaire
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html
+        type: candidat
+        publieLe: 2026-02-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Reporter une partie des charges sur la valeur ajoutée et rémunérer les services rendus à l'environnement.
+    citation: transfert d'une part des charges vers la valeur ajoutée pour améliorer les revenus nets et une juste rémunération des services environnementaux rendus par les agriculteurs et forestiers
+    groupe: Rééquilibrer les charges
+    sources:
+      - titre: "Notre programme : agriculture"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Protéger le prix des matières premières dans les négociations et les clore au 31 décembre.
+    citation: Sanctuariser la part non négociable liée aux matières premières, renforcer la contractualisation écrite et fixer une date butoir au 31 décembre pour clore les négociations.
+    groupe: Changer les négociations avec la distribution
+    sources:
+      - titre: Rééquilibrer les négociations commerciales
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations
+        type: candidat
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Rétablir des prix garantis pour le lait, la viande et les céréales, avec des quotas de production.
+    citation: Ces prix garantis seront rétablis sur quelques grandes productions agricoles (lait, viande, céréales) assortis de quotas de production.
+    groupe: Fixer des prix planchers ou garantis
+    sources:
+      - titre: "Projet : agriculture"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

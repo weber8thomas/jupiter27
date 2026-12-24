@@ -1,0 +1,142 @@
+theme: travail
+point: egalite-salariale
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Augmenter les sanctions contre les entreprises qui ne respectent pas l'égalité salariale.
+    detail: Une commission de salariés contrôlerait l'égalité dans chaque entreprise.
+    citation: Augmenter les sanctions financières et pénales à l'encontre des entreprises qui ne respectent pas l'égalité salariale femmes/hommes (amendes et refus d'attribution de marchés publics)
+    groupe: Contraindre ou sanctionner les entreprises
+    sources:
+      - titre: L'Avenir en commun, partie 3, chapitre 3
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Obliger les entreprises à payer les femmes autant que les hommes en un an.
+    citation: Fabien Roussel veut contraindre les entreprises à payer les femmes autant que les hommes en un an.
+    groupe: Contraindre ou sanctionner les entreprises
+    sources:
+      - titre: Égalité professionnelle femmes-hommes
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/pages/4fJ0O6i62ca35JNkayAoXD/egalite-professionnelle-femmes-hommes
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Rendre transparents les écarts de salaire et renforcer les sanctions contre les employeurs qui discriminent.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: Renforcer l'égalité salariale entre hommes et femmes […] en rendant les écarts de rémunération transparents […] et en renforçant les sanctions contre les employeurs […] discriminants
+    groupe: Contraindre ou sanctionner les entreprises
+    sources:
+      - titre: Projet Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Rendre obligatoire la transparence des salaires dans toutes les offres d'emploi.
+    citation: Rendre obligatoire la transparence des salaires dans toutes les offres d'emploi, pour renforcer l'égalité salariale entre les femmes et les hommes.
+    groupe: Rendre les salaires plus transparents
+    sources:
+      - titre: Programme de Gabriel Attal
+        editeur: Gabriel Attal 2027
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Un audit anti-discrimination des algorithmes de recrutement
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/audit-algorithmes-recrutement
+        type: candidat
+        publieLe: 2026-10-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Appliquer la directive européenne sur la transparence des salaires et viser 40 % de chaque sexe parmi les cadres dirigeants.
+    detail: Il propose aussi d'inscrire le droit à l'égalité salariale à l'article 1er de la Constitution.
+    citation: Atteindre obligatoirement au moins 40 % de chaque sexe parmi les cadres dirigeants dès 2028 […] avec obligation de mettre en œuvre la directive européenne de 2023 sur la transparence des salaires.
+    groupe: Rendre les salaires plus transparents
+    sources:
+      - titre: Réussir à nouveau, chapitre 18, proposition 185
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html#proposition-185
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Justice sociale : 20 propositions de Dominique de Villepin"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/justice-sociale.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

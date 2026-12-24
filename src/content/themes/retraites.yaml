@@ -1,0 +1,25 @@
+nom: Retraites
+ordre: 3
+points:
+  - id: age-depart
+    titre: Âge de départ
+    question: À quel âge doit-on pouvoir partir à la retraite ?
+  - id: duree-cotisation
+    titre: Durée de cotisation
+    question: Quelle durée de cotisation demander pour une retraite complète, et comment en tenir compte ?
+  - id: carrieres-longues-penibilite
+    titre: Carrières longues et métiers pénibles
+    question: Quelles règles de retraite pour les carrières longues et les métiers pénibles ?
+  - id: capitalisation
+    titre: Retraite par capitalisation
+    question: Quelle place donner à la capitalisation, c'est-à-dire à l'épargne placée, dans les retraites ?
+  - id: pensions-minimales
+    titre: Pensions minimales
+    question: Quel minimum garantir pour les petites pensions de retraite ?
+  - id: indexation-pensions
+    titre: Indexation des pensions
+    question: Les pensions de retraite doivent-elles augmenter au même rythme que les prix ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

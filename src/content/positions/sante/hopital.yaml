@@ -1,0 +1,186 @@
+theme: sante
+point: hopital
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Recruter 100 000 soignants et médecins à l'hôpital et fixer un nombre minimum de soignants par patient.
+    citation: Engager un plan de recrutement pluriannuel pour avoir 100 000 soignant·es et médecins supplémentaires à l'hôpital, 300 000 dans le secteur médico-social et les EHPAD. Rendre obligatoire des ratios minimum de soignant·es par patient·es
+    groupe: Recruter du personnel
+    sources:
+      - titre: "Plan thématique : Comment nous allons reconstruire notre système de santé"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/plans-thematiques/sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Créer 100 000 emplois à l'hôpital public.
+    citation: Fabien Roussel propose un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois.
+    groupe: Recruter du personnel
+    sources:
+      - titre: Recrutement de 100 000 personnels de santé
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/pages/4GXIWJ1tKQath0yOFZVBtj/recrutement-de-100-000-personnels-de-sante
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Remplacer la tarification à l'acte à l'hôpital par un financement global sur plusieurs années.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: Contrer la financiarisation du système de santé, en finir […] avec la tarification à l'acte à l'hôpital, proposer un financement […] global, territorial et pluri-annuel
+    groupe: Changer le mode de financement
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Sortir de la tarification à l'activité et ouvrir des maisons médicales près des hôpitaux pour désengorger les urgences.
+    detail: Il propose aussi une loi qui fixe pour cinq ans les règles de financement de la santé.
+    citation: Sortir de la tarification à l'activité, revaloriser les métiers, désengorger les urgences grâce à des maisons médicales adossées aux hôpitaux partout en France.
+    groupe: Changer le mode de financement
+    sources:
+      - titre: Programme de Gabriel Attal
+        editeur: Site de campagne de Gabriel Attal
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fixer pour cinq ans les règles de financement de la santé
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/financement-sante-cinq-ans
+        type: candidat
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Laisser les hôpitaux publics recruter eux-mêmes leurs médecins, investir plus facilement et payer au mérite.
+    citation: "Édouard Philippe veut rendre les hôpitaux publics plus libres : recruter eux-mêmes leurs médecins, investir plus facilement et plus rapidement, mettre en place une rémunération au mérite."
+    groupe: Changer la gestion de l'hôpital
+    sources:
+      - titre: "Le programme : santé"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/sante
+        type: candidat
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Réduire la bureaucratie, donner plus de pouvoir aux équipes soignantes et laisser les hôpitaux publics qui le veulent changer de statut.
+    detail: Le sigle Espic désigne les établissements de santé privés d'intérêt collectif.
+    citation: Débureaucratiser l'hôpital et redonner du pouvoir aux équipes médicales et soignantes. Donner la possibilité aux hôpitaux publics de passer au statut d'ESPIC s'ils le souhaitent.
+    groupe: Changer la gestion de l'hôpital
+    sources:
+      - titre: "Projet France 2027, chapitre 13 : La santé en partage"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer les agences régionales de santé et redonner aux maires la présidence des conseils d'administration des hôpitaux.
+    citation: Nous voulons supprimer les ARS, transférer les responsabilités aux préfets et aux élus, redonner aux maires la présidence des conseils d'administration des hôpitaux.
+    groupe: Changer la gestion de l'hôpital
+    sources:
+      - titre: "Santé : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Alléger les tâches administratives à l'hôpital grâce à l'intelligence artificielle.
+    detail: Son projet prévoit aussi de revaloriser les carrières hospitalières.
+    citation: Bruno Retailleau, lui, entend s'attaquer à la bureaucratie hospitalière grâce à l'intelligence artificielle. « Les gains de temps administratif permettraient », selon lui, « de dégager l'équivalent de 6 000 postes de médecins ».
+    groupe: Changer la gestion de l'hôpital
+    sources:
+      - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+      - titre: Questions fréquentes sur le projet
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/faq
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Suspendre pendant au moins cinq ans les fermetures de lits, de services et d'établissements.
+    detail: Il propose aussi de changer le financement des hôpitaux, pour que la tarification à l'activité n'y soit plus dominante.
+    citation: Instaurer un moratoire minimal de 5 ans sur les fermetures de lits, de services et d'établissements, le temps de réaliser une évaluation indépendante des besoins réels de chaque territoire.
+    groupe: Suspendre les fermetures de lits
+    sources:
+      - titre: "Projet : santé"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Donner le pouvoir aux soignants à l'hôpital.
+    citation: Agir contre les déserts médicaux pour faciliter l'accès aux soins et rendre le pouvoir aux soignants à l'hôpital.
+    groupe: Changer la gestion de l'hôpital
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Site de campagne d'Éric Zemmour
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,158 @@
+theme: institutions
+point: conseil-constitutionnel
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Garder une instance qui vérifie la conformité des lois et chercher comment éviter des juges politiquement marqués.
+    detail: Il dit avoir confiance dans leur culture républicaine, mais vouloir de meilleures garanties. Il propose par ailleurs une nouvelle Constitution.
+    citation: Donc faut-il un Conseil constitutionnel ? Oui. Mais il faut trouver une solution pour que les juges ne soient pas politiquement marqués.
+    groupe: Garder son rôle, revoir ses membres
+    sources:
+      - titre: Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Défendre le Conseil constitutionnel et changer la désignation de ses membres, dont le président serait élu par ses pairs.
+    detail: Il voudrait aussi que les nominations soient approuvées par un vote de parlementaires et que les membres aient une expérience du droit.
+    citation: Je défends le Conseil constitutionnel et sa jurisprudence. […] il faut changer le processus de désignation de ses membres. Il ne faut plus que son président soit nommé par le président de la République. Il doit être élu par ses pairs.
+    groupe: Garder son rôle, revoir ses membres
+    sources:
+      - titre: Comment Raphaël Glucksmann veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Garder son rôle actuel ; une censure peut déjà être surmontée en révisant la Constitution.
+    detail: Il se dit « très réservé » sur l'idée de maintenir une loi jugée contraire à la Constitution.
+    citation: Oui, un Conseil constitutionnel peut, avec des précautions infinies, dire qu’une loi, même régulièrement votée, ne peut être regardée comme constitutionnelle si elle contrevient aux principes constitutionnels. […] nous avons déjà tous les outils pour surmonter une opposition du juge constitutionnel.
+    groupe: Garder les règles actuelles
+    sources:
+      - titre: Comment Édouard Philippe veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Limiter son contrôle aux articles de la Constitution et permettre de passer outre certaines censures par référendum.
+    detail: Le préambule de 1946 et la charte de l'environnement ne pourraient plus fonder une censure.
+    citation: Le contrôle de constitutionnalité devra porter sur la lettre des articles de la Constitution. […] Si censure il y a sur la base du préambule, alors il doit être possible de passer outre par la voie du référendum.
+    groupe: Permettre de passer outre une censure
+    sources:
+      - titre: Discours de David Lisnard à Bayeux
+        editeur: Nouvelle Énergie
+        url: https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf
+        type: candidat
+        publieLe: 2026-06-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Permettre au président de demander au peuple ou au Congrès d'autoriser une loi censurée par le Conseil.
+    detail: Au Congrès, il faudrait une majorité des trois cinquièmes.
+    citation: lorsque le Conseil constitutionnel censurera une loi, le Président de la République pourra en appeler au peuple, ou au Congrès, pour désavouer cette décision et l'autoriser à promulguer la loi
+    groupe: Permettre de passer outre une censure
+    sources:
+      - titre: Donner le dernier mot au peuple quand une loi est censurée
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+      - titre: Comment Bruno Retailleau veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Permettre aux citoyens de trancher par référendum le sens d'une loi jugée contraire à la Constitution.
+    detail: Elle souhaite aussi inscrire le droit des étrangers dans la Constitution.
+    citation: Si le Conseil constitutionnel, par exemple, juge une loi contraire à la Constitution, et que cette interprétation trouble le peuple, il suffit que celui-ci puisse s’exprimer, peut-être par un référendum d’initiative populaire, pour interpréter la loi comme il l’entend.
+    groupe: Permettre de passer outre une censure
+    sources:
+      - titre: Comment Marine Le Pen veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

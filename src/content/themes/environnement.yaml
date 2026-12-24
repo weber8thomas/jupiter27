@@ -1,0 +1,25 @@
+nom: Environnement
+ordre: 7
+points:
+  - id: objectif-emissions
+    titre: Objectif de baisse des émissions
+    question: Quel objectif fixer pour la baisse des émissions de gaz à effet de serre ?
+  - id: voiture-electrique
+    titre: Voiture électrique
+    question: Faut-il aider les ménages à acheter ou à louer une voiture électrique ?
+  - id: zones-faibles-emissions
+    titre: Accès des voitures aux centres-villes
+    question: Faut-il garder les zones à faibles émissions (ZFE), qui limitent l'accès des véhicules les plus polluants en ville ?
+  - id: train-avion
+    titre: Train et avion
+    question: Que changer pour le train et l'avion ?
+  - id: partage-eau
+    titre: Partage de l'eau
+    question: Comment gérer et partager l'eau entre ses différents usages ?
+  - id: sols-especes
+    titre: Protection des sols et des espèces
+    question: Quelles règles pour protéger les sols et les espèces ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

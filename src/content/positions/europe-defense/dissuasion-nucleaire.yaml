@@ -1,0 +1,186 @@
+theme: europe-defense
+point: dissuasion-nucleaire
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Relancer le désarmement nucléaire mondial et participer comme observateur au traité d'interdiction des armes nucléaires.
+    citation: Relancer les processus multilatéraux de désarmement nucléaire et conventionnel […] et participer comme observateur au traité sur l’interdiction des armes nucléaires (TIAN)
+    groupe: Agir pour le désarmement nucléaire
+    sources:
+      - titre: "L'Avenir en commun : une France indépendante au service de la paix"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Signer le traité d'interdiction des armes nucléaires et relancer le désarmement mondial, sans désarmer seul.
+    detail: Position du cahier « Paix et défense nationale » du Parti communiste français, que Fabien Roussel dirige. La France siégerait d'abord comme observateur et entretiendrait son arsenal.
+    citation: Nous ne sommes pas favorables à un désarmement unilatéral de la France. […] La France doit signer le traité TIAN de l’ONU, en siégeant dans un premier temps comme observateur
+    groupe: Agir pour le désarmement nucléaire
+    sources:
+      - titre: "Les cahiers thématiques des Jours heureux : paix et défense nationale"
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Donner une dimension européenne à la dissuasion, sans partager la décision.
+    detail: Le projet de Place publique, son parti, propose d'étendre la dissuasion française aux autres pays de l'Union.
+    citation: je suis pour l’affirmation de sa dimension européenne. Mais ce n’est pas une mutualisation. On ne va pas mutualiser à vingt-sept la décision souveraine du président de la République.
+    groupe: L'ouvrir à la protection de l'Europe
+    sources:
+      - titre: Comment Raphaël Glucksmann veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Étendre le parapluie nucléaire français à l'Europe, la France gardant seule la décision.
+    citation: Gabriel Attal veut que la France étende son parapluie atomique pour devenir l'assurance-vie du continent […] La dissuasion française reste exclusivement française
+    groupe: L'ouvrir à la protection de l'Europe
+    sources:
+      - titre: Étendre le parapluie nucléaire français pour protéger l'Europe
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Moderniser la dissuasion nucléaire.
+    citation: Une dissuasion nucléaire modernisée.
+    groupe: La renforcer ou la moderniser
+    sources:
+      - titre: "Le programme : défense"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/defense
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Mieux prendre en compte les intérêts de sécurité européens, avec une nouvelle doctrine discutée entre partenaires.
+    detail: Il veut garder cette dissuasion hors du cadre de l'Otan.
+    citation: une meilleure prise en compte des intérêts de sécurité européens avec définition d’une nouvelle doctrine stratégique dans le cadre du Conseil de sécurité européen.
+    groupe: L'ouvrir à la protection de l'Europe
+    sources:
+      - titre: "Le moment européen : manifeste pour une Europe souveraine"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html
+        type: candidat
+        publieLe: 2026-03-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ne pas partager ni élargir la dissuasion nucléaire française.
+    detail: Il accepte d'associer les partenaires européens à des exercices militaires classiques.
+    citation: la dissuasion nucléaire française ne se partage pas, ne se concerte pas, ne s’élargit pas.
+    groupe: La garder strictement nationale
+    sources:
+      - titre: La dissuasion nucléaire française ne se partage pas
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/presse/communiques/la-dissuasion-nucleaire-francaise-ne-se-partage-pas
+        type: candidat
+        publieLe: 2026-03-01
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Renforcer la dissuasion nucléaire pour protéger le territoire français.
+    citation: Sacraliser le territoire français et protéger notre peuple en renforçant notre dissuasion nucléaire
+    groupe: La renforcer ou la moderniser
+    sources:
+      - titre: "Notre projet : défense"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/defense/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Garder à la France seule la décision et l'usage de son arme nucléaire.
+    detail: En mars 2026, elle a demandé que les alliés protégés par cette force achètent du matériel militaire français, selon Business AM.
+    citation: nous garderons la disposition exclusive de notre arme nucléaire. Toute concession de cet instrument de notre souveraineté et de notre sécurité nationale est, pour moi, un acte de trahison.
+    groupe: La garder strictement nationale
+    sources:
+      - titre: Discours de Marine Le Pen à Orléans
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+      - titre: Le Pen plaide en faveur d'une dissuasion nucléaire partagée via la vente d'armes nucléaires françaises à des alliés européens
+        editeur: Business AM
+        url: https://fr.businessam.be/?p=225052
+        type: presse
+        publieLe: 2026-03-04
+        consulteLe: 2026-12-24
+      - titre: Comment Marine Le Pen veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

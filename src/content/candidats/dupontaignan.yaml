@@ -1,0 +1,582 @@
+prenom: Nicolas
+nom: Dupont-Aignan
+parti: Debout la France
+sigle: DLF
+candidature: declaree
+resume: Président de Debout la France, parti qu'il a fondé en 2008 sous le nom de Debout la République. Il est maire de Yerres (Essonne) depuis mars 2026, après l'avoir été de 1995 à 2017. Il a été député de l'Essonne de 1997 à 2024. Il a été candidat aux élections présidentielles de 2012, 2017 et 2022.
+naissance: 1961
+fonctions:
+  - Président de Debout la France
+  - Maire de Yerres (Essonne)
+site: https://www.dupontaignan.fr/
+programme: https://www.debout-la-france.fr/notre-projet/
+echiquier:
+  bloc: droite
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Droite souverainiste », qui comprend Debout la France, dans le bloc « droite ».
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Moi, j'ai une position claire. Je suis gaulliste.
+    source:
+      titre: "Nicolas Dupont-Aignan : « La position du RN est incompréhensible »"
+      editeur: Sud Radio
+      url: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+      type: presse
+      publieLe: 2026-09-20
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: En septembre 2026, il dit proposer « un programme qui va au-delà de la droite et de la gauche ».
+      source:
+        titre: "Nicolas Dupont-Aignan : « La position du RN est incompréhensible »"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+        type: presse
+        publieLe: 2026-09-20
+        consulteLe: 2026-12-24
+    - texte: En janvier 2020, le juge des référés du Conseil d'État suspend le classement de la nuance « Liste Debout la France » dans le bloc « extrême droite » par une circulaire de 2019. Il estime que ce classement « ne s'appuyait pas sur des indices objectifs ».
+      source:
+        titre: Le juge des référés du Conseil d'État suspend en partie la circulaire relative à l'attribution des nuances politiques aux candidats aux élections municipales
+        editeur: Conseil d'État
+        url: https://conseil-etat.fr/site/actualites/le-juge-des-referes-du-conseil-d-etat-suspend-en-partie-la-circulaire-relative-a-l-attribution-des-nuances-politiques-aux-candidats-aux-elections-m
+        type: primaire
+        publieLe: 2020-01-31
+        consulteLe: 2026-12-24
+    - texte: En janvier 2024, le politiste Pascal Perrineau dit que Debout la France « capte un électorat souverainiste de droite, qui a toujours existé ».
+      source:
+        titre: Le parti de Nicolas Dupont-Aignan a-t-il encore un avenir ?
+        editeur: Slate
+        url: https://www.slate.fr/story/265599/parti-debout-la-france-nicolas-dupont-aignan-avenir-politique-france-elections-europeennes-2024
+        type: presse
+        publieLe: 2024-01-29
+        consulteLe: 2026-12-24
+    - texte: En avril 2017, un article publié par Public Sénat le présente comme « le souverainiste entre droite et FN ».
+      source:
+        titre: Dupont-Aignan, le souverainiste entre droite et FN
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/dupont-aignan-le-souverainiste-entre-droite-et-fn-58791
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Études à Sciences Po, puis à l'École nationale d'administration
+    detail: À la sortie de l'école, il devient sous-préfet, puis travaille en cabinet ministériel.
+    date: Avant 1995
+    sources:
+      - titre: Nicolas Dupont-Aignan
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/nicolas-dupont-aignan/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu maire de Yerres (Essonne)
+    detail: Il est élu dès le premier tour et exerce cette fonction jusqu'en 2017.
+    date: "1995"
+    sources:
+      - titre: Nicolas Dupont-Aignan
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/nicolas-dupont-aignan/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "En direct - Élections municipales : Paris, Lyon, Marseille, Nice... Retrouvez les principaux résultats du premier tour"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/912988
+        type: presse
+        publieLe: 2026-03-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu député de l'Essonne
+    detail: Il est réélu en 2002, 2007, 2012, 2017 et 2022.
+    date: "1997"
+    sources:
+      - titre: Nicolas Dupont-Aignan
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/nicolas-dupont-aignan/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Résultats du second tour des législatives 2024 : Nicolas Dupont-Aignan, député depuis 1997, est battu dans l'Essonne"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/resultats-du-2nd-tour-des-legislatives-2024-nicolas-dupont-aignan-depute-depuis-1997-est-battu-dans-l-essonne_6652299.html
+        type: presse
+        publieLe: 2024-07-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Départ de l'UMP
+    detail: Il y défendait des positions souverainistes et s'était opposé à la Constitution européenne en 2005.
+    date: Janvier 2007
+    sources:
+      - titre: Dupont-Aignan, le souverainiste entre droite et FN
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/dupont-aignan-le-souverainiste-entre-droite-et-fn-58791
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Fondation du parti Debout la République
+    detail: Il transforme son mouvement en parti politique. Le parti prend le nom de Debout la France en 2014.
+    date: "2008"
+    sources:
+      - titre: Nicolas Dupont-Aignan
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/nicolas-dupont-aignan/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Le parti de Nicolas Dupont-Aignan a-t-il encore un avenir ?
+        editeur: Slate
+        url: https://www.slate.fr/story/265599/parti-debout-la-france-nicolas-dupont-aignan-avenir-politique-france-elections-europeennes-2024
+        type: presse
+        publieLe: 2024-01-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Première candidature à l'élection présidentielle
+    detail: Il obtient 1,79 % des suffrages exprimés au premier tour.
+    date: Avril 2012
+    sources:
+      - titre: Décision n° 2012-152 PDR du 25 avril 2012
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm
+        type: primaire
+        publieLe: 2012-04-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Candidature à l'élection présidentielle, puis soutien à Marine Le Pen
+    detail: Il obtient 4,70 % des suffrages exprimés au premier tour. Le 28 avril 2017, il annonce soutenir Marine Le Pen au second tour et dit avoir négocié avec elle un accord de gouvernement.
+    date: Avril 2017
+    sources:
+      - titre: Décision n° 2017-169 PDR du 26 avril 2017
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm
+        type: primaire
+        publieLe: 2017-04-26
+        consulteLe: 2026-12-24
+      - titre: Le parti de Nicolas Dupont-Aignan a-t-il encore un avenir ?
+        editeur: Slate
+        url: https://www.slate.fr/story/265599/parti-debout-la-france-nicolas-dupont-aignan-avenir-politique-france-elections-europeennes-2024
+        type: presse
+        publieLe: 2024-01-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Départ de la mairie de Yerres
+    detail: Il laisse sa place à son adjoint en raison de la loi sur le non-cumul des mandats.
+    date: "2017"
+    sources:
+      - titre: "En direct - Élections municipales : Paris, Lyon, Marseille, Nice... Retrouvez les principaux résultats du premier tour"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/912988
+        type: presse
+        publieLe: 2026-03-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Troisième candidature à l'élection présidentielle
+    detail: Il obtient 2,06 % des suffrages exprimés au premier tour.
+    date: Avril 2022
+    sources:
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Fin de son mandat de député
+    detail: Il est battu au second tour des élections législatives, après 27 ans à l'Assemblée nationale.
+    date: 7 juillet 2024
+    sources:
+      - titre: "Résultats du second tour des législatives 2024 : Nicolas Dupont-Aignan, député depuis 1997, est battu dans l'Essonne"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/resultats-du-2nd-tour-des-legislatives-2024-nicolas-dupont-aignan-depute-depuis-1997-est-battu-dans-l-essonne_6652299.html
+        type: presse
+        publieLe: 2024-07-07
+        consulteLe: 2026-12-24
+      - titre: M. Nicolas Dupont-Aignan, mandat clos, Essonne (8e circonscription)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/deputes/PA1206
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa candidature à l'élection présidentielle de 2027
+    detail: Il l'annonce lors d'un meeting. Il officialise sa candidature à Yerres le 19 septembre 2026.
+    date: 8 mars 2025
+    sources:
+      - titre: "Élection présidentielle 2027 : Nicolas Dupont-Aignan se lance dans la course à l'Élysée"
+        editeur: Orange Actualités
+        url: https://actu.orange.fr/france/election-presidentielle-2027-nicolas-dupont-aignan-se-lance-dans-la-course-a-l-elysee-magic-CNT000002hNChM.html
+        type: presse
+        publieLe: 2025-03-08
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : Nicolas Dupont-Aignan officialise sa candidature"
+        editeur: Entrevue
+        url: https://entrevue.fr/presidentielle-2027/presidentielle-2027-nicolas-dupont-aignan-officialise-sa-candidature/
+        type: presse
+        publieLe: 2026-09-19
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: De nouveau élu maire de Yerres
+    detail: Sa liste obtient 79,95 % des suffrages exprimés au premier tour.
+    date: 15 mars 2026
+    sources:
+      - titre: Yerres (91691), élections municipales 2026, résultats au 1er tour
+        editeur: Ministère de l'Intérieur
+        url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/11/91/91691/
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: "En direct - Élections municipales : Paris, Lyon, Marseille, Nice... Retrouvez les principaux résultats du premier tour"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/912988
+        type: presse
+        publieLe: 2026-03-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Projet de loi confortant le respect des principes de la République (première lecture)
+    date: 2021-02-16
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3421
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi relatif à la bioéthique, qui ouvre la procréation médicalement assistée aux couples de femmes et aux femmes seules (lecture définitive)
+    date: 2021-06-29
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3855
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Motion de censure déposée par Bertrand Pancher lors de la réforme des retraites
+    date: 2023-03-20
+    chambre: assemblee
+    vote: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/1240
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi « contrôler l'immigration, améliorer l'intégration » (texte de la commission mixte paritaire)
+    date: 2023-12-19
+    chambre: assemblee
+    vote: abstention
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3213
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi constitutionnelle sur la liberté de recourir à l'interruption volontaire de grossesse (première lecture)
+    date: 2024-01-30
+    chambre: assemblee
+    vote: abstention
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3289
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Déclaration du Gouvernement sur l'accord de sécurité franco-ukrainien et la situation en Ukraine
+    date: 2024-03-12
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3461
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements:
+  - sujet: Appartenance de la France à l'Union européenne
+    avant:
+      annee: 2019
+      position: Tête de liste aux élections européennes, il défend « l'obligation absolue » de renégocier les traités pour « remplacer » l'Union européenne par une Europe « des nations libres et des projets concrets ».
+      source:
+        titre: "Européennes : Dupont-Aignan lance sa campagne sans exclure de quitter son mandat avant la fin"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/europeennes-dupont-aignan-lance-sa-campagne-sans-exclure-de-quitter-son-mandat
+        type: presse
+        publieLe: 2019-04-08
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2025
+      position: Il dit qu'il fera « campagne à la présidentielle pour la sortie de l'Union européenne » et défend ensuite une nouvelle « Europe des nations ».
+      source:
+        titre: "Frexit : « La France doit quitter un système délétère », assure Nicolas Dupont-Aignan"
+        editeur: Europe 1
+        url: https://www.europe1.fr/international/frexit-la-france-est-suffisamment-forte-pour-faire-sortir-dautres-pays-de-lunion-europeenne-assure-nicolas-dupont-aignan-873516
+        type: presse
+        publieLe: 2025-12-02
+        consulteLe: 2026-12-24
+    explication: Il dit avoir pensé « qu'on pourrait changer de l'intérieur ce système ». Il juge que l'Union européenne a « changé radicalement depuis la crise Covid ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires:
+  - titre: Message de 2017 évoquant une « invasion migratoire »
+    statutJuridique: relaxe
+    resume: Le 17 janvier 2017, alors candidat à l'élection présidentielle, il publie un message sur Twitter évoquant une « invasion migratoire » et un « changement de population ». Le parquet de Paris le poursuit pour provocation à la haine ou à la discrimination, après un signalement de la Licra, une association de lutte contre le racisme et l'antisémitisme. À l'audience, le parquet requiert 5 000 euros d'amende avec sursis. Le 6 juin 2018, le tribunal correctionnel de Paris le relaxe. Il écarte l'argument de l'immunité parlementaire, mais prononce la relaxe sur le fond. Nous n'avons pas trouvé d'information sur un éventuel appel.
+    sources:
+      - titre: Dupont-Aignan relaxé pour ses propos sur l'« invasion migratoire » en France
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/dupont-aignan-relaxe-pour-ses-propos-sur-l-invasion-migratoire-en-france-86680
+        type: presse
+        publieLe: 2018-06-06
+        consulteLe: 2026-12-24
+      - titre: Nicolas Dupont-Aignan relaxé pour ses propos sur l'« invasion migratoire » en France
+        editeur: Europe 1
+        url: https://www.europe1.fr/societe/nicolas-dupont-aignan-relaxe-pour-ses-propos-sur-linvasion-migratoire-en-france-3673592
+        type: presse
+        publieLe: 2018-06-06
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+resultats:
+  - scrutin: Élection présidentielle
+    annee: 2012
+    tour: "1"
+    score: 1.79
+    sources:
+      - titre: Décision n° 2012-152 PDR du 25 avril 2012
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm
+        type: primaire
+        publieLe: 2012-04-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2017
+    tour: "1"
+    score: 4.7
+    sources:
+      - titre: Décision n° 2017-169 PDR du 26 avril 2017
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm
+        type: primaire
+        publieLe: 2017-04-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections européennes (tête de liste)
+    annee: 2019
+    tour: "1"
+    score: 3.51
+    sources:
+      - titre: "Elections européennes 2024 : quels étaient les résultats en France en 2019 ?"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/?p=38970
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2022
+    tour: "1"
+    score: 2.06
+    sources:
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 8e circonscription de l'Essonne
+    annee: 2022
+    tour: "2"
+    score: 57.26
+    sources:
+      - titre: Élections législatives 2022, résultats Essonne, 8e circonscription
+        editeur: Le Courrier de la Mayenne
+        url: https://elections.lecourrierdelamayenne.fr/legislatives/2022/circonscription/91/9108/8eme-circonscription
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 8e circonscription de l'Essonne
+    annee: 2024
+    tour: "1"
+    score: 32.96
+    sources:
+      - titre: "Résultats du second tour des législatives 2024 : Nicolas Dupont-Aignan, député depuis 1997, est battu dans l'Essonne"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/resultats-du-2nd-tour-des-legislatives-2024-nicolas-dupont-aignan-depute-depuis-1997-est-battu-dans-l-essonne_6652299.html
+        type: presse
+        publieLe: 2024-07-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 8e circonscription de l'Essonne
+    annee: 2024
+    tour: "2"
+    score: 37.48
+    sources:
+      - titre: "Résultats du second tour des législatives 2024 : Nicolas Dupont-Aignan, député depuis 1997, est battu dans l'Essonne"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/resultats-du-2nd-tour-des-legislatives-2024-nicolas-dupont-aignan-depute-depuis-1997-est-battu-dans-l-essonne_6652299.html
+        type: presse
+        publieLe: 2024-07-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Yerres (tête de liste)
+    annee: 2026
+    tour: "1"
+    score: 79.95
+    sources:
+      - titre: Yerres (91691), élections municipales 2026, résultats au 1er tour
+        editeur: Ministère de l'Intérieur
+        url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/11/91/91691/
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+patrimoine:
+  - titre: Déclarations de maire de Yerres
+    detail: La HATVP indique que ses déclarations sont déposées et que leur publication est à venir. La déclaration de patrimoine d'un maire n'est pas publiée en ligne.
+    sources:
+      - titre: Fiche Nicolas Dupont-Aignan
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/dupont-aignan-nicolas
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe: []
+textes:
+  - titre: 2027 La liberté ou la mort
+    detail: Fayard.
+    date: 22 avril 2026
+    sources:
+      - titre: 2027 La liberté ou la mort
+        editeur: Fayard
+        url: https://www.fayard.fr/livre/2027-la-liberte-ou-la-mort-9782213731704/
+        type: presse
+        publieLe: 2026-04-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Où va le pognon ? Comment récupérer 100 milliards d'euros par an de fraude et de gaspillage pour rebâtir la France
+    date: "2022"
+    sources:
+      - titre: Nicolas Dupont-Aignan (1961)
+        editeur: Livres Hebdo
+        url: https://www.livreshebdo.fr/auteur/nicolas-dupont-aignan-1961
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Résistance : comment en finir avec ce système et rendre le pouvoir aux Français"
+    date: "2019"
+    sources:
+      - titre: Nicolas Dupont-Aignan (1961)
+        editeur: Livres Hebdo
+        url: https://www.livreshebdo.fr/auteur/nicolas-dupont-aignan-1961
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: France, lève-toi et marche
+    detail: Fayard.
+    date: 16 mars 2016
+    sources:
+      - titre: 2027 La liberté ou la mort
+        editeur: Fayard
+        url: https://www.fayard.fr/livre/2027-la-liberte-ou-la-mort-9782213731704/
+        type: presse
+        publieLe: 2026-04-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Les Voleurs de la République
+    detail: Fayard.
+    date: 2 octobre 2013
+    sources:
+      - titre: 2027 La liberté ou la mort
+        editeur: Fayard
+        url: https://www.fayard.fr/livre/2027-la-liberte-ou-la-mort-9782213731704/
+        type: presse
+        publieLe: 2026-04-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: dupontaignan.svg
+  auteurPhoto: Debout la France, 2019
+  licence: CC BY-SA 4.0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24

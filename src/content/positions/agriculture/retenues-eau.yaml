@@ -1,0 +1,174 @@
+theme: agriculture
+point: retenues-eau
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Suspendre tout de suite les projets de mégabassines (moratoire).
+    citation: Sanctuariser la ressource en eau en instaurant un moratoire immédiat sur les méga-bassines et en en finissant avec l'accaparement de l'eau
+    groupe: Refuser ou suspendre les plus grandes retenues
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : eau et biodiversité"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+      - titre: "Plan thématique : eau"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/plans-thematiques/eau/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Construire des retenues publiques et mieux utiliser les nappes proches de la surface.
+    detail: Mesure du plan climat du PCF, qu'il a présenté en décembre 2026.
+    citation: Le stockage de l'eau durant la période hiver-automne en vue de la période estivale passera notamment par un meilleur usage des nappes superficielles mais aussi par la construction de retenues de stockage publiques.
+    groupe: En construire sous conditions
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Refuser les mégabassines et préférer des solutions locales décidées avec les agriculteurs.
+    detail: Position du projet présenté en juin 2025 avec son parti, Place publique. Le volet de son programme de 2027 sur l'eau, l'agriculture et la biodiversité n'est pas encore publié.
+    citation: Refuser les méga-bassines au profit de solutions […] locales réfléchies avec les agriculteurs
+    groupe: Refuser ou suspendre les plus grandes retenues
+    sources:
+      - titre: Projet de Place publique, acte I (juin 2025)
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Accélérer les petites retenues à plusieurs usages et créer des stockages partagés.
+    citation: Planifier et accélérer les petites retenues d'eau multi-usages, intégrées au paysage, et créer des stockages d'eau partagés pour sécuriser l'accès à l'eau.
+    groupe: En construire sous conditions
+    sources:
+      - titre: "Retenues d'eau : le plan eau pour les agriculteurs"
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles
+        type: candidat
+        publieLe: 2026-08-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Accélérer le stockage de l'eau par les agriculteurs.
+    citation: Édouard Philippe veut accélérer le stockage de l'eau par les agriculteurs, en plaçant « la protection avant la procédure ».
+    groupe: En construire davantage ou plus vite
+    sources:
+      - titre: "Programme : adaptation climatique"
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme/adaptation-climatique
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Accepter les bassines quand elles sont justifiées techniquement et décidées localement.
+    citation: oui aux bassines, lorsqu'elles sont techniquement justifiées et localement décidées
+    groupe: En construire sous conditions
+    sources:
+      - titre: "Notre programme : agriculture"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Reconnaître le stockage d'eau agricole comme d'intérêt général majeur et fixer des délais stricts d'autorisation.
+    citation: Reconnaître les projets de stockage d'eau à usage agricole comme relevant de l'intérêt général majeur. […] Appliquer des délais d'instruction stricts et opposables sous l'autorité du préfet, le silence valant acceptation à leur expiration.
+    groupe: En construire davantage ou plus vite
+    sources:
+      - titre: Permettre aux agriculteurs de stocker l'eau
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/permettre-aux-agriculteurs-de-stocker-l-eau
+        type: candidat
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Augmenter les capacités de stockage en eau.
+    citation: Il s'agirait aussi d'augmenter la compétitivité en réduisant les impôts et les normes et en augmentant les capacités de stockage en eau et en fourrages.
+    groupe: En construire davantage ou plus vite
+    sources:
+      - titre: "Présidentielle : Zemmour veut « remettre la production au cœur du système »"
+        editeur: Agra Presse
+        url: https://www.agra.fr/articles/presidentielle-zemmour-veut-remettre-la-production-au-coeur-du-systeme
+        type: presse
+        publieLe: 2026-10-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

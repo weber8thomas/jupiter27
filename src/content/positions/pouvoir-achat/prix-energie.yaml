@@ -1,0 +1,206 @@
+theme: pouvoir-achat
+point: prix-energie
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Bloquer le prix des carburants à 1,70 euro le litre et encadrer les prix de l'énergie.
+    detail: Son programme prévoit aussi une première tranche gratuite de consommation d'électricité, de chaleur, d'eau et de gaz.
+    citation: Plafonner le prix des carburants à la pompe pour revenir dans un premier temps au prix d'1,70 € le litre tout en plafonnant les marges des raffineurs
+    groupe: Bloquer ou plafonner les prix
+    sources:
+      - titre: "Plan thématique : abolir la pauvreté"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/plans-thematiques/pauvrete/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Comment nous allons remettre de l'ordre dans les comptes publics
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf
+        type: candidat
+        publieLe: 2026-10-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Plafonner le gazole et le sans-plomb à 1,60 euro le litre et baisser de 30 % les prix du gaz et de l'électricité.
+    citation: Fabien Roussel a proposé de plafonner le prix du gazole et du sans-plomb à 1,60€ le litre.
+    groupe: Bloquer ou plafonner les prix
+    sources:
+      - titre: Plafonnement à 1,60 € du litre de carburant
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/pages/29YrHrICZrr1AB76d5s0Bj/plafonnement-a-1-60-eur-du-litre-de-carburant
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Diminution de 30 % des prix du gaz et de l'électricité
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Investir dans la sortie des énergies fossiles, la rénovation des logements et des solutions qui réduisent la dépendance à la voiture.
+    citation: Pour réduire les factures et vaincre la spirale de l'explosion de la dette, il faut investir dans la sortie des énergies fossiles et la sobriété par la rénovation des logements et les solutions qui réduisent la dépendance à la voiture.
+    groupe: Sortir des énergies fossiles
+    sources:
+      - titre: "Priorités : la sécurité climatique et la paix"
+        editeur: Delphine Batho 2027
+        url: https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Verser un chèque énergie de 500 euros à 6 millions de ménages et de 200 euros à 10 millions d'autres.
+    citation: Un chèque énergie relevé à 500 € pour les 6 millions de ménages déjà identifiés, et élargi à 10 millions de nouveaux ménages pour 200 €.
+    groupe: Verser des aides ciblées
+    sources:
+      - titre: "Cahier de Noël : la révolution écologique"
+        editeur: Glucksmann 2027
+        url: https://cahierdenoel.glucks2027.fr/revolution-ecologique/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Verser des aides directes aux travailleurs qui dépendent de leur voiture, plutôt que baisser les taxes pour tous.
+    citation: Gabriel Attal défend donc des soutiens directs et ciblés, qui vont à ceux qui travaillent et ont besoin de leur voiture au quotidien.
+    groupe: Verser des aides ciblées
+    sources:
+      - titre: Aides directes plutôt que baisses de taxes
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes
+        type: candidat
+        publieLe: 2026-06-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Plafonner le prix du carburant à 2,50 euros le litre et l'empêcher de descendre sous 1,75 euro, en faisant varier la taxe.
+    citation: Le prix du carburant sera plafonné à 2,50 euros par litre, par une réduction des accises en cas de dépassement et maintenu à 1,75 euros par litre par une augmentation respective de l'accise lorsqu'il baissera en dessous.
+    groupe: Bloquer ou plafonner les prix
+    sources:
+      - titre: Réussir à nouveau, chapitre 1, proposition 4
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html#proposition-4
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Suspendre pendant six mois les certificats d'économies d'énergie sur les carburants.
+    citation: David Lisnard propose de suspendre pendant six mois l'obligation des certificats d'économies d'énergie sur les carburants, soit selon lui 17 centimes par litre
+    groupe: Baisser les taxes ou le coût des certificats d'énergie
+    sources:
+      - titre: Quel candidat veut faire baisser le prix du carburant ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/
+        type: candidat
+        publieLe: 2026-10-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer les certificats d'économies d'énergie pour baisser le prix des carburants et de l'électricité.
+    detail: Selon Public Sénat, ces certificats représentent environ 15 centimes par litre de carburant.
+    citation: La baisse du prix des carburants, « sans un euro de dette », c'est possible grâce à la suppression des certificats d'économies d'énergie (CEE).
+    groupe: Baisser les taxes ou le coût des certificats d'énergie
+    sources:
+      - titre: Conférence de presse de Bruno Retailleau sur le pouvoir d'achat et le logement
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants
+        type: presse
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+      - titre: Réduire les charges sur l'électricité et revoir le DPE
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/reduire-les-charges-sur-l-electricite-et-revoir-le-dpe
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Baisser les carburants de 40 centimes le litre en supprimant des certificats et une partie de la TVA et en plafonnant les marges des raffineurs.
+    detail: Il prévoit aussi de diviser par deux le prix de l'électricité en sortant du marché européen et de réduire de 20 % le prix du gaz.
+    citation: "Baisser de 40 centimes le prix des carburants (suppression des certificats d'économies d'énergie (CEE) : 17 centimes; suppression de la TVA sur la taxe (4 milliards d'euros de coût) : 13 centimes ; plafonnement des marges des raffineurs : 10 centimes)."
+    groupe: Baisser les taxes ou le coût des certificats d'énergie
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Baisser de 20 % à 5,5 % la TVA sur les carburants, le gaz, l'électricité et le fioul.
+    citation: nous ramènerons la TVA sur les carburants, le gaz, l'électricité et le fioul de 20 % à 5,5 %
+    groupe: Baisser les taxes ou le coût des certificats d'énergie
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans, site de campagne de Marine Le Pen
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+      - titre: "Carburants : selon vous, la baisse de la TVA réclamée par Marine Le Pen est-elle la solution ?"
+        editeur: Orange Actu
+        url: https://actu.orange.fr/question-du-jour-2026-09-21-CNT000002s0few.html
+        type: presse
+        publieLe: 2026-09-21
+        consulteLe: 2026-12-24
+    statut: relu
+    detail: Phrase de Jordan Bardella, président du Rassemblement national, dans un discours publié sur le site de campagne de Marine Le Pen. Elle propose elle aussi cette baisse.
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Baisser de 40 centimes les taxes sur les carburants.
+    citation: 40 centimes de baisse de taxes sur les carburants
+    groupe: Baisser les taxes ou le coût des certificats d'énergie
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Éric Zemmour 2027
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
