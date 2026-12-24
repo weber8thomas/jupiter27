@@ -242,6 +242,8 @@ export const schemaVerification = z
     candidat: slug,
     auteur: texte(120),
     interview: slug.optional(),
+    /** De quoi parle la phrase, en trois ou quatre mots neutres : « Article 49.3 », « Colonies de vacances ». */
+    sujet: texte(48),
     /** Mots exacts, retrouvés dans la page `pageCitation` par le contrôle automatique. */
     citation: texte(600),
     pageCitation: adresse,
@@ -250,7 +252,7 @@ export const schemaVerification = z
     /** Analyse refaite sans voir le premier verdict. */
     secondAvis: z.strictObject({ verdict: z.enum(VERDICTS), remarque: texte(600).optional() }),
     resume: texte(300),
-    /** Chiffres mis en avant, tels que la source les donne. */
+    /** Chiffres mis en avant, dans le même sens que la phrase. Un calcul de notre part le dit dans son libellé. */
     chiffres: z.array(z.strictObject({ valeur: texte(24), libelle: texte(160) })).max(4).default([]),
     explication: texte(3000),
     sources: z.array(schemaSource).min(1),

@@ -2,6 +2,7 @@ date: 2026-12-24
 candidat: melenchon
 auteur: Jean-Luc Mélenchon
 interview: 2026-12-21-le-grand-continent-melenchon
+sujet: Département de naissance
 citation: Plus de la moitié de la population désormais ne vit plus dans son département de naissance.
 pageCitation: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
 verdict: vrai
@@ -10,10 +11,10 @@ secondAvis:
   remarque: "Elle trouve aussi 50,4 %, et fait la même réserve : parmi les seules personnes nées en France, la part serait d'environ 43 %, selon son estimation."
 resume: C'est exact, de peu. En 2023, 34,3 millions de personnes n'habitaient pas dans leur département de naissance, soit environ 50,4 % de la population selon les données de l'Insee.
 chiffres:
-  - valeur: 50 %
-    libelle: des résidents en France sont nés dans le département où ils vivent (Insee, octobre 2026)
-  - valeur: 57,0 %
-    libelle: des personnes nées en France métropolitaine et y résidant vivent dans leur département de naissance (Insee, 2022)
+  - valeur: 50,4 %
+    libelle: de la population de France hors Mayotte n'habite pas dans son département de naissance (notre calcul, d'après l'Insee, 2023)
+  - valeur: 43,0 %
+    libelle: des personnes nées et vivant en France métropolitaine n'habitent plus leur département de naissance (notre calcul, d'après l'Insee, 2022)
 explication: |-
   Jean-Luc Mélenchon dit que plus de la moitié de la population ne vit plus dans son département de naissance.
 
@@ -21,9 +22,9 @@ explication: |-
 
   Une autre publication de l'Insee, d'octobre 2026, donne un chiffre arrondi : 50 % des résidents en France sont nés dans le département où ils vivent.
 
-  Cette part a augmenté avec le temps. Selon l'Observatoire des territoires, 52 % des Français habitaient en 2014 dans le département où ils étaient nés, contre 61 % cinquante ans plus tôt.
+  La part de ceux qui n'y vivent pas a augmenté avec le temps. Selon l'Observatoire des territoires, 52 % des Français habitaient en 2014 dans le département où ils étaient nés, contre 61 % cinquante ans plus tôt.
 
-  Une nuance porte sur les personnes comptées. Les chiffres de l'Insee portent sur environ 68 millions de personnes, soit toute la population. Ils semblent donc inclure les personnes nées à l'étranger, qui n'ont pas de département de naissance en France. Si on regarde seulement les personnes nées en France métropolitaine et qui y résident, 57,0 % vivent dans leur département de naissance en 2022. Dans ce groupe, ceux qui l'ont quitté sont donc moins de la moitié.
+  Une nuance porte sur les personnes comptées. Les chiffres de l'Insee portent sur environ 68 millions de personnes, soit toute la population. Ils semblent donc inclure les personnes nées à l'étranger, qui n'ont pas de département de naissance en France. Si on regarde seulement les personnes nées en France métropolitaine et qui y résident, 57,0 % vivent dans leur département de naissance en 2022. Dans ce groupe, ceux qui l'ont quitté sont donc 43,0 %, moins de la moitié.
 sources:
   - titre: Personnes ne résidant pas dans leur département de naissance. Données annuelles 2023
     editeur: Insee

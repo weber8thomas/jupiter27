@@ -57,6 +57,15 @@ describe('relecture de bout en bout', () => {
     expect(readdirSync(join(depot, jour))).toHaveLength(3);
   });
 
+  it('remplace un contenu en ligne écrit avant l’ajout d’un champ obligatoire', () => {
+    const chemin = join(depot, jour, 'un.yaml');
+    writeFileSync(chemin, readFileSync(chemin, 'utf8').replace(/^sujet: .*\n/m, ''));
+    const avis = juger((n) => (valides.includes(n) ? 'ok' : undefined));
+    expect(() => lancer(VALIDER, contenu, avis, depot)).toThrow(/Rien n'a été écrit/);
+    lancer(VALIDER, contenu, avis, depot, '--retirer');
+    expect(readFileSync(chemin, 'utf8')).toMatch(/^sujet: /m);
+  });
+
   const construire = (nom: string, source: string, env: Record<string, string>) => {
     const sortie = join(dossier, nom);
     execFileSync('node_modules/.bin/astro', ['build', '--config', 'tests/astro.config.essai.mjs'], {

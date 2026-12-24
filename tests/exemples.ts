@@ -13,6 +13,7 @@ export const verification = (ajout: Partial<z.input<typeof schemaVerification>> 
   citation: 'La ville compte douze ponts.',
   pageCitation: 'https://quotidien.example/entretien',
   verdict: 'vrai',
+  sujet: 'Sujet inventé',
   secondAvis: { verdict: 'vrai' },
   resume: 'Le tableau annuel en recense douze.',
   explication: 'Le tableau annuel liste douze ponts ouverts à la circulation.',
