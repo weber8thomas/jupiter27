@@ -107,6 +107,17 @@ test('comparer trois candidats, filtrer, partager, revenir', async ({ page }) =>
   await expect(page.getByText('Réponse de Modèle au point 1.')).toBeVisible();
 });
 
+test('un geste fait pendant le chargement n’est pas perdu', async ({ page }) => {
+  await page.route(/\.js$/, async (r) => {
+    await new Promise((fin) => setTimeout(fin, 600));
+    await r.continue();
+  });
+  await page.goto('/comparer', { waitUntil: 'commit' });
+  await page.getByRole('button', { name: 'Exemple' }).click();
+  await page.getByRole('button', { name: 'Témoin' }).click();
+  await expect(page).toHaveURL(/--exemple--temoin$/);
+});
+
 test('tout le monde sur un point', async ({ page }) => {
   await page.goto('/themes/theme-2#point-3');
   await page.getByRole('link', { name: 'Vue d’ensemble' }).nth(2).click();

@@ -122,7 +122,8 @@ export default function Comparer({ candidats, themes, depart }: Props) {
 
   return (
     <div className="flex flex-col gap-8">
-      <fieldset className="flex flex-col gap-3">
+      {/* Avant que le script soit prêt, un geste serait perdu : les commandes attendent. */}
+      <fieldset disabled={!pret} className="flex flex-col gap-3">
         <legend className="mb-3 text-xl">Choisissez de deux à quatre candidats, ou regardez tout le monde sur un point.</legend>
         <div className="grid grid-cols-4 gap-1.5 md:grid-cols-6 xl:grid-cols-12">
           {candidats.map((c) => {
@@ -140,7 +141,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
       <div className="flex flex-wrap items-start gap-x-8 gap-y-5">
         <label className="font-titre flex w-full flex-col gap-1.5 font-bold lg:hidden">
           Thème
-          <select value={theme.id} onChange={(e) => changer({ theme: e.target.value })} className="border-bleu bg-carte h-13 w-full border-3 px-3 text-lg">
+          <select disabled={!pret} value={theme.id} onChange={(e) => changer({ theme: e.target.value })} className="border-bleu bg-carte h-13 w-full border-3 px-3 text-lg">
             {themes.map((t) => (
               <option key={t.id} value={t.id}>
                 {t.nom}
@@ -150,7 +151,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
         </label>
         <nav aria-label="Thèmes" className="font-titre hidden w-60 flex-none flex-col gap-1 lg:flex">
           {themes.map((t) => (
-            <button key={t.id} type="button" aria-pressed={t.id === theme.id} onClick={() => changer({ theme: t.id })} className={`border-bleu min-h-11 cursor-pointer border-2 px-3.5 py-1.5 text-left text-base leading-tight font-semibold ${t.id === theme.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
+            <button key={t.id} type="button" disabled={!pret} aria-pressed={t.id === theme.id} onClick={() => changer({ theme: t.id })} className={`border-bleu min-h-11 cursor-pointer border-2 px-3.5 py-1.5 text-left text-base leading-tight font-semibold ${t.id === theme.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
               {t.nom}
             </button>
           ))}
@@ -160,10 +161,10 @@ export default function Comparer({ candidats, themes, depart }: Props) {
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
             <h2 className="font-titre text-[clamp(2.2rem,5vw,3.6rem)] leading-none font-extrabold tracking-tight">{theme.nom}</h2>
             <div className="flex">
-              <button type="button" aria-pressed={etat.vue === 'cote'} onClick={() => changer({ vue: 'cote' })} className="bouton !px-3.5 text-base">
+              <button type="button" disabled={!pret} aria-pressed={etat.vue === 'cote'} onClick={() => changer({ vue: 'cote' })} className="bouton !px-3.5 text-base">
                 Côte à côte
               </button>
-              <button type="button" aria-pressed={etat.vue === 'tous'} onClick={() => changer({ vue: 'tous' })} className="bouton -ml-[3px] !px-3.5 text-base">
+              <button type="button" disabled={!pret} aria-pressed={etat.vue === 'tous'} onClick={() => changer({ vue: 'tous' })} className="bouton -ml-[3px] !px-3.5 text-base">
                 Tous sur un point
               </button>
             </div>
@@ -215,7 +216,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
             <>
               <div className="ruban font-titre md:flex md:flex-wrap md:gap-2">
                 {theme.points.map((p) => (
-                  <button key={p.id} type="button" aria-pressed={p.id === point.id} onClick={() => changer({ point: p.id })} className={`border-bleu min-h-11 cursor-pointer border-2 px-3.5 text-base leading-tight font-semibold ${p.id === point.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
+                  <button key={p.id} type="button" disabled={!pret} aria-pressed={p.id === point.id} onClick={() => changer({ point: p.id })} className={`border-bleu min-h-11 cursor-pointer border-2 px-3.5 text-base leading-tight font-semibold ${p.id === point.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
                     {typo(p.titre)}
                   </button>
                 ))}
