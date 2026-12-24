@@ -41,8 +41,8 @@ const interviews = (await lireInterviews()).slice(0, 4);
       <section data-questions data-jour={jour} class="-mt-8 flex flex-col md:-mt-10">
         <div class="pleine-largeur text-carte flex flex-wrap items-center justify-between gap-x-8 gap-y-3 pt-5 [--aplat:var(--color-bleu)] md:pt-8">
           <h1 class="font-titre text-xl leading-tight font-bold md:text-2xl">Qui propose quoi ?</h1>
-          <div class="font-titre flex min-w-0 flex-[1_1_18rem] gap-2 md:max-w-md">
-            <label class="min-w-0 flex-1">
+          <div class="font-titre flex min-w-0 flex-[1_1_18rem] flex-wrap gap-2 md:max-w-md">
+            <label class="min-w-0 flex-[1_1_9rem]">
               <span class="sr-only">Choisir un thème</span>
               <select data-choisir class="border-carte text-carte bg-bleu h-12 w-full border-2 px-3 text-lg font-bold">
                 {liste.map(({ theme }, i) => (
@@ -53,7 +53,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
               </select>
             </label>
             <button type="button" data-suivante class="bg-carte text-bleu hover:bg-papier min-h-12 flex-none cursor-pointer px-4 text-lg font-bold">
-              Suivante
+              Thème suivant
             </button>
           </div>
         </div>
@@ -63,14 +63,14 @@ const interviews = (await lireInterviews()).slice(0, 4);
           const rangs = [...reponses.map((r) => ({ ...r, muet: false })), { titre: 'Rien trouvé à ce stade', qui: vides, muet: true }, { titre: 'À vérifier', qui: attente, muet: true }].filter((r) => r.qui.length);
           return (
             <article data-question={theme.id} hidden={i !== enTete} class="flex flex-col">
-              <h2 class="pleine-largeur text-carte font-titre -mt-px pt-4 pb-6 text-[clamp(2rem,5.4vw,4rem)] leading-[1.02] font-extrabold tracking-tight text-balance [--aplat:var(--color-bleu)] md:pt-7 md:pb-8">{soude(typo(point.question))}</h2>
+              <h2 class="pleine-largeur text-carte font-titre -mt-px pt-4 pb-6 text-[clamp(min(2rem,8.5vw),5.4vw,4rem)] leading-[1.02] font-extrabold tracking-tight text-balance [--aplat:var(--color-bleu)] md:pt-7 md:pb-8">{soude(typo(point.question))}</h2>
               <div class="bord-trame -mt-px [--aplat:var(--color-bleu)]" aria-hidden="true" />
               <p class="text-encre-douce pt-1 pb-3">Touchez un visage pour lire sa réponse.</p>
               <div class="flex flex-col gap-x-5 gap-y-5 md:flex-row md:flex-wrap">
                 {rangs.map(({ titre, qui, muet }) => (
                   <section data-groupe-reponse class="border-bleu flex min-w-0 flex-col gap-3 border-t-3 pt-2.5 md:min-w-28 md:[flex:var(--n)_1_calc(var(--n)*4.9rem)]" style={`--n:${qui.length}`}>
                     <h3 class:list={['font-titre text-[1.3rem] leading-tight font-bold md:min-h-[4.6em] md:text-[1.15rem]', muet && 'text-encre-douce']}>{typo(titre)}</h3>
-                    <ul class="grid grid-cols-4 gap-x-2 gap-y-3 min-[480px]:grid-cols-6 md:flex md:flex-wrap md:gap-x-0.5">
+                    <ul class="grid grid-cols-[repeat(auto-fill,minmax(4.7rem,1fr))] gap-x-2 gap-y-3 md:flex md:flex-wrap md:gap-x-0.5">
                       {qui.map((c) => (
                         <li class="min-w-0 md:w-[4.75rem]">
                           <button type="button" data-visage aria-expanded="false" aria-controls={`r-${theme.id}-${c.id}`} class="group flex w-full cursor-pointer flex-col items-stretch text-center">
@@ -111,7 +111,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
       </section>
     ) : (
       <section class="flex max-w-2xl flex-col gap-4">
-        <h1 class="font-titre text-[clamp(2.4rem,5vw,4rem)] leading-none font-extrabold tracking-tight">{candidats.length ? 'Comparer avant de choisir' : 'Site en préparation'}</h1>
+        <h1 class="font-titre text-[clamp(min(2.4rem,10.1vw),5vw,4rem)] leading-none font-extrabold tracking-tight">{candidats.length ? 'Comparer avant de choisir' : 'Site en préparation'}</h1>
         <p class="text-xl">Comparer les programmes point par point, et vérifier les propos des candidats, sources à l’appui.</p>
       </section>
     )
@@ -227,7 +227,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
         <Titre suite={{ href: '/interviews', texte: 'Toutes les interviews' }}>Dernières interviews</Titre>
         <ul class="grid gap-x-8 gap-y-4 lg:grid-cols-2">
           {interviews.map((i) => (
-            <li>
+            <li class="min-w-0">
               <Interview interview={i} candidat={candidats.find((c) => c.id === i.candidat)} titre="h3" />
             </li>
           ))}
@@ -240,7 +240,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
     themes.length > 0 && (
       <section class="rubrique">
         <Titre suite={{ href: '/themes', texte: 'Chercher une question' }}>Par thème</Titre>
-        <ul class="font-titre grid grid-cols-2 gap-2 md:grid-cols-3 lg:grid-cols-5">
+        <ul class="font-titre grid grid-cols-[repeat(auto-fit,minmax(min(9.5rem,100%),1fr))] gap-2 md:grid-cols-3 lg:grid-cols-5">
           {themes.map((t) => (
             <li>
               <a href={`/themes/${t.id}`} class="border-bleu bg-carte hover:bg-bleu hover:text-carte flex h-full min-h-14 items-center border-2 px-3 py-2 text-[1.05rem] leading-tight font-bold no-underline">

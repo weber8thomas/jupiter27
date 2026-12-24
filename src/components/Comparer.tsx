@@ -59,7 +59,8 @@ const LIBELLES = { differentes: 'Réponses différentes', proches: 'Réponses pr
 export default function Comparer({ candidats, themes, depart }: Props) {
   const reperes = { themes, candidats };
   const [etat, setEtat] = useState<Etat>(() => lireEtat('', reperes));
-  const [ecarts, setEcarts] = useState(false);
+  const resultat = useRef<HTMLDivElement>(null);
+  const choixPersonnes = useRef<HTMLFieldSetElement>(null);
   const [tables, setTables] = useState<Record<string, Tableau>>({ [themes[0]!.id]: depart });
   const [echec, setEchec] = useState(false);
   const [pret, setPret] = useState(false);
@@ -74,6 +75,14 @@ export default function Comparer({ candidats, themes, depart }: Props) {
     addEventListener('hashchange', relire);
     return () => removeEventListener('hashchange', relire);
   }, []);
+
+  // Sur téléphone, un lien vers une comparaison montre la comparaison, pas la grille des visages.
+  // On attend les polices : elles changent la hauteur de ce qui est au-dessus.
+  useEffect(() => {
+    const [arrivee] = performance.getEntriesByType('navigation') as PerformanceNavigationTiming[];
+    if (!pret || !location.hash || arrivee?.type !== 'navigate' || !matchMedia('(width < 48rem)').matches) return;
+    document.fonts.ready.then(() => scrollY === 0 && resultat.current?.scrollIntoView({ behavior: 'instant' }));
+  }, [pret]);
 
   useEffect(() => {
     const { theme } = etat;
@@ -108,7 +117,8 @@ export default function Comparer({ candidats, themes, depart }: Props) {
   const point = theme.points.find((p) => p.id === etat.point)!;
 
   const lignes = theme.points.map((p) => ({ p, reponses: choisis.map((c) => table?.[p.id]?.[c.id]) })).map((l) => ({ ...l, accord: accord(l.reponses.map((r) => r?.groupe)) }));
-  const visibles = lignes.filter((l) => !ecarts || l.accord === 'differentes');
+  const nombre = (a: (typeof lignes)[number]['accord']) => lignes.filter((l) => l.accord === a).length;
+  const visibles = lignes.filter((l) => !etat.ecarts || l.accord === 'differentes');
   const colonnes = { '--colonnes': choisis.length } as React.CSSProperties;
 
   const groupes = new Map<string, Personne[]>();
@@ -123,9 +133,9 @@ export default function Comparer({ candidats, themes, depart }: Props) {
   return (
     <div className="flex flex-col gap-8">
       {/* Avant que le script soit prêt, un geste serait perdu : les commandes attendent. */}
-      <fieldset disabled={!pret} className="flex flex-col gap-3">
+      <fieldset ref={choixPersonnes} disabled={!pret} className="flex flex-col gap-3">
         <legend className="mb-3 text-xl">Choisissez de deux à quatre candidats, ou regardez tout le monde sur un point.</legend>
-        <div className="grid grid-cols-4 gap-1.5 md:grid-cols-6 xl:grid-cols-12">
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(4.7rem,1fr))] gap-1.5 md:grid-cols-6 xl:grid-cols-12">
           {candidats.map((c) => {
             const pris = etat.choix.includes(c.id);
             return (
@@ -138,7 +148,15 @@ export default function Comparer({ candidats, themes, depart }: Props) {
         </div>
       </fieldset>
 
-      <div className="flex flex-wrap items-start gap-x-8 gap-y-5">
+      <div ref={resultat} className="flex scroll-mt-3 flex-wrap items-start gap-x-8 gap-y-5">
+        {etat.vue === 'cote' && choisis.length > 1 && (
+          <p className="font-titre flex w-full flex-wrap items-baseline justify-between gap-x-4 leading-tight font-bold md:hidden">
+            <span className="min-w-0">{choisis.map((c) => c.nom).join(', ')}</span>
+            <button type="button" onClick={() => choixPersonnes.current?.scrollIntoView()} className="text-bleu min-h-11 cursor-pointer underline underline-offset-4">
+              Changer
+            </button>
+          </p>
+        )}
         <label className="font-titre flex w-full flex-col gap-1.5 font-bold lg:hidden">
           Thème
           <select disabled={!pret} value={theme.id} onChange={(e) => changer({ theme: e.target.value })} className="border-bleu bg-carte h-13 w-full border-3 px-3 text-lg">
@@ -159,7 +177,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
 
         <div className="cadre flex min-w-0 flex-[1_1_20rem] flex-col gap-6">
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-            <h2 className="font-titre text-[clamp(2.2rem,5vw,3.6rem)] leading-none font-extrabold tracking-tight">{theme.nom}</h2>
+            <h2 className="font-titre text-[clamp(min(2.2rem,9.3vw),5vw,3.6rem)] leading-none font-extrabold tracking-tight">{theme.nom}</h2>
             <div className="flex">
               <button type="button" disabled={!pret} aria-pressed={etat.vue === 'cote'} onClick={() => changer({ vue: 'cote' })} className="bouton !px-3.5 text-base">
                 Côte à côte
@@ -178,10 +196,16 @@ export default function Comparer({ candidats, themes, depart }: Props) {
           {table && etat.vue === 'cote' && choisis.length >= 2 && (
             <>
               <label className="flex min-h-11 cursor-pointer items-center gap-3 self-start font-semibold">
-                <input type="checkbox" checked={ecarts} onChange={(e) => setEcarts(e.target.checked)} className="accent-bleu size-6" />
-                Seulement les réponses différentes
+                <input type="checkbox" checked={etat.ecarts} onChange={(e) => changer({ ecarts: e.target.checked })} className="accent-bleu size-6" />
+                Seulement les réponses différentes ({nombre('differentes')} sur {lignes.length})
               </label>
-              {visibles.length === 0 && <p>Aucune réponse différente repérée entre ces candidats sur ce thème.</p>}
+              {visibles.length === 0 && (
+                <p>
+                  {nombre('incomplet') === lignes.length
+                    ? 'Comparaison impossible sur ce thème : à chaque question, il nous manque au moins une réponse.'
+                    : `Aucune réponse différente repérée sur ce thème.${nombre('incomplet') ? ` À ${nombre('incomplet')} questions sur ${lignes.length}, il nous manque une réponse.` : ''}`}
+                </p>
+              )}
               <div className="flex flex-col gap-9">
                 {visibles.map(({ p, reponses, accord: a }) => (
                   <section key={p.id} className="flex flex-col gap-3">
@@ -196,7 +220,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
                     <div className="colonnes" style={colonnes}>
                       {choisis.map((c, i) => (
                         <div key={c.id} className="flex min-w-0 items-start gap-3.5 md:flex-col md:gap-2">
-                          <Tete qui={c} racine={racine} className="w-14 flex-none md:w-16" />
+                          <Tete qui={c} racine={racine} className="w-[min(3.5rem,15vw)] flex-none md:w-16" />
                           <div className="flex min-w-0 flex-col gap-0.5">
                             <a href={lien(`candidats/${c.id}`)} className="text-encre font-titre self-start text-lg leading-tight font-bold no-underline hover:underline">
                               {c.nom}

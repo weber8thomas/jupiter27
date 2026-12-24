@@ -66,7 +66,7 @@ test('accueil : changer de question, lire une réponse, préparer un face-à-fac
   await expect(question.locator('[data-bulle]:visible').getByRole('link').last()).toBeInViewport();
   await question.getByRole('button', { name: 'Témoin' }).click();
   await expect(question.locator('[data-bulle]:visible')).toHaveCount(1);
-  await page.getByRole('button', { name: 'Suivante' }).click();
+  await page.getByRole('button', { name: 'Thème suivant' }).click();
   await expect(page.locator('[data-question="theme-3"]')).toBeVisible();
 
   await page.getByLabel('Premier candidat').selectOption('exemple');
@@ -187,9 +187,83 @@ test('chercher une question et filtrer les vérifications', async ({ page }) => 
   await expect(page.locator('[data-ligne]:visible')).toHaveCount(15);
   await page.getByLabel('Chercher une question').fill('introuvable');
   await expect(page.getByText('Aucune question ne contient ces mots.')).toBeVisible();
+  await page.getByLabel('Chercher une question').fill('les points');
+  await expect(page.locator('[data-ligne]:visible')).not.toHaveCount(0);
   await page.goto('/verifications');
   await page.getByLabel('Verdict').selectOption('faux');
   await expect(page.locator('[data-ligne]:visible')).toHaveCount(1);
+});
+
+test('écran étroit ou texte doublé : rien ne déborde', async ({ page }, { project }) => {
+  test.skip(project.name !== 'mobile');
+  for (const [largeur, taille] of [[320, 100], [390, 200]] as const) {
+    await page.setViewportSize({ width: largeur, height: 800 });
+    for (const chemin of [...PAGES, '/comparer#theme-1--exemple--temoin', '/comparer#theme-1--point--point-1']) {
+      await page.goto(chemin);
+      await page.addStyleTag({ content: `html { font-size: ${taille}% }` });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), `${chemin} à ${largeur} px, texte à ${taille} %`).toBeLessThanOrEqual(0);
+    }
+  }
+});
+
+test('au retour en arrière, les menus et la page disent la même chose', async ({ page }) => {
+  await page.goto('/verifications');
+  await page.getByLabel('Verdict').selectOption('faux');
+  await page.getByRole('link', { name: 'Méthode' }).click();
+  await page.goBack();
+  await page.waitForLoadState('load');
+  const verdict = await page.getByLabel('Verdict').inputValue();
+  const vus = await page.locator('[data-ligne]:visible').evaluateAll((l) => l.map((x) => (x as HTMLElement).dataset['verdict']));
+  expect(vus.length).toBeGreaterThan(0);
+  if (verdict) expect(new Set(vus)).toEqual(new Set([verdict]));
+
+  await page.goto('/');
+  const cote = page.locator('[data-cote]').first();
+  const autre = await cote.locator('option:not([disabled]):not(:checked)').first().getAttribute('value');
+  await cote.locator('select').selectOption(autre!);
+  await page.getByRole('link', { name: 'Méthode', exact: true }).click();
+  await page.goBack();
+  await page.waitForLoadState('load');
+  await expect(cote.locator('[data-portrait]:visible')).toHaveAttribute('data-portrait', await cote.locator('select').inputValue());
+});
+
+test('sur téléphone, un lien vers une comparaison arrive sur la comparaison', async ({ page }, { project }) => {
+  test.skip(project.name !== 'mobile');
+  await page.goto('/comparer#theme-1--exemple--temoin');
+  await expect(page.getByRole('button', { name: 'Changer' })).toBeInViewport({ ratio: 1 });
+  await page.getByRole('button', { name: 'Changer' }).click();
+  await expect(page.getByRole('button', { name: 'Exemple' })).toBeInViewport();
+});
+
+test('un cinquième candidat ne chasse personne sans le dire', async ({ page }) => {
+  await page.goto('/comparer');
+  const boutons = page.getByRole('group').getByRole('button');
+  for (const i of [0, 1, 2, 3, 4]) await boutons.nth(i).click();
+  await expect(page.getByRole('status')).toHaveText(/Quatre candidats au maximum/);
+  await expect(boutons.nth(0)).toHaveAttribute('aria-pressed', 'true');
+  await expect(boutons.nth(4)).toHaveAttribute('aria-pressed', 'false');
+});
+
+test('les affaires : le même avertissement pour tout le monde', async ({ page }) => {
+  const textes = new Set<string>();
+  for (const id of ['exemple', 'temoin']) {
+    await page.goto(`/candidats/${id}#justice`);
+    textes.add((await page.getByText('Pour chaque candidat, nous n’affichons que').textContent())!);
+  }
+  expect(textes.size).toBe(1);
+});
+
+test('partager donne l’adresse exacte de la comparaison', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (t: string) => void (document.title = t) } });
+  });
+  await page.goto('/comparer');
+  await page.getByRole('button', { name: 'Exemple' }).click();
+  await page.getByRole('button', { name: 'Témoin' }).click();
+  await page.getByRole('button', { name: 'Partager cette comparaison' }).click();
+  await expect(page.getByText('Lien copié.')).toBeVisible();
+  expect(await page.title()).toMatch(/\/comparer#.*exemple.*temoin/);
 });
 
 test('la sélection ne quitte jamais le navigateur', async ({ page }) => {

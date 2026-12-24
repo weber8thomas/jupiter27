@@ -1,0 +1,9 @@
+---
+/** Partage l'adresse de la page, état compris. Sans JavaScript, le bouton reste caché : il ne ferait rien. */
+interface Props {
+  texte: string;
+}
+const { texte } = Astro.props;
+---
+
+<button type="button" data-partager hidden class="bouton self-start">{texte}</button>

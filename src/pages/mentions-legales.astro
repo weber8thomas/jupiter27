@@ -2,11 +2,11 @@
 import Page from '../layouts/Page.astro';
 import { EDITION, NOM } from '../lib/site';
 
-const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight';
+const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none font-extrabold tracking-tight';
 ---
 
 <Page titre="Mentions légales" description={`Éditeur, hébergeur et données personnelles du site ${NOM}.`}>
-  <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Mentions légales</h1>
+  <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Mentions légales</h1>
   <section class="rubrique">
     <h2 class={H2}>Éditeur et hébergeur</h2>
     <div class="flex max-w-[68ch] flex-col gap-4">

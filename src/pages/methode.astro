@@ -15,12 +15,12 @@ const dernier = verifications.map((v) => v.date).sort().at(-1);
 const decompte = dernier ? equilibre(verifications, candidats.map((c) => c.id), dernier) : [];
 const SIGNAUX = { ok: '', trop: 'plus que les autres', trop_peu: 'moins que les autres' };
 
-const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight';
+const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none font-extrabold tracking-tight';
 ---
 
 <Page titre="Méthode" description={`Comment ${NOM} choisit, vérifie et présente ses informations.`}>
   <section class="flex max-w-3xl flex-col gap-5">
-    <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Comment ce site est fait</h1>
+    <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Comment ce site est fait</h1>
     <p class="text-xl">Des intelligences artificielles écrivent les textes à partir de sources publiques. D’autres les contrôlent. Aucune personne ne les relit : des erreurs restent possibles. La source est toujours à côté, pour vérifier vous-même.</p>
   </section>
 
@@ -28,7 +28,7 @@ const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabo
     <h2 class={H2}>Le contrôle</h2>
     <div class="flex max-w-[68ch] flex-col gap-4">
       <p>Un agent qui n’a pas écrit le texte rouvre chaque source et compare. Il accepte, corrige ou écarte. Un texte corrigé est contrôlé de nouveau.</p>
-      <p>Une affaire judiciaire doit être acceptée par deux agents qui ne se consultent pas. Si l’un d’eux a un doute, elle n’est pas affichée, et la fiche dit que la rubrique est incomplète.</p>
+      <p>Une affaire judiciaire doit être acceptée par deux agents qui ne se consultent pas. Si l’un d’eux a un doute, elle n’est pas affichée. Toutes les fiches rappellent donc que cette liste peut être incomplète.</p>
       <p>Une réponse écartée est marquée « À vérifier ». Cela ne veut pas dire que la personne n’a rien proposé.</p>
     </div>
   </section>
@@ -49,7 +49,7 @@ const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabo
     <h2 class={H2}>L’échiquier et ses couleurs</h2>
     <div class="flex max-w-[68ch] flex-col gap-4">
       <p>La place d’une personne vient de la grille des nuances politiques du ministère de l’Intérieur, dans ses circulaires de 2026. Cette grille range les partis en blocs. Nous en tirons cinq zones égales, sans classer personne à l’intérieur d’une zone.</p>
-      <p>Quand le parti n’est pas dans la grille, nous prenons la nuance officielle de la dernière élection de la personne, ou à défaut la façon dont elle se situe elle-même. La fiche dit quelle règle a servi, et qui conteste ce classement.</p>
+      <p>Quand le parti n’est pas dans la grille, nous prenons la nuance officielle de la dernière élection de la personne, ou à défaut la façon dont elle se situe elle-même. La fiche dit quelle règle a servi et, s’il y a lieu, qui conteste ce classement.</p>
       <p>La couleur découle de la zone, par calcul : plus de rouge à gauche, plus de bleu à droite.</p>
     </div>
     <Echiquier />
@@ -116,6 +116,6 @@ const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabo
 
   <section class="rubrique">
     <h2 class={H2}>Les jours de vote</h2>
-    <p class="max-w-[68ch]">De la veille de chaque tour, à minuit, jusqu’à 20 h le dimanche, aucun contenu nouveau n’est mis en ligne.</p>
+    <p class="max-w-[68ch]">Du samedi à zéro heure au dimanche à 20 h, à chaque tour, aucun contenu nouveau n’est mis en ligne.</p>
   </section>
 </Page>

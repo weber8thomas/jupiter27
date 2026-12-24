@@ -144,7 +144,8 @@ export function appliquer(fichiers: Fichier[], decisions: Decisions, le: string,
       const listes = Object.fromEntries(LISTES_FICHE.map((l) => [l, elements(f, l).flatMap((e) => valide(f, e, l) ?? [])]));
       // La fiche dit qu'une rubrique est incomplète, au lieu de laisser croire qu'il n'y a rien.
       const avant = (brut['incomplet'] ?? []) as Liste[];
-      const incomplet = LISTES_FICHE.filter((l) => avant.includes(l) || listes[l]!.length < elements(f, l).length);
+      // Pas pour les affaires : dire « il en manque une » sous un seul nom ferait peser un soupçon. Toutes les fiches portent le même avertissement.
+      const incomplet = LISTES_FICHE.filter((l) => l !== 'affaires' && (avant.includes(l) || listes[l]!.length < elements(f, l).length));
       return [{ ...f, donnees: { ...v, ...listes, ...(incomplet.length && { incomplet }) } }];
     }
     if (f.collection === 'interviews' && attend(f, `candidats/${brut['candidat']}`)) return [];

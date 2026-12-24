@@ -23,6 +23,9 @@
   --color-noir: #16181f;
 }
 
+/** La page ou l'onglet en cours, quelle que soit la valeur de `aria-current`. */
+@custom-variant courant (&[aria-current]);
+
 @utility trame-claire {
   background: radial-gradient(var(--color-noir) 1.2px, transparent 1.5px) 0 0 / 6px 6px;
 }
@@ -45,6 +48,9 @@
 @layer base {
   html {
     scroll-padding-top: 1.5rem;
+  }
+  body {
+    overflow-wrap: break-word;
   }
   a {
     color: var(--color-bleu);

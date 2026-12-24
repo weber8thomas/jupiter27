@@ -1,3 +1,5 @@
+import { annoncer } from './annonce';
+
 /**
  * « Ma sélection » : les candidats que la personne garde pour les comparer.
  * Ce choix peut révéler une opinion politique. Il reste dans son navigateur et n'est jamais envoyé.
@@ -26,7 +28,13 @@ export function ecrireCarnet(ids: string[]) {
   dispatchEvent(new Event(EVENEMENT));
 }
 
-export const basculer = (ids: string[], id: string) => (ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id].slice(-MAX));
+/** Ajoute ou retire quelqu'un. À quatre, rien ne change : remplacer une personne sans le dire tromperait. */
+export function basculer(ids: string[], id: string): string[] {
+  if (ids.includes(id)) return ids.filter((x) => x !== id);
+  if (ids.length < MAX) return [...ids, id];
+  annoncer('Quatre candidats au maximum. Retirez-en un pour en ajouter un autre.');
+  return ids;
+}
 
 export function suivreCarnet(action: () => void) {
   addEventListener(EVENEMENT, action);
