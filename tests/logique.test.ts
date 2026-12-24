@@ -159,6 +159,11 @@ describe('préversion', () => {
 });
 
 describe('typographie', () => {
+  it('garde ensemble le jour et le mois', () => {
+    expect(typo('Le 26 mars 2025, puis le 1er mai')).toBe('Le 26\u00a0mars 2025, puis le 1er\u00a0mai');
+    expect(typo('en 2026 mai arrive')).toBe('en 2026 mai arrive');
+  });
+
   it('garde un signe ou une unité avec son mot', () => {
     expect(typo('« Oui » : 20 % et 1 200 euros ?')).toBe('«\u00a0Oui\u00a0»\u00a0: 20\u00a0% et 1\u00a0200\u00a0euros\u00a0?');
   });
