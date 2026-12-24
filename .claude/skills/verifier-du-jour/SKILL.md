@@ -42,6 +42,8 @@ Lance un agent neuf qui reçoit seulement la citation, l'auteur, la date et la p
 ## 4. Écrire
 
 - Un fichier `verifications/<date>/<identifiant>.yaml` par propos, un fichier `interviews/<date>-<media>-<candidat>.yaml` par interview. Les champs sont décrits dans `src/lib/schemas.ts`.
+- `sujet` dit de quoi parle la phrase en trois ou quatre mots neutres (« Article 49.3 », « Colonies de vacances »). Il ne laisse pas deviner le verdict.
+- `chiffres` va dans le même sens que la phrase : si elle parle de ceux qui partent, pas la part de ceux qui restent. Le chiffre qui tranche vient en premier. Un calcul de ta part le dit dans son libellé.
 - `resume` répond en une ou deux phrases. `explication` tient en trois à cinq courts paragraphes : ce qui est dit, ce que montrent les données, ce qui manque.
 - Phrases courtes, aucun adjectif de jugement, mêmes tournures pour tous les bords.
 - Une vidéo n'est ajoutée que si elle vient de la chaîne du média, ou à défaut de celle de la personne interviewée, et que `https://www.youtube.com/oembed` répond.
@@ -53,7 +55,7 @@ Une affaire qui a changé et que le site ne met pas à jour est une faute grave.
 1. Pour chaque élément de `affaires` dans `src/content/candidats/`, cherche une décision, un appel, un désistement ou un classement depuis `controleLe`.
 2. Rien de neuf : change seulement `controleLe`. Du neuf : réécris le texte et le statut avec leurs sources, une officielle ou deux médias.
 3. Donne tous ces textes à deux agents neufs, qui rendent chacun leur avis. Une date changée compte comme un texte modifié.
-4. Au moindre doute, l'avis est `retirer`. Relance alors `pnpm valider` avec `--retirer` : la fiche dira d'elle-même que la rubrique est incomplète.
+4. Au moindre doute, l'avis est `retirer`. Relance alors `pnpm valider` avec `--retirer` : toutes les fiches rappellent déjà que cette liste peut être incomplète, sans viser personne.
 5. Tout part dans la même pull request que les propos du jour, qui dit seulement combien d'affaires ont été revues.
 
 ## 6. Faire contrôler

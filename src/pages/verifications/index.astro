@@ -61,6 +61,7 @@ const CHAMP = 'border-bleu bg-carte h-12 w-full border-3 px-3 text-lg';
                         <span class="text-2xl">
                           <Verdict verdict={v.verdict} />
                         </span>
+                        <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
                         <span class="text-[clamp(1.3rem,3vw,1.7rem)] leading-tight font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
                         <span class="text-encre-douce text-base">{v.auteur}</span>
                         <span class="leading-snug">{typo(v.resume)}</span>

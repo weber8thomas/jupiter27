@@ -295,6 +295,7 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
               <li class="border-filet border-b-2 py-4">
                 <a href={`/verifications/${v.id}`} class="group text-encre flex flex-col items-start gap-2 no-underline">
                   <Verdict verdict={v.verdict} />
+                  <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
                   <span class="text-xl leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
                 </a>
               </li>

@@ -26,7 +26,8 @@ const lire = (racine: string): Fichier[] => {
 
 const avant = lire(brouillons);
 const decisions = lireAvis(readdirSync(dossierAvis).filter((n) => n.endsWith('.json')).map((nom) => ({ nom, texte: readFileSync(join(dossierAvis, nom), 'utf8') })));
-const enLigne = existsSync(sortie) ? decouper(lire(sortie)) : [];
+// Le contenu en ligne sert seulement à comparer : un champ ajouté depuis au schéma ne doit pas tout bloquer.
+const enLigne = existsSync(sortie) ? decouper(lireDossier(sortie).fichiers) : [];
 const { fichiers, retenus } = appliquer(avant, decisions, jourAParis(new Date()), new Set(enLigne.map((u) => u.cle)));
 
 // Tout est contrôlé avant d'écrire quoi que ce soit.

@@ -22,10 +22,11 @@ const accord = v.secondAvis.verdict === v.verdict;
 const H2 = 'font-titre text-[clamp(min(1.9rem,8vw),4vw,2.6rem)] leading-none font-extrabold tracking-tight';
 ---
 
-<Page titre={`${NOMS_VERDICTS[v.verdict]} : « ${v.citation.length > 70 ? `${v.citation.slice(0, 67)}…` : v.citation} »`} description={v.resume}>
+<Page titre={`${v.sujet}, ${v.auteur} : ${NOMS_VERDICTS[v.verdict].toLowerCase()}`} description={v.resume}>
   <section class="flex flex-wrap items-start gap-x-14 gap-y-7">
     <div class="flex min-w-0 flex-[999_1_32rem] flex-col items-start gap-5">
       <p class="text-[min(2.9rem,11.5vw)]"><Verdict verdict={v.verdict} /></p>
+      <p class="font-titre text-xl leading-tight font-bold">{typo(v.sujet)}</p>
       <h1 class="text-[clamp(min(1.9rem,8vw),4vw,3.1rem)] leading-[1.14] font-semibold text-balance">{typo(`« ${v.citation} »`)}</h1>
       <p class="text-encre-douce">{typo(contexte)}. <a href={v.pageCitation}>Où la phrase est citée</a></p>
       <p class="max-w-[62ch] text-[1.35rem] leading-normal">{typo(v.resume)}</p>
