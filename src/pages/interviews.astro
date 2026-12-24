@@ -3,7 +3,7 @@ import Portrait from '../components/Portrait.astro';
 import Video from '../components/Video.astro';
 import Page from '../layouts/Page.astro';
 import { lireCandidats, lireInterviews, lireVerifications } from '../lib/contenu';
-import { dateLongue } from '../lib/texte';
+import { dateLongue, typo } from '../lib/texte';
 
 const interviews = await lireInterviews();
 const candidats = await lireCandidats();
@@ -46,7 +46,7 @@ const CHAMP = 'border-bleu bg-carte h-12 w-full border-3 px-3 text-lg';
               )}
               <h2 class="font-titre text-2xl leading-tight font-extrabold tracking-tight">{i.invite}</h2>
               <p class="leading-snug">
-                {i.emission && `${i.emission}, `}{i.media}. {dateLongue(i.date)}.
+                {i.emission && `${typo(i.emission)}, `}{i.media}. {dateLongue(i.date)}.
               </p>
               {liees.map((v) => <a href={`/verifications/${v.id}`}>Un propos vérifié dans cette interview</a>)}
             </li>

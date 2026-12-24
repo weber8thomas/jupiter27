@@ -26,12 +26,12 @@ const H2 = 'font-titre text-[clamp(1.9rem,4vw,2.6rem)] leading-none font-extrabo
     <div class="flex min-w-0 flex-[999_1_32rem] flex-col items-start gap-5">
       <p class="text-[2.9rem]"><Verdict verdict={v.verdict} /></p>
       <h1 class="text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.14] font-semibold text-balance">{typo(`« ${v.citation} »`)}</h1>
-      <p class="text-encre-douce">{contexte}. <a href={v.pageCitation}>Où la phrase est citée</a></p>
+      <p class="text-encre-douce">{typo(contexte)}. <a href={v.pageCitation}>Où la phrase est citée</a></p>
       <p class="max-w-[62ch] text-[1.35rem] leading-normal">{typo(v.resume)}</p>
       {candidat && <p><a href={`/candidats/${candidat.id}`}>Fiche de {candidat.prenom} {candidat.nom}</a></p>}
     </div>
     <div class="min-w-0 flex-[1_1_20rem]">
-      <Video candidat={candidat} titre={interview?.emission ?? contexte} url={interview?.url ?? v.pageCitation} video={interview?.video} debut={v.minutage} />
+      <Video candidat={candidat} titre={typo(interview?.emission ?? contexte)} url={interview?.url ?? v.pageCitation} video={interview?.video} debut={v.minutage} />
     </div>
   </section>
 
@@ -70,7 +70,7 @@ const H2 = 'font-titre text-[clamp(1.9rem,4vw,2.6rem)] leading-none font-extrabo
             : 'Préparé par une IA, puis refait sans voir le premier verdict. Pas encore relu par une personne.'
         }
       </p>
-      <p>{accord ? "Les deux analyses arrivent au même verdict." : `La seconde analyse conclut : ${NOMS_VERDICTS[v.secondAvis.verdict].toLowerCase()}.`}{v.secondAvis.remarque && ` ${typo(v.secondAvis.remarque)}`}</p>
+      <p>{accord ? "La seconde analyse arrive au même verdict." : `La seconde analyse conclut : ${NOMS_VERDICTS[v.secondAvis.verdict].toLowerCase()}.`}{v.secondAvis.remarque && ` ${typo(v.secondAvis.remarque)}`}</p>
       {
         v.corrections.length ? (
           <ul class="flex flex-col gap-2">{v.corrections.map((x) => <li><strong>Corrigé le {dateLongue(x.date)}.</strong> {typo(x.texte)}</li>)}</ul>
