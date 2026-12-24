@@ -107,6 +107,8 @@ export const STATUTS_JURIDIQUES = [
   'non_lieu',
   'relaxe',
   'condamnation_non_definitive',
+  // Condamnation certaine, mais une seule source dit qu’elle est devenue définitive.
+  'condamnation_a_confirmer',
   'condamnation_definitive',
 ] as const;
 
@@ -181,6 +183,8 @@ export const schemaCandidat = z
             avant: z.strictObject({ annee: z.int().min(1970).max(2027), position: texte(300), source: schemaSource }),
             apres: z.strictObject({ annee: z.int().min(1970).max(2027), position: texte(300), source: schemaSource }),
             explication: texte(400).optional(),
+            /** À remplir quand l’explication ne vient ni de la source d’avant, ni de celle d’après. */
+            sourceExplication: schemaSource.optional(),
             ...relisible,
           })
           .superRefine((c, ctx) => {

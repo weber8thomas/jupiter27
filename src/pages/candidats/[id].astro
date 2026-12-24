@@ -32,6 +32,7 @@ const STATUTS: Record<(typeof STATUTS_JURIDIQUES)[number], string> = {
   non_lieu: 'Non-lieu',
   relaxe: 'Relaxe',
   condamnation_non_definitive: 'Condamnation non définitive',
+  condamnation_a_confirmer: 'Condamnation, caractère définitif à confirmer',
   condamnation_definitive: 'Condamnation définitive',
 };
 const VOTES = { pour: 'Pour', contre: 'Contre', abstention: 'Abstention', absence: 'Absence', partage: 'Partagé' };
@@ -232,7 +233,11 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
                   </p>
                 ))}
               </div>
-              {x.explication && <p>{typo(x.explication)}</p>}
+              {x.explication && (
+                <p>
+                  {typo(x.explication)} {x.sourceExplication && <Source source={x.sourceExplication} bref />}
+                </p>
+              )}
             </article>
           ))
         }
