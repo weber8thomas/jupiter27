@@ -14,7 +14,9 @@
     "test": "vitest run",
     "contenu": "tsx scripts/valider-contenu.ts",
     "relecture": "tsx scripts/appliquer-relecture.ts",
-    "citations": "tsx scripts/controler-citations.ts"
+    "citations": "tsx scripts/controler-citations.ts",
+    "e2e": "playwright test",
+    "apercu": "PREVERSION=oui astro build && tsx scripts/exporter.ts"
   },
   "dependencies": {
     "@astrojs/react": "7.1.11",
@@ -29,6 +31,8 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",

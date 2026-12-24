@@ -1,0 +1,91 @@
+---
+import Portrait from '../../components/Portrait.astro';
+import Verdict from '../../components/Verdict.astro';
+import Page from '../../layouts/Page.astro';
+import { lireCandidats, lireVerifications } from '../../lib/contenu';
+import { VERDICTS } from '../../lib/schemas';
+import { dateLongue, typo } from '../../lib/texte';
+import { NOMS_VERDICTS, SENS_VERDICTS } from '../../lib/verdicts';
+
+const verifications = await lireVerifications();
+const candidats = await lireCandidats();
+const jours = [...new Set(verifications.map((v) => v.date))];
+const CHAMP = 'border-bleu bg-carte h-12 w-full border-3 px-3 text-lg';
+---
+
+<Page titre="Vérifications" description="Les propos des candidats à la présidentielle 2027, vérifiés avec des sources publiques.">
+  <div data-filtrable class="flex flex-col gap-9">
+    <section class="flex max-w-3xl flex-col gap-5">
+      <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Vrai ou faux ?</h1>
+      <p class="text-xl">Des phrases dites en interview, comparées aux sources officielles. Un verdict porte sur une phrase, jamais sur une personne.</p>
+    </section>
+    {
+      verifications.length > 0 && (
+        <div class="grid gap-4 sm:grid-cols-3">
+          <label class="font-titre flex flex-col gap-1.5 font-bold">
+            Chercher
+            <input type="search" data-filtre="texte" class={CHAMP} />
+          </label>
+          <label class="font-titre flex flex-col gap-1.5 font-bold">
+            Verdict
+            <select data-filtre="verdict" class={CHAMP}>
+              <option value="">Tous</option>
+              {VERDICTS.map((v) => <option value={v}>{NOMS_VERDICTS[v]}</option>)}
+            </select>
+          </label>
+          <label class="font-titre flex flex-col gap-1.5 font-bold">
+            Candidat
+            <select data-filtre="candidat" class={CHAMP}>
+              <option value="">Tous</option>
+              {candidats.map((c) => <option value={c.id}>{c.nom}</option>)}
+            </select>
+          </label>
+        </div>
+      )
+    }
+    <p data-vide hidden={verifications.length > 0}>Aucune vérification ne correspond.</p>
+    {
+      jours.map((jour) => (
+        <section data-groupe class="rubrique !gap-1">
+          <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">{dateLongue(jour)}</h2>
+          <ul>
+            {verifications
+              .filter((v) => v.date === jour)
+              .map((v) => {
+                const c = candidats.find((x) => x.id === v.candidat);
+                return (
+                  <li data-ligne data-verdict={v.verdict} data-candidat={v.candidat} class="border-filet border-b-2">
+                    <a href={`/verifications/${v.id}`} class="group text-encre flex items-start gap-5 py-5 no-underline">
+                      {c && <Portrait candidat={c} class="w-20 flex-none sm:w-28" />}
+                      <span class="flex min-w-0 flex-col items-start gap-2.5">
+                        <span class="text-2xl">
+                          <Verdict verdict={v.verdict} />
+                        </span>
+                        <span class="text-[clamp(1.3rem,3vw,1.7rem)] leading-tight font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
+                        <span class="text-encre-douce text-base">{v.auteur}</span>
+                        <span class="leading-snug">{typo(v.resume)}</span>
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
+          </ul>
+        </section>
+      ))
+    }
+    <section class="rubrique">
+      <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">Cinq verdicts possibles</h2>
+      <p>Toujours à l'encre noire, pour ne pas les confondre avec le rouge et le bleu de l'échiquier.</p>
+      <dl class="flex flex-col gap-4">
+        {
+          VERDICTS.map((v) => (
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-1">
+              <dt class="w-52 text-xl"><Verdict verdict={v} /></dt>
+              <dd class="min-w-0 flex-[1_1_18rem]">{SENS_VERDICTS[v]}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </section>
+  </div>
+</Page>

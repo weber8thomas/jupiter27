@@ -10,3 +10,7 @@ playwright-report/
 .DS_Store
 dist-essai/
 .cache-essai/
+.essai/
+test-results/
+playwright-report/
+preversion/

@@ -1,0 +1,36 @@
+---
+import Page from '../layouts/Page.astro';
+import { lireVerifications } from '../lib/contenu';
+import { dateLongue, typo } from '../lib/texte';
+
+const corrections = (await lireVerifications()).flatMap((v) => v.corrections.map((c) => ({ ...c, v }))).sort((a, b) => b.date.localeCompare(a.date));
+---
+
+<Page titre="Corrections" description="Les erreurs corrigées, et comment en signaler une.">
+  <section class="flex max-w-3xl flex-col gap-5">
+    <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Corrections</h1>
+    <p class="text-xl">Une erreur corrigée reste visible ici, avec sa date. Nous ne réécrivons pas en silence.</p>
+  </section>
+  <section class="rubrique">
+    <h2 class="font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight">Déjà corrigé</h2>
+    {corrections.length === 0 && <p>Aucune correction pour l'instant.</p>}
+    <ul class="flex flex-col">
+      {
+        corrections.map((c) => (
+          <li class="border-filet flex flex-col gap-1 border-b-2 py-4">
+            <strong>{dateLongue(c.date)}</strong>
+            <span>{typo(c.texte)}</span>
+            <a href={`/verifications/${c.v.id}`}>Voir la vérification</a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+  <section class="rubrique">
+    <h2 class="font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight">Signaler une erreur, répondre</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      <p>Indiquez la page, la phrase concernée et, si possible, une source. Toute personne citée peut demander un droit de réponse.</p>
+      <p>L'adresse de contact sera affichée ici avant l'ouverture du site au public.</p>
+    </div>
+  </section>
+</Page>

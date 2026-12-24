@@ -1,5 +1,6 @@
 ---
 import type { VERDICTS } from '../lib/schemas';
+import { NOMS_VERDICTS } from '../lib/verdicts';
 
 /**
  * Toujours à l'encre noire. Les deux encres de l'échiquier sont interdites ici :
@@ -10,14 +11,15 @@ interface Props {
 }
 const COCHE = 'M5 13 10 18 19 7';
 const VISUELS = {
-  vrai: { nom: 'Vrai', signe: COCHE, fond: '' },
-  plutot_vrai: { nom: 'Plutôt vrai', signe: COCHE, fond: 'trame-claire' },
-  trompeur: { nom: 'Trompeur', signe: 'M12 4V14M12 19V19.4', fond: 'trame-dense' },
-  faux: { nom: 'Faux', signe: 'M6 6 18 18M18 6 6 18', fond: 'bg-noir' },
-  inverifiable: { nom: 'Invérifiable', signe: 'M8 9A4 4 0 1 1 13.6 12.7C12.5 13.3 12 13.9 12 15M12 19V19.4', fond: '' },
+  vrai: { signe: COCHE, fond: '' },
+  plutot_vrai: { signe: COCHE, fond: 'trame-claire' },
+  trompeur: { signe: 'M12 4V14M12 19V19.4', fond: 'trame-dense' },
+  faux: { signe: 'M6 6 18 18M18 6 6 18', fond: 'bg-noir' },
+  inverifiable: { signe: 'M8 9A4 4 0 1 1 13.6 12.7C12.5 13.3 12 13.9 12 15M12 19V19.4', fond: '' },
 } as const;
 const { verdict } = Astro.props;
-const { nom, signe, fond } = VISUELS[verdict];
+const { signe, fond } = VISUELS[verdict];
+const nom = NOMS_VERDICTS[verdict];
 const plein = verdict === 'faux';
 const bord = verdict === 'inverifiable' ? 'border-dashed' : 'border-solid';
 ---

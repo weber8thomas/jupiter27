@@ -1,23 +1,25 @@
 ---
-import { parts, rayonPoint } from '../lib/echiquier';
+import { type Bloc, NOMS_BLOCS, parts, position, rayonPoint } from '../lib/echiquier';
 
-/** Buste en deux encres, en attendant le portrait. La place est aussi donnée en texte : la couleur seule ne suffit pas. */
+/** Buste en deux encres, en attendant le portrait. */
 interface Props {
   id: string;
-  position: number;
+  bloc: Bloc;
+  /** Vide quand le nom est écrit juste à côté. */
+  alt?: string;
   class?: string;
 }
-const { id, position, class: classe } = Astro.props;
-const { rouge, bleu } = parts(position);
+const { id, bloc, alt = NOMS_BLOCS[bloc], class: classe } = Astro.props;
+const { rouge, bleu } = parts(position(bloc));
 const MAILLE = 6;
 const BUSTE = 'M50 6C69 6 76 24 72 43C69 59 62 69 50 69C38 69 31 59 28 43C24 24 31 6 50 6ZM4 122C4 98 20 86 39 81L40 62L60 62L61 81C80 86 96 98 96 122Z';
 const encres = [
   { nom: 'rouge', part: rouge, angle: 20, decalage: '-1.4 1.2', classe: 'fill-rouge' },
   { nom: 'bleu', part: bleu, angle: 65, decalage: '1.6 -1', classe: 'fill-bleu' },
-].filter((e) => e.part >= 0.05);
+];
 ---
 
-<svg viewBox="0 0 100 122" role="img" aria-label={`Place sur l'échiquier : ${position.toLocaleString('fr-FR')} sur 10, de gauche à droite`} class:list={['isolate block', classe]}>
+<svg viewBox="0 0 100 122" role={alt ? 'img' : undefined} aria-label={alt || undefined} aria-hidden={alt ? undefined : 'true'} class:list={['isolate block', classe]}>
   {
     encres.map((e) => (
       <g transform={`translate(${e.decalage})`} class={`mix-blend-multiply ${e.classe}`}>

@@ -1,0 +1,28 @@
+---
+import type { FicheCandidat } from '../lib/contenu';
+import Portrait from './Portrait.astro';
+
+interface Props {
+  candidat: FicheCandidat | undefined;
+  titre: string;
+  url: string;
+  video?: { id: string; integrable: boolean } | undefined;
+  /** Moment du propos, en secondes. */
+  debut?: number | undefined;
+}
+const { candidat, titre, url, video, debut = 0 } = Astro.props;
+const lit = video?.integrable;
+const adresse = video ? `https://www.youtube.com/watch?v=${video.id}${debut ? `&t=${debut}s` : ''}` : url;
+const minutage = `${Math.floor(debut / 60)} min ${String(debut % 60).padStart(2, '0')}`;
+---
+
+<div class="flex flex-col gap-2">
+  <a href={adresse} data-video={lit ? video!.id : undefined} data-debut={debut} data-titre={titre} class="border-bleu bg-carte text-encre group flex flex-col border-2 no-underline">
+    <span class="trame-ciel flex aspect-video items-end justify-between gap-4 overflow-hidden pr-4">
+      <svg viewBox="0 0 64 64" class="size-20 flex-none" aria-hidden="true"><rect width="64" height="64" class="fill-bleu group-hover:fill-encre" /><path d="M24 18 46 32 24 46Z" class="fill-carte" /></svg>
+      {candidat && <Portrait candidat={candidat} class="h-[92%]" />}
+    </span>
+    <span class="border-bleu font-titre border-t-2 px-4 py-3 leading-tight font-bold">{lit ? 'Lire la vidéo' : video ? 'Voir la vidéo sur YouTube' : "Ouvrir l'interview"}{debut ? ` à ${minutage}` : ''}</span>
+  </a>
+  {lit && <p class="text-encre-douce text-base">Rien n'est envoyé à YouTube avant votre clic. <a href={url}>Page du média</a></p>}
+</div>

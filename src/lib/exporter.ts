@@ -1,0 +1,24 @@
+import { extname, posix } from 'node:path';
+
+/**
+ * Rend une page indépendante de l'endroit où elle est servie. Le site public utilise des adresses
+ * comme `/candidats/x` ; la préversion privée vit dans un sous-dossier, sans règles de serveur.
+ */
+export function relativiser(html: string, fichier: string): string {
+  const base = posix.dirname(fichier);
+  const relatif = (adresse: string) => {
+    const [chemin = '', ancre] = adresse.split('#');
+    const cible = chemin === '/' ? 'index.html' : chemin.slice(1) + (extname(chemin) ? '' : '.html');
+    return (posix.relative(base, cible) || posix.basename(cible)) + (ancre === undefined ? '' : `#${ancre}`);
+  };
+  const racine = posix.relative(base, '.');
+  return html
+    .replace(/\b(href|src|component-url|renderer-url)="(\/(?!\/)[^"]*)"/g, (_, attribut: string, adresse: string) => {
+      const r = relatif(adresse);
+      return `${attribut}="${attribut.endsWith('-url') && !r.startsWith('.') ? `./${r}` : r}"`;
+    })
+    .replace('data-racine="/" data-ext=""', `data-racine="${racine ? `${racine}/` : ''}" data-ext=".html" data-video="lien"`);
+}
+
+/** Les feuilles de style et leurs polices sont dans le même dossier. */
+export const relativiserCss = (css: string) => css.replace(/url\((["']?)\/_astro\//g, 'url($1./');

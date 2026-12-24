@@ -1,0 +1,41 @@
+---
+import BoutonCarnet from '../../components/BoutonCarnet.astro';
+import Portrait from '../../components/Portrait.astro';
+import Page from '../../layouts/Page.astro';
+import { lireCandidats } from '../../lib/contenu';
+import { BLOCS, NOMS_BLOCS } from '../../lib/echiquier';
+import { typo } from '../../lib/texte';
+
+const candidats = await lireCandidats();
+const zones = BLOCS.map((bloc) => ({ bloc, qui: candidats.filter((c) => c.echiquier.bloc === bloc) })).filter((z) => z.qui.length);
+---
+
+<Page titre="Candidats" description="Les candidats à la présidentielle 2027, de gauche à droite : parcours, programme, votes et sources.">
+  <section class="flex max-w-3xl flex-col gap-4">
+    <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Les candidats, de gauche à droite</h1>
+    <p class="text-xl">Le rangement suit les blocs du ministère de l'Intérieur, puis l'ordre alphabétique. Ces blocs sont parfois contestés : chaque fiche dit par qui.</p>
+  </section>
+
+  {candidats.length === 0 && <p>Aucune fiche n'est encore ouverte.</p>}
+  {
+    zones.map(({ bloc, qui }) => (
+      <section class="rubrique">
+        <h2 class="font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight">{NOMS_BLOCS[bloc]}</h2>
+        <ul class="grid gap-x-8 gap-y-7 md:grid-cols-2">
+          {qui.map((c) => (
+            <li class="flex items-end gap-5">
+              <Portrait candidat={c} class="w-[clamp(6rem,24vw,9rem)] flex-none" />
+              <div class="flex min-w-0 flex-col items-start gap-2 pb-1">
+                <h3 class="font-titre text-[1.7rem] leading-none font-extrabold tracking-tight">
+                  <a href={`/candidats/${c.id}`}>{c.prenom} {c.nom}</a>
+                </h3>
+                <p class="leading-snug">{typo(c.parti)}</p>
+                <BoutonCarnet id={c.id} nom={c.nom} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</Page>

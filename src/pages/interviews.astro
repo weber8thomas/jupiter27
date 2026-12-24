@@ -1,0 +1,58 @@
+---
+import Portrait from '../components/Portrait.astro';
+import Video from '../components/Video.astro';
+import Page from '../layouts/Page.astro';
+import { lireCandidats, lireInterviews, lireVerifications } from '../lib/contenu';
+import { dateLongue } from '../lib/texte';
+
+const interviews = await lireInterviews();
+const candidats = await lireCandidats();
+const verifications = await lireVerifications();
+const CHAMP = 'border-bleu bg-carte h-12 w-full border-3 px-3 text-lg';
+---
+
+<Page titre="Interviews" description="Les interviews des candidats à la présidentielle 2027, avec les propos vérifiés.">
+  <div data-filtrable class="flex flex-col gap-9">
+    <section class="flex max-w-3xl flex-col gap-5">
+      <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Les interviews</h1>
+      <p class="text-xl">Les entretiens suivis pour les vérifications, du plus récent au plus ancien.</p>
+      {
+        interviews.length > 0 && (
+          <label class="font-titre flex flex-col gap-1.5 font-bold">
+            Candidat
+            <select data-filtre="candidat" class={CHAMP}>
+              <option value="">Tous</option>
+              {candidats.map((c) => <option value={c.id}>{c.nom}</option>)}
+            </select>
+          </label>
+        )
+      }
+    </section>
+    <p data-vide hidden={interviews.length > 0}>Aucune interview recensée pour ce choix.</p>
+    <ul class="grid gap-x-8 gap-y-10 md:grid-cols-2 xl:grid-cols-3">
+      {
+        interviews.map((i) => {
+          const c = candidats.find((x) => x.id === i.candidat);
+          const liees = verifications.filter((v) => v.interview === i.id);
+          return (
+            <li data-ligne data-candidat={i.candidat} class="flex flex-col gap-3">
+              {i.video ? (
+                <Video candidat={c} titre={i.emission ?? i.media} url={i.url} video={i.video} />
+              ) : (
+                <a href={i.url} class="border-bleu bg-carte group flex items-end gap-4 border-2 px-4 pt-4 no-underline">
+                  {c && <Portrait candidat={c} class="w-20 flex-none" />}
+                  <span class="font-titre pb-4 leading-tight font-bold group-hover:underline">Lire sur {i.media}</span>
+                </a>
+              )}
+              <h2 class="font-titre text-2xl leading-tight font-extrabold tracking-tight">{i.invite}</h2>
+              <p class="leading-snug">
+                {i.emission && `${i.emission}, `}{i.media}. {dateLongue(i.date)}.
+              </p>
+              {liees.map((v) => <a href={`/verifications/${v.id}`}>Un propos vérifié dans cette interview</a>)}
+            </li>
+          );
+        })
+      }
+    </ul>
+  </div>
+</Page>

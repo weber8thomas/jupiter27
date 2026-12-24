@@ -46,14 +46,27 @@ describe('relecture de bout en bout', () => {
     expect(lancer('scripts/valider-contenu.ts', {}, contenu)).toContain('0 problème(s)');
   });
 
-  it('ne construit que les 3 propos relus, même si un oubli a été fusionné', () => {
-    const sortie = join(dossier, 'site');
+  const construire = (nom: string, env: Record<string, string>) => {
+    const sortie = join(dossier, nom);
     execFileSync('node_modules/.bin/astro', ['build', '--config', 'tests/astro.config.essai.mjs'], {
-      env: { ...process.env, CONTENU: contenu, SORTIE: sortie, CACHE: join(dossier, 'cache'), NODE_ENV: 'production', MONTRER_BROUILLONS: 'oui', ASTRO_TELEMETRY_DISABLED: '1' },
+      env: { ...process.env, CONTENU: contenu, SORTIE: sortie, CACHE: join(dossier, `cache-${nom}`), NODE_ENV: 'production', ASTRO_TELEMETRY_DISABLED: '1', ...env },
       stdio: 'pipe',
     });
-    const site = pages(sortie);
+    return sortie;
+  };
+
+  it('ne construit que les 3 propos relus, même si un oubli a été fusionné', () => {
+    const site = pages(construire('site', { MONTRER_BROUILLONS: 'oui' }));
     const publies = [...noms, 'oubli'].filter((n) => site.includes(citation(n)));
     expect(publies.sort()).toEqual([...coches].sort());
+    expect(site).not.toContain('data-bandeau');
+  });
+
+  it('montre le contenu non relu dans la préversion, avec un bandeau sur chaque page', () => {
+    const sortie = construire('preversion', { PREVERSION: 'oui' });
+    expect(pages(sortie)).toContain(citation('oubli'));
+    const html = readdirSync(sortie, { recursive: true, withFileTypes: true }).filter((f) => f.name.endsWith('.html'));
+    expect(html.length).toBeGreaterThan(5);
+    for (const f of html) expect(readFileSync(join(f.parentPath, f.name), 'utf8'), f.name).toContain('Préversion privée');
   });
 });

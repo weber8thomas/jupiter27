@@ -18,9 +18,16 @@ export function publiable<T>(valeur: T): T | undefined {
   return sortie as T;
 }
 
-/** Les brouillons ne s'affichent qu'avec `pnpm dev`, et seulement si on le demande. Aucun build ne les contient. */
-export function montrerBrouillons(env: { PROD: boolean; MONTRER_BROUILLONS?: string | undefined }): boolean {
-  return !env.PROD && env.MONTRER_BROUILLONS === 'oui';
+/**
+ * Deux cas seulement montrent un contenu non relu : `pnpm dev` quand on le demande, et la
+ * préversion privée (`pnpm apercu`), qui porte un bandeau sur chaque page. Le build
+ * normal, celui du site public, ne contient jamais que du contenu relu.
+ *
+ * `DEV` doit valoir exactement `true` : une variable d'environnement du même nom, toujours
+ * un texte, ne peut donc pas ouvrir le verrou.
+ */
+export function montrerBrouillons(env: { DEV: unknown; MONTRER_BROUILLONS?: string | undefined; PREVERSION?: string | undefined }): boolean {
+  return env.PREVERSION === 'oui' || (env.DEV === true && env.MONTRER_BROUILLONS === 'oui');
 }
 
 export function entreesPubliees<T extends { data: object }>(entrees: T[], brouillons = false): T[] {

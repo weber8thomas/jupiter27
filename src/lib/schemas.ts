@@ -1,4 +1,5 @@
 import { z } from 'astro/zod';
+import { BLOCS } from './echiquier';
 
 /**
  * Les règles éditoriales du site, écrites sous forme de schémas.
@@ -137,13 +138,21 @@ export const schemaCandidat = z
     parti: texte(80),
     sigle: texte(12),
     candidature: z.enum(['declaree', 'officielle', 'retiree']),
+    /** Une ou deux phrases neutres : fonctions et parcours, sans qualificatif. */
+    resume: texte(400).optional(),
+    naissance: z.int().min(1930).max(1990).optional(),
+    fonctions: z.array(texte(120)).max(5).default([]),
+    site: adresse.optional(),
+    programme: adresse.optional(),
     echiquier: z.strictObject({
-      /** 0 : le plus à gauche, 10 : le plus à droite. */
-      position: z.number().min(0).max(10),
-      /** Vrai quand aucune enquête ne couvre le parti et que la place vient de la nuance officielle. */
-      estimation: z.boolean(),
+      /** Bloc de la grille des nuances du ministère de l'Intérieur. La place sur l'axe en découle, elle ne se saisit pas. */
+      bloc: z.enum(BLOCS),
+      /** Comment le bloc a été attribué : nuance du parti, ou nuance de la dernière élection de la personne. */
+      regle: texte(300),
       sources: z.array(schemaSource).min(1),
       seDit: z.strictObject({ citation: texte(200), source: schemaSource }).optional(),
+      /** Qui place autrement cette personne ou son parti : contestation, chercheurs, autre classement. */
+      autresLectures: z.array(z.strictObject({ texte: texte(300), source: schemaSource })).max(4).default([]),
     }),
     portrait: z
       .strictObject({ fichier: texte(200), auteurPhoto: texte(120), licence: texte(60), urlPhoto: adresse, methode: z.enum(['script', 'ia']) })
@@ -229,6 +238,8 @@ export const schemaVerification = z
     /** Analyse refaite sans voir le premier verdict. */
     secondAvis: z.strictObject({ verdict: z.enum(VERDICTS), remarque: texte(600).optional() }),
     resume: texte(300),
+    /** Chiffres mis en avant, tels que la source les donne. */
+    chiffres: z.array(z.strictObject({ valeur: texte(24), libelle: texte(160) })).max(4).default([]),
     explication: texte(3000),
     sources: z.array(schemaSource).min(1),
     corrections: z.array(z.strictObject({ date: jour, texte: texte(600) })).default([]),

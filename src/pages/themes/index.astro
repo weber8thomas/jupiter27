@@ -1,0 +1,46 @@
+---
+import Page from '../../layouts/Page.astro';
+import { casePubliee, lireCandidats, lirePositions, lireThemes } from '../../lib/contenu';
+import { typo } from '../../lib/texte';
+
+const themes = await lireThemes();
+const candidats = await lireCandidats();
+const positions = await lirePositions();
+const combien = (cle: string) => candidats.filter((c) => casePubliee(positions, cle, c.id)).length;
+---
+
+<Page titre="Thèmes" description="Les questions de la présidentielle 2027, thème par thème, avec la réponse de chaque candidat.">
+  <div data-filtrable class="flex flex-col gap-10">
+    <section class="flex max-w-3xl flex-col gap-5">
+      <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">{themes.length ? `${themes.length} thèmes, ${themes.length * 6} questions` : 'Les thèmes'}</h1>
+      <p class="text-xl">Les mêmes questions pour tout le monde. Une case reste vide quand aucune réponse n'a été trouvée.</p>
+      <label class="flex flex-col gap-1.5">
+        <span class="font-titre font-bold">Chercher une question</span>
+        <input type="search" data-filtre="texte" placeholder="Smic, nucléaire, loyers…" class="border-bleu bg-carte h-13 w-full border-3 px-4 text-xl" />
+      </label>
+      <p data-vide hidden>Aucune question ne contient ces mots.</p>
+    </section>
+    <div class="columns-1 gap-10 md:columns-2 xl:columns-3">
+      {
+        themes.map((t) => (
+          <section data-groupe class="rubrique mb-9 break-inside-avoid !gap-3">
+            <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">
+              <a href={`/themes/${t.id}`}>{t.nom}</a>
+            </h2>
+            <ul>
+              {t.points.map((p) => (
+                <li data-ligne class="border-filet border-b-2">
+                  <a href={`/themes/${t.id}#${p.id}`} class="text-encre flex items-baseline justify-between gap-4 py-2.5 leading-snug no-underline hover:underline">
+                    <span>{typo(p.titre)}<span class="sr-only"> : {typo(p.question)}</span></span>
+                    <span class="text-encre-douce font-titre flex-none text-base tabular-nums">{combien(`${t.id}/${p.id}`)}<span class="sr-only"> réponses</span></span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+    <p class="text-encre-douce text-base">Le chiffre à droite indique combien de candidats ont une réponse publiée.</p>
+  </div>
+</Page>

@@ -14,15 +14,20 @@ pnpm dev        # site en local
 pnpm check      # types
 pnpm test       # tests
 pnpm build      # contrôle du contenu, puis construction dans dist/
+pnpm e2e        # parcours dans un navigateur et accessibilité, avec des personnes inventées
+pnpm apercu     # préversion privée dans preversion/, avec un bandeau sur chaque page
 ```
 
-`MONTRER_BROUILLONS=oui pnpm dev` affiche aussi les contenus non relus. `pnpm build` ne les contient jamais.
+`MONTRER_BROUILLONS=oui pnpm dev` et `pnpm apercu` affichent aussi les contenus non relus. `pnpm build`, celui du site public, ne les contient jamais.
+
+`CONTENU=/chemin` fait lire le contenu ailleurs que dans `src/content/`. Tant que le dépôt est public, c'est ainsi que l'on travaille sur de vrais textes.
 
 ## Direction graphique
 
 Une risographie en deux encres, définie dans `src/styles/theme.css`.
 
-- La part de rouge et de bleu d'une silhouette vient de sa place sur l'échiquier (`src/lib/echiquier.ts`).
+- L'échiquier a cinq zones égales, une par bloc de la grille des nuances du ministère de l'Intérieur. Personne n'est classé à l'intérieur d'une zone (`src/lib/echiquier.ts`).
+- La part de rouge et de bleu d'un portrait découle de cette zone.
 - Les verdicts restent à l'encre noire : aucun ne doit prendre la teinte d'un camp. Un test le contrôle.
 - Les polices (Bricolage Grotesque et Spectral, licence OFL) sont servies par le site, sans appel à un tiers.
 
@@ -37,6 +42,7 @@ Un fichier YAML par élément, dans `src/content/` :
 | `positions/<theme>/<point>.yaml` | la réponse de chaque candidat à une question |
 | `interviews/<id>.yaml` | média, date, lien, vidéo |
 | `verifications/<date>/<id>.yaml` | un propos vérifié |
+| `portraits/<id>.svg` et `.webp` | portrait en deux encres, crédité dans la fiche |
 
 Les règles sont dans `src/lib/schemas.ts`. Les principales :
 
@@ -45,7 +51,7 @@ Les règles sont dans `src/lib/schemas.ts`. Les principales :
 - une affaire judiciaire a un statut juridique exact, et une source officielle ou deux médias ;
 - un contenu n'est publié que s'il est marqué `relu`, avec un nom et une date.
 
-`pnpm contenu` contrôle tout sans construire le site. `pnpm citations` vérifie que les citations à relire se trouvent mot pour mot dans la page d'origine.
+`pnpm contenu` contrôle tout sans construire le site. `pnpm citations` vérifie que les citations à relire se trouvent mot pour mot dans la page d'origine (il faut `pdftotext` pour les programmes en PDF).
 
 ## Relecture quotidienne
 

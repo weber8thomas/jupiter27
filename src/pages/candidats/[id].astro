@@ -1,0 +1,308 @@
+---
+import BoutonCarnet from '../../components/BoutonCarnet.astro';
+import Echiquier from '../../components/Echiquier.astro';
+import Portrait from '../../components/Portrait.astro';
+import Source from '../../components/Source.astro';
+import Verdict from '../../components/Verdict.astro';
+import Page from '../../layouts/Page.astro';
+import { casePubliee, type FicheCandidat, lireCandidats, lirePositions, lireThemes, lireVerifications } from '../../lib/contenu';
+import type { STATUTS_JURIDIQUES } from '../../lib/schemas';
+import { dateLongue, typo } from '../../lib/texte';
+
+export async function getStaticPaths() {
+  return (await lireCandidats()).map((candidat) => ({ params: { id: candidat.id }, props: { candidat } }));
+}
+interface Props {
+  candidat: FicheCandidat;
+}
+const { candidat: c } = Astro.props;
+const nom = `${c.prenom} ${c.nom}`;
+const themes = await lireThemes();
+const positions = await lirePositions();
+const verifications = (await lireVerifications()).filter((v) => v.candidat === c.id);
+const programme = themes.map((theme) => ({ theme, points: theme.points.map((point) => ({ point, reponse: casePubliee(positions, `${theme.id}/${point.id}`, c.id) })) }));
+const remplis = programme.flatMap((t) => t.points).filter((p) => p.reponse).length;
+const total = themes.length * 6;
+
+const STATUTS: Record<(typeof STATUTS_JURIDIQUES)[number], string> = {
+  enquete_en_cours: 'Enquête en cours',
+  mise_en_examen: 'Mise en examen',
+  renvoi_devant_le_tribunal: 'Procès à venir',
+  classement_sans_suite: 'Classement sans suite',
+  non_lieu: 'Non-lieu',
+  relaxe: 'Relaxe',
+  condamnation_non_definitive: 'Condamnation non définitive',
+  condamnation_definitive: 'Condamnation définitive',
+};
+const VOTES = { pour: 'Pour', contre: 'Contre', abstention: 'Abstention', absence: 'Absence', partage: 'Partagé' };
+const CHAMBRES = { assemblee: 'Assemblée nationale', senat: 'Sénat', parlement_europeen: 'Parlement européen' };
+
+const RUBRIQUES = [
+  ['programme', 'Programme'],
+  ['parcours', 'Parcours et partis'],
+  ['votes', 'Votes clés'],
+  ['changements', 'Changements de position'],
+  ['justice', 'Affaires judiciaires'],
+  ['scores', 'Résultats électoraux'],
+  ['patrimoine', 'Patrimoine et intérêts'],
+  ['equipe', 'Équipe et soutiens'],
+  ['textes', 'Livres et textes'],
+  ['verifications', 'Propos vérifiés'],
+] as const;
+const RIEN = {
+  parcours: 'Le parcours n’est pas encore rempli.',
+  patrimoine: 'Aucune déclaration publique trouvée.',
+  equipe: 'Aucune annonce officielle trouvée.',
+  textes: 'Aucun texte recensé pour l’instant.',
+};
+const listes = [
+  ['parcours', c.parcours],
+  ['patrimoine', c.patrimoine],
+  ['equipe', c.equipe],
+  ['textes', c.textes],
+] as const;
+const nomRubrique = Object.fromEntries(RUBRIQUES);
+const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold tracking-tight';
+---
+
+<Page titre={nom} description={`${nom} (${c.parti}) : programme, parcours, votes, résultats et sources pour la présidentielle 2027.`}>
+  <section class="flex flex-wrap items-end gap-x-11 gap-y-5">
+    <Portrait candidat={c} taille="grand" class="w-[clamp(10rem,42vw,16.5rem)] flex-none" />
+    <div class="flex min-w-0 flex-[1_1_24rem] flex-col gap-4">
+      <h1 class="font-titre text-[clamp(2.9rem,7.4vw,5.8rem)] leading-[0.92] font-extrabold tracking-tight">{nom}</h1>
+      <p class="font-titre text-xl font-bold">{typo(c.parti)}</p>
+      {c.resume && <p class="max-w-[56ch] text-xl leading-normal">{typo(c.resume)}</p>}
+      <div class="flex flex-wrap items-center gap-3">
+        <BoutonCarnet id={c.id} nom={c.nom} />
+        {c.programme && <a href={c.programme} class="px-2 py-2.5">Son programme complet</a>}
+        {c.site && <a href={c.site} class="px-2 py-2.5">Son site</a>}
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="place" class="flex flex-col gap-4">
+    <h2 id="place" class="sr-only">Place sur l'échiquier</h2>
+    <Echiquier ici={c.echiquier.bloc} />
+    <details class="group">
+      <summary class="font-titre py-2 font-bold">Pourquoi cette place, et qui la conteste</summary>
+      <div class="flex max-w-[70ch] flex-col gap-3 pt-2">
+        <p>{typo(c.echiquier.regle)}</p>
+        {
+          c.echiquier.seDit && (
+            <p>
+              Dans ses mots : {typo(`« ${c.echiquier.seDit.citation} »`)} (<a href={c.echiquier.seDit.source.url}>{c.echiquier.seDit.source.editeur}</a>)
+            </p>
+          )
+        }
+        {
+          c.echiquier.autresLectures.map((l) => (
+            <p>
+              {typo(l.texte)} (<a href={l.source.url}>{l.source.editeur}</a>)
+            </p>
+          ))
+        }
+        <ul class="flex flex-col gap-1">{c.echiquier.sources.map((s) => <li><Source source={s} /></li>)}</ul>
+      </div>
+    </details>
+  </section>
+
+  <div class="flex flex-wrap items-start gap-x-10 gap-y-7">
+    <nav data-onglets aria-label="Rubriques de la fiche" class="font-titre grid min-w-0 flex-[1_1_13rem] grid-cols-2 gap-1.5 md:grid-cols-1">
+      {
+        RUBRIQUES.map(([id, titre]) => (
+          <a href={`#${id}`} class="border-bleu bg-carte aria-current:bg-bleu aria-current:text-carte flex min-h-12 items-center border-2 px-3.5 py-1.5 text-base leading-tight font-semibold no-underline">
+            {titre}
+          </a>
+        ))
+      }
+    </nav>
+
+    <div class="cadre flex min-h-[35rem] min-w-0 flex-[999_1_36rem] flex-col gap-12">
+      <section id="programme" class="flex flex-col gap-6">
+        <h2 class={H2}>Programme</h2>
+        <p>
+          {nom} a une réponse publiée sur {remplis} des {total} questions suivies. Les autres restent marquées « rien trouvé », avec la date de recherche.
+        </p>
+        <div>
+          {
+            programme.map(({ theme, points }) => {
+              const n = points.filter((p) => p.reponse).length;
+              return (
+                <details class="border-filet group border-b-2" open={theme.ordre === 1}>
+                  <summary class="font-titre flex items-baseline justify-between gap-4 py-3.5 text-xl leading-tight font-bold [&::-webkit-details-marker]:hidden">
+                    <span class="group-open:underline group-open:underline-offset-4">{theme.nom}</span>
+                    <span class="text-encre-douce flex flex-none items-center gap-3 text-base font-medium">
+                      {n} sur 6
+                      <svg viewBox="0 0 20 20" class="stroke-bleu size-4 fill-none transition-transform group-open:rotate-180" stroke-width="3" aria-hidden="true"><path d="M3 7l7 7 7-7" /></svg>
+                    </span>
+                  </summary>
+                  <dl class="flex flex-col gap-5 pt-1 pb-7">
+                    {points.map(({ point, reponse }) => (
+                      <div class="flex flex-col gap-1">
+                        <dt class="font-semibold">
+                          <a href={`/themes/${theme.id}#${point.id}`} class="text-encre no-underline hover:underline">
+                            {typo(point.titre)}
+                          </a>
+                        </dt>
+                        <dd class:list={['leading-snug', !reponse && 'text-encre-douce']}>
+                          {reponse ? (
+                            <>
+                              {typo(reponse.resume)} <Source source={reponse.sources[0]!} bref />
+                            </>
+                          ) : (
+                            'Rien trouvé à ce stade.'
+                          )}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </details>
+              );
+            })
+          }
+        </div>
+      </section>
+
+      {
+        listes.map(([id, faits]) => (
+          <section id={id} class="flex flex-col gap-6">
+            <h2 class={H2}>{nomRubrique[id]}</h2>
+            {faits.length === 0 && <p>{RIEN[id]}</p>}
+            <ol class="flex flex-col">
+              {faits.map((f, i) => (
+                <li class={id === 'parcours' ? 'flex gap-4 sm:gap-6' : 'border-filet flex flex-col gap-1 border-b-2 py-4'}>
+                  {id === 'parcours' ? (
+                    <>
+                      <span class="font-titre w-[4.6rem] flex-none pt-0.5 text-[1.35rem] leading-tight font-extrabold tracking-tight sm:w-28 sm:text-2xl">{f.date}</span>
+                      <span aria-hidden="true" class="flex w-4 flex-none flex-col items-center">
+                        <span class="border-bleu mt-2 size-3.5 border-3" />
+                        {i < faits.length - 1 && <span class="bg-bleu w-[3px] flex-1" />}
+                      </span>
+                    </>
+                  ) : null}
+                  <div class:list={['flex min-w-0 flex-col gap-0.5', id === 'parcours' && 'pb-6']}>
+                    <strong class="text-xl leading-snug">{typo(f.titre)}</strong>
+                    {id !== 'parcours' && f.date && <span class="text-encre-douce text-base">{f.date}</span>}
+                    {f.detail && <span>{typo(f.detail)}</span>}
+                    <Source source={f.sources[0]!} bref />
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ))
+      }
+
+      <section id="votes" class="flex flex-col gap-6">
+        <h2 class={H2}>Votes clés</h2>
+        {
+          c.votes.length === 0 ? (
+            <p>Aucun vote au Parlement français ou européen retenu : pas de mandat sur la période, ou scrutins pas encore recensés.</p>
+          ) : (
+            <ul class="flex flex-col">
+              {c.votes.map((v) => (
+                <li class="border-filet flex flex-wrap gap-x-6 gap-y-1 border-b-2 py-4">
+                  <strong class="font-titre w-32 text-2xl leading-tight font-extrabold tracking-tight">{VOTES[v.vote]}</strong>
+                  <div class="flex min-w-0 flex-[1_1_18rem] flex-col gap-0.5">
+                    <span class="text-xl leading-snug font-semibold">{typo(v.texte)}</span>
+                    <span class="text-encre-douce text-base">
+                      {CHAMBRES[v.chambre]}, {dateLongue(v.date)}.{v.voteDuGroupe && ` Son groupe : ${VOTES[v.voteDuGroupe].toLowerCase()}.`}
+                    </span>
+                    <a href={v.scrutin} class="py-1 text-base">Voir le scrutin</a>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </section>
+
+      <section id="changements" class="flex flex-col gap-6">
+        <h2 class={H2}>Changements de position</h2>
+        {c.changements.length === 0 && <p>Aucun changement documenté par deux sources datées pour l'instant.</p>}
+        {
+          c.changements.map((x) => (
+            <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
+              <h3 class="text-[1.35rem] leading-snug font-semibold">{typo(x.sujet)}</h3>
+              <div class="grid gap-x-8 gap-y-3 sm:grid-cols-2">
+                {[x.avant, x.apres].map((p) => (
+                  <p>
+                    <strong class="font-titre block text-2xl font-extrabold">{p.annee}</strong>
+                    {typo(p.position)} <Source source={p.source} bref />
+                  </p>
+                ))}
+              </div>
+              {x.explication && <p>{typo(x.explication)}</p>}
+            </article>
+          ))
+        }
+      </section>
+
+      <section id="justice" class="flex flex-col gap-6">
+        <h2 class={H2}>Affaires judiciaires</h2>
+        {
+          c.affaires.length === 0 ? (
+            <p>Aucune procédure visant personnellement {nom} n'a été trouvée dans les sources consultées.</p>
+          ) : (
+            <p>Toute personne mise en cause est présumée innocente tant qu'elle n'est pas condamnée définitivement.</p>
+          )
+        }
+        {
+          c.affaires.map((a) => (
+            <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                <h3 class="text-[1.35rem] leading-snug font-semibold">{typo(a.titre)}</h3>
+                <span class="border-encre font-titre border-2 px-2.5 py-0.5 text-base font-bold">{STATUTS[a.statutJuridique]}</span>
+              </div>
+              <p>{typo(a.resume)}</p>
+              <ul class="flex flex-col gap-1">{a.sources.map((s) => <li><Source source={s} /></li>)}</ul>
+              <p class="text-encre-douce text-base">État contrôlé le {dateLongue(a.controleLe)}.</p>
+            </article>
+          ))
+        }
+      </section>
+
+      <section id="scores" class="flex flex-col gap-6">
+        <h2 class={H2}>Résultats électoraux</h2>
+        {c.resultats.length === 0 && <p>Aucune candidature en son nom trouvée.</p>}
+        <ol class="flex flex-col gap-5">
+          {
+            c.resultats.map((r) => (
+              <li class="flex flex-col gap-1.5">
+                <div class="flex items-baseline justify-between gap-4 leading-snug">
+                  <strong>
+                    {typo(r.scrutin)}, {r.annee}
+                  </strong>
+                  <span class="font-titre flex-none text-2xl font-extrabold tabular-nums">{r.score.toLocaleString('fr-FR')} %</span>
+                </div>
+                <div class="border-bleu h-5 overflow-hidden border-2" aria-hidden="true">
+                  <div class="trame-bleue h-full" style={`width:${r.score}%`} />
+                </div>
+                <span class="text-encre-douce text-base">
+                  {r.tour === '1' ? 'Premier' : 'Second'} tour. <a href={r.sources[0]!.url}>{r.sources[0]!.editeur}</a>
+                </span>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <section id="verifications" class="flex flex-col gap-6">
+        <h2 class={H2}>Propos vérifiés</h2>
+        <p>{verifications.length ? `${verifications.length > 1 ? `${verifications.length} propos vérifiés` : 'Un propos vérifié'}. Un verdict porte sur une phrase, jamais sur une personne.` : 'Aucun propos vérifié pour l’instant.'}</p>
+        <ul>
+          {
+            verifications.map((v) => (
+              <li class="border-filet border-b-2 py-4">
+                <a href={`/verifications/${v.id}`} class="group text-encre flex flex-col items-start gap-2 no-underline">
+                  <Verdict verdict={v.verdict} />
+                  <span class="text-xl leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+    </div>
+  </div>
+</Page>

@@ -37,3 +37,72 @@
     outline-offset: 3px;
   }
 }
+
+@utility trame-bleue {
+  background: radial-gradient(var(--color-bleu) 2.4px, transparent 2.8px) 0 0 / 6px 6px;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 1.5rem;
+  }
+  a {
+    color: var(--color-bleu);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 4px;
+  }
+  a:hover {
+    color: #b0231b;
+  }
+  summary {
+    cursor: pointer;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+@layer components {
+  .bouton {
+    @apply font-titre border-bleu bg-carte text-bleu inline-flex min-h-12 cursor-pointer items-center justify-center border-3 px-5 text-[1.05rem] leading-tight font-bold no-underline;
+  }
+  .bouton:hover {
+    @apply bg-bleu/12 text-bleu;
+  }
+  .bouton-plein {
+    @apply bg-bleu text-carte;
+  }
+  .bouton-plein:hover {
+    @apply bg-encre text-carte;
+  }
+  .bouton[aria-pressed='true'],
+  .bouton[aria-current] {
+    @apply bg-bleu text-carte;
+  }
+  .cadre {
+    @apply bg-carte border-bleu border-2 p-[clamp(1.1rem,2.8vw,2.2rem)];
+  }
+  .rubrique {
+    @apply border-bleu flex flex-col gap-5 border-t-4 pt-5;
+  }
+}
+
+@utility trame-ciel {
+  background: radial-gradient(var(--color-filet) 1.4px, transparent 1.7px) 0 0 / 7px 7px;
+}
+
+@layer components {
+  /* Une colonne par candidat dès que la place le permet, sinon les réponses s'empilent. */
+  .colonnes {
+    display: grid;
+    gap: 1.25rem 1.5rem;
+  }
+  @media (width >= 48rem) {
+    .colonnes {
+      grid-template-columns: repeat(var(--colonnes), minmax(0, 1fr));
+    }
+  }
+}

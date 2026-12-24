@@ -1,45 +1,174 @@
 ---
+import Portrait from '../components/Portrait.astro';
 import Silhouette from '../components/Silhouette.astro';
+import Source from '../components/Source.astro';
+import Titre from '../components/Titre.astro';
 import Verdict from '../components/Verdict.astro';
 import Page from '../layouts/Page.astro';
-import { joursAvantVote } from '../lib/calendrier';
-import { lire } from '../lib/contenu';
+import { ECHEANCES, joursAvantVote } from '../lib/calendrier';
+import { casePubliee, lireCandidats, lirePositions, lireThemes, lireVerifications } from '../lib/contenu';
+import { duels } from '../lib/duels';
+import { BLOCS } from '../lib/echiquier';
+import { dateCourte, dateLongue, typo } from '../lib/texte';
 
-const vote = joursAvantVote(new Date());
-const verifications = (await lire('verifications')).sort((a, b) => b.data.date.localeCompare(a.data.date));
+const maintenant = new Date();
+const vote = joursAvantVote(maintenant);
+const aujourdhui = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'full', timeZone: 'Europe/Paris' }).format(maintenant);
+const candidats = await lireCandidats();
+const themes = await lireThemes();
+const positions = await lirePositions();
+const [une, ...suite] = await lireVerifications();
+const autres = suite.filter((v) => v.date === une?.date).slice(0, 4);
+const faces = duels(themes, positions, candidats);
+const auteur = une && candidats.find((c) => c.id === une.candidat);
 ---
 
-<Page titre="Le Carnet 27" description="Présidentielle 2027 : comparer les programmes et vérifier les propos des candidats.">
-  <main class="flex flex-col gap-10">
-    <section class="flex max-w-2xl flex-col gap-4">
-      <h1 class="font-titre text-[clamp(2.4rem,5vw,4rem)] leading-none font-extrabold tracking-tight">Site en préparation</h1>
-      <p class="text-xl">Il permettra de comparer les programmes point par point et de vérifier les propos des candidats, sources à l'appui.</p>
-      {vote && <p class="font-titre font-bold">{vote.tour === 1 ? 'Premier' : 'Second'} tour dans {vote.jours} jours.</p>}
-    </section>
+<Page une titre="Le Carnet 27" description="Présidentielle 2027 : comparer les programmes et vérifier les propos des candidats.">
+  <p slot="date" class="font-titre py-2.5 text-base font-bold first-letter:uppercase">
+    {aujourdhui}.{vote && ` ${vote.tour === 1 ? 'Premier' : 'Second'} tour dans ${vote.jours} jours.`}
+  </p>
 
-    <section class="border-bleu flex flex-col gap-4 border-t-4 pt-5">
-      <h2 class="font-titre text-4xl leading-none font-extrabold tracking-tight">Deux encres pour l'échiquier</h2>
-      <p>Plus de rouge, plus à gauche. Plus de bleu, plus à droite.</p>
-      <div class="flex max-w-xl gap-3">
-        {[0, 2.5, 5, 7.5, 10].map((position) => <Silhouette id={`p${position * 10}`} position={position} class="min-w-0 flex-1" />)}
-      </div>
-    </section>
+  {
+    !une && (
+      <section class="flex max-w-2xl flex-col gap-4">
+        <h1 class="font-titre text-[clamp(2.4rem,5vw,4rem)] leading-none font-extrabold tracking-tight">{candidats.length ? 'Comparer avant de choisir' : 'Site en préparation'}</h1>
+        <p class="text-xl">Comparer les programmes point par point, et vérifier les propos des candidats, sources à l'appui.</p>
+      </section>
+    )
+  }
 
+  {
+    une && (
+      <section class="flex flex-wrap items-center gap-x-12 gap-y-7">
+        <div class="flex min-w-0 flex-[3_1_30rem] flex-col items-start gap-5">
+          <p class="text-[2.5rem]">
+            <Verdict verdict={une.verdict} />
+          </p>
+          <h1 class="font-titre text-[clamp(2.1rem,4.6vw,3.9rem)] leading-[1.02] font-extrabold tracking-tight text-balance">{typo(`« ${une.citation} »`)}</h1>
+          <p class="text-encre-douce">
+            {une.auteur}, {dateLongue(une.date)}
+          </p>
+          <p class="max-w-[34em] text-[1.35rem] leading-normal">{typo(une.resume)}</p>
+          <a href={`/verifications/${une.id}`} class="bouton bouton-plein">Lire la vérification</a>
+        </div>
+        {auteur && <Portrait candidat={auteur} taille="grand" class="mx-auto w-full max-w-[23rem] flex-[2_1_18rem]" />}
+      </section>
+    )
+  }
+
+  <section class="rubrique">
+    <Titre suite={candidats.length ? { href: '/candidats', texte: 'Toutes les fiches' } : undefined}>{candidats.length === 12 ? 'Douze candidats, deux encres' : "Deux encres pour l'échiquier"}</Titre>
+    <p class="-mt-2">Plus de rouge, plus à gauche. Plus de bleu, plus à droite.</p>
     {
-      verifications.length > 0 && (
-        <section class="border-bleu flex flex-col gap-2 border-t-4 pt-5">
-          <h2 class="font-titre text-4xl leading-none font-extrabold tracking-tight">Vérifications</h2>
-          <ul>
-            {verifications.map(({ data }) => (
-              <li class="border-filet flex flex-col items-start gap-2 border-b-2 py-5">
-                <p class="text-2xl"><Verdict verdict={data.verdict} /></p>
-                <p class="text-2xl leading-tight font-semibold">« {data.citation} »</p>
-                <p>{data.resume}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
+      candidats.length ? (
+        <ul class="grid grid-cols-3 gap-x-2 gap-y-5 min-[480px]:grid-cols-4 md:grid-cols-6 xl:grid-cols-12">
+          {candidats.map((c) => (
+            <li>
+              <a href={`/candidats/${c.id}`} class="text-encre font-titre flex flex-col gap-2 text-center text-[0.95rem] leading-tight font-bold no-underline hover:underline">
+                <Portrait candidat={c} class="w-full" />
+                {c.nom}
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <div class="flex max-w-xl gap-3">
+          {BLOCS.map((bloc) => (
+            <Silhouette id={bloc} bloc={bloc} class="min-w-0 flex-1" />
+          ))}
+        </div>
       )
     }
-  </main>
+  </section>
+
+  {
+    (autres.length > 0 || faces.length > 0) && (
+      <div class="flex flex-wrap gap-x-12 gap-y-10">
+        {autres.length > 0 && (
+          <section class="rubrique min-w-0 flex-[3_1_30rem] !gap-2">
+            <Titre suite={{ href: '/verifications', texte: 'Toutes les vérifications' }}>Aussi vérifié</Titre>
+            <ul>
+              {autres.map((v) => (
+                <li class="border-filet border-b-2">
+                  <a href={`/verifications/${v.id}`} class="group text-encre flex flex-wrap gap-x-6 gap-y-2 py-4 no-underline">
+                    <span class="w-48 text-[1.15rem]">
+                      <Verdict verdict={v.verdict} />
+                    </span>
+                    <span class="flex min-w-0 flex-[1_1_18rem] flex-col gap-1">
+                      <span class="text-[1.35rem] leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
+                      <span class="text-encre-douce text-base">{v.auteur}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {faces.length > 0 && (
+          <section class="rubrique min-w-0 flex-[2_1_20rem]">
+            {faces.map(({ theme, point, camps }, i) => (
+              <div data-face hidden={i > 0} class="flex flex-col gap-5">
+                <Titre>{typo(point.titre)}</Titre>
+                <p class="-mt-2">{typo(point.question)}</p>
+                <div class="grid grid-cols-2 gap-5">
+                  {camps.map((c) => {
+                    const p = casePubliee(positions, `${theme.id}/${point.id}`, c.id)!;
+                    return (
+                      <div class="flex min-w-0 flex-col gap-2">
+                        <Portrait candidat={c} class="w-28" />
+                        <a href={`/candidats/${c.id}`} class="text-encre font-titre text-xl leading-tight font-bold no-underline hover:underline">{c.nom}</a>
+                        <p class="leading-snug">{typo(p.resume)}</p>
+                        <Source source={p.sources[0]!} bref />
+                      </div>
+                    );
+                  })}
+                </div>
+                <a href={`/themes/${theme.id}#${point.id}`} class="bouton self-start">Toutes les réponses</a>
+              </div>
+            ))}
+            {faces.length > 1 && (
+              <button type="button" data-suivant class="bouton bouton-plein self-start">
+                Un autre sujet
+              </button>
+            )}
+          </section>
+        )}
+      </div>
+    )
+  }
+
+  {
+    themes.length > 0 && (
+      <section class="rubrique">
+        <Titre suite={{ href: '/themes', texte: 'Chercher une question' }}>Par thème</Titre>
+        <ul class="border-bleu grid border-2 sm:grid-cols-2 lg:grid-cols-3">
+          {themes.map((t) => (
+            <li class="outline-bleu outline-1">
+              <a href={`/themes/${t.id}`} class="bg-carte hover:bg-bleu hover:text-carte flex h-full flex-col gap-1 p-5 no-underline">
+                <strong class="font-titre text-2xl leading-tight">{t.nom}</strong>
+                <span class="text-base leading-snug">{t.points.slice(0, 3).map((p) => p.titre).join(', ')}…</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <section class="rubrique">
+    <Titre>Les dates qui comptent</Titre>
+    <ol class="grid grid-cols-[repeat(auto-fit,minmax(9rem,1fr))] gap-x-4 gap-y-5">
+      {
+        ECHEANCES.map((e) => (
+          <li class:list={['flex flex-col gap-0.5 border-t-6 pt-2', e.calcule ? 'border-bleu' : 'border-rouge']}>
+            <strong class="font-titre text-[1.6rem] leading-tight font-extrabold tracking-tight">{dateCourte(e.date)}</strong>
+            <span class="leading-tight">{e.titre}</span>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="text-encre-douce text-base">
+      Dates des deux tours : <a href="https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1">communiqué de l'Élysée du 23 décembre 2026</a>. Certains territoires d'outre-mer votent la veille. Les trois autres dates sont calculées à partir des règles habituelles et seront confirmées par décret.
+    </p>
+  </section>
 </Page>

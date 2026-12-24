@@ -1,0 +1,76 @@
+---
+import Echiquier from '../components/Echiquier.astro';
+import Page from '../layouts/Page.astro';
+import { VERDICTS } from '../lib/schemas';
+import { NOMS_VERDICTS, SENS_VERDICTS } from '../lib/verdicts';
+
+const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight';
+---
+
+<Page titre="Méthode" description="Comment Le Carnet 27 choisit, vérifie et présente ses informations.">
+  <section class="flex max-w-3xl flex-col gap-5">
+    <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Comment ce carnet est fait</h1>
+    <p class="text-xl">Une intelligence artificielle prépare les textes à partir de sources publiques. Une personne les relit avant toute mise en ligne publique. Voici les règles.</p>
+  </section>
+
+  <section class="rubrique">
+    <h2 class={H2}>Les programmes</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      <p>Tous les candidats reçoivent les mêmes questions : 15 thèmes, 6 questions par thème. Une question ne suggère pas de réponse.</p>
+      <p>Chaque réponse porte la phrase d'origine et le lien vers la page où elle se trouve. Un contrôle automatique vérifie que cette phrase y figure mot pour mot. Seules comptent les positions prises pour 2027 : les programmes de 2022 n'entrent pas dans la comparaison.</p>
+      <p>Quand rien n'est trouvé, la case le dit. Nous ne déduisons jamais une position du parti ou du camp d'une personne.</p>
+      <p>Pour la vue d'ensemble, les réponses voisines sont rangées dans un même groupe, sous une étiquette qui décrit la mesure. Ce rangement est un choix de notre part. Le texte de chaque réponse reste toujours lisible à côté.</p>
+      <p>Les candidats suivis sont douze pour commencer. Les autres personnes inscrites sur la liste officielle seront ajoutées dès sa publication.</p>
+    </div>
+  </section>
+
+  <section class="rubrique">
+    <h2 class={H2}>L'échiquier et ses couleurs</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      <p>La place d'une personne vient de la grille des nuances politiques du ministère de l'Intérieur, dans ses circulaires de 2026. Cette grille range les partis en blocs. Nous en tirons cinq zones égales, sans classer personne à l'intérieur d'une zone.</p>
+      <p>Quand le parti n'est pas dans la grille, nous prenons la nuance officielle de la dernière élection de la personne, ou à défaut la façon dont elle se situe elle-même. La fiche dit quelle règle a servi, et qui conteste ce classement.</p>
+      <p>La couleur découle de la zone, par calcul : plus de rouge à gauche, plus de bleu à droite.</p>
+    </div>
+    <Echiquier />
+  </section>
+
+  <section class="rubrique">
+    <h2 class={H2}>Les vérifications</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      <p>Nous choisissons des phrases qui portent sur un fait : un chiffre, une date, une comparaison. Jamais une opinion ni une promesse. Un compteur sur 14 jours signale un candidat trop ou trop peu vérifié.</p>
+      <p>Chaque verdict s'appuie sur deux sources indépendantes au moins, dont une officielle. Une seconde analyse est faite sans connaître le premier verdict, et tout écart est signalé.</p>
+      <p>En cas d'hésitation entre deux verdicts, nous retenons le plus favorable à la personne et expliquons la nuance.</p>
+    </div>
+    <dl class="flex max-w-3xl flex-col gap-2">
+      {
+        VERDICTS.map((v) => (
+          <div class="flex flex-wrap gap-x-4">
+            <dt class="font-titre text-noir w-32 font-extrabold">{NOMS_VERDICTS[v]}</dt>
+            <dd class="min-w-0 flex-[1_1_16rem]">{SENS_VERDICTS[v]}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section class="rubrique">
+    <h2 class={H2}>Les affaires judiciaires</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      <p>Nous ne citons que des procédures visant personnellement un candidat, avec leur état exact et la date du contrôle. Il faut une source officielle ou deux médias différents. Une relaxe ou un non-lieu s'écrit aussi clairement qu'une condamnation.</p>
+      <p>Toute personne mise en cause est présumée innocente tant qu'elle n'est pas condamnée définitivement.</p>
+    </div>
+  </section>
+
+  <section class="rubrique">
+    <h2 class={H2}>Votre vie privée</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      <p>« Mon carnet » reste dans votre navigateur. Il n'est envoyé à personne. Le site n'a ni compte, ni publicité, ni mesure d'audience.</p>
+      <p>Une vidéo ne contacte YouTube qu'après votre clic.</p>
+    </div>
+  </section>
+
+  <section class="rubrique">
+    <h2 class={H2}>Les jours de vote</h2>
+    <p class="max-w-[68ch]">De la veille de chaque tour, à minuit, jusqu'à 20 h le dimanche, aucun contenu nouveau n'est mis en ligne.</p>
+  </section>
+</Page>

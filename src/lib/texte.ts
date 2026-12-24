@@ -1,0 +1,18 @@
+/** Espaces insécables à la française, pour qu'un signe ou une unité ne passe jamais seul à la ligne. */
+export const typo = (texte: string) =>
+  texte
+    .replace(/« ?/g, '«\u00a0')
+    .replace(/ ?»/g, '\u00a0»')
+    .replace(/ ([?!;:%€])/g, '\u00a0$1')
+    .replace(/(\d) (\d{3})(?!\d)/g, '$1\u00a0$2')
+    .replace(/(\d) (milliards?|millions?|euros|ans|mois|heures|points?)(?!\p{L})/gu, '$1\u00a0$2');
+
+const format = (options: Intl.DateTimeFormatOptions) => {
+  const f = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', ...options });
+  return (jour: string) => f.format(new Date(`${jour}T00:00:00Z`)).replace(/^1 /, '1er ');
+};
+export const dateLongue = format({ day: 'numeric', month: 'long', year: 'numeric' });
+export const dateCourte = format({ day: 'numeric', month: 'long' });
+
+export const nombre = (n: number) => n.toLocaleString('fr-FR');
+export const pluriel = (n: number, mot: string) => `${nombre(n)} ${mot}${n > 1 ? 's' : ''}`;

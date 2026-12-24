@@ -1,0 +1,12 @@
+---
+/** Titre de rubrique, avec un lien facultatif vers la suite. */
+interface Props {
+  suite?: { href: string; texte: string };
+}
+const { suite } = Astro.props;
+---
+
+<div class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1">
+  <h2 class="font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight"><slot /></h2>
+  {suite && <a href={suite.href} class="font-titre py-2 font-bold">{suite.texte}</a>}
+</div>

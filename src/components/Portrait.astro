@@ -1,0 +1,23 @@
+---
+import type { FicheCandidat } from '../lib/contenu';
+import { casePortrait } from '../lib/portraits';
+import Silhouette from './Silhouette.astro';
+
+/** Le portrait en deux encres, ou le buste tant qu'il n'existe pas. Le nom est toujours écrit à côté : l'image est décorative. */
+interface Props {
+  candidat: FicheCandidat;
+  /** `grand` charge le dessin vectoriel, `petit` une image légère. */
+  taille?: 'petit' | 'grand';
+  class?: string;
+}
+const { candidat, taille = 'petit', class: classe } = Astro.props;
+const fichier = candidat.portrait && casePortrait(candidat.id);
+---
+
+{
+  fichier ? (
+    <img src={`/portraits/${candidat.id}.${taille === 'grand' ? 'svg' : 'webp'}`} alt="" width="300" height="400" loading={taille === 'grand' ? 'eager' : 'lazy'} decoding="async" class:list={['block aspect-3/4 object-contain object-bottom', classe]} />
+  ) : (
+    <Silhouette id={`s-${candidat.id}-${Math.random().toString(36).slice(2, 7)}`} bloc={candidat.echiquier.bloc} alt="" class={`aspect-3/4 ${classe ?? ''}`} />
+  )
+}

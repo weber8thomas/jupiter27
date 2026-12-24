@@ -27,7 +27,7 @@ export const candidat = (ajout: Partial<z.input<typeof schemaCandidat>> = {}): z
   parti: 'Parti Témoin',
   sigle: 'PT',
   candidature: 'declaree',
-  echiquier: { position: 5.4, estimation: false, sources: [primaire] },
+  echiquier: { bloc: 'centre', regle: 'Nuance fictive', sources: [primaire] },
   statut: 'relu',
   relecture: { par: 'relectrice', le: '2027-01-05' },
   ...ajout,

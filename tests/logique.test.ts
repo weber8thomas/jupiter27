@@ -1,8 +1,11 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { enReserve, joursAvantVote } from '../src/lib/calendrier';
+import { ECHEANCES, enReserve, joursAvantVote } from '../src/lib/calendrier';
 import { citationPresente } from '../src/lib/citations';
-import { parts, rayonPoint } from '../src/lib/echiquier';
+import { BLOCS, parts, position, rayonPoint } from '../src/lib/echiquier';
+import { accord, ecrireEtat, lireEtat } from '../src/lib/etat-comparer';
+import { relativiser, relativiserCss } from '../src/lib/exporter';
+import { typo } from '../src/lib/texte';
 import { equilibre } from '../src/lib/equite';
 import { entreesPubliees, montrerBrouillons, publiable } from '../src/lib/publication';
 import { lireLignes, marquerRelu } from '../src/lib/relecture';
@@ -20,9 +23,11 @@ describe('publication', () => {
     expect(publiable({ a: 0, b: '', c: false, d: null })).toEqual({ a: 0, b: '', c: false, d: null });
   });
   it('ne montre jamais les brouillons en production', () => {
-    expect(montrerBrouillons({ PROD: true, MONTRER_BROUILLONS: 'oui' })).toBe(false);
-    expect(montrerBrouillons({ PROD: false })).toBe(false);
-    expect(montrerBrouillons({ PROD: false, MONTRER_BROUILLONS: 'oui' })).toBe(true);
+    expect(montrerBrouillons({ DEV: false, MONTRER_BROUILLONS: 'oui' })).toBe(false);
+    expect(montrerBrouillons({ DEV: true })).toBe(false);
+    expect(montrerBrouillons({ DEV: true, MONTRER_BROUILLONS: 'oui' })).toBe(true);
+    expect(montrerBrouillons({ DEV: 'true', MONTRER_BROUILLONS: 'oui' })).toBe(false);
+    expect(montrerBrouillons({ DEV: false, PREVERSION: 'oui' })).toBe(true);
   });
 });
 
@@ -68,16 +73,19 @@ describe('citations', () => {
 
 describe('calendrier', () => {
   it('compte les jours à l’heure de Paris', () => {
-    expect(joursAvantVote(new Date('2026-12-24T12:00:00Z'))).toEqual({ tour: 1, jours: 115 });
-    expect(joursAvantVote(new Date('2027-04-17T22:30:00Z'))).toEqual({ tour: 1, jours: 0 });
-    expect(joursAvantVote(new Date('2027-04-19T08:00:00Z'))).toEqual({ tour: 2, jours: 13 });
-    expect(joursAvantVote(new Date('2027-05-03T08:00:00Z'))).toBeNull();
+    expect(joursAvantVote(new Date('2026-12-24T12:00:00Z'))).toEqual({ tour: 1, jours: 108 });
+    expect(joursAvantVote(new Date('2027-04-10T22:30:00Z'))).toEqual({ tour: 1, jours: 0 });
+    expect(joursAvantVote(new Date('2027-04-12T08:00:00Z'))).toEqual({ tour: 2, jours: 13 });
+    expect(joursAvantVote(new Date('2027-04-26T08:00:00Z'))).toBeNull();
+  });
+  it('déduit les échéances du premier tour', () => {
+    expect(ECHEANCES.map((e) => e.date)).toEqual(['2027-03-05', '2027-03-19', '2027-03-29', '2027-04-11', '2027-04-25']);
   });
   it('bloque les nouveautés de vendredi minuit à dimanche 20 h', () => {
-    expect(enReserve(new Date('2027-04-16T21:59:00Z'))).toBe(false);
-    expect(enReserve(new Date('2027-04-16T22:00:00Z'))).toBe(true);
-    expect(enReserve(new Date('2027-04-18T17:59:00Z'))).toBe(true);
-    expect(enReserve(new Date('2027-04-18T18:00:00Z'))).toBe(false);
+    expect(enReserve(new Date('2027-04-09T21:59:00Z'))).toBe(false);
+    expect(enReserve(new Date('2027-04-09T22:00:00Z'))).toBe(true);
+    expect(enReserve(new Date('2027-04-11T17:59:00Z'))).toBe(true);
+    expect(enReserve(new Date('2027-04-11T18:00:00Z'))).toBe(false);
   });
 });
 
@@ -93,6 +101,9 @@ describe('équité', () => {
 });
 
 describe('échiquier', () => {
+  it('place chaque bloc au milieu d’une zone égale, sans départager personne à l’intérieur', () => {
+    expect(BLOCS.map(position)).toEqual([1, 3, 5, 7, 9]);
+  });
   it('mélange les deux encres selon la place et borne les valeurs', () => {
     expect(parts(0)).toEqual({ rouge: 1, bleu: 0 });
     expect(parts(5)).toEqual({ rouge: 0.5, bleu: 0.5 });
@@ -110,5 +121,40 @@ describe('échiquier', () => {
   });
   it('ne donne jamais à un verdict l’encre d’un camp', () => {
     expect(readFileSync('src/components/Verdict.astro', 'utf8')).not.toMatch(/rouge|bleu|text-encre|#[0-9a-f]{3}/i);
+  });
+});
+
+describe('état de la page Comparer', () => {
+  const reperes = { themes: [{ id: 'sante', points: [{ id: 'a' }, { id: 'b' }] }, { id: 'impots-dette', points: [{ id: 'c' }] }], candidats: ['un', 'deux', 'trois', 'quatre', 'cinq'].map((id) => ({ id })) };
+  it('fait l’aller-retour avec l’adresse', () => {
+    for (const ancre of ['#impots-dette--un--deux', '#sante--point--b']) expect(ecrireEtat(lireEtat(ancre, reperes))).toBe(ancre);
+  });
+  it('ignore ce qu’il ne connaît pas, les doublons et le cinquième nom', () => {
+    expect(lireEtat('#sante--un--un--inconnu--deux--trois--quatre--cinq', reperes).choix).toEqual(['un', 'deux', 'trois', 'quatre']);
+    expect(lireEtat('#<script>--x', reperes)).toEqual({ theme: 'sante', point: 'a', choix: [], vue: 'tous' });
+  });
+  it('reprend le carnet quand l’adresse ne dit rien', () => {
+    expect(lireEtat('', reperes, ['deux', 'un'])).toMatchObject({ choix: ['deux', 'un'], vue: 'cote' });
+  });
+  it('ne parle d’accord que si tout le monde a répondu', () => {
+    expect([accord(['x', 'x']), accord(['x', 'y', undefined]), accord(['x', undefined]), accord([undefined, undefined])]).toEqual(['proches', 'differentes', 'incomplet', 'incomplet']);
+  });
+});
+
+describe('préversion', () => {
+  it('rend les liens relatifs depuis n’importe quel dossier', () => {
+    const page = '<html data-racine="/" data-ext=""><a href="/">x</a><a href="/themes/sante#a">x</a><a href="https://a.example/b">x</a><img src="/portraits/un.webp"><i component-url="/_astro/c.js"></i>';
+    expect(relativiser(page, 'candidats/un.html')).toBe('<html data-racine="../" data-ext=".html" data-video="lien"><a href="../index.html">x</a><a href="../themes/sante.html#a">x</a><a href="https://a.example/b">x</a><img src="../portraits/un.webp"><i component-url="../_astro/c.js"></i>');
+    expect(relativiser(page, 'comparer.html')).toContain('data-racine="" data-ext=".html"');
+    expect(relativiser(page, 'comparer.html')).toContain('component-url="./_astro/c.js"');
+  });
+  it('trouve les polices à côté de la feuille de style', () => {
+    expect(relativiserCss('src:url(/_astro/a.woff2)')).toBe('src:url(./a.woff2)');
+  });
+});
+
+describe('typographie', () => {
+  it('garde un signe ou une unité avec son mot', () => {
+    expect(typo('« Oui » : 20 % et 1 200 euros ?')).toBe('«\u00a0Oui\u00a0»\u00a0: 20\u00a0% et 1\u00a0200\u00a0euros\u00a0?');
   });
 });
