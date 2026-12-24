@@ -43,7 +43,7 @@ Lance un agent neuf qui reçoit seulement la citation, l'auteur, la date et la p
 - `resume` répond en une ou deux phrases. `explication` tient en trois à cinq courts paragraphes : ce qui est dit, ce que montrent les données, ce qui manque.
 - Phrases courtes, aucun adjectif de jugement, mêmes tournures pour tous les bords.
 - `statut: a_relire`. N'écris jamais `relu` : seule la relecture d'une personne le fait.
-- Une vidéo n'est ajoutée que si elle vient de la chaîne du média et que `https://www.youtube.com/oembed` répond.
+- Une vidéo n'est ajoutée que si elle vient de la chaîne du média, ou à défaut de celle de la personne interviewée, et que `https://www.youtube.com/oembed` répond.
 
 ## 5. Contrôler et proposer
 
