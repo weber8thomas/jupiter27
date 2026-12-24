@@ -46,7 +46,7 @@ const auteur = une && candidats.find((c) => c.id === une.candidat);
           </p>
           <h1 class="font-titre text-[clamp(2.1rem,4.6vw,3.9rem)] leading-[1.02] font-extrabold tracking-tight text-balance">{typo(`« ${une.citation} »`)}</h1>
           <p class="text-encre-douce">
-            {une.auteur}, {dateLongue(une.date)}
+            {[une.auteur, une.media, dateLongue(une.dit)].filter(Boolean).join(', ')}
           </p>
           <p class="max-w-[34em] text-[1.35rem] leading-normal">{typo(une.resume)}</p>
           <a href={`/verifications/${une.id}`} class="bouton bouton-plein">Lire la vérification</a>
@@ -96,7 +96,7 @@ const auteur = une && candidats.find((c) => c.id === une.candidat);
                     </span>
                     <span class="flex min-w-0 flex-[1_1_18rem] flex-col gap-1">
                       <span class="text-[1.35rem] leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                      <span class="text-encre-douce text-base">{v.auteur}</span>
+                      <span class="text-encre-douce text-base">{[v.auteur, v.media, dateCourte(v.dit)].filter(Boolean).join(', ')}</span>
                     </span>
                   </a>
                 </li>

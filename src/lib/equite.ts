@@ -21,3 +21,7 @@ export function equilibre(verifications: { candidat: string; date: string }[], c
     return { candidat, nombre, signal };
   });
 }
+
+type AOrdonner = { id: string; date: string; dit: string };
+/** Les plus récentes d'abord ; le même jour, le propos le plus récent d'abord. Le verdict ne compte jamais dans l'ordre. */
+export const ordreVerifications = (a: AOrdonner, b: AOrdonner) => b.date.localeCompare(a.date) || b.dit.localeCompare(a.dit) || a.id.localeCompare(b.id);

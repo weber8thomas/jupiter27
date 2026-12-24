@@ -6,7 +6,7 @@ import { BLOCS, parts, position, rayonPoint } from '../src/lib/echiquier';
 import { accord, ecrireEtat, lireEtat } from '../src/lib/etat-comparer';
 import { relativiser, relativiserCss } from '../src/lib/exporter';
 import { typo } from '../src/lib/texte';
-import { equilibre } from '../src/lib/equite';
+import { equilibre, ordreVerifications } from '../src/lib/equite';
 import { entreesPubliees, montrerBrouillons, publiable } from '../src/lib/publication';
 import { lireLignes, marquerRelu } from '../src/lib/relecture';
 
@@ -97,6 +97,11 @@ describe('équité', () => {
   });
   it('ne compte que les 14 derniers jours', () => {
     expect(equilibre([...v('a', 1, '2026-12-27'), ...v('a', 1, '2026-12-28')], ['a'], '2027-01-10')[0]!.nombre).toBe(1);
+  });
+  it('met à la une le propos le plus récent, sans regarder l’ordre alphabétique', () => {
+    const f = (id: string, date: string, dit: string) => ({ id, date, dit });
+    const liste = [f('a', '2027-01-10', '2027-01-07'), f('z', '2027-01-10', '2027-01-09'), f('b', '2027-01-09', '2027-01-09')];
+    expect(liste.sort(ordreVerifications).map((x) => x.id)).toEqual(['z', 'a', 'b']);
   });
 });
 

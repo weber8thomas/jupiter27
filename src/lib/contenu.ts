@@ -1,6 +1,8 @@
 import { type CollectionKey, getCollection } from 'astro:content';
 import { BLOCS } from './echiquier';
+import { ordreVerifications } from './equite';
 import { entreesPubliees, montrerBrouillons } from './publication';
+import { typo } from './texte';
 
 export const PREVERSION = process.env['PREVERSION'] === 'oui';
 const brouillons = montrerBrouillons({ DEV: import.meta.env.DEV, MONTRER_BROUILLONS: process.env['MONTRER_BROUILLONS'], PREVERSION: process.env['PREVERSION'] });
@@ -21,15 +23,21 @@ export async function lireCandidats() {
 export type FicheCandidat = Awaited<ReturnType<typeof lireCandidats>>[number];
 
 export async function lireThemes() {
-  return (await lire('themes')).map(({ id, data }) => ({ id, ...data })).sort((a, b) => a.ordre - b.ordre);
+  return (await lire('themes'))
+    .map(({ id, data }) => ({ id, ...data, nom: typo(data.nom), points: data.points.map((p) => ({ ...p, titre: typo(p.titre), question: typo(p.question) })) }))
+    .sort((a, b) => a.ordre - b.ordre);
 }
 export type FicheTheme = Awaited<ReturnType<typeof lireThemes>>[number];
 
-/** Les plus récentes d'abord ; le même jour, par ordre d'identifiant. */
 export async function lireVerifications() {
+  const interviews = new Map((await lire('interviews')).map(({ id, data }) => [id, data]));
   return (await lire('verifications'))
-    .map(({ id, data }) => ({ id, ...data }))
-    .sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+    .map(({ id, data }) => {
+      const interview = data.interview ? interviews.get(data.interview) : undefined;
+      /** Où et quand la phrase a été dite. */
+      return { id, ...data, dit: interview?.date ?? data.date, media: interview?.media };
+    })
+    .sort(ordreVerifications);
 }
 export type FicheVerification = Awaited<ReturnType<typeof lireVerifications>>[number];
 
