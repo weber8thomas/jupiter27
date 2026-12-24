@@ -101,6 +101,7 @@ export const schemaPosition = z
 
 export const STATUTS_JURIDIQUES = [
   'enquete_en_cours',
+  'temoin_assiste',
   'mise_en_examen',
   'renvoi_devant_le_tribunal',
   'classement_sans_suite',

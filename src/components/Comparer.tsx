@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Reponse, Tableau } from '../lib/comparer';
-import { accord, type Etat, ecrireEtat, lireEtat, MAX_CHOIX } from '../lib/etat-comparer';
+import { accord, type Etat, ecrireEtat, lireEtat } from '../lib/etat-comparer';
 import { typo } from '../lib/texte';
 import { basculer, ecrireCarnet, lien as lienClient, lireCarnet } from '../scripts/carnet';
 
@@ -119,7 +119,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
   return (
     <div className="flex flex-col gap-8">
       <fieldset className="flex flex-col gap-3">
-        <legend className="mb-3 text-xl">Choisissez de deux à {MAX_CHOIX} candidats, ou regardez tout le monde sur un point.</legend>
+        <legend className="mb-3 text-xl">Choisissez de deux à quatre candidats, ou regardez tout le monde sur un point.</legend>
         <div className="grid grid-cols-4 gap-1.5 md:grid-cols-6 xl:grid-cols-12">
           {candidats.map((c) => {
             const pris = etat.choix.includes(c.id);
