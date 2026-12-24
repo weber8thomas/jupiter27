@@ -1,0 +1,174 @@
+theme: securite-justice
+point: places-prison
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Mettre fin à la surpopulation des prisons par un mécanisme contraignant de régulation du nombre de détenus.
+    citation: en finir avec la surpopulation carcérale par la mise en place d’un mécanisme contraignant de régulation carcérale
+    groupe: Limiter le nombre de détenus
+    sources:
+      - titre: "L'Avenir en commun : libertés publiques et sûreté"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Réduire la surpopulation des prisons en adaptant les peines aux profils des détenus.
+    detail: Cette mesure figure dans le projet de Place publique, le parti de Raphaël Glucksmann. Il prévoit aussi d'investir dans des prisons rénovées.
+    citation: Lutter contre la surpopulation carcérale en adaptant […] les peines aux profils des détenus, en investissant dans […] des prisons rénovées et dignes
+    groupe: Adapter les peines et rénover les prisons
+    sources:
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Construire de nouvelles places de prison grâce à une loi d'urgence qui allège les procédures.
+    detail: Les prisons seraient classées en opération d'intérêt national. Les communes d'accueil recevraient des incitations renforcées. La page ne donne pas de nombre de places.
+    citation: Voter une loi d'urgence pour construire des prisons et des centres de rétention et, pour les prisons, en finir avec les blocages qui retardent les chantiers de dix ans.
+    groupe: Construire des places de prison
+    sources:
+      - titre: Construire prisons et centres de rétention par une loi d'urgence
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/prisons-operation-interet-national
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Construire 30 000 places de prison pour les peines courtes, avec une loi d'accélération.
+    citation: Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons.
+    groupe: Construire des places de prison
+    sources:
+      - titre: "Le programme : justice"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/justice
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Ouvrir des places en semi-liberté et des centres à sécurité réduite pour les peines courtes.
+    detail: Le bracelet électronique serait développé en complément des incarcérations courtes.
+    citation: en systématisant les incarcérations courtes, dans le cadre de centres d’accueil pénitentiaires sous condition de sécurité réduite, en ouvrant des places en centres de semi-liberté
+    groupe: Ouvrir des places à sécurité réduite
+    sources:
+      - titre: "Programme, chapitre 3 : Allons à l'essentiel !"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Construire 20 000 places de prison, par délégation de service public.
+    detail: Son site ajoute que les détenus paieraient, comme dans d'autres pays.
+    citation: David Lisnard s’engage à construire vingt mille places de prison, par délégation de service public et en faisant payer les détenus
+    groupe: Construire des places de prison
+    sources:
+      - titre: Quel candidat propose de construire des places de prison ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Créer 40 000 places de prison.
+    detail: La moitié viendrait de casernes réhabilitées, l'autre de structures adaptées aux courtes peines, aux femmes et aux mineurs. Le projet prévoit 20 000 surveillants de plus.
+    citation: Créer 40 000 places de prison nouvelles et favoriser la dignité et la sécurité des conditions de détention
+    groupe: Construire des places de prison
+    sources:
+      - titre: "Notre projet : sécurité"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/securite/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Communiqué : Nicolas Dupont-Aignan à Limoges"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/
+        type: candidat
+        publieLe: 2026-10-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    statut: relu
+    resume: Créer des places de prison.
+    detail: L'annonce a été faite par Jordan Bardella, président du Rassemblement national, dans un discours publié sur le site de campagne de Marine Le Pen. Le nombre de places n'est pas précisé.
+    citation: des places de prison seront créées et des centres de détention spécifiques aux mineurs permettront des peines immédiates
+    groupe: Construire des places de prison
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans, site de campagne de Marine Le Pen
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Construire 100 000 places de prison en 24 mois.
+    citation: construction de 100 000 places de prison en 24 mois
+    groupe: Construire des places de prison
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Site de campagne d'Éric Zemmour
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

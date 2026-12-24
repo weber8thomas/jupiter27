@@ -1,0 +1,131 @@
+theme: education
+point: uniforme
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Mettre fin à l'expérimentation de l'uniforme.
+    citation: Mettre fin à l'expérimentation de l'uniforme
+    groupe: Ne pas imposer l'uniforme
+    sources:
+      - titre: "Programme, chapitre 2 : école, formation et enseignement supérieur"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Laisser chaque établissement choisir s'il impose l'uniforme.
+    citation: Édouard Philippe veut laisser ce choix à chaque établissement. Les chefs d'établissement auront la liberté d'imposer l'uniforme
+    groupe: Laisser le choix à chaque établissement
+    sources:
+      - titre: "Le programme : école"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/ecole
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Généraliser l'uniforme au collège.
+    citation: "Une école qui transmet : la moitié du temps du primaire consacrée au français et aux mathématiques, l'autorité du maître rétablie et soutenue par sa hiérarchie, l'uniforme généralisé au collège"
+    groupe: Rendre l'uniforme obligatoire
+    sources:
+      - titre: Questions fréquentes sur le projet
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/faq
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Rendre l'uniforme obligatoire.
+    citation: Uniforme obligatoire, niveau de langage minimum et vouvoiement.
+    groupe: Rendre l'uniforme obligatoire
+    sources:
+      - titre: "Projet : instruction publique"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/instruction-publique/
+        type: candidat
+        publieLe: 2026-10-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    statut: relu
+    resume: Instaurer une tenue unique à l'école.
+    detail: Annonce de Jordan Bardella, président du Rassemblement national, publiée sur le site de campagne de Marine Le Pen.
+    citation: le vouvoiement sera obligatoire, une tenue unique […] sera instaurée
+    groupe: Rendre l'uniforme obligatoire
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

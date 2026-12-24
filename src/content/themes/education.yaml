@@ -1,0 +1,25 @@
+nom: Éducation
+ordre: 6
+points:
+  - id: parcoursup
+    titre: Parcoursup
+    question: Faut-il garder Parcoursup pour l'entrée dans l'enseignement supérieur ?
+  - id: taille-des-classes
+    titre: Taille des classes
+    question: Faut-il réduire le nombre d'élèves par classe ?
+  - id: groupes-de-niveau
+    titre: Groupes de niveau au collège
+    question: Faut-il organiser le collège selon le niveau des élèves ?
+  - id: uniforme
+    titre: Uniforme
+    question: Faut-il un uniforme à l'école ?
+  - id: salaire-des-enseignants
+    titre: Salaire des enseignants
+    question: Faut-il augmenter les enseignants, et de combien ?
+  - id: ecole-privee
+    titre: École privée et choix de l'école
+    question: Quelles règles pour l'école privée et le choix de l'établissement ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

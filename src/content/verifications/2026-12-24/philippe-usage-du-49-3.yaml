@@ -1,0 +1,56 @@
+date: 2026-12-24
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-12-11-le-grand-continent-philippe
+citation: mon expérience, c'est qu'en un peu plus de trois ans, je l'ai utilisé une seule fois, pour faire avancer l'adoption d'un texte qui avait fait l'objet d'une discussion très longue et d'une tentative très claire de ralentissement, voire d'obstruction.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Elle retrouve le même recours unique, et rappelle que des députés de l'opposition ont protesté en séance contre son usage.
+resume: C'est exact. Premier ministre de mai 2017 à juillet 2020, Édouard Philippe a utilisé l'article 49.3 une fois, le 29 février 2020, sur le projet de loi de réforme des retraites.
+chiffres:
+  - valeur: "1"
+    libelle: recours à l'article 49.3 par Édouard Philippe, de 2017 à 2020 (Assemblée nationale, 2024)
+  - valeur: "30"
+    libelle: séances sur le texte avant l'annonce du 49.3 (Assemblée nationale, 2024)
+explication: |-
+  Édouard Philippe parle de l'article 49.3 de la Constitution. Il permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée.
+
+  Un rapport de l'Assemblée nationale de 2024 compte les recours à cet article pour chaque Premier ministre. Pour Édouard Philippe, de 2017 à 2020, il indique un recours, sur un seul texte, suivi de deux motions de censure.
+
+  Ce recours date du 29 février 2020. Il portait sur le projet de loi « Système universel de retraite », en première lecture. L'Assemblée y avait déjà consacré 30 séances. Selon Public Sénat, le Premier ministre a parlé ce jour-là de plus de 115 heures de débat, alors que l'examen en était à l'article 8 sur 65.
+
+  La durée citée est exacte aussi. Le Premier ministre a été nommé le 15 mai 2017. Édouard Philippe a remis la démission du gouvernement le 3 juillet 2020, un peu plus de trois ans après.
+
+  Deux précisions. Le mot « obstruction » est l'appréciation d'Édouard Philippe, et cette vérification ne porte pas dessus. Ensuite, le texte n'est pas allé au bout : le rapport de l'Assemblée indique que son examen a été interrompu à la veille de la pandémie de Covid-19.
+sources:
+  - titre: "Rapport n° 2407 : nombre de recours à l'article 49 alinéa 3 par Premier ministre depuis 1958"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/rapports/cion_lois/l16b2407_rapport-fond.pdf
+    type: primaire
+    publieLe: 2024-03-27
+    consulteLe: 2026-12-24
+  - titre: "Réforme des retraites : Philippe engage la responsabilité du gouvernement par le 49-3"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/non-classe/reforme-des-retraites-philippe-engage-la-responsabilite-du-gouvernement-par-le-49
+    type: presse
+    publieLe: 2020-02-29
+    consulteLe: 2026-12-24
+  - titre: Nomination du Premier ministre
+    editeur: Élysée
+    url: https://www.elysee.fr/emmanuel-macron/2017/05/15/nomination-du-premier-ministre
+    type: primaire
+    publieLe: 2017-05-15
+    consulteLe: 2026-12-24
+  - titre: M. Edouard Philippe a remis ce jour la démission du Gouvernement au Président de la République
+    editeur: Élysée
+    url: https://www.elysee.fr/emmanuel-macron/2020/07/03/m-edouard-philippe-a-remis-ce-jour-la-demission-du-gouvernement-au-president-de-la-republique-qui-la-acceptee
+    type: primaire
+    publieLe: 2020-07-03
+    consulteLe: 2026-12-24
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

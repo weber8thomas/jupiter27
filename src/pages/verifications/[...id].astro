@@ -1,0 +1,84 @@
+---
+import Source from '../../components/Source.astro';
+import Verdict from '../../components/Verdict.astro';
+import Video from '../../components/Video.astro';
+import Page from '../../layouts/Page.astro';
+import { type FicheVerification, lireCandidats, lireInterviews, lireVerifications } from '../../lib/contenu';
+import { dateLongue, typo } from '../../lib/texte';
+import { NOMS_VERDICTS } from '../../lib/verdicts';
+
+export async function getStaticPaths() {
+  return (await lireVerifications()).map((verification) => ({ params: { id: verification.id }, props: { verification } }));
+}
+interface Props {
+  verification: FicheVerification;
+}
+const { verification: v } = Astro.props;
+const candidat = (await lireCandidats()).find((c) => c.id === v.candidat);
+const interview = v.interview ? (await lireInterviews()).find((i) => i.id === v.interview) : undefined;
+const contexte = interview ? `${v.auteur}, ${interview.emission ? `${interview.emission}, ` : ''}${interview.media}, ${dateLongue(interview.date)}` : `${v.auteur}. Vérifié le ${dateLongue(v.date)}`;
+const accord = v.secondAvis.verdict === v.verdict;
+const H2 = 'font-titre text-[clamp(1.9rem,4vw,2.6rem)] leading-none font-extrabold tracking-tight';
+---
+
+<Page titre={`${NOMS_VERDICTS[v.verdict]} : « ${v.citation.length > 70 ? `${v.citation.slice(0, 67)}…` : v.citation} »`} description={v.resume}>
+  <section class="flex flex-wrap items-start gap-x-14 gap-y-7">
+    <div class="flex min-w-0 flex-[999_1_32rem] flex-col items-start gap-5">
+      <p class="text-[2.9rem]"><Verdict verdict={v.verdict} /></p>
+      <h1 class="text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.14] font-semibold text-balance">{typo(`« ${v.citation} »`)}</h1>
+      <p class="text-encre-douce">{typo(contexte)}. <a href={v.pageCitation}>Où la phrase est citée</a></p>
+      <p class="max-w-[62ch] text-[1.35rem] leading-normal">{typo(v.resume)}</p>
+      {candidat && <p><a href={`/candidats/${candidat.id}`}>Fiche de {candidat.prenom} {candidat.nom}</a></p>}
+    </div>
+    <div class="min-w-0 flex-[1_1_20rem]">
+      <Video candidat={candidat} titre={typo(interview?.emission ?? contexte)} url={interview?.url ?? v.pageCitation} video={interview?.video} debut={v.minutage} />
+    </div>
+  </section>
+
+  {
+    v.chiffres.length > 0 && (
+      <section class="rubrique">
+        <h2 class={H2}>Ce que disent les chiffres</h2>
+        <dl class="grid grid-cols-[repeat(auto-fit,minmax(15rem,1fr))] gap-x-8 gap-y-6">
+          {v.chiffres.map((x) => (
+            <div class="flex flex-col-reverse justify-end gap-1.5">
+              <dt class="leading-snug">{typo(x.libelle)}</dt>
+              <dd class="font-titre text-noir text-[clamp(2.4rem,6vw,3.6rem)] leading-none font-extrabold tracking-tight">{typo(x.valeur)}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )
+  }
+
+  <section class="rubrique">
+    <h2 class={H2}>L’explication</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">{v.explication.split(/\n\s*\n/).map((p) => <p>{typo(p.trim())}</p>)}</div>
+  </section>
+
+  <div class="flex flex-wrap gap-x-14 gap-y-8">
+    <section class="rubrique min-w-0 flex-[3_1_26rem] !gap-2">
+      <h2 class={H2}>Les sources</h2>
+      <ol>{v.sources.map((s) => <li class="border-filet border-b-2 py-3.5"><Source source={s} /></li>)}</ol>
+    </section>
+    <section class="rubrique min-w-0 flex-[2_1_18rem]">
+      <h2 class={H2}>Qui a vérifié</h2>
+      <p>
+        {
+          v.relecture
+            ? `Préparé par une IA, refait par une autre sans voir le premier verdict, puis contrôlé par une troisième le ${dateLongue(v.relecture.le)}. Aucune personne ne l’a relu.`
+            : 'Préparé par une IA, puis refait par une autre sans voir le premier verdict. Pas encore contrôlé.'
+        }
+      </p>
+      <p>{accord ? "La seconde analyse arrive au même verdict." : `La seconde analyse conclut : ${NOMS_VERDICTS[v.secondAvis.verdict].toLowerCase()}.`}{v.secondAvis.remarque && ` ${typo(v.secondAvis.remarque)}`}</p>
+      {
+        v.corrections.length ? (
+          <ul class="flex flex-col gap-2">{v.corrections.map((x) => <li><strong>Corrigé le {dateLongue(x.date)}.</strong> {typo(x.texte)}</li>)}</ul>
+        ) : (
+          <p class="text-encre-douce">Aucune correction depuis la mise en ligne.</p>
+        )
+      }
+      <a href="/corrections" class="self-start py-2 font-semibold">Signaler une erreur</a>
+    </section>
+  </div>
+</Page>

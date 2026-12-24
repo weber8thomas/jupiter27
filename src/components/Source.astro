@@ -1,0 +1,28 @@
+---
+import type { Source } from '../lib/schemas';
+import { dateLongue, typo } from '../lib/texte';
+
+interface Props {
+  source: Source;
+  /** `bref` : juste l’éditeur, pour les listes serrées. */
+  bref?: boolean;
+}
+const { source, bref = false } = Astro.props;
+const NATURE = { primaire: 'Source d’origine', presse: 'Presse', verification: 'Vérification', candidat: 'Site ou texte du candidat' };
+---
+
+{
+  bref ? (
+    <a href={source.url} class="inline-block py-1 text-base">
+      Source : {source.editeur}
+    </a>
+  ) : (
+    <span class="flex flex-col gap-y-0.5">
+      <a href={source.url} class="font-semibold">{typo(source.titre)}</a>
+      <span class="text-encre-douce text-base">
+        {source.editeur}. {NATURE[source.type]}
+        {source.publieLe && `, ${dateLongue(source.publieLe)}`}.
+      </span>
+    </span>
+  )
+}

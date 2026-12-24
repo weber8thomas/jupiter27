@@ -1,0 +1,130 @@
+theme: retraites
+point: pensions-minimales
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Porter toutes les pensions pour une carrière complète au moins au niveau du Smic, et le minimum vieillesse au seuil de pauvreté.
+    citation: Porter, a minima, toutes les pensions pour une carrière complète (salarié, indépendant, agriculteur) au niveau du SMIC revalorisé, et le minimum vieillesse au niveau du seuil de pauvreté
+    groupe: Pas de pension sous le Smic après une carrière
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Augmenter les pensions pour qu'aucune retraite ne soit inférieure au Smic.
+    citation: nous voulons une hausse des pensions afin qu'il n'y ait plus aucune retraite en dessous du SMIC. Quand on a travaillé toute sa vie, c'est légitime.
+    groupe: Pas de pension sous le Smic après une carrière
+    sources:
+      - titre: "Université d'été 2026 : discours de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/ue_26_discours_fr
+        type: candidat
+        publieLe: 2026-08-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Augmenter les petites pensions plus que l'inflation.
+    citation: Raphaël Glucksmann, enfin, veut sauver la répartition, relever les petites pensions au-delà de l'inflation et mieux reconnaître les carrières hachées, celles des femmes surtout.
+    groupe: Augmenter les petites pensions
+    sources:
+      - titre: "Pauvreté, pouvoir d'achat, logement : cinq candidats confrontent leurs visions aux Restos du Cœur"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Garantir à tous une retraite minimum, payée par l'État.
+    detail: Le montant n'est pas indiqué dans son programme.
+    citation: "un système à trois étages obligatoires : un étage de solidarité d'État garantissant une retraite minimum"
+    groupe: Garantir une pension minimum pour tous
+    sources:
+      - titre: Réussir à nouveau, chapitre 16, proposition 162
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-162
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Garantir à tous une pension minimale dès 65 ans, sans condition, et garder le minimum vieillesse à son niveau actuel.
+    citation: "conserver un socle de pension minimale par répartition pour tous les retraités, attribué à tous sans condition dès l'âge de 65 ans, complété par le minimum vieillesse (ASPA), maintenu à son niveau actuel : 1 043,59 euros par mois pour une personne seule en 2026"
+    groupe: Garantir une pension minimum pour tous
+    sources:
+      - titre: "Notre programme : réussir une nouvelle ambition française"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

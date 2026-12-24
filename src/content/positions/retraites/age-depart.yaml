@@ -1,0 +1,211 @@
+theme: retraites
+point: age-depart
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Revenir sur la retraite à 64 ans, puis abaisser l'âge de départ jusqu'à 60 ans.
+    citation: Abroger la réforme Macron passant l'âge de départ à la retraite à 64 ans, puis abaisser l'âge de départ jusqu'à restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations
+    groupe: Revenir à la retraite à 60 ans
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Abroger la réforme de 2023 et revenir à la retraite à 60 ans à taux plein.
+    citation: Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.
+    groupe: Revenir à la retraite à 60 ans
+    sources:
+      - titre: Retraite à 60 ans
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Revenir à un âge légal de 62 ans.
+    citation: Partisan d'un retour de l'âge légal à 62 ans, le candidat soutenu par le Parti socialiste et Place publique a plaidé pour "une réforme des retraites juste"
+    groupe: Fixer l'âge autour de 62 ans
+    sources:
+      - titre: Faut-il faire payer davantage les retraités les plus aisés ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-20
+        consulteLe: 2026-12-24
+      - titre: "Glucksmann, Faure, Royal, Maurel, Guedj : quelles différences entre les candidats à la primaire socialiste ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/glucksmann-faure-royal-maurel-guedj-quelles-differences-entre-les-candidats-a-la
+        type: presse
+        publieLe: 2026-10-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Supprimer l'âge légal de départ et laisser chacun choisir quand il part.
+    detail: Partir tôt donnerait une pension moins élevée, travailler plus longtemps une pension plus élevée.
+    citation: Gabriel Attal propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation.
+    groupe: Laisser chacun choisir son âge de départ
+    sources:
+      - titre: "Retraites : supprimer l'âge légal au profit de la durée de cotisation"
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/retraite-duree-cotisation
+        type: candidat
+        publieLe: 2026-08-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Porter progressivement l'âge de départ à 65 ans, en moins de dix ans.
+    detail: Des départs avant 65 ans resteraient possibles, pour les carrières longues et les personnes en mauvaise santé notamment.
+    citation: Porter progressivement l'âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans.
+    groupe: Relever l'âge de départ à 65 ans
+    sources:
+      - titre: "Programme : retraites"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/retraites
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Laisser chacun partir à l'âge qu'il souhaite, avec une pension calculée selon les points acquis et l'espérance de vie à cet âge.
+    detail: La réforme serait soumise à un référendum, après un an de discussions.
+    citation: Chacun part à l'âge qu'il souhaite en fonction d'une formule de calcul universelle intégrant le nombre de points acquis, la valeur du point au moment du départ et l'espérance de vie à l'âge donné en fonction du métier exercé.
+    groupe: Laisser chacun choisir son âge de départ
+    sources:
+      - titre: Réussir à nouveau, chapitre 16, proposition 162
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-162
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Fixer l'âge légal de départ à 65 ans, avant une réforme d'ensemble.
+    detail: Il veut ensuite ajouter une part de capitalisation obligatoire, pour que chacun puisse « choisir son âge de départ en fonction de ce qu'il aura capitalisé ».
+    citation: David Lisnard et le programme de Nouvelle Énergie défendent un âge légal de départ à 65 ans, jugé urgent pour l'équilibre financier, avant toute réforme d'ensemble.
+    groupe: Relever l'âge de départ à 65 ans
+    sources:
+      - titre: Quel âge de départ à la retraite David Lisnard défend-il ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/
+        type: candidat
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+      - titre: "Notre programme : réussir une nouvelle ambition française"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: En meeting à Lyon, Lisnard entend libérer la « France réelle »
+        editeur: Boursorama avec Reuters
+        url: https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54
+        type: presse
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Permettre le départ dès 63 ans et garantir le taux plein à tous à 65 ans.
+    detail: Partir avant 65 ans réduirait la pension d'environ 7 % par an. Les deux âges évolueraient ensuite avec l'espérance de vie.
+    citation: Le droit de partir dès 63 ans. À 65 ans, le taux plein sera garanti à tous.
+    groupe: Fixer l'âge minimal de départ à 63 ans
+    sources:
+      - titre: Pouvoir partir dès 63 ans, à 65 ans pour un taux plein garanti
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/d
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Garder l'âge de départ actuel, 62 ans et 9 mois.
+    citation: L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.
+    groupe: Fixer l'âge autour de 62 ans
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Fixer l'âge de départ entre 60 et 62 ans, selon l'âge du premier emploi.
+    detail: La réforme Macron serait abrogée au 1er janvier 2028.
+    citation: Jordan Bardella a détaillé cinq paliers, de 60 à 62 ans, par tranches de six mois. À chacun correspondrait un nombre de trimestres à valider pour bénéficier d'une retraite à taux plein.
+    groupe: Fixer l'âge autour de 62 ans
+    sources:
+      - titre: Que contient la réforme des retraites présentée par Marine Le Pen ?
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen présente sa réforme pour réparer le système de retraites
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites
+        type: candidat
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Relever l'âge de départ à 64 ans, puis à 65 ans, puis le faire évoluer avec l'espérance de vie.
+    citation: Le candidat de Reconquête veut aussi relever l'âge de départ à 64 ans, puis à 65 ans, avant de le faire évoluer avec l'espérance de vie.
+    groupe: Relever l'âge de départ à 65 ans
+    sources:
+      - titre: Faut-il faire payer davantage les retraités les plus aisés ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

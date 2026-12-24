@@ -1,0 +1,25 @@
+nom: Immigration
+ordre: 12
+points:
+  - id: immigration-travail
+    titre: Immigration de travail
+    question: Comment organiser l'immigration de travail ?
+  - id: regroupement-familial
+    titre: Regroupement familial
+    question: Quelles règles pour le regroupement familial ?
+  - id: droit-asile
+    titre: Droit d'asile
+    question: Faut-il changer les règles du droit d'asile ?
+  - id: droit-sol
+    titre: Droit du sol
+    question: Faut-il garder le droit du sol ?
+  - id: aide-medicale-etat
+    titre: Aide médicale d'État
+    question: Faut-il garder l'aide médicale d'État (AME) ?
+  - id: expulsions
+    titre: Exécution des expulsions
+    question: Quelles règles pour expulser les étrangers en situation irrégulière ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

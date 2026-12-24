@@ -1,0 +1,141 @@
+theme: environnement
+point: voiture-electrique
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Exclure du bonus les voitures de plus de 30 000 euros et augmenter l'aide pour les revenus modestes.
+    detail: Son programme prévoit aussi une location publique de voitures électriques.
+    citation: Le bonus écologique qui permet d'aider les ménages à acheter une voiture électrique sera réformé. Nous en exclurons les véhicules coûtant plus de 30 000 euros et recalibrerons le barème en faveur des milieux populaires.
+    groupe: Changer les règles du bonus à l'achat
+    sources:
+      - titre: "Plan d'investissement : automobile"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/plans-investissement/automobile/
+        type: candidat
+        publieLe: 2026-10-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Vendre un million de voitures électriques produites en France, à moins de 10 000 euros ou à moins de 100 euros par mois.
+    citation: Fabien Roussel propose la vente d'un million de véhicules électriques populaires produits en France, à moins de 10 000€ à l'achat ou moins de 100€ par mois, destinés aux catégories populaires et moyennes.
+    groupe: Viser une voiture électrique à 10 000 euros
+    sources:
+      - titre: Production d'un million de véhicules électriques en France
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/pages/5QZdgWF4QsPVbUoUlYAAls/production-d-un-million-de-vehicules-electriques-en-france-accessibles-a-100-euros-par-mois
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Proposer un million de voitures électriques en cinq ans, à 100 euros par mois et sans apport.
+    citation: "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+    groupe: Proposer une location à prix réduit
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Rendre une voiture électrique française accessible à 10 000 euros et étendre les aides aux voitures d'occasion.
+    citation: toutes les conditions industrielles, budgétaires et fiscales qui permettront l'accès à une voiture électrique française à 10 000 euros. « C'est possible ! » Le leasing social et le bonus électrique seront étendus aux véhicules électriques d'occasion.
+    groupe: Viser une voiture électrique à 10 000 euros
+    sources:
+      - titre: Voiture électrique française à 10 000 euros
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/voiture-electrique-dix-mille-euros
+        type: candidat
+        publieLe: 2026-10-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Verser la même aide pour une voiture électrique d'occasion que pour une neuve.
+    citation: Édouard Philippe veut verser la même aide pour l'achat d'une voiture électrique d'occasion que pour une neuve.
+    groupe: Changer les règles du bonus à l'achat
+    sources:
+      - titre: "Programme : énergie"
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme/energie
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Proposer un million de voitures électriques compactes en location sociale sur le quinquennat.
+    detail: L'offre serait aussi ouverte aux revenus intermédiaires.
+    citation: Proposer un million de véhicules électriques compacts en leasing social sur le quinquennat, en ouvrant une nouvelle tranche aux revenus intermédiaires.
+    groupe: Proposer une location à prix réduit
+    sources:
+      - titre: Réussir à nouveau, chapitre 12
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,190 @@
+theme: impots-dette
+point: grandes-fortunes
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Rétablir l'impôt de solidarité sur la fortune et créer un impôt minimal de 2 % sur le patrimoine au-delà de 100 millions d'euros.
+    citation: Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF) […] Introduire une garantie d'impôt de 2 % sur le patrimoine des centimillionaires, dite « taxe Zucman »
+    groupe: Rétablir un impôt sur la fortune
+    sources:
+      - titre: "L'Avenir en commun, chapitre 2 : Partager les richesses"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Rétablir l'impôt de solidarité sur la fortune.
+    citation: Oui, nous rétablirons l'impôt de solidarité sur la fortune.
+    groupe: Rétablir un impôt sur la fortune
+    sources:
+      - titre: Discours de Fabien Roussel à la Fête de l'Humanité
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+        type: candidat
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Prélever une seule fois 5 % sur les patrimoines de plus de 100 millions d'euros, pour financer la transition écologique.
+    detail: Il en attend 50 milliards d'euros.
+    citation: le candidat propose une nouvelle contribution exceptionnelle pour l'investissement climatique (CEPIC) qui prélèvera 5 % des patrimoines supérieurs à 100 millions d'euros, pour une seule année.
+    groupe: Contribution exceptionnelle sur les très hauts patrimoines
+    sources:
+      - titre: Raphaël Glucksmann met 200 milliards sur la table
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique
+        type: presse
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+      - titre: "Cahier de Noël : la révolution écologique"
+        editeur: Glucksmann 2027
+        url: https://cahierdenoel.glucks2027.fr/revolution-ecologique/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Supprimer l'impôt sur la fortune immobilière pour les logements loués pour une longue durée.
+    citation: Édouard Philippe veut supprimer l'impôt sur la fortune immobilière (IFI) sur ces logements, dans le cadre d'un alignement de la fiscalité locative sur celle du capital.
+    groupe: Alléger l'impôt sur la fortune immobilière
+    sources:
+      - titre: "Programme : logement"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/logement
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Rétablir l'impôt sur la fortune dans un impôt unique sur le patrimoine, qui viserait les 1 % les plus riches.
+    detail: Les biens professionnels nécessaires à l'activité seraient exonérés.
+    citation: En rétablissant l'Impôt sur la Fortune, suivant un barème proche de celui de 2016, dans le cadre d'un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches
+    groupe: Rétablir un impôt sur la fortune
+    sources:
+      - titre: Réussir à nouveau, chapitre 1, proposition 10
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html#proposition-10
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer l'impôt sur la fortune immobilière.
+    citation: David Lisnard écrit qu'il propose au contraire « de supprimer les droits de mutation, l'IFI et les droits de succession en ligne directe ».
+    groupe: Supprimer l'impôt sur la fortune immobilière
+    sources:
+      - titre: Quel candidat veut supprimer les droits de succession ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Exclure la résidence principale de l'impôt sur la fortune immobilière.
+    citation: Exclure la résidence principale de l'Impôt sur la Fortune Immobilière (IFI).
+    groupe: Alléger l'impôt sur la fortune immobilière
+    sources:
+      - titre: "Projet : logement"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/logement/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune financière, sans les biens immobiliers.
+    detail: Le contre-budget 2026 de son groupe à l'Assemblée nationale en attend 4 milliards d'euros.
+    citation: Marine Le Pen veut remplacer l'impôt sur la fortune immobilière (IFI) par un impôt sur la fortune financière, dont tout le patrimoine immobilier serait exclu.
+    groupe: Remplacer l'impôt sur la fortune immobilière
+    sources:
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2026 du groupe Rassemblement national à l'Assemblée nationale
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Supprimer l'impôt sur la fortune.
+    citation: la fin des droits de succession et de l'impôt sur la fortune.
+    groupe: Supprimer l'impôt sur la fortune immobilière
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Éric Zemmour 2027
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faut-il davantage taxer les grandes fortunes et les héritages ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+.env*
+!.env.example
+test-results/
+playwright-report/
+*.log
+.DS_Store
+dist-essai/
+.cache-essai/
+.essai/
+test-results/
+playwright-report/
+preversion/

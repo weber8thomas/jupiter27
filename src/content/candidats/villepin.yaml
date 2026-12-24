@@ -1,0 +1,474 @@
+prenom: Dominique
+nom: de Villepin
+parti: La France humaniste
+sigle: LFH
+candidature: declaree
+resume: Fondateur de La France humaniste, mouvement créé en 2025. Diplomate de formation, il a été secrétaire général de l'Élysée à partir de 1995, ministre des Affaires étrangères de 2002 à 2004, puis ministre de l'Intérieur. Il a été Premier ministre de 2005 à 2007, sous la présidence de Jacques Chirac. Il n'a pas exercé de mandat électif.
+naissance: 1953
+fonctions:
+  - Fondateur de La France humaniste
+site: https://villepin.fr/
+programme: https://lafrancehumaniste.fr/france2027.html
+echiquier:
+  bloc: centre
+  regle: "Aucune nuance officielle : son parti est absent de la grille du ministère et il n'a jamais disputé d'élection. Le bloc « centre » s'appuie sur ses propres mots : la justice sociale le « met à gauche », l'ordre républicain le « met à droite »."
+  sources:
+    - titre: "\"Vu à quel niveau sont les autres, on n'est pas si loin\" : Dominique de Villepin se lance dans la course présidentielle malgré les embûches"
+      editeur: franceinfo
+      url: https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html
+      type: presse
+      publieLe: 2026-11-20
+      consulteLe: 2026-12-24
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+    - titre: Dominique de Villepin, nouveau candidat du « en même temps »
+      editeur: L'Essentiel de l'Éco
+      url: https://lessentieldeleco.fr/9698-dominique-de-villepin-nouveau-candidat-du-en-meme-temps/
+      type: presse
+      publieLe: 2026-11-21
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Je suis pour la justice sociale, ce qui me met à gauche. Je suis pour l'ordre républicain, ce qui me met à droite
+    source:
+      titre: "\"Vu à quel niveau sont les autres, on n'est pas si loin\" : Dominique de Villepin se lance dans la course présidentielle malgré les embûches"
+      editeur: franceinfo
+      url: https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html
+      type: presse
+      publieLe: 2026-11-20
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: "Le 23 novembre 2026, il refuse d'être classé : « Je ne veux pas rentrer dans une case. »"
+      source:
+        titre: "\"Je ne veux pas rentrer dans une case\", affirme Dominique de Villepin, candidat à l'élection présidentielle"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html
+        type: presse
+        publieLe: 2026-11-23
+        consulteLe: 2026-12-24
+    - texte: En novembre 2026, son conseiller Baptiste Fournier résume son identité politique par les mots « gaullisme social, ou gaullisme de gauche ».
+      source:
+        titre: "\"Vu à quel niveau sont les autres, on n'est pas si loin\" : Dominique de Villepin se lance dans la course présidentielle malgré les embûches"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html
+        type: presse
+        publieLe: 2026-11-20
+        consulteLe: 2026-12-24
+    - texte: L'encyclopédie Larousse rappelle qu'il a quitté l'UMP en janvier 2011 et visait alors « l'électorat de centre droit ».
+      source:
+        titre: Dominique Galouzeau de Villepin
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/Dominique_Galouzeau_de_Villepin/149004
+        type: presse
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Diplomate
+    detail: Ancien élève de l'ENA, il travaille au ministère des Affaires étrangères, puis dans les ambassades de Washington et de New Delhi. Il a adhéré au RPR en 1977.
+    date: Années 1980
+    sources:
+      - titre: Biographie de DOMINIQUE DE VILLEPIN (1953- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/dominique-de-villepin/
+        type: presse
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Directeur du cabinet d'Alain Juppé
+    detail: Alain Juppé est alors ministre des Affaires étrangères.
+    date: "1993"
+    sources:
+      - titre: Biographie de DOMINIQUE DE VILLEPIN (1953- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/dominique-de-villepin/
+        type: presse
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+      - titre: Dominique Galouzeau de Villepin
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/Dominique_Galouzeau_de_Villepin/149004
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Secrétaire général de l'Élysée
+    detail: Jacques Chirac le nomme après son élection à la présidence de la République.
+    date: Mai 1995
+    sources:
+      - titre: Biographie de DOMINIQUE DE VILLEPIN (1953- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/dominique-de-villepin/
+        type: presse
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+      - titre: Dominique Galouzeau de Villepin
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/Dominique_Galouzeau_de_Villepin/149004
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Ministre des Affaires étrangères
+    detail: Il siège dans les gouvernements de Jean-Pierre Raffarin.
+    date: Mai 2002
+    sources:
+      - titre: Biographie de DOMINIQUE DE VILLEPIN (1953- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/dominique-de-villepin/
+        type: presse
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Ministre de l'Intérieur
+    detail: Il occupe ce poste jusqu'en mai 2005.
+    date: Mars 2004
+    sources:
+      - titre: Biographie de DOMINIQUE DE VILLEPIN (1953- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/dominique-de-villepin/
+        type: presse
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Premier ministre
+    detail: Il est nommé deux jours après le référendum sur le traité constitutionnel européen. Il reste en fonctions jusqu'en 2007.
+    date: 31 mai 2005
+    sources:
+      - titre: Biographie de DOMINIQUE DE VILLEPIN (1953- )
+        editeur: Encyclopédie Universalis
+        url: https://www.universalis.fr/encyclopedie/dominique-de-villepin/
+        type: presse
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+      - titre: Dominique Galouzeau de Villepin
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/Dominique_Galouzeau_de_Villepin/149004
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Lancement de République solidaire
+    detail: Il quitte l'UMP en janvier 2011.
+    date: Juin 2010
+    sources:
+      - titre: Dominique Galouzeau de Villepin
+        editeur: Larousse
+        url: https://www.larousse.fr/encyclopedie/personnage/Dominique_Galouzeau_de_Villepin/149004
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Candidature à la présidentielle de 2012
+    detail: Il ne réunit pas les 500 parrainages d'élus exigés et ne figure pas au premier tour.
+    date: 11 décembre 2011
+    sources:
+      - titre: Dominique de Villepin, nouveau candidat du « en même temps »
+        editeur: L'Essentiel de l'Éco
+        url: https://lessentieldeleco.fr/9698-dominique-de-villepin-nouveau-candidat-du-en-meme-temps/
+        type: presse
+        publieLe: 2026-11-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Fondation de La France humaniste
+    detail: Le mouvement est présidé par Benoît Jimenez, maire de Garges-lès-Gonesse.
+    date: Juin 2025
+    sources:
+      - titre: La France Humaniste, le mouvement de Dominique de Villepin
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "\"Vu à quel niveau sont les autres, on n'est pas si loin\" : Dominique de Villepin se lance dans la course présidentielle malgré les embûches"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html
+        type: presse
+        publieLe: 2026-11-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa candidature à la présidentielle
+    detail: Il l'annonce lors d'une conférence de presse à la Maison de l'Amérique latine, à Paris.
+    date: 20 novembre 2026
+    sources:
+      - titre: "Présidentielle 2027: Dominique de Villepin est officiellement candidat à l'Elysée"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372
+        type: presse
+        publieLe: 2026-11-20
+        consulteLe: 2026-12-24
+      - titre: Dominique de Villepin, nouveau candidat du « en même temps »
+        editeur: L'Essentiel de l'Éco
+        url: https://lessentieldeleco.fr/9698-dominique-de-villepin-nouveau-candidat-du-en-meme-temps/
+        type: presse
+        publieLe: 2026-11-21
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes: []
+changements:
+  - sujet: Contrat première embauche (CPE)
+    avant:
+      annee: 2006
+      position: Premier ministre, il défend à l'Assemblée nationale ce contrat destiné aux jeunes, qu'il présente comme « un contrat anti-précarité ».
+      source:
+        titre: "Question n° 2451 : contrats première embauche, réponse de M. Dominique de Villepin"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QG2451
+        type: primaire
+        publieLe: 2006-01-26
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2026
+      position: « Oui, je me suis trompé. J'ai fait une grosse erreur », dit-il à propos de ce contrat.
+      source:
+        titre: "'J'ai fait une grosse bêtise': Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes"
+        editeur: LCP
+        url: https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    explication: "Le contrat, contesté dans la rue en 2006, a finalement été abandonné. Il dit avoir voulu répondre aux difficultés d'emploi des jeunes et reconnaît : « je ne consulte pas suffisamment ». Il en tire la conviction qu'aucune grande réforme ne peut réussir sans concertation."
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - sujet: Gestion des autoroutes
+    avant:
+      annee: 2005
+      position: Premier ministre, il décide de céder les participations de l'État dans les sociétés d'autoroutes. Il l'annonce dans sa déclaration de politique générale du 8 juin 2005.
+      source:
+        titre: "Question écrite n° 72771 : autoroutes, réponse du ministre des transports"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE72771.pdf
+        type: primaire
+        publieLe: 2005-12-20
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2026
+      position: Il parle d'« une grosse erreur » et veut « reprendre les autoroutes en régie directe ».
+      source:
+        titre: "'J'ai fait une grosse bêtise': Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes"
+        editeur: LCP
+        url: https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    explication: Il veut permettre aux Français de « garder le contrôle de leur patrimoine ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires:
+  - titre: Affaire Clearstream
+    statutJuridique: relaxe
+    resume: Il a été relaxé en première instance et en appel. Cette relaxe est définitive. Il était poursuivi pour complicité de dénonciation calomnieuse, dans une affaire de faux listings bancaires qui mettaient en cause des personnalités, dont Nicolas Sarkozy. Le tribunal correctionnel de Paris l'a relaxé le 28 janvier 2010. Le parquet avait requis 18 mois de prison avec sursis et 45 000 € d'amende, puis a fait appel. La cour d'appel de Paris a confirmé la relaxe le 14 septembre 2011. Le parquet général a annoncé le 19 septembre 2011 qu'il ne se pourvoyait pas en cassation. L'un de ses avocats a estimé qu'il n'avait été poursuivi que parce qu'il était « l'opposant d'autres personnages politiques ».
+    sources:
+      - titre: Dominique de Villepin relaxé
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/dominique-de-villepin-relaxe_260007.html
+        type: presse
+        publieLe: 2011-09-14
+        consulteLe: 2026-12-24
+      - titre: "Clearstream: Villepin relaxé en appel"
+        editeur: Slate
+        url: https://www.slate.fr/story/43691/clearstream-villepin-relaxe-en-appel
+        type: presse
+        publieLe: 2011-09-14
+        consulteLe: 2026-12-24
+      - titre: Pourquoi vous entendrez encore parler de l'affaire Clearstream
+        editeur: Slate
+        url: https://www.slate.fr/story/43743/affaire-clearstream-villepin-djouhri-chirac-sarkozy
+        type: presse
+        publieLe: 2011-09-15
+        consulteLe: 2026-12-24
+      - titre: Les temps forts du procès Clearstream 1
+        editeur: Europe 1
+        url: https://www.europe1.fr/societe/Les-temps-forts-du-proces-Clearstream-1-314554
+        type: presse
+        publieLe: 2011-04-29
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Statuettes reçues comme ministre des Affaires étrangères
+    statutJuridique: classement_sans_suite
+    resume: L'enquête a été classée sans suite. Le procureur de la République financier l'a annoncé le 4 décembre 2026. Elle avait été ouverte le 19 mai 2026 pour recel de détournement de fonds publics et portait sur des statuettes reçues entre 2002 et 2004, puis conservées. Selon le procureur, aucune des infractions examinées n'était « susceptible d'être caractérisée avec une force probante suffisante », et les faits étaient de toute façon prescrits. Dominique de Villepin a rendu les objets au ministère le 4 mai 2026. Il a reconnu « une erreur », en rappelant qu'il « n'y avait pas d'encadrement de ces situations à l'époque ».
+    sources:
+      - titre: Communiqué de presse du procureur de la République financier du 20 mai 2026
+        editeur: Tribunal judiciaire de Paris, parquet national financier
+        url: https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-06/20260520-CP%20PNF%20du%2020%20mai%202026.pdf
+        type: primaire
+        publieLe: 2026-05-20
+        consulteLe: 2026-12-24
+      - titre: "Affaire des statuettes : l'enquête visant Dominique de Villepin classée sans suite"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-12-04/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-classee-sans-suite
+        type: presse
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+      - titre: Dominique de Villepin voit l'enquête classée sans suite
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-classee-sans-suite
+        type: presse
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+resultats: []
+patrimoine: []
+equipe:
+  - titre: "Présidence de La France humaniste : Benoît Jimenez"
+    detail: Il est maire de Garges-lès-Gonesse, dans le Val-d'Oise.
+    date: Novembre 2026
+    sources:
+      - titre: "\"Vu à quel niveau sont les autres, on n'est pas si loin\" : Dominique de Villepin se lance dans la course présidentielle malgré les embûches"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html
+        type: presse
+        publieLe: 2026-11-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Communication : Baptiste Fournier"
+    detail: Il est directeur de la communication.
+    date: Novembre 2026
+    sources:
+      - titre: "\"Je ne veux pas rentrer dans une case\", affirme Dominique de Villepin, candidat à l'élection présidentielle"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html
+        type: presse
+        publieLe: 2026-11-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Conseil politique : Sacha Mokritzky"
+    detail: Il est conseiller politique du candidat.
+    date: Novembre 2026
+    sources:
+      - titre: "\"Je ne veux pas rentrer dans une case\", affirme Dominique de Villepin, candidat à l'élection présidentielle"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html
+        type: presse
+        publieLe: 2026-11-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Soutien d'Olivier Girardin
+    detail: Il est maire de La Chapelle-Saint-Luc, dans l'Aube.
+    date: Novembre 2026
+    sources:
+      - titre: "\"Vu à quel niveau sont les autres, on n'est pas si loin\" : Dominique de Villepin se lance dans la course présidentielle malgré les embûches"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html
+        type: presse
+        publieLe: 2026-11-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: Les Cent-Jours ou L'esprit de sacrifice
+    detail: Livre d'histoire paru chez Perrin.
+    date: "2001"
+    sources:
+      - titre: Les Cent-Jours ou L'esprit de sacrifice
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb372149459
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Le cri de la gargouille
+    detail: Livre paru chez Albin Michel.
+    date: "2002"
+    sources:
+      - titre: Le cri de la gargouille
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb388551262
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Mémoire de paix pour temps de guerre
+    detail: Livre paru chez Grasset.
+    date: "2016"
+    sources:
+      - titre: Mémoire de paix pour temps de guerre
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb45155956p
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Le pouvoir de dire non
+    detail: Livre paru chez Flammarion.
+    date: "2025"
+    sources:
+      - titre: Le pouvoir de dire non
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb48578403z
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: Le Pouvoir de dire non de Dominique de Villepin
+        editeur: Flammarion
+        url: https://editions.flammarion.com/le-pouvoir-de-dire-non/9782080499288
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: villepin.svg
+  auteurPhoto: Nicolas Richoffer, 2010
+  licence: CC BY-SA 4.0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_2010_(cropped).jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24

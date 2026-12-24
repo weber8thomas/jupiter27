@@ -1,0 +1,198 @@
+theme: environnement
+point: sols-especes
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Protéger les terres agricoles, les forêts et la nature pour atteindre zéro artificialisation nette des sols.
+    detail: Son programme prévoit aussi un plan national de restauration des écosystèmes.
+    citation: Mettre en place un plan de protection généralisée du foncier agricole, forestier et naturel en vue de mettre en œuvre le « zéro artificialisation nette » (ZAN) des sols dans l'Hexagone
+    groupe: Renforcer la protection des sols ou de la nature
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun, 5e édition : eau et biodiversité"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Augmenter de 1,7 million d'hectares les surfaces d'arbres, de haies et de bosquets.
+    detail: Mesure du plan climat du PCF, qu'il a présenté en décembre 2026.
+    citation: développement de l'agroforesterie et de la polyculture-elevage et augmentation des surfaces dédiées aux arbres, haies et bosquets de 1,7 millions d'hectares
+    groupe: Renforcer la protection des sols ou de la nature
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Maintenir l'objectif de zéro artificialisation nette des sols et mieux évaluer ses effets à l'avance.
+    detail: Position du projet présenté en juin 2025 avec son parti, Place publique. Le volet de son programme de 2027 sur l'eau, l'agriculture et la biodiversité n'est pas encore publié.
+    citation: Défendre résolument les objectifs du Zéro Artificialisation […] Nette des sols (ZAN) en évaluant mieux les impacts en amont
+    groupe: Renforcer la protection des sols ou de la nature
+    sources:
+      - titre: Projet de Place publique, acte I (juin 2025)
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Rémunérer les agriculteurs qui stockent du carbone et protègent l'eau et la biodiversité.
+    citation: une rémunération des agriculteurs qui stockent du carbone et protègent l'eau et la biodiversité.
+    groupe: Rémunérer les agriculteurs pour leurs pratiques
+    sources:
+      - titre: Programme de Gabriel Attal (PDF)
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Supprimer l'objectif de zéro artificialisation nette des sols.
+    citation: Il entend continuer la politique de l'offre […] supprimer le zéro artificialisation nette et relancer le programme nucléaire
+    groupe: Supprimer ou suspendre le zéro artificialisation nette
+    sources:
+      - titre: "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles : Édouard Philippe présente son projet « massif et sérieux »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et
+        type: presse
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Placer 15 % du territoire sous protection forte et appliquer le zéro artificialisation nette avec un marché entre communes.
+    citation: Déployer des espaces sanctuaires de la biodiversité, soumis à un régime de protection forte, à hauteur à l'issue de la décennie de 15 % (contre 5,9 % aujourd'hui) du territoire […] Assurer la mise en œuvre effective et solidaire de l'objectif « zéro artificialisation nette » en créant un marché intercommunal des droits à artificialiser
+    groupe: Renforcer la protection des sols ou de la nature
+    sources:
+      - titre: Réussir à nouveau, chapitre 22
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Remplacer le zéro artificialisation nette par des incitations à construire plus dense.
+    citation: Il juge nécessaire de lutter contre l'artificialisation des sols pour la biodiversité, mais par une incitation à la densité, non par un régime descendant, le zéro artificialisation nette.
+    groupe: Supprimer ou suspendre le zéro artificialisation nette
+    sources:
+      - titre: Quel candidat défend une écologie pragmatique et non punitive ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Abroger le zéro artificialisation nette et fixer les objectifs par des contrats avec chaque intercommunalité.
+    detail: Il propose aussi de supprimer l'Office français de la biodiversité et de revenir à l'organisation antérieure.
+    citation: Abroger le ZAN et rendre aux collectivités la capacité de planifier leur développement. Les objectifs de sobriété foncière seront désormais définis dans le cadre des contrats territoriaux conclus entre le préfet et chaque intercommunalité
+    groupe: Supprimer ou suspendre le zéro artificialisation nette
+    sources:
+      - titre: Abroger le ZAN
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/abroger-le-zan
+        type: candidat
+        publieLe: 2026-09-24
+        consulteLe: 2026-12-24
+      - titre: Supprimer l'OFB
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/supprimer-l-ofb-et-accelerer-les-autorisations-sanitaires
+        type: candidat
+        publieLe: 2026-09-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Suspendre l'application du zéro artificialisation nette.
+    citation: en instituant un moratoire sur les dispositions ZAN (Zéro Artificialisation Nette) de la loi « Climat et résilience »
+    groupe: Supprimer ou suspendre le zéro artificialisation nette
+    sources:
+      - titre: "Projet : équilibre du territoire et monde rural"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer la loi sur le zéro artificialisation nette.
+    citation: « On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE » Marine Le Pen
+    groupe: Supprimer ou suspendre le zéro artificialisation nette
+    sources:
+      - titre: "« Libérer la construction » : Marine Le Pen présente son plan pour le logement"
+        editeur: Marine Le Pen 2027 (marinelepen.com)
+        url: https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement
+        type: candidat
+        publieLe: 2026-11-19
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

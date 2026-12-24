@@ -1,0 +1,145 @@
+theme: education
+point: ecole-privee
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Réduire l'argent public des écoles privées sous contrat qui contribuent à la ségrégation, et créer une nouvelle carte scolaire.
+    citation: Instaurer une nouvelle version de la carte scolaire pour lutter contre la ségrégation socio-scolaire […] Appliquer un malus au financement public des établissements privés sous contrat contribuant à la ségrégation socio-scolaire
+    groupe: Lier l'argent public du privé à la mixité sociale
+    sources:
+      - titre: "Programme, chapitre 2 : école, formation et enseignement supérieur"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Lier les subventions des établissements privés à leurs efforts de mixité sociale.
+    detail: L'« Acte I », projet présenté en juin 2025, propose aussi d'intégrer les établissements privés sous contrat à la carte scolaire.
+    citation: conditionner les subventions aux établissements privés à leurs efforts en matière de mixité sociale.
+    groupe: Lier l'argent public du privé à la mixité sociale
+    sources:
+      - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Donner des objectifs de mixité sociale au privé et faire varier son financement public selon les élèves accueillis.
+    citation: Le privé, largement financé sur fonds publics, doit prendre toute sa part de la mixité sociale. Assigner des objectifs clairs, publier des chiffres annuels, impliquer davantage dans l'inclusion, moduler la prise en charge publique en fonction de la condition sociale des élèves et des publics accueillis
+    groupe: Lier l'argent public du privé à la mixité sociale
+    sources:
+      - titre: Projet France 2027, chapitre 20
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Abroger la carte scolaire et donner aux familles un financement public égal pour une école publique ou privée.
+    citation: "Il faut abroger la carte scolaire qui enferme les familles dans leur quartier […] un crédit scolarité : un financement public équivalent, que la famille choisisse l’enseignement public ou privé."
+    groupe: Supprimer la carte scolaire
+    sources:
+      - titre: "Éducation : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/education/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer la carte scolaire et la règle qui limite le privé à un professeur sur cinq.
+    detail: Selon son site, cette règle attribue quatre professeurs sur cinq au public et un seul à l'enseignement privé.
+    citation: Supprimer la carte scolaire et mettre fin à la règle non écrite du 80-20, qui bride depuis quarante ans un enseignement de plus en plus demandé.
+    groupe: Supprimer la carte scolaire
+    sources:
+      - titre: Rendre aux familles la liberté de choisir l'école de leurs enfants
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Autoriser les classes que les écoles privées demandent à ouvrir, avec des inspections régulières.
+    citation: Accepter les créations de classes demandées par les établissements privés pour répondre à la forte demande des familles. Soumettre ces établissements à des inspections régulières afin de garantir le bon respect de nos principes nationaux.
+    groupe: Laisser le privé ouvrir des classes
+    sources:
+      - titre: "Projet : instruction publique"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/instruction-publique/
+        type: candidat
+        publieLe: 2026-10-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

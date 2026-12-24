@@ -1,0 +1,218 @@
+theme: europe-defense
+point: soutien-ukraine
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Rechercher un cessez-le-feu et le retrait des troupes russes, et poursuivre l'aide financière et militaire tant que la guerre dure.
+    detail: L'aide est prévue par l'accord de coalition avec Les Écologistes, publié sur son site. Il s'oppose à la livraison de missiles à longue portée et à l'envoi de troupes, selon Toute l'Europe.
+    citation: Nous agirons activement pour obtenir un cessez-le-feu, le retrait des troupes russes et l’ouverture de négociations […] Tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine.
+    groupe: Poursuivre ou renforcer l'aide
+    sources:
+      - titre: Les accords de coalition
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/les-accords-de-coalition/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun : une France indépendante au service de la paix"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Rechercher la paix par la négociation, avec une Ukraine souveraine et neutre, hors de l'Otan.
+    detail: Position du cahier « Paix et défense nationale » du Parti communiste français, que Fabien Roussel dirige. L'ONU et l'OSCE garantiraient la sécurité du pays.
+    citation: la sécurité collective, qui suppose la neutralité de l’Ukraine, c’est-à-dire le fait que l’Ukraine ne rejoigne pas l’OTAN, mais sous garanties de sécurité de l’ONU et de l’OSCE
+    groupe: Donner la priorité à la négociation
+    sources:
+      - titre: "Les cahiers thématiques des Jours heureux : paix et défense nationale"
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Université d'été 2026 : discours de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/ue_26_discours_fr
+        type: candidat
+        publieLe: 2026-08-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Maintenir et renforcer le soutien humanitaire, civil, financier et militaire.
+    detail: Communiqué de Génération écologie, son parti, en février 2026. Il demande aussi des sanctions plus fortes contre la Russie.
+    citation: Nous appelons à maintenir et à renforcer le soutien à l’Ukraine, sur les plans humanitaire, civil, financier et militaire
+    groupe: Poursuivre ou renforcer l'aide
+    sources:
+      - titre: Soutien indéfectible à la résistance de l'Ukraine
+        editeur: Génération écologie
+        url: https://www.generationecologie.fr/2026/02/24/soutien-indefectible-a-la-resistance-de-lukraine/
+        type: candidat
+        publieLe: 2026-02-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Augmenter l'aide à l'Ukraine et la financer par les avoirs publics russes gelés en Europe.
+    detail: Le montant de ces avoirs est d'environ 210 milliards d'euros.
+    citation: l’effort d’aide à l’Ukraine, qui est fondamental et devrait même être accru […] les saisir et les affecter à l’aide à l’Ukraine serait parfaitement légal.
+    groupe: Poursuivre ou renforcer l'aide
+    sources:
+      - titre: Comment Raphaël Glucksmann veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
+      - titre: "2027 : pour Raphaël Glucksmann, le choix des Français déterminera le destin de l'Europe"
+        editeur: Euronews
+        url: https://fr.euronews.com/2026/11/26/presidentielle-de-2027-pour-glucksmann-le-choix-des-francais-determinera-le-destin-de-leur
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Poursuivre le soutien à l'Ukraine et utiliser les avoirs russes gelés pour l'aider et la reconstruire.
+    citation: Gabriel Attal veut poursuivre le soutien à l'Ukraine, notamment en mobilisant les avoirs russes gelés en Europe
+    groupe: Poursuivre ou renforcer l'aide
+    sources:
+      - titre: Mobiliser les avoirs russes gelés pour faire payer la guerre à la Russie
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Prendre toute sa part dans le soutien financier et opérationnel à l'Ukraine.
+    detail: Il juge aussi que l'Ukraine a vocation à entrer dans l'Otan.
+    citation: La France prendra toute sa part dans le soutien financier et opérationnel à l’Ukraine, dont la résistance est un intérêt de sécurité majeur pour notre pays.
+    groupe: Poursuivre ou renforcer l'aide
+    sources:
+      - titre: "Le programme : défense"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/defense
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Maintenir dans la durée l'effort de soutien financier et de défense, dans un cadre européen.
+    citation: Prendre l’initiative, dans le cadre du Conseil de sécurité européen, d’une pérennisation de l’effort de soutien financier et de défense à l’Ukraine
+    groupe: Poursuivre ou renforcer l'aide
+    sources:
+      - titre: "Réussir à nouveau, chapitre 11 : protégeons les Français"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Poursuivre le soutien militaire à l'Ukraine.
+    detail: Le 13 décembre 2026, il a plaidé pour une paix négociée qui ne soit pas une victoire de la Russie, selon Toute l'Europe.
+    citation: Concernant la guerre en Ukraine, David Lisnard défend la poursuite du soutien militaire à Kiev.
+    groupe: Poursuivre ou renforcer l'aide
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Poursuivre le soutien financier et militaire, au même niveau.
+    detail: Il veut aussi limiter l'accès des produits agricoles ukrainiens au marché européen, selon Toute l'Europe.
+    citation: Lors d'une intervention sur BFMTV le 3 novembre 2026, il a défendu la poursuite du soutien financier et militaire au pays, au même niveau
+    groupe: Poursuivre ou renforcer l'aide
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/
+        type: presse
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Mettre fin aux aides à l'Ukraine.
+    detail: Son projet les chiffre à 7 milliards d'euros par an, part française des aides européennes comprise.
+    citation: Mettre fin aux aides à l’Ukraine (7 milliards d’euros par an en comptant les aides de la France et la quote-part des aides de l’UE dues par la France).
+    groupe: Arrêter les aides
+    sources:
+      - titre: "Notre projet : économie et finances"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Arrêter l'aide financière dans les six mois, et garder la formation des soldats, l'aide humanitaire et les livraisons d'armes défensives.
+    detail: Elle dit que la France n'a plus les moyens de cette aide. Elle honorerait l'engagement pris pour le prêt européen de 90 milliards d'euros.
+    citation: stopper l'aide financière bilatérale de la France à l'Ukraine […] au plus tard dans les six mois suivant son accession à l'Élysée […] Nous continuerons à aider l'Ukraine en termes de formation de ses militaires, en termes de livraison d'armes défensives
+    groupe: Arrêter l'aide financière seulement
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+      - titre: "Si elle arrive à l'Elysée, Marine Le Pen promet de couper l'aide à l'Ukraine : « Je ne prends personne en traître »"
+        editeur: Paris Match Belgique
+        url: https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/
+        type: presse
+        publieLe: 2026-10-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

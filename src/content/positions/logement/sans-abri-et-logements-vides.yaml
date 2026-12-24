@@ -1,0 +1,184 @@
+theme: logement
+point: sans-abri-et-logements-vides
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Atteindre « zéro sans-abri » en cinq ans, réquisitionner des logements vides et les taxer selon le nombre possédé.
+    citation: atteindre l'objectif de « zéro sans-abri » à l'issue du quinquennat […] Utiliser la loi de réquisition des logements vides et les remettre sur le marché […] une taxe unique sur les logements vacants, progressive selon le nombre de logements vacants détenus
+    groupe: Réquisitionner des logements vides
+    sources:
+      - titre: "Programme, chapitre 3 : Une France sans déserts de droits"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Remettre sur le marché un million de logements vides, notamment par la réquisition.
+    citation: Il propose de remettre sur le marché un million de logements inoccupés, notamment en appliquant la loi qui permet de réquisitionner les logements vides
+    groupe: Réquisitionner des logements vides
+    sources:
+      - titre: Remettre 1 million de logements inoccupés sur le marché et produire 2 millions de logements en 5 ans
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Donner d'abord un logement stable aux personnes sans abri, et taxer davantage les logements vides depuis longtemps.
+    detail: Proposition du projet de Place publique, son parti, présenté en juin 2025. En novembre 2026, il a plaidé pour remettre sur le marché les logements vacants.
+    citation: renforcer la fiscalité […] sur la vacance longue […] Lancer un programme "logement d'abord" pour mettre […] fin au scandale du sans-abrisme
+    groupe: Donner d'abord un logement aux personnes sans abri
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : pauvreté, pouvoir d'achat, logement… Le Pen, Mélenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Accélérer la transformation des bureaux vides en logements.
+    detail: Pour inciter à vendre les logements vides, il veut aussi supprimer pendant deux ans l'impôt sur la plus-value lors d'une vente.
+    citation: Il souhaite aussi accélérer la transformation des bureaux vacants en logements, aujourd'hui trop souvent freinée par des normes complexes et des procédures administratives coûteuses.
+    groupe: Transformer des bureaux en logements
+    sources:
+      - titre: Gabriel Attal devant la Fédération française du bâtiment
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires
+        type: candidat
+        publieLe: 2026-11-23
+        consulteLe: 2026-12-24
+      - titre: "Plus-value immobilière : deux ans sans impôt"
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/deux-ans-sans-impot-plus-value-immobiliere
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Transformer des bureaux en logements.
+    citation: "Au programme : une vingtaine de zones d'accélération du logement, la transformation de bureaux en habitations"
+    groupe: Transformer des bureaux en logements
+    sources:
+      - titre: "Présidentielle 2027 : quelles sont les propositions des candidats pour relancer l'immobilier ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Créer 30 000 places d'hébergement et donner d'abord un logement aux personnes sans abri.
+    citation: Créer 30 000 places d'hébergement pour adopter une stratégie « logement d'abord » qui permet, à partir de l'accès au logement pérenne, d'engager une démarche de remédiation progressive et accompagnée
+    groupe: Donner d'abord un logement aux personnes sans abri
+    sources:
+      - titre: Projet France 2027, chapitre 14
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Permettre de transformer des bureaux vides en logements par une simple déclaration en mairie.
+    citation: "Suspendre temporairement l'autorisation préalable de changement de destination pour les bâtiments existants : la transformation en logements relèvera d'un simple régime déclaratif à la mairie."
+    groupe: Transformer des bureaux en logements
+    sources:
+      - titre: Transformer les bureaux vides en logements
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/transformer-les-batiments-vacants-en-logements
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Créer un fonds pour aider les communes rurales à racheter et rénover des logements inoccupés.
+    detail: Les personnes choisies s'engageraient à remettre le bien en état et à y habiter. Il propose aussi de faciliter la conversion de bureaux inutilisés en logements.
+    citation: Un fonds national d'aide à la réhabilitation du million de logements inoccupés dans les zones rurales permettra d'aider les communes à racheter les biens. Ces maisons seront attribuées sur dossier par le maire
+    groupe: Aider les communes à racheter des logements vides
+    sources:
+      - titre: "Projet : logement"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/logement/
+        type: candidat
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Transformer les bureaux vides en logements.
+    detail: Elle veut changer les règles comptables qui, selon elle, rendent un bureau vide aussi rentable qu'un bureau occupé.
+    citation: Elle souhaite également engager une « vaste politique de transformation des bureaux vacants en logements ».
+    groupe: Transformer des bureaux en logements
+    sources:
+      - titre: "Logement : les premières propositions de Marine Le Pen pour 2027"
+        editeur: Batiweb
+        url: https://www.batiweb.com/actualites/legislation/marine-le-pen-propositions-logement-2027-49281
+        type: presse
+        publieLe: 2026-09-14
+        consulteLe: 2026-12-24
+      - titre: "Libérer la construction : Marine Le Pen présente son plan pour le logement"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement
+        type: candidat
+        publieLe: 2026-11-19
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

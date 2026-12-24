@@ -1,0 +1,200 @@
+theme: energie
+point: nouveaux-reacteurs
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Arrêter le programme de nouveaux réacteurs.
+    citation: Planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas au-delà de 60 ans leur durée de vie et arrêter le programme de nouveau nucléaire (EPR2)
+    groupe: Ne pas en construire
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Construire 20 réacteurs EPR2 et 12 petits réacteurs d'ici 2050.
+    citation: Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.
+    groupe: En construire 14 ou plus
+    sources:
+      - titre: Doublement de la production d'électricité décarbonée d'ici 2050
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Construire de nouvelles unités dans les délais.
+    detail: Position du projet présenté en juin 2025 avec son parti, Place publique. Son livret de novembre 2026 prévoit de pérenniser l'énergie nucléaire, sans parler de nouveaux réacteurs.
+    citation: Conforter le rôle du nucléaire, énergie […] pilotable et décarbonée, en assurant la sûreté des […] centrales existantes et la construction à temps de […] nouvelles unités.
+    groupe: Relancer ou accélérer la construction
+    sources:
+      - titre: Projet de Place publique, acte I (juin 2025)
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Confirmer la commande de 14 réacteurs EPR2 et viser un réacteur construit par an.
+    citation: Gabriel Attal veut confirmer la commande des 14 EPR 2, accélérer leur production et sécuriser le programme, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an.
+    groupe: En construire 14 ou plus
+    sources:
+      - titre: "Indépendance énergétique : plan Messmer II"
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/plan-messmer-2
+        type: candidat
+        publieLe: 2026-09-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Construire 14 nouveaux réacteurs, soit 8 de plus que les 6 déjà prévus.
+    citation: Édouard Philippe propose de lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs.
+    groupe: En construire 14 ou plus
+    sources:
+      - titre: "Programme : énergie"
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme/energie
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Construire les 6 réacteurs EPR2 prévus et examiner les coûts avant d'en lancer d'autres.
+    citation: Il faudra poursuivre le programme des six EPR2 mais prendre en compte l'ensemble des coûts et options avant de lancer les tranches suivantes.
+    groupe: En construire 6, puis décider de la suite
+    sources:
+      - titre: Réussir à nouveau, chapitre 1
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Construire des EPR de nouvelle génération et déployer des mini-réacteurs.
+    citation: Le programme de Nouvelle Énergie prévoit la prolongation des réacteurs jusqu'à 60 ans, la construction d'EPR de nouvelle génération, le déploiement de mini-réacteurs et la recherche sur le traitement des déchets par laser.
+    groupe: Relancer ou accélérer la construction
+    sources:
+      - titre: Quel candidat veut construire de nouveaux réacteurs nucléaires ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Construire 6 réacteurs EPR2, puis 8 de plus si les premiers avancent comme prévu.
+    citation: Si l'avancement des six premiers est satisfaisant, confirmer la commande de huit EPR2 supplémentaires dès les deux premières années du mandat.
+    groupe: En construire 6, puis décider de la suite
+    sources:
+      - titre: Construire les EPR2 dans les coûts et délais prévus
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Accélérer la construction des EPR2 et des petits réacteurs pour remplacer les centrales en fin de vie.
+    citation: Les programmes de construction des EPR2 et de déploiement des petits réacteurs modulaires français pour remplacer nos centrales en fin de vie seront accélérés.
+    groupe: Relancer ou accélérer la construction
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Construire 14 réacteurs EPR2 et étudier la construction de 6 autres.
+    detail: Un amendement qu'elle a cosigné en janvier 2026 demande d'orienter l'argent public en priorité vers la relance du nucléaire.
+    citation: "Relancer le programme nucléaire : -> Construire 14 EPR2 ; -> Etudier la construction de 6 réacteurs supplémentaires ; -> Développer les filières de petits réacteurs modulaires (SMR) et de réacteurs à neutrons rapides (RNR)."
+    groupe: En construire 14 ou plus
+    sources:
+      - titre: Comparateur de programmes, présidentielle 2027
+        editeur: Fondation iFRAP
+        url: https://www.ifrap.org/comparateurs/presidentielle-2027
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Projet de loi de finances pour 2026, amendement n° 1822
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/amendements/2247/AN/1822.pdf
+        type: primaire
+        publieLe: 2026-01-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Relancer massivement le nucléaire.
+    detail: Le comparateur de programmes de la Fondation iFRAP lui attribue un objectif de 14 nouveaux réacteurs d'ici 2045.
+    citation: "Il annonce quatre priorités : réserver le surplus nucléaire français aux infrastructures d'IA, relancer massivement le nucléaire, renforcer la formation à l'intelligence artificielle"
+    groupe: Relancer ou accélérer la construction
+    sources:
+      - titre: "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027"
+        editeur: Boulevard Voltaire
+        url: https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/
+        type: presse
+        publieLe: 2026-09-13
+        consulteLe: 2026-12-24
+      - titre: Comparateur de programmes, présidentielle 2027
+        editeur: Fondation iFRAP
+        url: https://www.ifrap.org/comparateurs/presidentielle-2027
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

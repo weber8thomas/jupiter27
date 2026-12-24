@@ -1,0 +1,154 @@
+theme: environnement
+point: objectif-emissions
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Baisser de 65 % les émissions de gaz à effet de serre d'ici 2033.
+    detail: Son programme prévoit aussi un bilan annuel qui inclut les émissions importées.
+    citation: Respecter au plus vite les engagements climatiques de la France, relever le niveau de ses ambitions, avec une baisse de 65 % des émissions de gaz à effet de serre (GES) d'ici 2033, et rendre public un bilan annuel incluant les émissions importées
+    groupe: Fixer une étape chiffrée avant 2040
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : planification écologique"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Atteindre la neutralité carbone en 2050, avec des émissions divisées par sept.
+    detail: Objectif du plan climat du PCF, que Fabien Roussel a présenté le 14 décembre 2026.
+    citation: "Atteindre la neutralité carbone en 2050 […] Le résultat final de la simulation : une division par 7 des émissions de GES et un redressement du puit de carbone porté à 51 Mt CO2eq"
+    groupe: Viser la neutralité carbone en 2050
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Atteindre la neutralité carbone en 2050.
+    citation: Notre plan vise à permettre à la fois la neutralité carbone en 2050 et la stabilisation de la dette à l'horizon 2032.
+    groupe: Viser la neutralité carbone en 2050
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Réduire de moitié les émissions de gaz à effet de serre en dix ans.
+    detail: Il vise ensuite la neutralité carbone en 2050.
+    citation: "Le cap est chiffré et s'inscrit dans un calendrier : réduire de moitié les émissions de gaz à effet de serre en dix ans. Le moyen est clair : un investissement simultané dans le nucléaire et les énergies renouvelables."
+    groupe: Fixer une étape chiffrée avant 2040
+    sources:
+      - titre: Réduire de moitié les émissions en dix ans
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions
+        type: candidat
+        publieLe: 2026-05-30
+        consulteLe: 2026-12-24
+      - titre: "Indépendance énergétique : plan Messmer II"
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/plan-messmer-2
+        type: candidat
+        publieLe: 2026-09-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Inscrire dans la Constitution la neutralité carbone en 2050 et une empreinte carbone limitée à 2 tonnes par habitant.
+    citation: En inscrivant l'objectif de la neutralité carbone en 2050 et de la limitation de l'empreinte carbone collective à 2t éqCO2 par habitant dans la Constitution
+    groupe: Viser la neutralité carbone en 2050
+    sources:
+      - titre: Réussir à nouveau, chapitre 1
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    statut: relu
+    resume: Atteindre la neutralité carbone avant 2050.
+    detail: Objectif rapporté par Euronews lors de la présentation de son contre-budget, en octobre 2026.
+    citation: Son ambition est d’arriver « avant 2050 à la neutralité carbone ».
+    groupe: Viser la neutralité carbone en 2050
+    sources:
+      - titre: "France : le gouvernement tire à boulets rouges sur le contre-budget de Marine Le Pen"
+        editeur: Euronews
+        url: https://fr.euronews.com/2026/10/07/france-le-gouvernement-tire-a-boulets-rouges-sur-le-contre-budget-de-marine-le-pen
+        type: presse
+        publieLe: 2026-10-07
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

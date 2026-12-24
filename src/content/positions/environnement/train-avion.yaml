@@ -1,0 +1,163 @@
+theme: environnement
+point: train-avion
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Supprimer les vols intérieurs quand le train met moins de quatre heures.
+    detail: Son programme prévoit aussi de renationaliser la SNCF et d'interdire les vols de nuit entre 23 h et 6 h dans tous les aéroports français.
+    citation: Supprimer les lignes aériennes intérieures quand l'alternative en train est inférieure à quatre heures
+    groupe: Donner la priorité au train
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Donner la priorité au train pour les voyageurs et les marchandises.
+    detail: Le plan climat du PCF, qu'il a présenté en décembre 2026, vise une part du train de 25 % dans le transport de marchandises d'ici 2050, contre 10 % aujourd'hui.
+    citation: la priorité sera accordée au ferroviaire, alimenté à l'électricité, tant pour les passagers·ères que pour les marchandises
+    groupe: Donner la priorité au train
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Taxer davantage l'avion et encourager les voyageurs et les marchandises à passer au train.
+    citation: nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d'avion […] des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises.
+    groupe: Donner la priorité au train
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Concevoir et produire un premier avion bas-carbone européen.
+    citation: Concevoir et produire les transports de demain, comme le premier avion bas-carbone européen.
+    groupe: Produire un avion qui émet moins de carbone
+    sources:
+      - titre: Programme de Gabriel Attal (PDF)
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Porter la part du train à 20 % dans le transport de marchandises à la fin du quinquennat.
+    citation: "Lancer un grand plan fret ferroviaire : porter sa part à 20 % à la fin du quinquennat, contre moins de 10 % aujourd'hui."
+    groupe: Développer ou rénover le rail
+    sources:
+      - titre: "Programme : énergie"
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme/energie
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Investir dans les routes et les voies ferrées pour les territoires enclavés.
+    citation: la lutte contre l'enclavement de certaines zones géographiques à l'écart du développement doit passer par un plan d'investissement dans les infrastructures routières et ferroviaires
+    groupe: Développer ou rénover le rail
+    sources:
+      - titre: "Notre programme : réussir une nouvelle ambition française"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Rénover le réseau ferroviaire traditionnel et supprimer son ouverture à la concurrence.
+    citation: Maintenir et rénover le réseau ferroviaire traditionnel qui irrigue l'ensemble de nos territoires et supprimer l'ouverture à une concurrence faussée
+    groupe: Développer ou rénover le rail
+    sources:
+      - titre: "Projet : équilibre du territoire et monde rural"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Rendre les trains gratuits aux heures creuses.
+    detail: La mesure a été citée parmi des aides pour les étudiants et les apprentis. L'article ne précise pas qui en bénéficierait.
+    citation: Marine Le Pen privilégie des aides concrètes, avec une prime d'activité étudiante, une hausse de la rémunération des apprentis et la gratuité des trains aux heures creuses.
+    groupe: Rendre des trains gratuits
+    sources:
+      - titre: "Présidentielle 2027 : pauvreté, pouvoir d'achat, logement, cinq candidats confrontent leurs visions aux Restos du Cœur"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

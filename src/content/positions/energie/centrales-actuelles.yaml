@@ -1,0 +1,136 @@
+theme: energie
+point: centrales-actuelles
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Les fermer peu à peu, sans dépasser 60 ans de fonctionnement.
+    citation: Planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas au-delà de 60 ans leur durée de vie
+    groupe: Jusqu'à 60 ans
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Les prolonger jusqu'à 70 ans au moins, sous le contrôle de l'autorité de sûreté.
+    detail: Mesure du plan climat du PCF, qu'il a présenté en décembre 2026.
+    citation: les centrales historiques seront prolongées jusqu'à un minimum de 70 ans de fonctionnement sous le contrôle de l'Autorité Nationale de Sûreté et de Radioprotection.
+    groupe: Jusqu'à 70 ou 80 ans
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Prolonger et sécuriser les réacteurs existants.
+    citation: Nous prolongerons et sécuriserons les réacteurs nucléaires existants.
+    groupe: Les prolonger, sans durée précisée
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Prolonger les réacteurs jusqu'à 60 ans.
+    citation: Le programme de Nouvelle Énergie prévoit la prolongation des réacteurs jusqu'à 60 ans
+    groupe: Jusqu'à 60 ans
+    sources:
+      - titre: Quel candidat veut construire de nouveaux réacteurs nucléaires ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Prolonger les centrales avec un horizon de 80 ans.
+    citation: Un horizon à 80 ans au lieu d'autorisations de dix ans en dix ans.
+    groupe: Jusqu'à 70 ou 80 ans
+    sources:
+      - titre: Prolonger les centrales nucléaires jusqu'à 80 ans
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/prolonger-les-centrales-nucleaires-jusqu-a-80-ans
+        type: candidat
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

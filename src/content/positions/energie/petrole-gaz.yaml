@@ -1,0 +1,204 @@
+theme: energie
+point: petrole-gaz
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Organiser la sortie des énergies fossiles avant 2050.
+    citation: Atteindre le 100 % d'énergies renouvelables au plus tard en 2060, en commençant par organiser la sortie des énergies fossiles avant 2050 par la montée en puissance des énergies renouvelables
+    groupe: Réduire leur usage pour en sortir
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Sortir totalement des énergies fossiles d'ici 2050.
+    detail: Mesure du plan climat du PCF, qu'il a présenté en décembre 2026.
+    citation: De nouveaux moyens de production d'électricité et de chaleur devront être construits sans compromettre la sortie totale des combustibles fossiles d'ici 2050.
+    groupe: Réduire leur usage pour en sortir
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Investir dans la sortie des énergies fossiles et la baisse de la consommation d'énergie.
+    citation: il faut investir dans la sortie des énergies fossiles et la sobriété par la rénovation des logements et les solutions qui réduisent la dépendance à la voiture. Nous devons réduire notre consommation d'énergie et lutter contre le gaspillage.
+    groupe: Réduire leur usage pour en sortir
+    sources:
+      - titre: "Priorités : la sécurité climatique et la paix"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Sortir des énergies fossiles et créer une taxe européenne sur les superprofits pétroliers et gaziers.
+    citation: nous défendrons la création d'une taxe sur les superprofits pétroliers et gaziers au niveau européen. […] Sortir des énergies fossiles est impératif pour le climat et le pouvoir d'achat des Français
+    groupe: Réduire leur usage pour en sortir
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Ramener la part des énergies fossiles à 40 % de la consommation en 2030, puis à 30 % en 2035.
+    detail: Elle est aujourd'hui de près de 60 %, selon son site.
+    citation: La part des énergies fossiles doit ensuite descendre à 40 % en 2030, puis à 30 % en 2035, avant la neutralité carbone en 2050.
+    groupe: Réduire leur usage pour en sortir
+    sources:
+      - titre: "Indépendance énergétique : plan Messmer II"
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/plan-messmer-2
+        type: candidat
+        publieLe: 2026-09-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Remplacer le pétrole et le gaz par l'électricité.
+    citation: Électrifier massivement nos usages pour sortir du pétrole et du gaz.
+    groupe: Réduire leur usage pour en sortir
+    sources:
+      - titre: "Programme : énergie"
+        editeur: Édouard Philippe 2027 (edouardphilippe.fr)
+        url: https://www.edouardphilippe.fr/programme/energie
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Garder le prix des carburants entre 1,75 et 2,50 euros le litre en faisant varier la taxe.
+    detail: Le texte présente cette mesure comme un signal de prix durable qui incite au changement.
+    citation: Le prix du carburant sera plafonné à 2,50 euros par litre, par une réduction des accises en cas de dépassement et maintenu à 1,75 euros par litre par une augmentation respective de l'accise lorsqu'il baissera en dessous.
+    groupe: Encadrer les prix
+    sources:
+      - titre: Réussir à nouveau, chapitre 1
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Suspendre pendant six mois les certificats d'économies d'énergie payés sur les carburants.
+    citation: David Lisnard propose de suspendre pendant six mois l'obligation des certificats d'économies d'énergie sur les carburants, soit selon lui 17 centimes par litre
+    groupe: Baisser les taxes ou les prix
+    sources:
+      - titre: Quel candidat veut faire baisser le prix du carburant ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Baisser le prix des carburants en supprimant les certificats d'économies d'énergie.
+    citation: La baisse du prix des carburants, « sans un euro de dette », c'est possible grâce à la suppression des certificats d'économies d'énergie (CEE).
+    groupe: Baisser les taxes ou les prix
+    sources:
+      - titre: "Logement : Bruno Retailleau propose de déduire de l'impôt les intérêts d'emprunt pour un prêt immobilier"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants
+        type: presse
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Baisser de 20 % le prix du gaz et autoriser de nouveau les importations de gaz russe.
+    detail: Il propose aussi de baisser les carburants de 40 centimes le litre.
+    citation: Réduire de 20 % le prix du gaz en rétablissant un monopole public de distribution et en supprimant les CEE. Par ailleurs, nous réautoriserons les importations de gaz russe parce qu'il est bon marché
+    groupe: Baisser les taxes ou les prix
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Baisser de 20 % à 5,5 % la TVA sur l'essence, le diesel et le gaz.
+    detail: Son tract sur l'énergie étend cette baisse à toutes les énergies et propose de diversifier les pays fournisseurs.
+    citation: propose, une fois au pouvoir, de baisser de 20 % à 5,5 % la TVA sur l'essence, le diesel, l'électricité et le gaz
+    groupe: Baisser les taxes ou les prix
+    sources:
+      - titre: "Carburants : selon vous, la baisse de la TVA réclamée par Marine Le Pen est-elle la solution ?"
+        editeur: Orange Actu
+        url: https://actu.orange.fr/question-du-jour-2026-09-21-CNT000002s0few.html
+        type: presse
+        publieLe: 2026-09-21
+        consulteLe: 2026-12-24
+      - titre: Une énergie moins chère (tract de campagne)
+        editeur: Marine Le Pen 2027 (marinelepen.com)
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-79f3-8970-2f0504345a23/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Baisser les taxes sur les carburants de 40 centimes.
+    citation: 40 centimes de baisse de taxes sur les carburants
+    groupe: Baisser les taxes ou les prix
+    sources:
+      - titre: "Priorités : baisse des taxes sur les carburants"
+        editeur: Éric Zemmour (ericzemmour.fr)
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

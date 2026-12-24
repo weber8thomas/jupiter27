@@ -1,0 +1,485 @@
+prenom: Delphine
+nom: Batho
+parti: Génération écologie
+sigle: GE
+candidature: declaree
+resume: Députée des Deux-Sèvres, élue pour la première fois en 2007. Elle a été ministre de l'Écologie, du Développement durable et de l'Énergie de juin 2012 à juillet 2013. Elle a quitté le Parti socialiste en 2018 pour diriger Génération écologie. Elle a participé à la primaire des écologistes en 2021. Elle a annoncé sa candidature en novembre 2025.
+naissance: 1973
+fonctions:
+  - Députée de la 2e circonscription des Deux-Sèvres
+  - Coordinatrice nationale de Génération écologie
+site: https://www.delphinebatho.fr/
+programme: https://www.delphinebatho.fr/priorites/
+echiquier:
+  bloc: gauche
+  regle: Sa nuance officielle aux élections législatives de 2024 est « écologiste ». La circulaire du 23 août 2026 range cette nuance dans « Autres », sans bloc de gauche ou de droite. Le bloc retenu est donc celui où elle se place elle-même dans sa profession de foi de 2024.
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+    - titre: Les candidats et résultats aux élections municipales 2026 à Melle (et résultats des élections précédentes)
+      editeur: Datan
+      url: https://datan.fr/elections/resultats/deux-sevres-79/ville_melle
+      type: presse
+      consulteLe: 2026-12-24
+    - titre: Profession de foi de Delphine Batho, premier tour des élections législatives de 2024
+      editeur: Assemblée nationale (Barodet 2024)
+      url: https://www2.assemblee-nationale.fr/static/barodet/Barodet-2024/Professions_de_foi_par_d%C3%A9partement/79_Deux-S%C3%A8vres_3%20circonscriptions/79-7902-BATHO%20Delphine_T1.pdf
+      type: primaire
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Candidate de rassemblement de la Gauche, des Écologistes et des Démocrates pour la défense de la République
+    source:
+      titre: Profession de foi de Delphine Batho, premier tour des élections législatives de 2024
+      editeur: Assemblée nationale (Barodet 2024)
+      url: https://www2.assemblee-nationale.fr/static/barodet/Barodet-2024/Professions_de_foi_par_d%C3%A9partement/79_Deux-S%C3%A8vres_3%20circonscriptions/79-7902-BATHO%20Delphine_T1.pdf
+      type: primaire
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: "En janvier 2019, elle déclare : « Le problème des Verts, c'est qu'ils s'inscrivent comme l'un des partis de gauche, ce qui n'est pas notre cas. » Elle parle d'un nouveau clivage « qui se substitue à l'ancien clivage entre la gauche et la droite »."
+      source:
+        titre: "Delphine Batho : « L'écologie intégrale, pas l'écologie homéopathique des Verts »"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/politique/delphine-batho-lecologie-integrale-pas-lecologie-homeopathique-des-verts
+        type: presse
+        publieLe: 2019-01-22
+        consulteLe: 2026-12-24
+    - texte: "En octobre 2026, elle déclare : « Je ne multiplie pas les candidatures à gauche, je suis la seule candidate de l'écologie. »"
+      source:
+        titre: « Je veux briser la fatalité de l'échec de l'écologie »
+        editeur: Delphine Batho, site de campagne
+        url: https://www.delphinebatho.fr/je-veux-briser-la-fatalite-de-lechec-de-lecologie/
+        type: candidat
+        publieLe: 2026-10-16
+        consulteLe: 2026-12-24
+    - texte: "En décembre 2026, un journaliste lui demande si elle défend une « gauche républicaine ». Elle répond : « Une écologie ancrée dans les valeurs républicaines »."
+      source:
+        titre: "Delphine Batho : « L'écologie politique organise sa disparition »"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+        type: presse
+        publieLe: 2026-12-24
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Présidente du syndicat lycéen FIDL
+    date: "1990"
+    sources:
+      - titre: "Delphine Batho : biographie, parcours et candidature 2027"
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/mon-parcours/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Vice-présidente de SOS Racisme
+    date: "1992"
+    sources:
+      - titre: "Delphine Batho : biographie, parcours et candidature 2027"
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/mon-parcours/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Députée des Deux-Sèvres
+    detail: Elle est élue dans la 2e circonscription. Elle est réélue en 2012, 2017, 2022 et 2024.
+    date: Juin 2007
+    sources:
+      - titre: Fonctions (archives), Mme Delphine Batho, Deux-Sèvres (2e circonscription)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/deputes/PA335999/fonctions?archive=oui
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: Delphine Batho, activité parlementaire
+        editeur: Datan
+        url: https://datan.fr/deputes/deux-sevres-79/depute_delphine-batho
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Ministre de l'Écologie, du Développement durable et de l'Énergie
+    date: "2012"
+    sources:
+      - titre: "Delphine Batho : biographie, parcours et candidature 2027"
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/mon-parcours/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Compte rendu n° 6 de la commission des affaires économiques, audition de Mme Delphine Batho
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/14/pdf/cr-eco/11-12/c1112006.pdf
+        type: primaire
+        publieLe: 2012-07-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Fin de ses fonctions de ministre
+    detail: Le président François Hollande met fin à ses fonctions sur proposition du Premier ministre, le jour où elle a qualifié de « mauvais » le projet de budget pour 2014.
+    date: 2 juillet 2013
+    sources:
+      - titre: Delphine Batho remplacée par Philippe Martin
+        editeur: Maire-info
+        url: https://www.maire-info.com/delphine-batho-remplacee-par-philippe-martin-article2-16242
+        type: presse
+        publieLe: 2013-07-03
+        consulteLe: 2026-12-24
+      - titre: François Hollande limoge Delphine Batho
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/articles/francois-hollande-limoge-delphine-batho/
+        type: presse
+        publieLe: 2013-07-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Départ du Parti socialiste pour prendre la tête de Génération écologie
+    date: Mai 2018
+    sources:
+      - titre: Delphine Batho quitte le PS pour prendre la tête de Génération écologie
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/delphine-batho-quitte-le-ps-pour-prendre-la-tete-de-generation-ecologie-85531
+        type: presse
+        publieLe: 2018-05-02
+        consulteLe: 2026-12-24
+      - titre: Fiche de Delphine Batho
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/batho-delphine
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    detail: Elle l'annonce le 2 mai 2018. Elle devient présidente du parti le 8 septembre 2018.
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Candidate à la primaire des écologistes
+    detail: Elle termine troisième du premier tour.
+    date: Septembre 2021
+    sources:
+      - titre: "Primaires écologistes : Jadot et Rousseau qualifiés au second tour dans un mouchoir de poche"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/primaires-ecologistes-jadot-et-rousseau-qualifies-au-second-tour-dans-un-mouchoir
+        type: presse
+        publieLe: 2021-09-19
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Porte-parole de Yannick Jadot pour l'élection présidentielle
+    detail: Elle est cheffe des porte-parole du candidat écologiste.
+    date: "2022"
+    sources:
+      - titre: "Présidentielle : la campagne de Jadot risque la dispersion entre Mélenchon et Macron"
+        editeur: La Libre Belgique
+        url: https://www.lalibre.be/international/europe/elections-france/2022/03/08/presidentielle-la-campagne-de-jadot-risque-la-dispersion-entre-melenchon-et-macron-3TNCVPX3UZEX3J57LBNZ2W3WUA/
+        type: presse
+        publieLe: 2022-03-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa candidature à l'élection présidentielle
+    detail: Elle l'annonce dans L'Obs.
+    date: 25 novembre 2025
+    sources:
+      - titre: L'ex-ministre Delphine Batho candidate à la présidentielle pour conjurer la « rikikisation » de l'écologie
+        editeur: ID, l'Info Durable
+        url: https://www.linfodurable.fr/lex-ministre-delphine-batho-candidate-la-presidentielle-pour-conjurer-la-rikikisation-de-lecologie
+        type: presse
+        publieLe: 2025-11-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (première lecture)
+    date: 2021-05-04
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3738
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Motion de censure déposée par Bertrand Pancher lors de la réforme des retraites
+    date: 2023-03-20
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/1240
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi sur l'accélération des procédures liées à la construction de nouvelles installations nucléaires (texte de la commission mixte paritaire)
+    date: 2023-05-16
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/1533
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi « contrôler l'immigration, améliorer l'intégration » (texte de la commission mixte paritaire)
+    date: 2023-12-19
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3213
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi constitutionnelle sur la liberté de recourir à l'interruption volontaire de grossesse (première lecture)
+    date: 2024-01-30
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3289
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Proposition de loi relative au droit à l'aide à mourir (lecture définitive)
+    date: 2026-07-15
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/8280
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements:
+  - sujet: La croissance économique
+    avant:
+      annee: 2012
+      position: Ministre, elle dit vouloir miser sur « des filières d'avenir de l'économie écologique », « ce que l'on appelle la "croissance verte" ».
+      source:
+        titre: Compte rendu n° 6 de la commission des affaires économiques, audition de Mme Delphine Batho
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/14/pdf/cr-eco/11-12/c1112006.pdf
+        type: primaire
+        publieLe: 2012-07-11
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2026
+      position: "Elle défend une « décroissance différenciée » : réduire la consommation d'énergie et de matières premières, sans confondre cette démarche avec une récession."
+      source:
+        titre: "L'invité politique du 11 septembre 2026 : Delphine Batho, présidente de Génération Écologie"
+        editeur: RCF
+        url: https://www.rcf.fr/articles/actualite/linvite-politique-du-11-septembre-2026-delphine-batho-presidente-de-generation
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires: []
+patrimoine:
+  - titre: Déclaration d'intérêts et d'activités de députée
+    detail: Elle ne déclare aucune activité professionnelle rémunérée. Elle déclare la fonction bénévole de coordinatrice nationale de Génération écologie et son mandat de députée, pour lequel elle indique 73 724 euros de revenu imposable en 2023, dernière année complète.
+    date: 3 mai 2026
+    sources:
+      - titre: Fiche Delphine Batho
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/batho-delphine
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Déclaration de situation patrimoniale de députée
+    detail: La HATVP indique qu'elle est consultable à la préfecture des Deux-Sèvres. Elle n'est pas publiée en ligne. Elle a été modifiée le 1er octobre 2024.
+    date: 8 juillet 2024
+    sources:
+      - titre: Fiche Delphine Batho
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/batho-delphine
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+resultats:
+  - scrutin: Élections législatives, 2e circonscription des Deux-Sèvres
+    annee: 2007
+    tour: "2"
+    score: 57.42
+    sources:
+      - titre: "Législatives/Deux-Sèvres : Batho, candidate PS, poursuit en diffamation sa rivale LR"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislativesdeux-sevres-batho-candidate-ps-poursuit-en-diffamation-sa-rivale-lr
+        type: presse
+        publieLe: 2017-05-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 2e circonscription des Deux-Sèvres
+    annee: 2012
+    tour: "1"
+    score: 53.18
+    sources:
+      - titre: "Législatives/Deux-Sèvres : Batho, candidate PS, poursuit en diffamation sa rivale LR"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislativesdeux-sevres-batho-candidate-ps-poursuit-en-diffamation-sa-rivale-lr
+        type: presse
+        publieLe: 2017-05-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 2e circonscription des Deux-Sèvres
+    annee: 2017
+    tour: "2"
+    score: 56.9
+    sources:
+      - titre: Delphine Batho, historique de la 15e législature
+        editeur: Datan
+        url: https://datan.fr/deputes/deux-sevres-79/depute_delphine-batho/legislature-15
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 2e circonscription des Deux-Sèvres
+    annee: 2022
+    tour: "2"
+    score: 57.9
+    sources:
+      - titre: Delphine Batho, historique de la 16e législature
+        editeur: Datan
+        url: https://datan.fr/deputes/deux-sevres-79/depute_delphine-batho/legislature-16
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 2e circonscription des Deux-Sèvres
+    annee: 2024
+    tour: "1"
+    score: 38.57
+    sources:
+      - titre: Profession de foi de Delphine Batho, second tour des élections législatives de 2024
+        editeur: Assemblée nationale (Barodet 2024)
+        url: https://www2.assemblee-nationale.fr/static/barodet/Barodet-2024/Professions_de_foi_par_d%C3%A9partement/79_Deux-S%C3%A8vres_3%20circonscriptions/79-7902-BATHO%20Delphine_T2.pdf
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, 2e circonscription des Deux-Sèvres
+    annee: 2024
+    tour: "2"
+    score: 59.2
+    sources:
+      - titre: Delphine Batho, activité parlementaire
+        editeur: Datan
+        url: https://datan.fr/deputes/deux-sevres-79/depute_delphine-batho
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: Soutien de Génération écologie
+    detail: Le parti la présente comme sa candidate.
+    date: Novembre 2026
+    sources:
+      - titre: Delphine Batho, candidate de l'écologie à l'élection présidentielle de 2027
+        editeur: Génération écologie
+        url: https://www.generationecologie.fr/2026/11/03/delphine-batho-candidate-de-lecologie-a-lelection-presidentielle-de-2027/
+        type: candidat
+        publieLe: 2026-11-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Comité de soutien
+    detail: Son site annonce une réunion du comité à Paris le 9 janvier 2027.
+    date: "2026"
+    sources:
+      - titre: Réunion du comité de soutien
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/agenda/reunion-du-comite-de-soutien/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: Insoumise
+    detail: Éditions Grasset.
+    date: "2014"
+    sources:
+      - titre: Livres de Delphine Batho, ouvrages et ressources
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/mon-parcours/livres-et-ressources/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Écologie intégrale, le manifeste
+    detail: Éditions du Rocher.
+    date: "2019"
+    sources:
+      - titre: Livres de Delphine Batho, ouvrages et ressources
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/mon-parcours/livres-et-ressources/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: La politique de la beauté. Une nouvelle écologie
+    detail: Éditions de l'Aube.
+    date: "2026"
+    sources:
+      - titre: Livres de Delphine Batho, ouvrages et ressources
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/mon-parcours/livres-et-ressources/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: batho.svg
+  auteurPhoto: DeuxSevres79, 2018
+  licence: CC BY-SA 4.0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped-2).png
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24

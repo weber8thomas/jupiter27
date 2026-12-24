@@ -1,0 +1,14 @@
+media: ICI Hauts-de-France
+emission: Face à face
+date: 2026-12-11
+invite: Fabien Roussel
+candidat: roussel
+url: https://www.youtube.com/watch?v=W9_ShOqD9Mo
+video:
+  plateforme: youtube
+  id: W9_ShOqD9Mo
+  integrable: true
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

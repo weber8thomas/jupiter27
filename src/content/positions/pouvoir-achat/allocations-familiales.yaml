@@ -1,0 +1,160 @@
+theme: pouvoir-achat
+point: allocations-familiales
+cases:
+  - etat: publiee
+    candidat: melenchon
+    statut: relu
+    resume: Indexer les allocations familiales sur l'inflation et les majorer de nouveau dès les 14 ans de l'enfant.
+    citation: Revenir sur le report de l'âge de majoration des allocations familiales de 14 ans à 18 ans
+    groupe: Augmenter les allocations familiales
+    sources:
+      - titre: "Plan thématique : Comment nous allons construire une société féministe et émancipatrice"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/plans-thematiques/feminisme/
+        type: candidat
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+      - titre: "Plan thématique : Comment nous allons remettre de l'ordre dans les comptes publics"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf
+        type: candidat
+        publieLe: 2026-10-14
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Ne plus verser les allocations familiales aux parents dont l'enfant est placé et donner cet argent à l'aide sociale à l'enfance.
+    citation: Cesser de verser les allocations familiales aux parents dès que leur enfant est placé, pour réallouer environ 500 millions d'euros par an à l'aide sociale à l'enfance.
+    groupe: Arrêter ou suspendre le versement dans certains cas
+    sources:
+      - titre: Allocations familiales versées à l'ASE dès le placement
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/allocations-familiales-versees-a-l-ase-des-le-placement
+        type: candidat
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Créer une allocation familiale unique, versée dès le premier enfant, de 350 euros par mois au plus et dégressive avec le revenu.
+    citation: Édouard Philippe veut verser l'allocation familiale dès le premier enfant, alors qu'elle n'est aujourd'hui versée qu'à partir du deuxième. Elle atteindra 350 € pour les plus modestes et sera dégressive avec le revenu.
+    groupe: Verser une allocation dès le premier enfant
+    sources:
+      - titre: "Programme : famille"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/famille
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Remplacer les allocations familiales et le quotient familial par un revenu familial de 240 euros par mois et par enfant, dès le premier.
+    detail: Ce revenu serait réservé aux personnes en résidence régulière qui exercent une activité professionnelle depuis au moins cinq ans. Il serait versé sans condition de ressources.
+    citation: Fusionner douze dispositifs en un Revenu familial de 240 euros par enfant, versé chaque mois à tous, dès le premier enfant, de la naissance à dix-huit ans.
+    groupe: Verser une allocation dès le premier enfant
+    sources:
+      - titre: Verser 240 euros par mois par enfant mineur
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Augmenter les allocations familiales, les indexer sur l'inflation et les verser à toutes les familles sans condition de revenu.
+    citation: Revaloriser immédiatement les allocations familiales et les indexer sur l'inflation. […] Les allocations doivent être versées à toutes les familles, sans condition de revenu, comme c'était le cas avant leur plafonnement injuste.
+    groupe: Augmenter les allocations familiales
+    sources:
+      - titre: "Projet : famille"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/famille/
+        type: candidat
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Suspendre les allocations familiales des familles de mineurs récidivistes.
+    citation: nous suspendrons les allocations familiales aux familles de mineurs récidivistes
+    groupe: Arrêter ou suspendre le versement dans certains cas
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans, site de campagne de Marine Le Pen
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+      - titre: Tract « Défendons la République »
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Réserver les allocations familiales aux Français.
+    citation: Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français.
+    groupe: Les réserver aux Français
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Éric Zemmour 2027
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

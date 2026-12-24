@@ -1,0 +1,800 @@
+prenom: Marine
+nom: Le Pen
+parti: Rassemblement national
+sigle: RN
+candidature: declaree
+resume: Députée du Pas-de-Calais depuis 2017. Avocate de formation, elle a été députée européenne de 2004 à 2017. Elle a présidé le Front national, devenu Rassemblement national, à partir de 2011, puis le groupe RN à l'Assemblée nationale de juin 2022 à octobre 2026. Elle a été candidate à l'élection présidentielle en 2012, 2017 et 2022.
+naissance: 1968
+fonctions:
+  - Députée du Pas-de-Calais (11e circonscription)
+site: https://marinelepen.com/
+echiquier:
+  bloc: extreme_droite
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Rassemblement national » dans le bloc « extrême droite ».
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: je ne suis ni l'aile droite ni l'aile gauche, je suis l'oiseau !
+    source:
+      titre: Discours de Marine Le Pen à Orléans
+      editeur: Site de campagne de Marine Le Pen
+      url: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans
+      type: candidat
+      publieLe: 2026-10-25
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: Le Rassemblement national a contesté devant le Conseil d'État son classement dans le bloc « extrême droite » en 2023. Le parti estime qu'il n'appartient pas à cette catégorie.
+      source:
+        titre: "Sénatoriales 2023 : il refusait d'être classé à l'extrême droite, le RN débouté par le Conseil d'État"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/senatoriales-2023-il-refusait-detre-classe-a-lextreme-droite-le-rn-deboute-au-conseil-detat
+        type: presse
+        publieLe: 2023-09-21
+        consulteLe: 2026-12-24
+    - texte: Le Conseil d'État a rejeté cette demande le 11 mars 2024. Il a jugé que la circulaire de 2023 ne comportait pas d'erreur manifeste d'appréciation.
+      source:
+        titre: Décision n° 488378 du 11 mars 2024
+        editeur: Conseil d'État
+        url: https://conseil-etat.fr/fr/arianeweb/CE/decision/2024-03-11/488378
+        type: primaire
+        publieLe: 2024-03-11
+        consulteLe: 2026-12-24
+    - texte: Une analyse du Club des juristes précise que le Conseil d'État a contrôlé la légalité du classement administratif, sans qualifier lui-même la sensibilité politique du parti.
+      source:
+        titre: Le Conseil d'État a-t-il qualifié le RN « d'extrême-droite » ?
+        editeur: Le Club des juristes
+        url: https://www.leclubdesjuristes.com/justice/le-conseil-detat-a-t-il-qualifie-le-rn-dextreme-droite-6426/
+        type: presse
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Avocate à Paris
+    detail: Elle devient avocate en 1992, après des études de droit à l'université Paris-II. Elle dirige le service juridique du Front national à partir de 1998.
+    date: "1992"
+    sources:
+      - titre: Marine Le Pen
+        editeur: Encyclopædia Universalis
+        url: https://www.universalis.fr/encyclopedie/marine-le-pen/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élue conseillère régionale du Nord-Pas-de-Calais
+    detail: C'est son premier mandat électif.
+    date: "1998"
+    sources:
+      - titre: Marine Le Pen
+        editeur: Encyclopædia Universalis
+        url: https://www.universalis.fr/encyclopedie/marine-le-pen/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élue députée européenne
+    detail: Elle siège au Parlement européen jusqu'au 18 juin 2017.
+    date: "2004"
+    sources:
+      - titre: "Connaître Marine : biographie"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/biographie
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen, 8e législature
+        editeur: Parlement européen
+        url: https://www.europarl.europa.eu/meps/fr/28210/MARINE_LE+PEN/history/8
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élue présidente du Front national
+    detail: Elle obtient 67,65 % des voix des adhérents au congrès de Tours et succède à Jean-Marie Le Pen.
+    date: Janvier 2011
+    sources:
+      - titre: "Jordan Bardella élu président du Rassemblement national : le sacre de la fidélité"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/jordan-bardella-elu-sans-surprise-president-du-rassemblement-national-226265
+        type: presse
+        publieLe: 2022-11-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Première candidature à l'élection présidentielle
+    detail: Elle obtient 17,90 % des suffrages exprimés au premier tour.
+    date: Avril 2012
+    sources:
+      - titre: Décision n° 2012-152 PDR du 25 avril 2012
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm
+        type: primaire
+        publieLe: 2012-04-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Second tour de l'élection présidentielle, puis élection comme députée
+    detail: Elle obtient 33,90 % au second tour face à Emmanuel Macron. En juin, elle est élue députée du Pas-de-Calais. Elle est réélue en 2022 et en 2024.
+    date: "2017"
+    sources:
+      - titre: Décision n° 2017-171 PDR du 10 mai 2017
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2017/2017171PDR.htm
+        type: primaire
+        publieLe: 2017-05-10
+        consulteLe: 2026-12-24
+      - titre: "Connaître Marine : biographie"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/biographie
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Le Front national devient le Rassemblement national
+    detail: Le changement de nom est approuvé par 80,81 % des adhérents votants.
+    date: 1er juin 2018
+    sources:
+      - titre: Le Front national devient Rassemblement national, après un vote des militants
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/le-front-national-devient-rassemblement-national-apres-un-vote-des-militants-86550
+        type: presse
+        publieLe: 2018-06-01
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Deuxième second tour de l'élection présidentielle
+    detail: Elle obtient 41,45 % des suffrages exprimés face à Emmanuel Macron.
+    date: Avril 2022
+    sources:
+      - titre: Décision n° 2022-197 PDR du 27 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm
+        type: primaire
+        publieLe: 2022-04-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Présidente du groupe Rassemblement national à l'Assemblée nationale
+    detail: Elle est élue le 23 juin 2022 par acclamation. Sébastien Chenu annonce lui succéder le 24 octobre 2026.
+    date: Juin 2022 à octobre 2026
+    sources:
+      - titre: "Présidence des groupes à l'Assemblée : Bergé, Le Pen, Panot, Vallaud"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidence-des-groupes-a-l-assemblee-berge-le-pen-panot-vallaud-123233
+        type: presse
+        publieLe: 2022-06-22
+        consulteLe: 2026-12-24
+      - titre: Sébastien Chenu succède à Marine Le Pen à la tête du groupe des députés du Rassemblement national
+        editeur: BFMTV, repris par Yahoo Actualités
+        url: https://fr.news.yahoo.com/s%C3%A9bastien-chenu-succ%C3%A8de-%C3%A0-marine-191549003.html
+        type: presse
+        publieLe: 2026-10-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Jordan Bardella lui succède à la présidence du parti
+    detail: Il assurait l'intérim depuis 2021, pendant la campagne présidentielle de Marine Le Pen.
+    date: 5 novembre 2022
+    sources:
+      - titre: "Jordan Bardella élu président du Rassemblement national : le sacre de la fidélité"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/jordan-bardella-elu-sans-surprise-president-du-rassemblement-national-226265
+        type: presse
+        publieLe: 2022-11-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Fin de son mandat de conseillère départementale du Pas-de-Calais
+    detail: Le préfet l'a déclarée démissionnaire d'office le 10 avril 2025, après le jugement du 31 mars 2025. Le Conseil d'État a confirmé cette décision le 10 novembre 2025.
+    date: "2025"
+    sources:
+      - titre: "Exécution provisoire d'une peine d'inéligibilité : le Conseil d'État confirme la démission d'office de Mme Marine Le Pen de son mandat de conseillère départementale"
+        editeur: Conseil d'État
+        url: https://conseil-etat.fr/site/actualites/execution-provisoire-d-une-peine-d-ineligibilite-le-conseil-d-etat-confirme-la-demission-d-office-de-mme-marine-le-pen-de-son-mandat-de-conseille
+        type: primaire
+        publieLe: 2025-11-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa quatrième candidature à l'élection présidentielle
+    date: 7 juillet 2026
+    sources:
+      - titre: « Je suis candidate à l'élection présidentielle », annonce Marine Le Pen sur TF1
+        editeur: Euronews
+        url: https://fr.euronews.com/2026/07/07/je-suis-candidate-a-lelection-presidentielle-annonce-marine-le-pen-sur-tf1
+        type: presse
+        publieLe: 2026-07-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Projet de loi relatif à la bioéthique, qui ouvre la procréation médicalement assistée aux couples de femmes et aux femmes seules (lecture définitive)
+    date: 2021-06-29
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3855
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Motion de censure déposée par Bertrand Pancher lors de la réforme des retraites
+    date: 2023-03-20
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/1240
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi « contrôler l'immigration, améliorer l'intégration » (texte de la commission mixte paritaire)
+    date: 2023-12-19
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3213
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi constitutionnelle sur la liberté de recourir à l'interruption volontaire de grossesse (première lecture)
+    date: 2024-01-30
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: partage
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3289
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Déclaration du Gouvernement sur l'accord de sécurité franco-ukrainien et la situation en Ukraine
+    date: 2024-03-12
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: abstention
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/3461
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Proposition de loi relative au droit à l'aide à mourir (première lecture)
+    date: 2025-05-27
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/2107
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements:
+  - sujet: Appartenance à l'Union européenne et à l'euro
+    avant:
+      annee: 2017
+      position: Son programme prévoyait de négocier la sortie de l'euro et de l'espace Schengen, puis d'organiser un référendum sur l'appartenance de la France à l'Union européenne.
+      source:
+        titre: L'essentiel du programme de Marine Le Pen
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/l-essentiel-du-programme-de-marine-le-pen-58798
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2022
+      position: Elle déclare que « le Frexit n'est nullement notre projet » et dit vouloir « réformer l'Union européenne de l'intérieur ».
+      source:
+        titre: Sur l'Europe, Marine Le Pen a-t-elle vraiment changé ?
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/sur-l-europe-marine-le-pen-a-t-elle-vraiment-change-202482
+        type: presse
+        publieLe: 2022-04-14
+        consulteLe: 2026-12-24
+    explication: Après l'élection de 2017, elle a dit que la sortie de l'euro, « perçue comme brutale », avait suscité « une véritable crainte ». Elle a proposé de retrouver les souverainetés « les unes après les autres ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - sujet: Âge de départ à la retraite
+    avant:
+      annee: 2017
+      position: Son programme prévoyait la retraite à 60 ans avec 40 annuités de cotisation.
+      source:
+        titre: Les principales mesures du programme de Marine Le Pen
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/les-principales-mesures-du-programme-de-marine-le-pen-54228
+        type: presse
+        publieLe: 2017-02-04
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2026
+      position: Sa réforme prévoit un âge de départ de 60 à 62 ans selon l'âge du premier emploi stable, et un pilier obligatoire de retraite par capitalisation.
+      source:
+        titre: "Dose de capitalisation, départ de 60 à 62 ans : Marine Le Pen dévoile sa réforme des retraites"
+        editeur: Euronews
+        url: https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+    explication: Dès février 2022, elle avait réservé le départ à 60 ans aux personnes entrées tôt dans la vie active. Elle avait alors invoqué la situation budgétaire et la dette.
+    statut: relu
+    sourceExplication:
+      titre: "Retraite à 60 ans : Marine Le Pen corrige sa copie"
+      editeur: Public Sénat
+      url: https://www.publicsenat.fr/actualites/politique/retraite-a-60-ans-marine-le-pen-corrige-sa-copie-193936
+      type: presse
+      publieLe: 2022-02-17
+      consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - sujet: Interruption volontaire de grossesse (IVG)
+    avant:
+      annee: 2012
+      position: En 2011, elle défendait le déremboursement de l'IVG. En 2012, elle visait les « avortements de confort », à dérembourser en cas de problèmes budgétaires.
+      source:
+        titre: "IVG : Marion Maréchal-Le Pen, pas « déloyale », veut « convaincre »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/ivg-marion-marechal-le-pen-pas-deloyale-veut-convaincre-51705
+        type: presse
+        publieLe: 2016-12-15
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2024
+      position: Elle vote pour l'inscription dans la Constitution de la liberté de recourir à l'IVG, le 30 janvier 2024.
+      source:
+        titre: Le Rassemblement national et l'IVG, un revirement et des divisions
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/14875
+        type: presse
+        publieLe: 2024-06-21
+        consulteLe: 2026-12-24
+    explication: En 2016, elle disait défendre la « non-remise en cause de l'IVG de quelque manière que ce soit ». En 2024, elle a voté le texte tout en estimant qu'il ne servait « à rien ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires:
+  - titre: Assistants parlementaires européens du Front national
+    statutJuridique: condamnation_non_definitive
+    resume: "Il lui est reproché d'avoir fait payer par le Parlement européen, entre 2009 et 2016, des assistants travaillant pour le parti. En mars 2025, le tribunal l'avait condamnée à 4 ans de prison, dont 2 ferme, et 5 ans d'inéligibilité. Le 7 juillet 2026, la cour d'appel de Paris l'a jugée coupable de détournement de fonds publics et de complicité, avec une peine réduite : 3 ans de prison (2 avec sursis, 1 à domicile sous surveillance électronique), 100 000 euros d'amende et 45 mois d'inéligibilité (30 avec sursis, 15 déjà exécutés). Elle n'a pas retenu d'enrichissement personnel. Marine Le Pen conteste et s'est pourvue en cassation : elle reste présumée innocente. Audience le 4 mars 2027, décision attendue avant le premier tour. Des juristes débattent de l'effet du pourvoi sur son éligibilité."
+    sources:
+      - titre: "Communiqué de presse : décision du 7 juillet 2026, affaire dite « des assistants parlementaires du Front National »"
+        editeur: Cour d'appel de Paris
+        url: https://www.cours-appel.justice.fr/sites/default/files/2026-07/20260707%20-%20CA%20Paris%20-%20CP.pdf
+        type: primaire
+        publieLe: 2026-07-07
+        consulteLe: 2026-12-24
+      - titre: "Arrêt du 7 juillet 2026 : tableau récapitulatif de la décision"
+        editeur: Cour d'appel de Paris
+        url: https://www.cours-appel.justice.fr/sites/default/files/2026-07/20260707%20-%20CA%20Paris%20-%20Tableau.pdf
+        type: primaire
+        publieLe: 2026-07-07
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort
+        type: presse
+        publieLe: 2026-12-16
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation dans l'affaire des assistants d'eurodéputés du FN
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html
+        type: presse
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : le débat sur l'inéligibilité de Marine Le Pen relancé"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-debat-sur-lineligibilite-de-marine-le-pen-relance
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : la Cour de cassation rejette les onze QPC de Marine Le Pen"
+        editeur: Le Club des juristes
+        url: https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur l'association La Cimade (2022)
+    statutJuridique: condamnation_definitive
+    resume: En janvier 2022, sur BFMTV, elle a accusé cette association d'aide aux migrants d'« organiser la filière d'immigration clandestine en provenance des Comores » à Mayotte. Elle a été jugée coupable de diffamation. La cour d'appel de Paris a confirmé le 11 septembre 2024 une amende de 500 euros avec sursis. La Cour de cassation a rejeté son pourvoi le 16 décembre 2025. La condamnation est définitive.
+    sources:
+      - titre: Marine Le Pen définitivement condamnée pour diffamation envers la Cimade
+        editeur: Le Club des juristes
+        url: https://www.leclubdesjuristes.com/en-bref/marine-le-pen-definitivement-condamnee-pour-diffamation-envers-la-cimade-13397/
+        type: presse
+        publieLe: 2025-12-17
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen définitivement condamnée pour diffamation envers La Cimade
+        editeur: Mayotte Hebdo
+        url: https://www.mayottehebdo.com/?p=84724
+        type: presse
+        publieLe: 2025-12-18
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Message sur une étudiante voilée (2019)
+    statutJuridique: relaxe
+    resume: "Une ancienne étudiante lui reprochait une injure publique : en 2019, sur un réseau social, Marine Le Pen avait associé à l'« islam radical » une photo d'elle voilée. Le 20 janvier 2026, le tribunal correctionnel de Paris l'a relaxée. Il a jugé qu'associer une personne à la pratique rigoriste d'une religion n'avait pas de caractère injurieux. Cette décision pouvait faire l'objet d'un appel. Au 24 décembre 2026, nous n'avons trouvé aucune information sur un appel."
+    sources:
+      - titre: Marine Le Pen relaxée dans une affaire d'injure publique envers une femme associée à l'« islam radical »
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-relaxee-dans-une-affaire-d-injure-publique-envers-une-femme-associee-a-l-islam-radical_7753799.html
+        type: presse
+        publieLe: 2026-01-20
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen relaxée dans une affaire d'injure publique envers une femme voilée associée à l'« islam radical »
+        editeur: Brut
+        url: https://www.brut.media/fr/articles/marine-le-pen-relaxee-dans-une-affaire-dinjure-publique-envers-une-femme-voilee-associee-a-l-islam-radical
+        type: presse
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Photos d'exactions du groupe État islamique (2015)
+    statutJuridique: relaxe
+    resume: Elle était poursuivie pour avoir diffusé sur Twitter, en décembre 2015, trois photos d'exactions du groupe État islamique. Le parquet avait requis 5 000 euros d'amende. Elle invoquait sa liberté d'expression et d'information et dénonçait un « procès politique ». Le 4 mai 2021, le tribunal correctionnel de Nanterre l'a relaxée. Il a jugé que cette diffusion s'inscrivait dans une démarche de protestation politique et contribuait au débat public. Nous n'avons pas trouvé d'information sur un éventuel appel.
+    sources:
+      - titre: Marine Le Pen relaxée dans l'affaire des images de Daech
+        editeur: Le Courrier de l'Atlas
+        url: https://www.lecourrierdelatlas.com/marine-le-pen-relaxee-dans-l-affaire-des-images-de-daech/
+        type: presse
+        publieLe: 2021-05-05
+        consulteLe: 2026-12-24
+      - titre: "Tweets sur Daesh : Marine Le Pen et Gilbert Collard relaxés"
+        editeur: Puremédias
+        url: https://www.ozap.com/actu/tweets-sur-daesh-marine-le-pen-et-gilbert-collard-relaxes/604248
+        type: presse
+        publieLe: 2021-05-04
+        consulteLe: 2026-12-24
+      - titre: "Photos de l'EI publiées par Marine Le Pen : toute l'actualité"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/front-national/photos-de-l-ei-publiees-par-marine-le-pen/
+        type: presse
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur les prières de rue (2010)
+    statutJuridique: relaxe
+    resume: Elle était poursuivie pour provocation à la discrimination, à la violence ou à la haine en raison de la religion. En décembre 2010, dans une réunion publique à Lyon, elle avait comparé les prières de rue de musulmans à une « occupation du territoire ». Le procureur avait requis la relaxe. Le 15 décembre 2015, le tribunal correctionnel de Lyon l'a relaxée. Nous n'avons pas trouvé d'information sur un éventuel appel.
+    sources:
+      - titre: "Prières de rue comparées à l'Occupation : Marine Le Pen est relaxée par la justice française"
+        editeur: La Libre Belgique
+        url: https://www.lalibre.be/international/2015/12/15/prieres-de-rue-comparees-a-loccupation-marine-le-pen-est-relaxee-par-la-justice-francaise-VIFYASRH7JBONN2NRHIZFP5LWE/
+        type: presse
+        publieLe: 2015-12-15
+        consulteLe: 2026-12-24
+      - titre: "Prières de rue et Occupation : Marine Le Pen relaxée à Lyon"
+        editeur: LyonMag
+        url: https://www.lyonmag.com/article/77335/prieres-de-rue-et-occupation-marine-le-pen-relaxee-a-lyon
+        type: presse
+        publieLe: 2015-12-15
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Tract attribué à Jean-Luc Mélenchon (2012)
+    statutJuridique: relaxe
+    resume: Pendant les législatives de 2012 à Hénin-Beaumont, ses équipes avaient distribué un tract attribué à tort à Jean-Luc Mélenchon, qui l'a citée devant le tribunal. Le 3 avril 2014, le tribunal correctionnel de Béthune l'a condamnée à 10 000 euros d'amende. Le 19 mai 2015, la cour d'appel de Douai l'a relaxée. Elle a jugé qu'il n'était pas démontré que Marine Le Pen ait été à l'origine du tract ni de sa distribution. Au 24 décembre 2026, nous n'avons trouvé aucune information sur un pourvoi en cassation.
+    sources:
+      - titre: "Affaire du « faux tract » de Mélenchon : Marine Le Pen relaxée"
+        editeur: Europe 1
+        url: https://www.europe1.fr/faits-divers/affaire-du-faux-tract-de-melenchon-marine-le-pen-relaxee-942660
+        type: presse
+        publieLe: 2015-05-19
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen relaxée dans l'affaire du « faux tract » de Jean-Luc Mélenchon
+        editeur: France 3 Hauts-de-France
+        url: https://france3-regions.franceinfo.fr/hauts-de-france/2015/05/19/marine-le-pen-relaxee-dans-l-affaire-du-faux-tract-de-jean-luc-melenchon-727655.html
+        type: presse
+        publieLe: 2015-05-19
+        consulteLe: 2026-12-24
+      - titre: Marine Le Pen perd son procès contre l'avocate de Mélenchon
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/marine-le-pen-perd-son-proces-contre-l-avocate-de-melenchon-55200
+        type: presse
+        publieLe: 2017-02-15
+        consulteLe: 2026-12-24
+      - titre: "Faux tract : Mélenchon fait condamner Marine Le Pen"
+        editeur: Politis
+        url: https://www.politis.fr/articles/2014/04/faux-tract-melenchon-fait-condamner-marine-le-pen-26463/
+        type: presse
+        publieLe: 2014-04-03
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+resultats:
+  - scrutin: Élection présidentielle
+    annee: 2012
+    tour: "1"
+    score: 17.9
+    sources:
+      - titre: Décision n° 2012-152 PDR du 25 avril 2012
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm
+        type: primaire
+        publieLe: 2012-04-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections régionales, Nord-Pas-de-Calais-Picardie (tête de liste)
+    annee: 2015
+    tour: "2"
+    score: 42.23
+    sources:
+      - titre: Carte des élections régionales 2015, 2e tour
+        editeur: CartesFrance
+        url: https://www.cartesfrance.fr/geographie/cartes-elections/carte-elections-regionales-2015-deuxieme-tour.html
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2017
+    tour: "1"
+    score: 21.3
+    sources:
+      - titre: Décision n° 2017-169 PDR du 26 avril 2017
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm
+        type: primaire
+        publieLe: 2017-04-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2017
+    tour: "2"
+    score: 33.9
+    sources:
+      - titre: Décision n° 2017-171 PDR du 10 mai 2017
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2017/2017171PDR.htm
+        type: primaire
+        publieLe: 2017-05-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2022
+    tour: "1"
+    score: 23.15
+    sources:
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élection présidentielle
+    annee: 2022
+    tour: "2"
+    score: 41.45
+    sources:
+      - titre: Décision n° 2022-197 PDR du 27 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm
+        type: primaire
+        publieLe: 2022-04-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Pas-de-Calais (11e circonscription)
+    annee: 2022
+    tour: "2"
+    score: 61.03
+    sources:
+      - titre: "Élections législatives 2022, résultats : Pas-de-Calais, 11e circonscription"
+        editeur: Le Courrier de la Mayenne
+        url: https://elections.lecourrierdelamayenne.fr/legislatives/2022/circonscription/62/6211/11eme-circonscription
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Pas-de-Calais (11e circonscription)
+    annee: 2024
+    tour: "1"
+    score: 58.04
+    sources:
+      - titre: "Législatives : 39 députés RN élus dès le 1er tour, une première sous la Ve République"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislatives-38-deputes-rn-elus-des-1e-tour-une-premiere-sous-la-ve-republique
+        type: presse
+        publieLe: 2024-07-01
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+patrimoine:
+  - titre: Déclaration d'intérêts et d'activités modifiée
+    detail: La HATVP publie en ligne ses intérêts et activités. Elle déclare notamment un élevage de chats, dont l'activité est conservée (bénéfice net de 518 euros en 2024 et de 0 euro en 2025), ainsi que des fonctions au bureau exécutif du RN (30 999 euros nets en 2024).
+    date: Déposée le 30 janvier 2026
+    sources:
+      - titre: Fiche Marine Le Pen
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/le-pen-marine
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Parts dans deux sociétés civiles immobilières
+    detail: La même déclaration mentionne des parts dans deux SCI, évaluées à 616 800 euros (12 % du capital) et à 46 656 euros.
+    date: Déclaration du 30 janvier 2026
+    sources:
+      - titre: Fiche Marine Le Pen
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/le-pen-marine
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Déclaration de situation patrimoniale modifiée
+    detail: Cette déclaration n'est pas publiée en ligne. Elle peut être consultée à la préfecture du Pas-de-Calais.
+    date: Déposée le 29 janvier 2026
+    sources:
+      - titre: Fiche Marine Le Pen
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/le-pen-marine
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: Julien Sanchez, directeur de campagne
+    detail: Député européen, ancien maire de Beaucaire.
+    date: Mai 2026
+    sources:
+      - titre: "Présidentielle 2027 : Julien Sanchez, directeur de campagne de Marine Le Pen, promet « une campagne de terrain offensive »"
+        editeur: CNews
+        url: https://www.cnews.fr/france/2026-07-08/presidentielle-2027-julien-sanchez-directeur-de-campagne-de-marine-le-pen-promet
+        type: presse
+        publieLe: 2026-07-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Renaud Labaye et Yoann Gillet, directeurs de campagne adjoints
+    detail: Renaud Labaye est secrétaire général du groupe RN à l'Assemblée nationale. Yoann Gillet est député du Gard.
+    date: Septembre 2026
+    sources:
+      - titre: Marine Le Pen dévoile son équipe de choc pour 2027
+        editeur: Journal-Info
+        url: https://journal-info.fr/2026/09/14/marine-le-pen-devoile-son-equipe-de-choc-pour-2027/
+        type: presse
+        publieLe: 2026-09-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Charles Alloncle, porte-parole
+    detail: Député de l'Hérault, membre de l'Union des droites pour la République (UDR).
+    date: 27 octobre 2026
+    sources:
+      - titre: "Présidentielle 2027 : Charles Alloncle devient porte-parole de Marine Le Pen, l'UDR renforce sa présence dans l'équipe du RN"
+        editeur: Entrevue
+        url: https://entrevue.fr/presidentielle-2027/presidentielle-2027-charles-alloncle-devient-porte-parole-de-marine-le-pen/
+        type: presse
+        publieLe: 2026-10-28
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Andrea Kotarac et Steeve Briois, coordinateurs de pôles thématiques
+    detail: Andrea Kotarac, porte-parole, coordonne le pôle environnement. Steeve Briois, maire d'Hénin-Beaumont, coordonne le pôle collectivités territoriales.
+    date: 27 novembre 2026
+    sources:
+      - titre: Nouvelles nominations au sein de l'équipe de campagne de Marine Le Pen
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/actualites/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-27-novembre-2027
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: À contre flots
+    detail: Éditions Grancher. La source décrit l'édition parue en mai 2011.
+    date: "2011"
+    sources:
+      - titre: A contre flots
+        editeur: Livres Hebdo
+        url: https://www.livreshebdo.fr/livres/contre-flots-editions-grancher-9782733911556
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Pour que vive la France
+    detail: Éditions Grancher.
+    date: Février 2012
+    sources:
+      - titre: Pour que vive la France
+        editeur: Livres Hebdo
+        url: https://www.livreshebdo.fr/livres/pour-que-vive-la-france-editions-grancher-9782733911822
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: lepen.svg
+  auteurPhoto: VOX España, 2022
+  licence: Domaine public
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2022_(cropped).jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24

@@ -1,0 +1,142 @@
+import { basculer, ecrireCarnet, lien, lireCarnet, suivreCarnet } from './carnet';
+
+const NOMS: Record<string, string> = {};
+for (const b of document.querySelectorAll<HTMLElement>('[data-carnet]')) NOMS[b.dataset['carnet']!] = b.dataset['nom']!;
+
+const barre = document.getElementById('barre-carnet')!;
+/** La page Comparer a ses propres commandes : la barre y ferait double emploi. */
+const utile = !document.querySelector('[data-sans-barre]');
+
+function afficher() {
+  const ids = lireCarnet();
+  for (const b of document.querySelectorAll<HTMLElement>('[data-carnet]')) b.setAttribute('aria-pressed', String(ids.includes(b.dataset['carnet']!)));
+  barre.hidden = !utile || ids.length === 0;
+  barre.querySelector('[data-noms]')!.textContent = ids.length < 2 ? `${ids.length} candidat, ajoutez-en un autre pour comparer` : `${ids.length} candidats`;
+  // Sur téléphone, la barre laisse la place au menu : l'onglet Comparer porte alors le compte et la sélection.
+  for (const a of document.querySelectorAll<HTMLAnchorElement>('[data-comparer]')) a.href = lien(ids.length ? `comparer#${['choix', ...ids].join('--')}` : 'comparer');
+  const badge = document.querySelector<HTMLElement>('[data-badge]')!;
+  badge.hidden = ids.length === 0;
+  badge.textContent = String(ids.length);
+}
+
+document.addEventListener('click', (e) => {
+  const cible = e.target as Element;
+  const bouton = cible.closest<HTMLElement>('[data-carnet]');
+  if (bouton) ecrireCarnet(basculer(lireCarnet(), bouton.dataset['carnet']!));
+  if (cible.closest('[data-vider]')) ecrireCarnet([]);
+});
+suivreCarnet(afficher);
+afficher();
+
+/* Vidéo : rien ne part vers YouTube avant le clic. Sans script, le lien ouvre simplement la page de la vidéo. */
+document.addEventListener('click', (e) => {
+  const facade = (e.target as Element).closest<HTMLAnchorElement>('a[data-video]');
+  if (!facade || document.documentElement.dataset['video'] === 'lien') return;
+  e.preventDefault();
+  const cadre = document.createElement('iframe');
+  cadre.src = `https://www.youtube-nocookie.com/embed/${facade.dataset['video']}?autoplay=1&start=${facade.dataset['debut'] ?? 0}`;
+  cadre.title = facade.dataset['titre'] ?? 'Vidéo';
+  cadre.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  cadre.className = 'aspect-video w-full border-0';
+  facade.replaceWith(cadre);
+  cadre.focus();
+});
+
+/* Onglets d'une fiche : sans script, toutes les rubriques restent visibles à la suite. */
+const onglets = document.querySelector<HTMLElement>('[data-onglets]');
+if (onglets) {
+  const liens = [...onglets.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')];
+  const montrer = () => {
+    const voulu = location.hash.slice(1);
+    const actif = liens.some((l) => l.hash === `#${voulu}`) ? voulu : liens[0]!.hash.slice(1);
+    for (const l of liens) {
+      const ici = l.hash === `#${actif}`;
+      if (ici) {
+        l.setAttribute('aria-current', 'true');
+        onglets.scrollTo({ left: l.offsetLeft - onglets.clientWidth / 2 + l.clientWidth / 2 });
+      } else l.removeAttribute('aria-current');
+      document.getElementById(l.hash.slice(1))!.hidden = !ici;
+    }
+  };
+  onglets.addEventListener('click', (e) => {
+    const l = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+    if (!l) return;
+    e.preventDefault();
+    history.replaceState(null, '', l.hash);
+    montrer();
+    // Le ruban collé en haut : on remonte au début de la rubrique choisie.
+    const debut = onglets.parentElement!.getBoundingClientRect().top;
+    if (debut < 0) scrollBy({ top: debut, behavior: 'instant' });
+  });
+  addEventListener('hashchange', montrer);
+  montrer();
+}
+
+/* Accueil : une question à la fois, et la réponse de la personne touchée. */
+const zone = document.querySelector<HTMLElement>('[data-questions]');
+if (zone) {
+  const cartes = [...zone.querySelectorAll<HTMLElement>('[data-question]')];
+  const choix = zone.querySelector<HTMLSelectElement>('[data-choisir]')!;
+  const montrer = (id: string) => {
+    for (const c of cartes) c.hidden = c.dataset['question'] !== id;
+    choix.value = id;
+  };
+  choix.addEventListener('change', () => montrer(choix.value));
+  zone.querySelector('[data-suivante]')!.addEventListener('click', () => {
+    const i = cartes.findIndex((c) => !c.hidden);
+    montrer(cartes[(i + 1) % cartes.length]!.dataset['question']!);
+  });
+  zone.addEventListener('click', (e) => {
+    const visage = (e.target as Element).closest<HTMLElement>('[data-visage]');
+    if (!visage) return;
+    const carte = visage.closest<HTMLElement>('[data-question]')!;
+    const ouvrir = visage.getAttribute('aria-expanded') !== 'true';
+    for (const v of carte.querySelectorAll('[data-visage]')) v.setAttribute('aria-expanded', String(ouvrir && v === visage));
+    for (const b of carte.querySelectorAll<HTMLElement>('[data-bulle]')) b.hidden = true;
+    if (!ouvrir) return;
+    const bulle = document.getElementById(visage.getAttribute('aria-controls')!)!;
+    // Sur téléphone, la bulle sort juste sous le visage. Plus large, elle prend toute la ligne du bas.
+    const large = matchMedia('(width >= 48rem)').matches;
+    (large ? carte.querySelector('[data-bulles]')! : visage.closest('[data-groupe-reponse]')!).append(bulle);
+    bulle.hidden = false;
+    const [v, b] = [visage.getBoundingClientRect(), bulle.getBoundingClientRect()];
+    bulle.style.setProperty('--x', `${v.left + v.width / 2 - b.left}px`);
+    bulle.classList.toggle('sans-pointe', b.top - v.bottom > 120);
+    bulle.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  });
+}
+
+/* Accueil : le face-à-face. Une même personne ne peut pas être des deux côtés. */
+const duel = document.querySelector<HTMLElement>('[data-duel]');
+if (duel) {
+  const cotes = [...duel.querySelectorAll<HTMLSelectElement>('select')];
+  const accorder = () => {
+    cotes.forEach((s, i) => {
+      for (const o of s.options) o.disabled = o.value === cotes[1 - i]!.value;
+      for (const v of s.closest('[data-cote]')!.querySelectorAll<HTMLElement>('[data-portrait]')) v.hidden = v.dataset['portrait'] !== s.value;
+    });
+    duel.querySelector<HTMLAnchorElement>('[data-aller]')!.href = lien(`comparer#${['choix', ...cotes.map((s) => s.value)].join('--')}`);
+  };
+  for (const s of cotes) s.addEventListener('change', accorder);
+  accorder();
+}
+
+/* Listes filtrables : recherche dans le texte, et choix par attribut. */
+const simple = (t: string) => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+for (const liste of document.querySelectorAll<HTMLElement>('[data-filtrable]')) {
+  const champs = [...liste.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-filtre]')];
+  const lignes = [...liste.querySelectorAll<HTMLElement>('[data-ligne]')].map((el) => ({ el, texte: simple(el.textContent ?? '') }));
+  const vide = liste.querySelector<HTMLElement>('[data-vide]');
+  const filtrer = () => {
+    let vus = 0;
+    for (const { el, texte } of lignes) {
+      const garde = champs.every((c) => !c.value || (c.dataset['filtre'] === 'texte' ? simple(c.value).trim().split(/\s+/).every((mot) => texte.includes(mot)) : el.dataset[c.dataset['filtre']!] === c.value));
+      el.hidden = !garde;
+      if (garde) vus++;
+    }
+    for (const g of liste.querySelectorAll<HTMLElement>('[data-groupe]')) g.hidden = !g.querySelector('[data-ligne]:not([hidden])');
+    if (vide) vide.hidden = vus > 0;
+  };
+  for (const c of champs) c.addEventListener('input', filtrer);
+  filtrer();
+}

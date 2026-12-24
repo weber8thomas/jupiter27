@@ -1,0 +1,25 @@
+nom: Europe et défense
+ordre: 13
+points:
+  - id: traites-europeens
+    titre: Traités européens
+    question: Quelle place donner aux traités et aux règles de l'Union européenne ?
+  - id: elargissement-union
+    titre: Élargissement de l'Union
+    question: Faut-il faire entrer l'Ukraine et d'autres pays dans l'Union européenne ?
+  - id: budget-defense
+    titre: Budget de la défense
+    question: Quel budget pour la défense ?
+  - id: soutien-ukraine
+    titre: Soutien à l'Ukraine
+    question: Quel soutien de la France à l'Ukraine ?
+  - id: place-otan
+    titre: Place dans l'Otan
+    question: Quelle place pour la France dans l'Otan ?
+  - id: dissuasion-nucleaire
+    titre: Dissuasion nucléaire
+    question: Quel rôle pour la dissuasion nucléaire française ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

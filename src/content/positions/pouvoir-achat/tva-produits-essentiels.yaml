@@ -1,0 +1,140 @@
+theme: pouvoir-achat
+point: tva-produits-essentiels
+cases:
+  - etat: non_publiee
+    candidat: melenchon
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Baisser de 20 % à 5,5 % la TVA sur le gaz et l'électricité.
+    citation: il a proposé de ramener la TVA sur le gaz et l'électricité de 20% à 5,5%, de réduire les taxes sur l'essence et de créer un pôle public de l'énergie
+    groupe: Baisser ou supprimer la TVA
+    sources:
+      - titre: Invité dans la matinale de BFMTV et RMC, Fabien Roussel a défendu les salaires et une énergie moins chère
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et-une-energie-moins-chere
+        type: candidat
+        publieLe: 2026-12-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Conserver le taux réduit de TVA sur les produits essentiels et le quotient familial, en supprimant progressivement les autres niches fiscales et sociales.
+    citation: Le taux réduit de TVA sur les produits essentiels reste important à mes yeux
+    groupe: Garder le taux réduit actuel
+    sources:
+      - titre: "Big bang : la règle républicaine"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html
+        type: candidat
+        publieLe: 2026-08-28
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: "Ne pas baisser la TVA à 5,5 % : il critique cette proposition de Marine Le Pen, qu'il chiffre à 15 milliards d'euros par an."
+    detail: Il s'est exprimé lors d'une conférence de presse le 15 septembre 2026, à propos de la baisse de la TVA à 5,5 %.
+    citation: la baisse de la TVA à 5,5 % pour la deuxième. […] La proposition de Marine Le Pen coûterait, elle, « 15 milliards par an sans un euro de financement en face ».
+    groupe: Pas de baisse de la TVA
+    sources:
+      - titre: Conférence de presse de Bruno Retailleau sur le pouvoir d'achat et le logement
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/logement-bruno-retailleau-propose-de-deduire-de-l-imot-les-interets-d-emprunt-pour-un-pret-immobilier-en-fonction-du-nombre-d-enfants
+        type: presse
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer la TVA sur une liste de 50 produits de première nécessité.
+    citation: TVA à zéro sur une liste de 50 produits de première nécessité
+    groupe: Baisser ou supprimer la TVA
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer la TVA sur cent produits de première nécessité et la baisser à 5,5 % sur l'énergie.
+    detail: Son groupe à l'Assemblée nationale chiffre la suppression à 3,5 milliards d'euros et la baisse sur l'énergie à près de 11 milliards d'euros.
+    citation: Nous vous rendrons du pouvoir d'achat, en supprimant la TVA sur un panier de cent produits de première nécessité.
+    groupe: Baisser ou supprimer la TVA
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans, site de campagne de Marine Le Pen
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2026 du groupe Rassemblement national
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

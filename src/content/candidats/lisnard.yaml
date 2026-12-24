@@ -1,0 +1,503 @@
+prenom: David
+nom: Lisnard
+parti: Nouvelle Énergie
+sigle: NE
+candidature: declaree
+resume: Maire de Cannes depuis 2014 et président de l'Association des maires de France depuis 2021. Il préside aussi l'agglomération Cannes Pays de Lérins et le parti Nouvelle Énergie, qu'il a fondé. Il est élu au département des Alpes-Maritimes depuis 2008. Il a été membre des Républicains jusqu'en mars 2026.
+naissance: 1969
+fonctions:
+  - Maire de Cannes
+  - Président de l'Association des maires de France
+  - Président de la communauté d'agglomération Cannes Pays de Lérins
+  - Président de Nouvelle Énergie
+site: https://www.lisnard2027.fr/
+programme: https://www.unenouvelleenergie.fr/notre-programme/
+echiquier:
+  bloc: droite
+  regle: Son parti n'a pas de nuance propre. Aux municipales de 2026, le ministère de l'Intérieur a donné à sa liste la nuance « divers droite », que la circulaire du 23 août 2026 classe dans le bloc « droite ».
+  sources:
+    - titre: Élections municipales 2026, résultats du premier tour par commune
+      editeur: Ministère de l'Intérieur
+      url: https://static.data.gouv.fr/resources/elections-municipales-2026-resultats-du-premier-tour/20260320-164339/municipales-2026-resultats-communes-2026-03-20.csv
+      type: primaire
+      consulteLe: 2026-12-24
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Notre projet est au confluent des trois droites qui sont la droite libérale […], la droite conservatrice […] et la droite souverainiste […]
+    source:
+      titre: Quel est le parti de David Lisnard ?
+      editeur: Nouvelle Énergie
+      url: https://www.unenouvelleenergie.fr/questions/quel-est-le-parti-de-david-lisnard/
+      type: candidat
+      publieLe: 2026-11-27
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: En mai 2026, la politologue Virginie Martin range David Lisnard avec Bruno Retailleau, parmi les partisans d'une droite plus conservatrice que celle d'Édouard Philippe et de Gabriel Attal.
+      source:
+        titre: "Présidentielle 2027 : le macronisme survivra-t-il sans son créateur ?"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-05-14/presidentielle-2027-le-macronisme-survivra-t-il-sans-son-createur-1856231
+        type: presse
+        publieLe: 2026-05-14
+        consulteLe: 2026-12-24
+    - texte: En décembre 2026, le chercheur Luc Rouban (Cevipof) parle d'« une formule de libéralisme autoritaire », qui associe des idées libérales en économie et un État plus puissant.
+      source:
+        titre: "Présidentielle 2027: \"David Lisnard, c'est l'homme de la convergence\""
+        editeur: La Libre
+        url: https://www.lalibre.be/international/2026/12/13/presidentielle-2027-david-lisnard-cest-lhomme-de-la-convergence-Z5K7HQT54BEPNAZFTJSMCVDP5Y/
+        type: presse
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
+    - texte: En novembre 2026, Sud Radio rapporte qu'au RN on le présente comme un « nouveau Macron ». Édouard Philippe le soupçonne de vouloir « travailler avec la droite extrême », ce qu'il rejette.
+      source:
+        titre: David Lisnard, maire libéral qui aspire à devenir un "punk"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/david-lisnard-le-maire-liberal-qui-aspire-a-devenir-un-president-punk
+        type: presse
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Directeur de cabinet et attaché parlementaire de Jacques Pélissard
+    detail: Jacques Pélissard est alors député et maire de Lons-le-Saunier. David Lisnard est diplômé de Sciences Po Bordeaux.
+    date: "1996"
+    sources:
+      - titre: David Lisnard
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/david-lisnard/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Adjoint au maire de Cannes
+    detail: Il revient à Cannes en 1999 et y gère le commerce familial.
+    date: "2001"
+    sources:
+      - titre: David Lisnard
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/david-lisnard/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu conseiller général des Alpes-Maritimes
+    detail: Il devient vice-président du Département en 2014.
+    date: "2008"
+    sources:
+      - titre: David Lisnard
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/david-lisnard/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: David Lisnard, nouveau premier maire de France
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/nomination/david-lisnard-nouveau-premier-maire-de-france
+        type: presse
+        publieLe: 2021-11-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Création de Nouvelle Énergie
+    detail: Le parti est étendu à l'échelle nationale le 9 juin 2021.
+    date: "2013"
+    sources:
+      - titre: David Lisnard
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/david-lisnard/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Quel est le parti de David Lisnard ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-est-le-parti-de-david-lisnard/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu maire de Cannes
+    detail: Il est réélu en 2020 et en 2026 dès le premier tour.
+    date: "2014"
+    sources:
+      - titre: David Lisnard
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/david-lisnard/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: David Lisnard, nouveau premier maire de France
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/nomination/david-lisnard-nouveau-premier-maire-de-france
+        type: presse
+        publieLe: 2021-11-17
+        consulteLe: 2026-12-24
+      - titre: Élections municipales 2026, résultats du premier tour par commune
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2026-resultats-du-premier-tour/20260320-164339/municipales-2026-resultats-communes-2026-03-20.csv
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Président de la communauté d'agglomération Cannes Pays de Lérins
+    date: "2017"
+    sources:
+      - titre: David Lisnard, nouveau premier maire de France
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/nomination/david-lisnard-nouveau-premier-maire-de-france
+        type: presse
+        publieLe: 2021-11-17
+        consulteLe: 2026-12-24
+      - titre: Fiche de David Lisnard
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/lisnard-david
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu président de l'Association des maires de France
+    detail: Il obtient 62,3 % des voix face à Philippe Laurent, maire de Sceaux.
+    date: 17 novembre 2021
+    sources:
+      - titre: David Lisnard, nouveau président de l'AMF
+        editeur: Maire-info
+        url: https://www.maire-info.com/amf-article-25836
+        type: presse
+        publieLe: 2021-11-18
+        consulteLe: 2026-12-24
+      - titre: David Lisnard largement élu président de l'Association des maires de France
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/david-lisnard-elu-president-de-l-association-des-maires-de-france-191230
+        type: presse
+        publieLe: 2021-11-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa candidature à la présidentielle
+    detail: Il annonce en même temps qu'il quitte Les Républicains.
+    date: 31 mars 2026
+    sources:
+      - titre: '"Je suis candidat": David Lisnard quitte LR et relance le débat sur une primaire à droite'
+        editeur: LCP
+        url: https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite
+        type: presse
+        publieLe: 2026-04-01
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : David Lisnard, maire de Cannes, annonce sa candidature et quitte officiellement les LR"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr
+        type: presse
+        publieLe: 2026-04-01
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Réélu président de l'Association des maires de France
+    detail: Il obtient un troisième mandat, avec 72,06 % des suffrages exprimés, face à Philippe Laurent.
+    date: 25 novembre 2026
+    sources:
+      - titre: David Lisnard réélu à la tête de l'Association des maires de France
+        editeur: Maires de France
+        url: https://www.mairesdefrance.com/congres-maires-2026-david-lisnard-reelu-a-la-tete-de-lassociation-des-maires-de-france-article-29181-0
+        type: presse
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-24
+      - titre: "Congrès des maires 2026 : David Lisnard largement réélu à la tête de l'AMF"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-11-25/congres-des-maires-2026-david-lisnard-largement-reelu-la-tete-de-lamf-1960925
+        type: presse
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes: []
+changements: []
+affaires: []
+resultats:
+  - scrutin: Élections municipales, Cannes
+    annee: 2014
+    tour: "1"
+    score: 48.8
+    sources:
+      - titre: Élections municipales 2014, résultats du premier tour, communes de 1 000 habitants et plus
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2014-resultats-1er-tour/936f6d38-5969-46e5-8b9d-c7646d6390ec/20140507-035954/muni-2014-resultats-com-1000-et-plus-t1.txt
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Cannes
+    annee: 2014
+    tour: "2"
+    score: 58.97
+    sources:
+      - titre: Élections municipales 2014, résultats du second tour, communes de 1 000 habitants et plus
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2014-resultats-2eme-tour/28ed59fd-d285-42f1-9eb6-d82ff2eaa4b3/20140507-035957/muni-2014-resultats-com-1000-et-plus-t2.txt
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections départementales, Alpes-Maritimes (canton de Cannes-2, en binôme)
+    annee: 2015
+    tour: "1"
+    score: 56.52
+    sources:
+      - titre: Élections départementales 2015, résultats du premier tour
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-departementales-2015-resultats-tour-1/20150323-162800/Dep_15_Resultats_T1_c.xlsx
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Cannes
+    annee: 2020
+    tour: "1"
+    score: 88.08
+    sources:
+      - titre: Élections municipales 2020, résultats du premier tour, communes de 1 000 habitants et plus
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2020-resultats/20200525-133704/2020-05-18-resultats-communes-de-1000-et-plus.txt
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections départementales, Alpes-Maritimes (canton de Cannes-2, en binôme)
+    annee: 2021
+    tour: "1"
+    score: 77.75
+    sources:
+      - titre: Élections départementales 2021, résultats du premier tour par canton
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-departementales-2021-resultats-du-1er-tour/20210622-165856/resultats-par-niveau-can-t1-france-entiere.txt
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections municipales, Cannes
+    annee: 2026
+    tour: "1"
+    score: 81.11
+    sources:
+      - titre: Élections municipales 2026, résultats du premier tour par commune
+        editeur: Ministère de l'Intérieur
+        url: https://static.data.gouv.fr/resources/elections-municipales-2026-resultats-du-premier-tour/20260320-164339/municipales-2026-resultats-communes-2026-03-20.csv
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+patrimoine:
+  - titre: Déclaration d'intérêts de vice-président du conseil départemental
+    detail: Modification d'une déclaration antérieure. Elle mentionne son ancienne cogérance de la SARL Les P'tits Durs, dissoute en 2016, et 25 participations à des organes dirigeants, dont beaucoup comme représentant de la ville de Cannes.
+    date: 13 juin 2024
+    sources:
+      - titre: Fiche de David Lisnard
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/lisnard-david
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Déclaration d'intérêts de maire de Cannes
+    detail: Elle a été déposée le 27 mai 2026. Une modification a été déposée le 17 décembre 2026. La Haute Autorité indique que leur publication est à venir.
+    sources:
+      - titre: Fiche de David Lisnard
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/pages_nominatives/lisnard-david
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: Liste des déclarations (données ouvertes)
+        editeur: Haute Autorité pour la transparence de la vie publique
+        url: https://www.hatvp.fr/livraison/opendata/liste.csv
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    date: 27 mai 2026
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: "Direction de campagne : Philippe Castanet"
+    detail: Il est ancien préfet de la Lozère et ancien directeur général des services de la Métropole du Grand Paris.
+    date: Décembre 2026
+    sources:
+      - titre: "Présidentielle : qui sont les piliers engagés aux côtés de David Lisnard ?"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/politique/presidentielle-qui-sont-les-piliers-engages-aux-cotes-de-david-lisnard
+        type: presse
+        publieLe: 2026-12-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Projet : Hervé Novelli"
+    detail: Cet ancien secrétaire d'État est chargé de piloter le projet du candidat.
+    date: Décembre 2026
+    sources:
+      - titre: "Présidentielle : qui sont les piliers engagés aux côtés de David Lisnard ?"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/politique/presidentielle-qui-sont-les-piliers-engages-aux-cotes-de-david-lisnard
+        type: presse
+        publieLe: 2026-12-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Nouvelle Énergie : Alexandra Martin et Romain Marsily"
+    detail: Alexandra Martin, députée, est secrétaire générale du parti. Romain Marsily en est le directeur général.
+    date: Décembre 2026
+    sources:
+      - titre: "Présidentielle : qui sont les piliers engagés aux côtés de David Lisnard ?"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/politique/presidentielle-qui-sont-les-piliers-engages-aux-cotes-de-david-lisnard
+        type: presse
+        publieLe: 2026-12-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Porte-parole : Alexandra Borchio Fontimp"
+    detail: Sénatrice des Alpes-Maritimes, elle est l'une de ses porte-parole. Huit députés du groupe LR ont aussi annoncé leur soutien.
+    date: Décembre 2026
+    sources:
+      - titre: "Présidentielle 2027 : président de région, députés, ancien footballeur… Qui sont les soutiens de David Lisnard ?"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-12-16/presidentielle-2027-president-de-region-deputes-ancien-footballeur-qui-sont-les
+        type: presse
+        publieLe: 2026-12-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Soutien du Nouveau Centre
+    detail: Le comité exécutif du parti présidé par Hervé Morin a décidé ce soutien.
+    date: 15 décembre 2026
+    sources:
+      - titre: PRÉSIDENTIELLE 2027 Les Centristes gardois derrière David Lisnard
+        editeur: Objectif Sud
+        url: https://www.objectifsud.fr/politique/presidentielle-2027-les-centristes-gardois-derriere-david-lisnard-173812.php
+        type: presse
+        publieLe: 2026-12-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: "Refaire communauté : pour en finir avec l'incivisme"
+    detail: Livre écrit avec Jean-Michel Arnaud, paru chez Hermann.
+    date: "2018"
+    sources:
+      - titre: "Refaire communauté : pour en finir avec l'incivisme"
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb45585904r
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: La culture nous sauvera
+    detail: Livre écrit avec Christophe Tardieu, paru aux Éditions de l'Observatoire.
+    date: "2021"
+    sources:
+      - titre: La culture nous sauvera
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb468136577
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Les leçons de Pompidou
+    detail: Livre écrit avec Christophe Tardieu, paru aux Éditions de l'Observatoire.
+    date: "2024"
+    sources:
+      - titre: Les leçons de Pompidou
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb48573087h
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: "Ainsi va la France : et comment elle pourrait aller mieux"
+    detail: Livre paru aux Éditions de l'Observatoire.
+    date: "2025"
+    sources:
+      - titre: "Ainsi va la France : et comment elle pourrait aller mieux"
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb48515093p
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Les robots, le Pape, l'IA et nous
+    detail: Livre écrit avec Romain Marsily, paru chez Fayard.
+    date: "2026"
+    sources:
+      - titre: Les robots, le Pape, l'IA et nous
+        editeur: Bibliothèque nationale de France, catalogue général
+        url: https://catalogue.bnf.fr/ark:/12148/cb488655374
+        type: primaire
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle : qui sont les piliers engagés aux côtés de David Lisnard ?"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/politique/presidentielle-qui-sont-les-piliers-engages-aux-cotes-de-david-lisnard
+        type: presse
+        publieLe: 2026-12-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: lisnard.svg
+  auteurPhoto: Grégor Sauvagère, 2026
+  licence: CC BY-SA 4.0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24

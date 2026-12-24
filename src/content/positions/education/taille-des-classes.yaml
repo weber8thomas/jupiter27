@@ -1,0 +1,140 @@
+theme: education
+point: taille-des-classes
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Réduire partout le nombre d'élèves par classe, pour faire mieux que la moyenne européenne de 19 élèves.
+    citation: Réduire partout les effectifs par classe pour faire mieux que la moyenne européenne de 19 élèves par classe en donnant la priorité aux maternelles et aux classes des actuels réseaux d'éducation prioritaire (REP)
+    groupe: Réduire à tous les niveaux
+    sources:
+      - titre: "Programme, chapitre 2 : école, formation et enseignement supérieur"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Créer 90 000 postes pour passer à 18 ou 19 élèves par classe au primaire et 22 ou 23 au collège.
+    citation: 90 000 postes d'enseignants seront créés, soit environ 13% de plus dans l'école publique. Les classes passeront d'environ 21 élèves à 18 ou 19 au primaire, d'environ 26 à 22 ou 23 au collège, et de 30,3 à 26 ou 27 au lycée général et technologique.
+    groupe: Réduire à tous les niveaux
+    sources:
+      - titre: Plan jeunesse 2027-2032
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf
+        type: candidat
+        publieLe: 2026-10-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Baisser le nombre d'élèves par classe en primaire.
+    citation: "Je propose un plan sur 5 ans : d'abord la hausse de la rémunération des enseignants, ensuite une baisse du nombre d'élèves par classe en primaire et la rénovation du bâti scolaire."
+    groupe: Réduire en maternelle ou en primaire
+    sources:
+      - titre: "Fiscalité, école, immigration : ce que propose Raphaël Glucksmann"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann
+        type: presse
+        publieLe: 2026-08-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Passer à moins de 20 élèves par classe en primaire d'ici cinq ans.
+    detail: L'effort commencerait par l'éducation prioritaire et par le CP, le CE1 et le CE2.
+    citation: Gabriel Attal veut que les moyens libérés par la démographie restent à l'École et servent à ramener les classes du primaire à moins de vingt élèves d'ici cinq ans.
+    groupe: Réduire en maternelle ou en primaire
+    sources:
+      - titre: Moins de 20 élèves par classe en primaire
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/vingt-eleves-par-classe
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Réduire le nombre d'élèves par classe en maternelle et en primaire.
+    citation: Édouard Philippe veut réduire les effectifs d'élèves par classe en maternelle et en primaire.
+    groupe: Réduire en maternelle ou en primaire
+    sources:
+      - titre: "Le programme : école"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/ecole
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Fixer la taille des classes selon la situation sociale des élèves, avec moins d'élèves là où les besoins sont les plus grands.
+    detail: Le calcul se ferait avec l'indice de position sociale des élèves.
+    citation: La taille des classes pourrait ainsi être déterminée par une somme de ces indices, garantissant des classes à plus faibles effectifs là où la priorité sociale est la plus grande.
+    groupe: Adapter à la situation sociale des élèves
+    sources:
+      - titre: Projet France 2027, chapitre 20
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

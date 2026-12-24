@@ -1,0 +1,198 @@
+theme: impots-dette
+point: impots-entreprises
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Créer un barème progressif pour l'impôt sur les sociétés, qui dépendrait aussi de l'usage des bénéfices.
+    citation: Refonder l'impôt sur les sociétés pour établir l'égalité devant l'impôt entre petites et moyennes entreprises (PME) et grands groupes ; instaurer un barème progressif et moduler l'impôt selon l'usage des bénéfices
+    groupe: Rendre l'impôt sur les sociétés progressif
+    sources:
+      - titre: "L'Avenir en commun, chapitre 2 : Partager les richesses"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Faire cotiser les revenus financiers des entreprises autant que les salaires et mettre fin aux exonérations de cotisations.
+    detail: Ces mesures serviraient à financer la retraite à 60 ans.
+    citation: sur une contribution des revenus financiers des entreprises égale à celle des salaires et sur la fin des exonérations de cotisations
+    groupe: Faire cotiser les revenus financiers
+    sources:
+      - titre: Retraite à 60 ans
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Taxer les superprofits pétroliers et le kérosène.
+    citation: Nous taxerons les superprofits pétroliers, les yachts, les jets privés et le kérosène.
+    groupe: Taxer les superprofits pétroliers
+    sources:
+      - titre: "Cahier de Noël : la révolution écologique"
+        editeur: Glucksmann 2027
+        url: https://cahierdenoel.glucks2027.fr/revolution-ecologique/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Supprimer la CVAE, un impôt de production, et garder l'impôt sur les sociétés à 25 %.
+    detail: Une loi fixerait les règles fiscales pour cinq ans dès 2027.
+    citation: Le taux de l'impôt sur les sociétés reste à 25 %. Il veut mener enfin à terme la suppression de la CVAE, un impôt de production
+    groupe: Baisser ou supprimer des impôts de production
+    sources:
+      - titre: Une loi de stabilité fiscale et normative
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Baisser les impôts de production de 50 milliards d'euros et les aides publiques aux entreprises du même montant.
+    citation: Édouard Philippe propose de baisser de 50 milliards d'euros les impôts de production, en supprimant autant d'aides publiques improductives.
+    groupe: Baisser ou supprimer des impôts de production
+    sources:
+      - titre: "Programme : entreprises"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/entreprises
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Supprimer les impôts de production en les intégrant dans l'impôt sur les sociétés.
+    citation: Supprimer les impôts de production dans le cadre de la simplification fiscale pour recréer les conditions fiscales d'une économie productive et les intégrer dans l'impôt sur les sociétés.
+    groupe: Baisser ou supprimer des impôts de production
+    sources:
+      - titre: Réussir à nouveau, chapitre 23, proposition 237
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html#proposition-237
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Baisser les impôts de production de 40 milliards d'euros, en commençant par supprimer la C3S.
+    detail: "Il pose une condition : réduire d'abord la dépense publique."
+    citation: 40 milliards d'euros de baisse des impôts de production sur 200 milliards d'euros d'économies, à commencer par la suppression de la C3S
+    groupe: Baisser ou supprimer des impôts de production
+    sources:
+      - titre: David Lisnard veut-il baisser les impôts ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-baisser-les-impots/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+      - titre: "Retraites, immigration, santé : que propose David Lisnard ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Baisser de 40 milliards d'euros les cotisations et les impôts de production, avec la suppression de la C3S et de la CVAE.
+    citation: "Engager plus de 25 milliards d'euros d'allègements sur le coût du travail […] Y ajouter près de 15 milliards sur la fiscalité de production, concentrés sur les impôts les plus pénalisants pour l'industrie : suppression intégrale de la C3S (5,3 milliards), suppression définitive de la CVAE"
+    groupe: Baisser ou supprimer des impôts de production
+    sources:
+      - titre: Réduire de 60 % le handicap fiscal de nos entreprises
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Baisser les impôts de production et créer un crédit d'impôt pour les entreprises qui réinvestissent en France.
+    detail: Son projet chiffre la baisse des impôts de production à 5 milliards d'euros par an. Il baisserait aussi l'impôt sur les sociétés selon la part d'actionnariat salarié.
+    citation: Réduire les impôts de production […] Accorder un crédit d’impôt production pour les entreprises qui réinvestissent leurs bénéfices sur le sol français
+    groupe: Baisser ou supprimer des impôts de production
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer des impôts de production.
+    detail: La phrase citée est de Jordan Bardella, sur le site de campagne de Marine Le Pen. Le contre-budget 2026 de son groupe parlementaire supprimait la CFE, la CVAE et la C3S, pour 16,2 milliards d'euros.
+    citation: Nous supprimerons les impôts de production injustes qui frappent nos entreprises et les rendent vulnérables à la concurrence déloyale.
+    groupe: Baisser ou supprimer des impôts de production
+    sources:
+      - titre: Discours de Jordan Bardella à Orléans, site de campagne de Marine Le Pen
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans
+        type: candidat
+        publieLe: 2026-10-25
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2026 du groupe Rassemblement national à l'Assemblée nationale
+        editeur: Rassemblement national
+        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+        type: candidat
+        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    statut: relu
+    resume: Supprimer les impôts de production.
+    detail: Il chiffre le coût de la mesure à 16 milliards d'euros.
+    citation: le président de Reconquête affirme qu'il supprimerait « les impôts de production pour les entreprises », ce qui coûte 16 milliards d'euros
+    groupe: Baisser ou supprimer des impôts de production
+    sources:
+      - titre: En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission « Objectif Élysée 2027 » avec Éric Zemmour
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,133 @@
+theme: societe-numerique
+point: discriminations
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Généraliser les tests de discrimination, avec des sanctions possibles.
+    detail: Il prévoit aussi un commissariat à l'égalité et un milliard d'euros contre l'islamophobie, l'antisémitisme et toutes les formes de racisme.
+    citation: Généraliser les campagnes de testing, pouvant donner lieu à des sanctions en cas de pratiques discriminatoires avérées
+    groupe: Faire des tests de discrimination
+    sources:
+      - titre: "Programme, chapitre 4 : Faire triompher l'égalité contre le racisme et les discriminations"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Dénoncer et condamner tout de suite les propos et les gestes racistes, antisémites et homophobes dans l'espace public.
+    citation: Et je demande justement que dans l'espace public, chaque mot, chaque geste raciste, antisémite et homophobe soit immédiatement dénoncé et condamné.
+    groupe: Condamner les propos et les actes racistes
+    sources:
+      - titre: "Fête de l'Humanité 2026 : discours de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+        type: candidat
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Renforcer le Défenseur des droits et lui permettre de prononcer des sanctions.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: Renforcer les pouvoirs, les moyens et l'indépendance du Défenseur des droits qui pourra imposer des injonctions contraignantes, accéder aux données sensibles, prononcer des sanctions sur le modèle de la CNIL.
+    groupe: Donner un pouvoir de sanction au Défenseur des droits
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Renforcer les sanctions et mener des tests de discrimination dans les entreprises et pour l'accès au logement.
+    detail: Il veut aussi expérimenter un contrôle des logiciels qui trient les CV.
+    citation: Les sanctions pour les délits de discrimination seront renforcées. Des campagnes de testing seront menées dans les entreprises et pour l'accès au logement, avec publication des résultats.
+    groupe: Faire des tests de discrimination
+    sources:
+      - titre: Un audit anti-discrimination des algorithmes de recrutement
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/audit-algorithmes-recrutement
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Permettre au Défenseur des droits d'infliger des sanctions financières aux auteurs de discriminations.
+    detail: Il prévoit aussi de rendre le CV anonyme obligatoire dans les entreprises de plus de 50 salariés.
+    citation: Donner au Défenseur des droits un pouvoir de sanction financière contre les auteurs de discriminations à l'emploi, à l'accès au logement, à l'accès aux services ou aux soins
+    groupe: Donner un pouvoir de sanction au Défenseur des droits
+    sources:
+      - titre: Projet France 2027, chapitre 3
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

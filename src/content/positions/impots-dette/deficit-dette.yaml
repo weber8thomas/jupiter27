@@ -1,0 +1,248 @@
+theme: impots-dette
+point: deficit-dette
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Stabiliser la dette par rapport au PIB en cinq ans, avec plus de 100 milliards d'euros d'impôts supplémentaires demandés aux plus riches.
+    detail: Il veut aussi que la Banque centrale européenne annule ou gèle la part de la dette des États qu'elle détient.
+    citation: nous proposons d'augmenter d'un peu plus de 100 milliards d'euros les recettes fiscales pour l'année prochaine […] uniquement en faisant contribuer les plus riches. […] une trajectoire crédible pour stabiliser notre dette par rapport au PIB en un quinquennat
+    groupe: Taxer davantage les plus riches
+    sources:
+      - titre: Comment nous allons remettre de l'ordre dans les comptes publics
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf
+        type: candidat
+        publieLe: 2026-10-14
+        consulteLe: 2026-12-24
+      - titre: L'Avenir en commun, chapitre 3
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Nationaliser une grande banque pour que la France puisse financer son économie.
+    detail: Il fait cette proposition dans la partie de son discours consacrée à la dette. Il veut aussi un pôle public bancaire qui prête à taux bas ou nul.
+    citation: nous mettons à l'ordre du jour l'impérieuse nécessité de nationaliser une grande banque pour reprendre la main sur notre économie et sur notre capacité à financer notre économie
+    groupe: Créer un pôle bancaire public
+    sources:
+      - titre: Discours de Fabien Roussel à la Fête de l'Humanité
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+        type: candidat
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Investir dans la sortie des énergies fossiles et la sobriété pour freiner la hausse de la dette.
+    citation: Pour réduire les factures et vaincre la spirale de l'explosion de la dette, il faut investir dans la sortie des énergies fossiles et la sobriété
+    groupe: Investir pour sortir des énergies fossiles
+    sources:
+      - titre: La sécurité climatique et la paix
+        editeur: Delphine Batho 2027
+        url: https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Réduire la dette par des économies et une taxation des plus hauts patrimoines.
+    detail: Il vise une dette stabilisée à l'horizon 2032. Il mise aussi sur la réindustrialisation, pour produire plus de richesses.
+    citation: Raphaël Glucksmann, a plaidé pour une réduction de la dette via « des économies » et une « taxation des plus hauts patrimoines ».
+    groupe: Taxer davantage les plus riches
+    sources:
+      - titre: "Dette, retraites, fiscalité : que retenir du premier débat des candidats ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/dette-retraites-fiscalite-que-retenir-du-premier-debat-des-candidats-a-lelection-presidentielle
+        type: presse
+        publieLe: 2026-08-27
+        consulteLe: 2026-12-24
+      - titre: "Livret : la révolution écologique"
+        editeur: Glucksmann 2027
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Faut-il baisser d'urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle
+        type: presse
+        publieLe: 2026-12-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Passer sous 3 % de déficit avant 2032 et arriver à zéro déficit en 2037.
+    detail: Il s'engage à n'augmenter aucun impôt et veut inscrire une règle d'or budgétaire dans la Constitution.
+    citation: Le déficit public repasse sous 3 % avant 2032, la Sécurité sociale revient à l'équilibre en 2032 et l'ensemble des comptes publics en 2037.
+    groupe: Ramener le déficit sous 3 % du PIB d'ici 2032
+    sources:
+      - titre: Zéro déficit public en 2037
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/zero-deficit-2037
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Inscrire une règle d'or budgétaire dans la Constitution
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/regle-d-or-constitution
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Ramener le déficit sous 2,5 % du PIB à la fin du quinquennat et inscrire une règle d'or budgétaire dans la Constitution.
+    detail: Il s'engage à ne créer aucun nouvel impôt.
+    citation: Édouard Philippe veut ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies, et faire adopter par référendum, dès le début du quinquennat, une règle d'or
+    groupe: Ramener le déficit sous 3 % du PIB d'ici 2032
+    sources:
+      - titre: "Programme : comptes publics"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/comptes-publics
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Passer sous 3 % de déficit en 2031 et stabiliser la dette.
+    detail: Il chiffre l'effort à 125 milliards d'euros. Il compte sur la croissance, la fin des niches fiscales et des hausses d'impôts, dont celui sur le patrimoine.
+    citation: En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %) car c'est le niveau auquel nous stabiliserons le ratio de dettes par rapport à la richesse nationale.
+    groupe: Ramener le déficit sous 3 % du PIB d'ici 2032
+    sources:
+      - titre: Réussir à nouveau, chapitre 1, proposition 2
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html#proposition-2
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Big bang : la règle républicaine"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html
+        type: candidat
+        publieLe: 2026-08-28
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Réduire la dépense publique plutôt que d'augmenter les prélèvements.
+    detail: Il veut aussi une règle d'or contre les déficits, qui s'appliquerait aux dépenses de fonctionnement, pas à l'investissement.
+    citation: "David Lisnard veut réduire la dépense publique plutôt que d'augmenter les prélèvements : il vise 80 milliards d'euros d'économies dès la première année, puis au moins 200 milliards par an à la fin du quinquennat"
+    groupe: Réduire la dette par des économies
+    sources:
+      - titre: Que propose David Lisnard face à la dette publique ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-face-a-la-dette-publique/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Passer sous 3 % de déficit en 2031 et à 2,2 % en 2032, grâce à des économies.
+    detail: Il veut aussi une règle d'or budgétaire adoptée par référendum.
+    citation: Sur 197 Md€ d'économies en 2032, 146 Md€ vont à la réduction du déficit ; le déficit repasse sous 3 % en 2031 (2,8 %) et atteint 2,2 % en 2032
+    groupe: Ramener le déficit sous 3 % du PIB d'ici 2032
+    sources:
+      - titre: Réduire le déficit pour retrouver notre souveraineté
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md
+        type: candidat
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+      - titre: La règle d'or
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011
+        type: candidat
+        publieLe: 2026-10-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Réduire le déficit à partir de 2028, avec 100 milliards d'euros d'économies et 40 milliards de recettes nouvelles.
+    detail: Ces ressources financeraient aussi 90 milliards d'euros de baisses d'impôt et de dépenses nouvelles. Son projet prévoit un déficit ramené à 2 % du PIB en 2032. Il veut aussi que l'État emprunte à 0 % auprès de la Banque de France.
+    citation: Ces 100 milliards d'euros d'économies et ces 40 milliards d'euros de recettes nouvelles, soit 140 milliards de ressources supplémentaires, nous permettent de financer 90 milliards d'euros de baisse d'impôt et de dépenses nouvelles et ainsi de réduire le déficit budgétaire de 50 milliards d'euros
+    groupe: Ramener le déficit sous 3 % du PIB d'ici 2032
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Ramener le déficit sous 3 % du PIB d'ici à 2030.
+    detail: Elle annonce 140 milliards d'euros d'économies d'ici 2032 et veut faire passer la dette de 121 % du PIB en 2027 à 112 % en 2032. Elle veut inscrire une règle d'or budgétaire dans la Constitution par référendum.
+    citation: elle promet de ramener le déficit public sous les 3 % de la richesse nationale d'ici à 2030
+    groupe: Ramener le déficit sous 3 % du PIB d'ici 2032
+    sources:
+      - titre: Faut-il baisser d'urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle
+        type: presse
+        publieLe: 2026-12-24
+        consulteLe: 2026-12-24
+      - titre: "140 milliards d'euros d'économies d'ici 2032 : le plan proposé par Marine Le Pen"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f
+        type: presse
+        publieLe: 2026-10-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Faire 280 milliards d'euros d'économies, dont la moitié pour supprimer le déficit.
+    detail: L'autre moitié servirait à baisser les impôts. Selon LCP, ce montant annuel serait atteint à terme.
+    citation: 280 milliards d'économies avec « 140 milliards de baisse d'impôts et 140 milliards pour réduire à rien le déficit budgétaire »
+    groupe: Réduire la dette par des économies
+    sources:
+      - titre: En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission « Objectif Élysée 2027 » avec Éric Zemmour
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+      - titre: Faut-il baisser d'urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle
+        type: presse
+        publieLe: 2026-12-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,79 @@
+---
+import Portrait from '../../components/Portrait.astro';
+import Source from '../../components/Source.astro';
+import Page from '../../layouts/Page.astro';
+import { casePubliee, type FicheTheme, groupes, lireCandidats, lirePositions, lireThemes } from '../../lib/contenu';
+import { typo } from '../../lib/texte';
+
+export async function getStaticPaths() {
+  const themes = await lireThemes();
+  return themes.map((theme, i) => ({ params: { id: theme.id }, props: { theme, suivant: themes[(i + 1) % themes.length]! } }));
+}
+interface Props {
+  theme: FicheTheme;
+  suivant: FicheTheme;
+}
+const { theme, suivant } = Astro.props;
+const candidats = await lireCandidats();
+const positions = await lirePositions();
+---
+
+<Page titre={theme.nom} description={`${theme.nom} : ce que propose chaque candidat à la présidentielle 2027, point par point, avec les sources.`}>
+  <section class="flex flex-col gap-5">
+    <h1 class="font-titre text-[clamp(2.8rem,7.4vw,5.6rem)] leading-[0.92] font-extrabold tracking-tight">{theme.nom}</h1>
+  </section>
+  <nav aria-label="Questions du thème" class="ruban ruban-fixe font-titre -mt-5 text-base md:flex md:flex-wrap md:gap-2 font-semibold">
+    {theme.points.map((p) => <a href={`#${p.id}`} class="border-bleu bg-carte flex min-h-11 items-center border-2 px-3.5 leading-tight no-underline">{typo(p.titre)}</a>)}
+  </nav>
+
+  {
+    theme.points.map((p) => {
+      const cle = `${theme.id}/${p.id}`;
+      const { reponses, vides, attente } = groupes(positions, cle, candidats);
+      return (
+        <section id={p.id} class="rubrique scroll-mt-14 !gap-7 md:scroll-mt-0">
+          <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
+            <div class="flex min-w-0 flex-col gap-2">
+              <h2 class="font-titre text-[clamp(2rem,5vw,3rem)] leading-none font-extrabold tracking-tight">{typo(p.titre)}</h2>
+              <p class="text-xl">{typo(p.question)}</p>
+            </div>
+            <a href={`/comparer#${theme.id}--point--${p.id}`} class="bouton">Vue d’ensemble</a>
+          </div>
+          {reponses.map(({ titre, qui }) => (
+            <div class="grid gap-x-8 gap-y-3 lg:grid-cols-[13rem_1fr]">
+              <h3 class="font-titre text-[1.35rem] leading-tight font-bold">{typo(titre)}</h3>
+              <ul class="cadre grid gap-x-9 gap-y-6 !p-5 md:grid-cols-2">
+                {qui.map((c) => {
+                  const r = casePubliee(positions, cle, c.id)!;
+                  return (
+                    <li class="flex items-start gap-4">
+                      <Portrait candidat={c} class="w-16 flex-none" />
+                      <div class="flex min-w-0 flex-col gap-0.5">
+                        <a href={`/candidats/${c.id}`} class="text-encre font-titre self-start text-lg leading-tight font-bold no-underline hover:underline">{c.prenom} {c.nom}</a>
+                        <p class="leading-snug">{typo(r.resume)}</p>
+                        <details class="text-base">
+                          <summary class="py-1.5">Le texte d’origine et sa source</summary>
+                          <div class="flex flex-col gap-2 pt-1 pb-2">
+                            <blockquote class="border-filet border-l-4 pl-3 italic">{typo(`« ${r.citation} »`)}</blockquote>
+                            {r.detail && <p>{typo(r.detail)}</p>}
+                            {r.sources.map((s) => <Source source={s} />)}
+                          </div>
+                        </details>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
+          {([['Rien trouvé à ce stade', vides], ['À vérifier', attente]] as const).map(([titre, qui]) => qui.length > 0 && (
+            <p class="text-encre-douce lg:pl-[15rem]">
+              {titre} : {qui.map((c) => `${c.prenom} ${c.nom}`).join(', ')}.
+            </p>
+          ))}
+        </section>
+      );
+    })
+  }
+  <a href={`/themes/${suivant.id}`} class="bouton bouton-plein self-start">Thème suivant : {suivant.nom}</a>
+</Page>

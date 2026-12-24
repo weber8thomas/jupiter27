@@ -1,0 +1,180 @@
+theme: securite-justice
+point: effectifs-police
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Rétablir la police de proximité et renforcer les effectifs spécialisés contre les trafics, le crime organisé et la délinquance financière.
+    detail: Les brigades anticriminalité (BAC) et les brigades motorisées (BRAV-M) seraient démantelées.
+    citation: Rétablir la police de proximité comme pilier du service public […] Faire de la lutte contre la criminalité organisée, les trafics, la corruption et la délinquance financière une priorité en renforçant les effectifs spécialisés
+    groupe: Renforcer des unités ou des territoires précis
+    sources:
+      - titre: "L'Avenir en commun : libertés publiques et sûreté"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Recruter 60 000 personnes de plus dans la police, la gendarmerie et les douanes.
+    detail: Son site prévoit des policiers, gendarmes et douaniers de proximité, avec une direction dédiée.
+    citation: Fabien Roussel propose 60 000 recrutements supplémentaires dans la police, la gendarmerie et les douanes.
+    groupe: Recruter davantage
+    sources:
+      - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+      - titre: Rétablissement de la police de proximité
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/pages/3mvfujJBE0kBlgBlzjyTQ8/retablissement-de-la-police-de-proximite
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Augmenter les effectifs spécialisés dans les enquêtes sur le narcotrafic.
+    detail: Cette mesure figure dans le projet de Place publique, le parti de Raphaël Glucksmann. Il prévoit aussi un service national de renseignement criminel.
+    citation: Muscler les moyens d’enquête contre le narcotrafic […] plus d’effectifs spécialisés
+    groupe: Renforcer des unités ou des territoires précis
+    sources:
+      - titre: Notre vision pour la France, acte 1
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Augmenter le nombre de policiers sur le terrain, en mobilisant 47 000 réservistes en priorité sur la voie publique.
+    detail: Une police municipale armée et formée serait créée dans chaque ville de plus de 10 000 habitants.
+    citation: Mobiliser 47 000 réservistes de la police et de la gendarmerie en priorité sur la voie publique.
+    groupe: Mettre plus d'agents sur le terrain
+    sources:
+      - titre: 47 000 réservistes sur la voie publique
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/reservistes-police-gendarmerie-voie-publique
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Ma vision pour la France (programme)
+        editeur: Site de campagne de Gabriel Attal
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Déployer environ 75 brigades spécialisées de terrain, soit 1 000 fonctionnaires expérimentés, dans les territoires touchés par le narcotrafic.
+    citation: en déployant environ 75 brigades spécialisées de terrain (BST) représentant 1 000 fonctionnaires expérimentés dans le cadre de ces missions
+    groupe: Renforcer des unités ou des territoires précis
+    sources:
+      - titre: "Programme, chapitre 7 : Mettre en sécurité et exercer l'autorité de l'État"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Porter à 50 % au moins la présence des forces de sécurité sur le terrain, contre 37 % aujourd'hui selon son programme.
+    detail: Le programme prévoit aussi de réduire les tâches administratives de la police.
+    citation: ramener les forces de sécurité sur le terrain (50 % de présence minimum, contre 37 % aujourd’hui)
+    groupe: Mettre plus d'agents sur le terrain
+    sources:
+      - titre: "Sécurité : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/securite/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Créer 10 000 postes nets de policiers et de gendarmes en cinq ans.
+    detail: Le projet y ajoute 10 000 postes nets de douaniers et de policiers aux frontières sur la même durée.
+    citation: 10 000 policiers et gendarmes supplémentaires nets en 5 ans.
+    groupe: Recruter davantage
+    sources:
+      - titre: "Notre projet : sécurité"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/securite/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Renforcer les effectifs de policiers et de gendarmes dans les outre-mer.
+    detail: L'annonce a été faite par Jordan Bardella, président du Rassemblement national, lors de la présentation du projet de Marine Le Pen pour les outre-mer. Elle concerne aussi les douaniers et les magistrats spécialisés.
+    citation: nous renforcerons les contrôles, la surveillance de nos côtes par des moyens navals et aériens, les effectifs de nos policiers, gendarmes, douaniers et magistrats spécialisés.
+    groupe: Renforcer des unités ou des territoires précis
+    sources:
+      - titre: Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime
+        editeur: Outremers 360
+        url: https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime
+        type: presse
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Maintenir les postes de policiers, exclus de son objectif de 800 000 suppressions de postes publics en cinq ans.
+    detail: Les enseignants, les militaires et les soignants seraient aussi exclus de ces suppressions.
+    citation: un objectif de 800 000 suppressions de postes en cinq ans, tout en sanctuarisant les enseignants, policiers, militaires et soignants
+    groupe: Maintenir les effectifs
+    sources:
+      - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

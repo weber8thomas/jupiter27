@@ -1,0 +1,189 @@
+theme: agriculture
+point: aides-europeennes
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Orienter les aides vers une production écologique, l'emploi et les protéines végétales.
+    citation: "Refondre la politique agricole commune (PAC) : orienter les aides publiques agricoles pour favoriser la production écologiquement soutenable, l'intensité en main-d'œuvre des exploitations et le développement des protéines végétales"
+    groupe: Réserver ou orienter les aides vers l'écologie
+    sources:
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    statut: relu
+    resume: Utiliser une partie des aides de la PAC pour aider les agriculteurs à sortir peu à peu des pesticides.
+    detail: Position de son parti, le PCF, dans une déclaration du 22 juillet 2026. Chaque exploitation aurait un plan individuel.
+    citation: le PCF défend une réorientation d’une partie des aides de la Politique agricole commune afin de bâtir des plans individualisés de sortie progressive des produits phytosanitaires
+    groupe: Réserver ou orienter les aides vers l'écologie
+    sources:
+      - titre: Déclaration du PCF sur la loi d'urgence agricole
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/42662/attachments/original/1784722015/Declaration-finale-loi-agricole22072026.pdf
+        type: candidat
+        publieLe: 2026-07-22
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Réserver les aides publiques à l'agriculture biologique et à l'agroécologie à la fin du quinquennat.
+    detail: Le texte parle des aides publiques en agriculture, sans citer la PAC.
+    citation: Au terme du quinquennat, les aides publiques en agriculture seront conditionnées à l'agriculture biologique et à l'agroécologie régénérative
+    groupe: Réserver ou orienter les aides vers l'écologie
+    sources:
+      - titre: "Priorités : la pleine santé"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/priorites/la-pleine-sante/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Réduire le poids des aides à l'hectare, les plafonner et soutenir le revenu et l'agriculture familiale.
+    detail: Position du projet présenté en juin 2025 avec son parti, Place publique. Le volet de son programme de 2027 sur l'eau, l'agriculture et la biodiversité n'est pas encore publié.
+    citation: Raphaël Glucksmann proposait de réformer la PAC pour soutenir l'emploi et le revenu agricole, l'agriculture familiale et la transition écologique. Il souhaite ainsi réduire le poids des aides proportionnelles à la superficie, qui favorisent les grandes exploitations, et plafonner les montants versés à chacune d'elles
+    groupe: Soutenir davantage le revenu des exploitants
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Projet de Place publique, acte I (juin 2025)
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Renforcer le budget de la PAC et réserver les aides à ceux qui travaillent la terre.
+    citation: Une politique agricole commune dotée de moyens renforcés, contre les projets de réduction du budget agricole européen, avec des aides réservées à ceux qui travaillent la terre.
+    groupe: Garantir ou augmenter le budget
+    sources:
+      - titre: Renforcer la PAC
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/pac-moyens-renforces
+        type: candidat
+        publieLe: 2026-09-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Recentrer la PAC sur la production, la souveraineté alimentaire et les exportations.
+    citation: elle doit redevenir une politique agricole, recentrée sur la souveraineté alimentaire, la production, et l'augmentation de nos capacités exportatrices
+    groupe: Orienter les aides vers la production et la souveraineté
+    sources:
+      - titre: "Notre programme : agriculture"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Garantir le budget agricole européen sur sept ans.
+    citation: Veiller à ce que la PAC demeure pleinement européenne et pluriannuelle, avec des enveloppes agricoles dédiées sous forme de plafonds nationaux garantis sur sept ans.
+    groupe: Garantir ou augmenter le budget
+    sources:
+      - titre: Garantir le budget agricole européen sur sept ans
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans
+        type: candidat
+        publieLe: 2026-09-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Sortir de la PAC et rétablir une politique agricole nationale.
+    citation: Sortir de la Politique Agricole Commune en rétablissant une politique agricole nationale, à l'exemple de la Suisse ou du Canada.
+    groupe: Sortir de la politique agricole commune
+    sources:
+      - titre: "Projet : agriculture"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Tourner davantage la politique agricole vers le revenu des exploitants.
+    detail: À Mayotte, elle a aussi promis de défendre le renforcement du POSEI, le programme européen d'aide à l'agriculture des outre-mer.
+    citation: Elle défend également un renforcement des frontières extérieures, une préférence européenne dans la commande publique et une politique agricole davantage tournée vers les revenus des exploitants.
+    groupe: Soutenir davantage le revenu des exploitants
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+      - titre: Discours de Marine Le Pen à Bouéni (Mayotte)
+        editeur: Marine Le Pen 2027 (marinelepen.com)
+        url: https://marinelepen.com/actualites/discours-de-marine-a
+        type: candidat
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Privilégier les aides directes de la PAC et orienter les 9 milliards d'euros reçus vers la production.
+    citation: il se propose de « négocier fermement » à Bruxelles pour une Pac privilégiant le premier pilier et d'orienter les 9 Md€ reçus par la France vers la production.
+    groupe: Orienter les aides vers la production et la souveraineté
+    sources:
+      - titre: "Présidentielle : Zemmour veut « remettre la production au cœur du système »"
+        editeur: Agra Presse
+        url: https://www.agra.fr/articles/presidentielle-zemmour-veut-remettre-la-production-au-coeur-du-systeme
+        type: presse
+        publieLe: 2026-10-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

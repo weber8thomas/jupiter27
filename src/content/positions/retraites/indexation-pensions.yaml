@@ -1,0 +1,161 @@
+theme: retraites
+point: indexation-pensions
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Indexer toutes les pensions sur l'inflation.
+    citation: en protégeant les milieux populaires et les familles de l'inflation, sur laquelle nous indexerons toutes les pensions
+    groupe: Augmenter toutes les pensions comme les prix
+    sources:
+      - titre: Comment nous allons remettre de l'ordre dans les comptes publics
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf
+        type: candidat
+        publieLe: 2026-10-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Augmenter les pensions au même rythme que les prix et refuser tout gel.
+    citation: Fabien Roussel refuse tout gel des pensions et demande qu'elles augmentent au même rythme que les prix.
+    groupe: Augmenter toutes les pensions comme les prix
+    sources:
+      - titre: Indexation des salaires et des retraites sur l'inflation
+        editeur: Fabien Roussel 2027
+        url: https://www.fabienroussel2027.fr/pages/3y5HsW7NY2yUhNpYEyb1xa/indexation-des-salaires-et-des-retraites-sur-l-inflation
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Augmenter les petites pensions plus vite que l'inflation.
+    citation: Raphaël Glucksmann, enfin, veut sauver la répartition, relever les petites pensions au-delà de l'inflation et mieux reconnaître les carrières hachées, celles des femmes surtout.
+    groupe: Augmenter les petites pensions plus que les prix
+    sources:
+      - titre: "Pauvreté, pouvoir d'achat, logement : cinq candidats confrontent leurs visions aux Restos du Cœur"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Ne pas augmenter les prestations sociales en 2028, sauf les petites retraites.
+    detail: En juin 2025, il proposait déjà de ne plus indexer certaines pensions sur l'inflation.
+    citation: Il souligne la nécessité, pour le premier budget de 2028, d'une année blanche sur l'ensemble des prestations sociales, "en épargnant toutefois les petites retraites".
+    groupe: Ne pas indexer une partie des pensions
+    sources:
+      - titre: Gabriel Attal propose 100 000 fonctionnaires en moins
+        editeur: Acteurs publics
+        url: https://acteurspublics.fr/articles/gabriel-attal-propose-100-000-fonctionnaires-en-moins-et-limpunite-zero-pour-les-ministres-depensiers/
+        type: presse
+        publieLe: 2026-07-03
+        consulteLe: 2026-12-24
+      - titre: Zéro déficit public en 2037
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/zero-deficit-2037
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Gabriel Attal propose de réformer le système des retraites sans âge légal de départ
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/gabriel-attal-propose-de-reformer-le-systeme-des-retraites-sans-age-legal-de-depart_7345485.html
+        type: presse
+        publieLe: 2025-06-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Ne pas indexer totalement, de façon provisoire, les retraites de plus de 2 200 euros par mois.
+    citation: Il propose une "désindexation partielle et provisoire" des retraites supérieures à €2.200.
+    groupe: Ne pas indexer une partie des pensions
+    sources:
+      - titre: David Lisnard brigue l'Élysée en antidote aux extrêmes
+        editeur: Boursorama avec Reuters
+        url: https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1
+        type: presse
+        publieLe: 2026-12-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Indexer de nouveau les pensions de retraite sur l'inflation.
+    citation: Réindexer les pensions de retraite et les traitements des fonctionnaires sur l'inflation, car l'État doit respecter son engagement vis-à-vis des Français qui ont cotisé toute leur vie professionnelle.
+    groupe: Augmenter toutes les pensions comme les prix
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Garantir l'indexation de toutes les pensions pendant cinq ans.
+    citation: Ainsi, la réforme garantit l'indexation de toute les pensions pendant cinq ans.
+    groupe: Augmenter toutes les pensions comme les prix
+    sources:
+      - titre: Marine Le Pen présente sa réforme pour réparer le système de retraites
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites
+        type: candidat
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

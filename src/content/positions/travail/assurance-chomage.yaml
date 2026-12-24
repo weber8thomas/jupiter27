@@ -1,0 +1,157 @@
+theme: travail
+point: assurance-chomage
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Annuler les réformes de l'assurance chômage et indemniser à partir du premier jour de travail.
+    citation: Annuler les réformes Macron sur l'éligibilité et les méthodes de calcul du montant et de la durée de l'allocation, de sorte à indemniser les chômeurs en fonction de leurs derniers salaires, grâce à une assurance calculée à partir du premier jour de travail
+    groupe: Annuler les réformes récentes
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Abroger la réforme de l'assurance chômage faite sous la présidence d'Emmanuel Macron.
+    detail: Proposition de l'« Acte I », projet présenté en juin 2025.
+    citation: Abroger la réforme Macron de l'assurance chômage
+    groupe: Annuler les réformes récentes
+    sources:
+      - titre: Projet Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Fixer la durée maximale d'indemnisation à 15 mois et demander au moins 8 mois de cotisation pour ouvrir des droits.
+    detail: Il en attend 5 milliards d'euros d'économies, qui serviraient à baisser les cotisations sur le travail.
+    citation: La réforme porte la durée maximale d'indemnisation à 15 mois et la durée de cotisation minimale ouvrant des droits à 8 mois.
+    groupe: Réduire la durée ou durcir les conditions d'indemnisation
+    sources:
+      - titre: Réformer l'assurance chômage
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards
+        type: candidat
+        publieLe: 2026-07-03
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Limiter l'indemnisation à 12 mois pour les moins de 50 ans, contre 18 mois.
+    citation: Oui, pour les moins de 50 ans. Édouard Philippe propose de limiter l'indemnisation chômage à 12 mois au maximum, contre 18 mois aujourd'hui, comme en Allemagne.
+    groupe: Réduire la durée ou durcir les conditions d'indemnisation
+    sources:
+      - titre: "Programme : travail et salaires"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/travail
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Créer un revenu de transition et un droit à la requalification pour les personnes qui changent de métier.
+    detail: Ce revenu serait versé pendant deux ans au plus.
+    citation: Mettre en œuvre une véritable sécurité sociale professionnelle qui, en incluant l'assurance chômage et le service public de l'emploi, instaurera un revenu de transition et un droit à la requalification
+    groupe: Créer un revenu de transition
+    sources:
+      - titre: Réussir à nouveau, chapitre 16, proposition 158
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-158
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Justice sociale : 20 propositions de Dominique de Villepin"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/justice-sociale.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Arrêter l'indemnisation après le refus d'une troisième offre raisonnable et la limiter à six mois après une rupture conventionnelle.
+    detail: L'allocation baisserait plus vite au-dessus de 3 000 euros nets.
+    citation: le refus d'une troisième offre raisonnable met fin à l'indemnisation. Limiter à six mois et plafonner l'indemnisation des ruptures conventionnelles.
+    groupe: Réduire la durée ou durcir les conditions d'indemnisation
+    sources:
+      - titre: Réduire les durées et plafonner les allocations chômage
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/reduire-les-durees-et-plafonner-les-allocations-chomage
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Ramener l'indemnisation de 18 à 12 mois et ne plus indemniser les ruptures conventionnelles.
+    detail: Il demande aussi trois mois de travail pour un mois indemnisé et une allocation qui baisse avec le temps.
+    citation: Éric Zemmour veut exclure les ruptures conventionnelles de l'assurance chômage et ramener à douze mois la durée d'indemnisation […] le candidat a proposé de passer de dix-huit à douze mois d'indemnisation
+    groupe: Réduire la durée ou durcir les conditions d'indemnisation
+    sources:
+      - titre: "Assurance chômage : Zemmour vise la rupture conventionnelle"
+        editeur: Économie Matin
+        url: https://www.economiematin.fr/?p=244723
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

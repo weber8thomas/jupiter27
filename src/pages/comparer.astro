@@ -1,0 +1,30 @@
+---
+import Comparer from '../components/Comparer';
+import Page from '../layouts/Page.astro';
+import { tableau } from '../lib/comparer';
+import { lireCandidats, lirePositions, lireThemes } from '../lib/contenu';
+import { casePortrait } from '../lib/portraits';
+
+const candidats = await lireCandidats();
+const themes = await lireThemes();
+const depart = themes[0] && tableau(themes[0], await lirePositions(), candidats);
+---
+
+<Page titre="Comparer" description="Comparer de deux à quatre candidats à la présidentielle 2027, thème par thème et point par point.">
+  <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight" data-sans-barre>Comparer</h1>
+  {
+    depart ? (
+      <Comparer
+        client:load
+        depart={depart}
+        themes={themes.map(({ id, nom, points }) => ({ id, nom, points }))}
+        candidats={candidats.map((c) => ({ id: c.id, prenom: c.prenom, nom: c.nom, portrait: Boolean(c.portrait) && casePortrait(c.id) }))}
+      />
+    ) : (
+      <p>Aucun programme n’est encore ouvert à la comparaison.</p>
+    )
+  }
+  <p class="text-encre-douce text-base">
+    Votre sélection reste dans votre navigateur. « Réponses proches » veut dire que nous les avons rangées dans le même groupe : <a href="/methode">la méthode explique comment</a>.
+  </p>
+</Page>

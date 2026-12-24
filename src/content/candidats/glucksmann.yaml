@@ -1,0 +1,458 @@
+prenom: Raphaël
+nom: Glucksmann
+parti: Place publique, avec le Parti socialiste et la Gauche républicaine et socialiste
+sigle: PP-PS-GRS
+candidature: declaree
+resume: Essayiste, il a cofondé Place publique en 2018. Il est député européen depuis 2019 et a conduit la liste commune du Parti socialiste et de Place publique aux élections européennes de 2019 et de 2024. Il a annoncé sa candidature le 23 août 2026. Il a été désigné le 11 octobre 2026 par une primaire du Parti socialiste, de Place publique et de la Gauche républicaine et socialiste.
+naissance: 1979
+fonctions:
+  - Député européen
+  - Coprésident de Place publique
+site: https://glucks2027.fr/
+echiquier:
+  bloc: gauche
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Place publique », comme celle du Parti socialiste, dans le bloc « gauche ».
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: nous devons d'abord refonder la gauche démocratique
+    source:
+      titre: Raphaël Glucksmann, sa lettre aux Français
+      editeur: Place publique
+      url: https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais
+      type: candidat
+      publieLe: 2026-08-25
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: Le site Toute l'Europe écrit qu'il « représente la gauche sociale-démocrate pour ce scrutin ».
+      source:
+        titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Coréalisateur du film « Tuez les tous ! »
+    detail: Ce documentaire porte sur le rôle de la France lors du génocide des Tutsis au Rwanda.
+    date: 2003-2004
+    sources:
+      - titre: Raphaël Glucksmann, un intellectuel jeté dans le grand bain de la politique
+        editeur: Public Sénat, avec AFP
+        url: https://www.publicsenat.fr/actualites/politique/raphael-glucksmann-un-intellectuel-jete-dans-le-grand-bain-de-la-politique-139254
+        type: presse
+        publieLe: 2019-03-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Conseiller du président géorgien Mikheil Saakachvili
+    detail: Il dit avoir coordonné « les réformes liées à l'intégration européenne ».
+    date: 2008-2012
+    sources:
+      - titre: Raphaël Glucksmann, un intellectuel jeté dans le grand bain de la politique
+        editeur: Public Sénat, avec AFP
+        url: https://www.publicsenat.fr/actualites/politique/raphael-glucksmann-un-intellectuel-jete-dans-le-grand-bain-de-la-politique-139254
+        type: presse
+        publieLe: 2019-03-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Contribution à la campagne de Benoît Hamon
+    detail: Il coécrit le discours prononcé à Bercy par le candidat socialiste à l'élection présidentielle.
+    date: "2017"
+    sources:
+      - titre: Raphaël Glucksmann, un intellectuel jeté dans le grand bain de la politique
+        editeur: Public Sénat, avec AFP
+        url: https://www.publicsenat.fr/actualites/politique/raphael-glucksmann-un-intellectuel-jete-dans-le-grand-bain-de-la-politique-139254
+        type: presse
+        publieLe: 2019-03-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Directeur de la rédaction du Nouveau Magazine littéraire
+    detail: Il quitte ce poste en août 2018.
+    date: Décembre 2017
+    sources:
+      - titre: Raphaël Glucksmann, un intellectuel jeté dans le grand bain de la politique
+        editeur: Public Sénat, avec AFP
+        url: https://www.publicsenat.fr/actualites/politique/raphael-glucksmann-un-intellectuel-jete-dans-le-grand-bain-de-la-politique-139254
+        type: presse
+        publieLe: 2019-03-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Cofondateur de Place publique
+    date: "2018"
+    sources:
+      - titre: Raphaël Glucksmann (PP), candidat à l'élection présidentielle 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/raphael-glucksmann/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Député européen
+    detail: Il est tête de liste du Parti socialiste et de Place publique. Il est réélu en juin 2024.
+    date: "2019"
+    sources:
+      - titre: Raphaël Glucksmann (PP), candidat à l'élection présidentielle 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/raphael-glucksmann/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa candidature à l'élection présidentielle
+    detail: Il l'annonce sur TF1.
+    date: 23 août 2026
+    sources:
+      - titre: "Présidentielle 2027 : Raphaël Glucksmann officialise sa candidature et participera à la primaire sociale-démocrate"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la
+        type: presse
+        publieLe: 2026-08-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Désigné candidat par la primaire
+    detail: Il l'emporte au premier tour avec 66,17 % des suffrages exprimés. La primaire était organisée par le Parti socialiste, Place publique et la Gauche républicaine et socialiste (GRS).
+    date: 11 octobre 2026
+    sources:
+      - titre: "Primaire de la gauche : Raphaël Glucksmann plie le match et remporte le scrutin dès le premier tour avec 66 %"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66
+        type: presse
+        publieLe: 2026-10-11
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Règlement sur les plans stratégiques de la politique agricole commune (PAC) pour 2023-2027
+    date: 2021-11-23
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: partage
+    scrutin: https://howtheyvote.eu/votes/137260
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Règlement sur la restauration de la nature
+    date: 2024-02-27
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/164499
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Règlement sur l'intelligence artificielle
+    date: 2024-03-13
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/166051
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Règlement sur la gestion de l'asile et de la migration
+    date: 2024-04-10
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/167531
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Directive sur le devoir de vigilance des entreprises
+    date: 2024-04-24
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/168307
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Demande d'avis à la Cour de justice de l'Union européenne sur l'accord entre l'Union européenne et le Mercosur
+    date: 2026-01-21
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: contre
+    scrutin: https://howtheyvote.eu/votes/183884
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements:
+  - sujet: Les alliances électorales à gauche
+    avant:
+      annee: 2024
+      position: En juin 2024, il soutient pour les élections législatives l'union des partis de gauche, dont La France insoumise. Pour que le Rassemblement national ne gagne pas, dit-il, « la seule manière de faire, c'est qu'il y ait une union de la gauche ».
+      source:
+        titre: "Législatives : pour faire barrage à l'extrême droite, « la seule manière de faire, c'est qu'il y ait une union de la gauche », soutient Raphaël Glucksmann"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives-pour-faire-barrage-a-l-extreme-droite-la-seule-maniere-de-faire-c-est-qu-il-y-ait-une-union-de-la-gauche-soutient-raphael-glucksmann_6603759.html
+        type: presse
+        publieLe: 2024-06-14
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2026
+      position: "En août 2026, il déclare : « si je gagne, il n'y aura plus jamais d'accord avec Jean-Luc Mélenchon »."
+      source:
+        titre: "Présidentielle 2027 : Raphaël Glucksmann officialise sa candidature et participera à la primaire sociale-démocrate"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la
+        type: presse
+        publieLe: 2026-08-23
+        consulteLe: 2026-12-24
+    statut: relu
+    explication: "En février 2026, il dit que l'accord de 2024 répondait à « une situation d'urgence créée par la dissolution de l'Assemblée nationale » et au risque d'une prise du pouvoir par le Rassemblement national. Il refuse désormais toute alliance électorale avec La France insoumise : « Il y a, entre nous, trop de différences, d'oppositions, de contradictions. »"
+    sourceExplication:
+      titre: "Raphaël Glucksmann : « Sur LFI, toute ambiguïté de notre part est une faute éthique et un suicide politique »"
+      editeur: Sud Radio
+      url: https://www.sudradio.fr/politique/raphael-glucksmann-sur-lfi-toute-ambiguite-de-notre-part-est-une-faute-ethique-et-un-suicide-politique
+      type: presse
+      publieLe: 2026-02-19
+      consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires: []
+patrimoine:
+  - titre: Déclaration d'intérêts de député européen
+    detail: Il déclare des droits d'auteur versés par Allary Éditions, de 58 827 euros nets en 2019 à 30 510 euros nets en 2024. Il déclare la fonction de coprésident de Place publique, sans rémunération, et son mandat de député européen, pour lequel il indique 120 234 euros nets en 2023, dernière année complète.
+    date: 5 décembre 2025
+    sources:
+      - titre: Fiche Raphaël Glucksmann
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/glucksmann-raphael-16012
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Déclaration de situation patrimoniale de député européen
+    detail: La HATVP indique qu'elle est consultable en préfecture. Elle n'est pas publiée en ligne. Elle a été modifiée le 20 juin 2025.
+    date: 16 septembre 2024
+    sources:
+      - titre: Fiche Raphaël Glucksmann
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/glucksmann-raphael-16012
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+resultats:
+  - scrutin: Élections européennes (tête de liste)
+    annee: 2019
+    tour: "1"
+    score: 6.19
+    sources:
+      - titre: "Élections européennes 2024 : quels étaient les résultats en France en 2019 ?"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/?p=38970
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Raphaël Glucksmann (PP), candidat à l'élection présidentielle 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/raphael-glucksmann/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections européennes (tête de liste)
+    annee: 2024
+    tour: "1"
+    score: 13.83
+    sources:
+      - titre: "Élections européennes 2024 : dissolution de l'Assemblée nationale, RN en tête... ce qu'il faut retenir des résultats en France"
+        editeur: Toute l'Europe
+        url: https://touteleurope.eu/vie-politique-des-etats-membres/elections-europeennes-2024-dissolution-de-l-assemblee-nationale-rn-en-tete-ce-qu-il-faut-retenir-des-resultats-en-france/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Raphaël Glucksmann (PP), candidat à l'élection présidentielle 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/raphael-glucksmann/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: Alexandre Ouizille, directeur de campagne
+    detail: Il est sénateur socialiste.
+    date: Novembre 2026
+    sources:
+      - titre: "Équipe de campagne de Raphaël Glucksmann : après les divisions de la primaire, l'heure du rassemblement ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/equipe-de-campagne-de-raphael-glucksmann-apres-les-divisions-de-la-primaire-l-heure-du
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Laurence Rossignol, présidente de l'association de financement
+    detail: Elle est sénatrice socialiste.
+    date: Novembre 2026
+    sources:
+      - titre: "Équipe de campagne de Raphaël Glucksmann : après les divisions de la primaire, l'heure du rassemblement ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/equipe-de-campagne-de-raphael-glucksmann-apres-les-divisions-de-la-primaire-l-heure-du
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Nicolas Mayer-Rossignol, chef du pôle projet
+    detail: Il est maire de Rouen.
+    date: Novembre 2026
+    sources:
+      - titre: "Équipe de campagne de Raphaël Glucksmann : après les divisions de la primaire, l'heure du rassemblement ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/equipe-de-campagne-de-raphael-glucksmann-apres-les-divisions-de-la-primaire-l-heure-du
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Cinq porte-parole
+    detail: Emmanuel Maurel, Jérôme Guedj, Pierre Jouvet, Lamia el Aaraje et Aurore Lalucq.
+    date: Novembre 2026
+    sources:
+      - titre: "Équipe de campagne de Raphaël Glucksmann : après les divisions de la primaire, l'heure du rassemblement ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/equipe-de-campagne-de-raphael-glucksmann-apres-les-divisions-de-la-primaire-l-heure-du
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Soutien du Parti socialiste, de Place publique et de la GRS
+    detail: Il est le candidat désigné par la primaire de ces trois partis.
+    date: Octobre 2026
+    sources:
+      - titre: "Primaire de la gauche : Raphaël Glucksmann plie le match et remporte le scrutin dès le premier tour avec 66 %"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66
+        type: presse
+        publieLe: 2026-10-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: Les Enfants du vide
+    detail: Allary Éditions.
+    date: "2018"
+    sources:
+      - titre: Raphaël Glucksmann, une gauche de gauche contre l'idéologie du vide
+        editeur: Slate
+        url: https://www.slate.fr/story/168476/raphael-glucksmann-enfants-du-vide-claude-perdriel
+        type: presse
+        publieLe: 2018-10-12
+        consulteLe: 2026-12-24
+      - titre: Raphaël Glucksmann
+        editeur: Allary Éditions
+        url: https://www.allary-editions.fr/auteurs/raphael-glucksmann
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: La Grande Confrontation
+    detail: Allary Éditions.
+    date: "2023"
+    sources:
+      - titre: La Grande Confrontation, par Raphaël Glucksmann
+        editeur: CritiquesLibres
+        url: https://www.critiqueslibres.com/i.php/vcrit/66183
+        type: presse
+        publieLe: 2023-07-02
+        consulteLe: 2026-12-24
+      - titre: Raphaël Glucksmann
+        editeur: Allary Éditions
+        url: https://www.allary-editions.fr/auteurs/raphael-glucksmann
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Nous avons encore envie
+    detail: Allary Éditions.
+    date: "2026"
+    sources:
+      - titre: Nous avons encore envie, Raphaël Glucksmann
+        editeur: Librairie Mollat
+        url: https://www.mollat.com/livres/3491955/raphael-glucksmann-nous-avons-encore-envie
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Raphaël Glucksmann
+        editeur: Allary Éditions
+        url: https://www.allary-editions.fr/auteurs/raphael-glucksmann
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: glucksmann.svg
+  auteurPhoto: "© European Union 2024 - Source : EP"
+  licence: Attribution (Parlement européen, © European Union)
+  urlPhoto: https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24

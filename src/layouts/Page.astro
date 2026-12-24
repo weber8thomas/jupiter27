@@ -1,0 +1,102 @@
+---
+import '../styles/theme.css';
+import { PREVERSION } from '../lib/contenu';
+
+interface Props {
+  titre: string;
+  description: string;
+  /** Grand titre de journal, réservé à l’accueil. */
+  une?: boolean;
+}
+const { titre, description, une = false } = Astro.props;
+const chemin = Astro.url.pathname.replace(/\.html$/, '');
+/** Le dessin sert au menu du téléphone. */
+const RUBRIQUES = [
+  ['/candidats', 'Candidats', 'M12 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8M4 21c0-5 3.5-7 8-7s8 2 8 7'],
+  ['/comparer', 'Comparer', 'M4 4h6v16H4zM14 4h6v16h-6z'],
+  ['/themes', 'Thèmes', 'M4 6h16M4 12h16M4 18h10'],
+  ['/verifications', 'Vrai ou faux', 'M3 8l3 3 5-6M14 14l6 6M20 14l-6 6'],
+  ['/interviews', 'Interviews', 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3M6 11a6 6 0 0 0 12 0M12 17v4M8 21h8'],
+] as const;
+const PIED = [
+  ['/methode', 'Méthode'],
+  ['/corrections', 'Corrections'],
+  ['/credits', 'Crédits'],
+  ['/mentions-legales', 'Mentions légales'],
+] as const;
+---
+
+<!doctype html>
+<html lang="fr" data-racine="/" data-ext="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Retiré le jour de l’ouverture. -->
+    <meta name="robots" content="noindex" />
+    <meta name="description" content={description} />
+    <title>{une ? titre : `${titre} · Le Carnet 27`}</title>
+  </head>
+  <body class="overflow-x-clip bg-papier text-encre min-h-dvh font-serif text-lg leading-normal">
+    <a href="#contenu" class="bg-bleu text-carte sr-only z-20 px-5 py-3 focus:not-sr-only focus:fixed focus:top-2 focus:left-2">Aller au contenu</a>
+    {
+      PREVERSION ? (
+        <aside data-bandeau aria-label="Avertissement" class="bg-noir text-carte font-titre px-4 py-1.5 text-center text-[0.85rem] leading-snug font-medium md:py-2.5 md:text-base">
+          Préversion privée, à ne pas diffuser. Textes écrits et contrôlés par des IA.
+        </aside>
+      ) : (
+        <aside aria-label="Avertissement" class="border-filet font-titre border-b-2 px-4 py-1.5 text-center text-[0.85rem] leading-snug font-medium md:text-base">
+          Textes écrits et contrôlés par des IA. <a href="/methode">Notre méthode</a>
+        </aside>
+      )
+    }
+    <div class="mx-auto flex max-w-[1200px] flex-col gap-8 px-5 pt-4 pb-28 sm:px-10 md:gap-10 md:pt-5">
+      <header class="flex flex-col gap-2">
+        <!-- Au-dessus du grand titre : ses lettres débordent de leur ligne et capteraient les clics. -->
+        <div class="relative z-1 flex flex-wrap items-end justify-between gap-x-7 gap-y-1">
+          <a href="/" class:list={['font-titre text-bleu hover:text-bleu block leading-[0.9] font-extrabold tracking-[-0.045em] whitespace-nowrap no-underline [text-shadow:0.035em_0.03em_0_var(--color-rouge-pale)]', une ? 'text-[clamp(3rem,16vw,6.6rem)]' : 'text-[clamp(2.2rem,4.6vw,3.6rem)]']}>
+            Le Carnet 27
+          </a>
+          <!-- Sur téléphone : une barre au pouce, toujours visible. Plus large : une ligne de liens dans l’en-tête. -->
+          <nav aria-label="Rubriques" class="font-titre max-md:border-bleu max-md:bg-carte flex text-base md:gap-x-5 font-bold max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:border-t-3 max-md:pb-[env(safe-area-inset-bottom)]">
+            {
+              RUBRIQUES.map(([href, nom, dessin]) => (
+                <a
+                  href={href}
+                  data-comparer={href === '/comparer' ? '' : undefined}
+                  aria-current={chemin === href ? 'page' : chemin.startsWith(`${href}/`) ? 'true' : undefined}
+                  class="md:aria-current:text-encre max-md:aria-current:bg-bleu max-md:aria-current:text-carte max-md:text-encre relative py-2.5 aria-current:decoration-4 max-md:flex max-md:min-w-0 max-md:flex-1 max-md:flex-col max-md:items-center max-md:gap-1 max-md:pt-2 max-md:pb-2 max-md:text-[clamp(0.68rem,3.1vw,0.85rem)] max-md:leading-none max-md:whitespace-nowrap max-md:no-underline"
+                >
+                  <svg viewBox="0 0 24 24" class="size-6 fill-none stroke-current md:hidden" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">
+                    <path d={dessin} />
+                  </svg>
+                  {nom}
+                  {href === '/comparer' && <span data-badge hidden class="bg-rouge text-carte absolute top-1 left-[calc(50%+0.5rem)] flex size-5 items-center justify-center text-[0.8rem] leading-none md:hidden" />}
+                </a>
+              ))
+            }
+          </nav>
+          <slot name="date" />
+        </div>
+        <div aria-hidden="true" class="bg-bleu border-rouge mt-1 h-[9px] border-b-3"></div>
+      </header>
+      <main id="contenu" class="flex flex-col gap-10">
+        <slot />
+      </main>
+      <footer class="border-filet font-titre flex flex-wrap gap-x-6 border-t-2 pt-3 text-base">
+        {PIED.map(([href, nom]) => <a href={href} class="py-2.5">{nom}</a>)}
+      </footer>
+    </div>
+    <aside id="barre-carnet" aria-label="Mon carnet" hidden class="max-md:!hidden bg-bleu text-carte font-titre fixed inset-x-0 bottom-0 z-10">
+      <div class="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-3 sm:px-10">
+        <p class="min-w-0 flex-1 leading-tight" aria-live="polite"><strong>Mon carnet</strong> <span data-noms></span></p>
+        <span class="flex gap-2">
+          <button type="button" data-vider class="min-h-11 cursor-pointer px-3 font-medium underline underline-offset-4">Vider</button>
+          <a data-comparer href="/comparer" class="bg-carte text-bleu hover:text-encre flex min-h-11 items-center px-5 font-bold no-underline">Comparer</a>
+        </span>
+      </div>
+    </aside>
+    <script>
+      import '../scripts/page';
+    </script>
+  </body>
+</html>

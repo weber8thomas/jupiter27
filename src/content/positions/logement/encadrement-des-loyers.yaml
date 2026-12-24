@@ -1,0 +1,160 @@
+theme: logement
+point: encadrement-des-loyers
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Geler les loyers, puis les encadrer partout sur le territoire.
+    citation: Geler les loyers le temps de déployer un encadrement des loyers partout sur le territoire et à la baisse dans les grandes villes
+    groupe: Étendre l'encadrement à tout le territoire
+    sources:
+      - titre: "Programme, chapitre 3 : Une France sans déserts de droits"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Encadrer les loyers dans les zones tendues.
+    detail: Les zones tendues sont celles où il est difficile de trouver un logement. Son parti propose aussi de limiter le loyer et les charges à 20 % des revenus du foyer, une fois les aides au logement déduites.
+    citation: Pour les locataires, Fabien Roussel souhaite encadrer les loyers dans les zones tendues.
+    groupe: Encadrer les loyers dans les zones tendues
+    sources:
+      - titre: Au Grand Oral de la FNAIM, Fabien Roussel s'est engagé à construire deux millions de logements en cinq ans
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : les propositions de Fabien Roussel pour relancer le logement"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1414457-presidentielle-2027-les-propositions-de-fabien-roussel-pour-relancer-le-logement
+        type: presse
+        publieLe: 2026-10-28
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Encadrer les loyers dans les zones où le logement manque le plus.
+    detail: Proposition du projet de Place publique, son parti, présenté en juin 2025.
+    citation: Encadrer les loyers dans les zones en grande tension pour […] garantir l'accès au logement aux ménages modestes.
+    groupe: Encadrer les loyers dans les zones tendues
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Ne pas miser sur l'encadrement des loyers, sans supprimer brutalement les protections actuelles.
+    detail: Il propose que l'État se porte caution pour tous les locataires.
+    citation: Il se montre également critique à l'égard de l'encadrement des loyers. Sans défendre une suppression brutale des protections existantes, il estime que ce dispositif ne permet pas de créer de nouveaux logements et peut contribuer à bloquer le marché.
+    groupe: Ne pas miser sur l'encadrement, sans suppression brutale
+    sources:
+      - titre: Gabriel Attal veut permettre à tous les Français de devenir propriétaire
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement
+        type: candidat
+        publieLe: 2026-11-11
+        consulteLe: 2026-12-24
+      - titre: Une garantie universelle des loyers
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/garantie-universelle-des-loyers
+        type: candidat
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Laisser les maires décider d'appliquer ou non l'encadrement des loyers.
+    detail: Il est lui-même opposé à l'encadrement des loyers.
+    citation: Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l'encadrement des loyers
+    groupe: Laisser les maires décider
+    sources:
+      - titre: "Programme : logement"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/logement
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : quelles sont les propositions des candidats pour relancer l'immobilier ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Supprimer l'encadrement des loyers et laisser le loyer se fixer librement à la signature du bail.
+    citation: Supprimer les dispositifs d'encadrement des loyers issus de la loi ELAN, abroger les mécanismes de plafonnement prévus par la loi de 1989, et laisser le loyer librement fixé entre le bailleur et le locataire lors de la signature du bail
+    groupe: Supprimer l'encadrement des loyers
+    sources:
+      - titre: Supprimer l'encadrement des loyers
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/supprimer-l-encadrement-des-loyers
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,676 @@
+prenom: Éric
+nom: Zemmour
+parti: Reconquête
+sigle: REC
+candidature: declaree
+resume: Président de Reconquête, parti dont il a annoncé le nom en décembre 2021. Journaliste politique au Quotidien de Paris, puis au Figaro à partir de 1996, il a été chroniqueur à la radio et à la télévision, notamment sur France 2, RTL et CNews. Il est l'auteur de plusieurs essais. Il a été candidat à l'élection présidentielle en 2022.
+naissance: 1958
+fonctions:
+  - Président de Reconquête
+site: https://www.ericzemmour.fr/
+programme: https://www.ericzemmour.fr/priorites
+echiquier:
+  bloc: extreme_droite
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Reconquête » dans le bloc « extrême droite ».
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Je suis gaullo-bonapartiste
+    source:
+      titre: C'est quoi être bonapartiste en 2023 ?
+      editeur: Slate
+      url: https://www.slate.fr/story/241066/bonapartisme-parti-politique-france-souverainisme-droite-napoleon-bonaparte-empereur
+      type: presse
+      publieLe: 2023-02-14
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: Selon Europe 1, il est « parfois classé à l'extrême droite du champ politique », ce qu'il conteste.
+      source:
+        titre: Éric Zemmour (dossier)
+        editeur: Europe 1
+        url: https://www.europe1.fr/dossiers/eric-zemmour
+        type: presse
+        consulteLe: 2026-12-24
+    - texte: "En novembre 2021, Gilles Platret, alors vice-président des Républicains, déclare : « Je ne pense pas qu'Éric Zemmour soit d'extrême droite ». Il lui attribue « une lecture de droite »."
+      source:
+        titre: « Éric Zemmour a aidé à libérer la parole chez Les Républicains », estime Gilles Platret
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/eric-zemmour-a-aide-a-liberer-la-parole-chez-les-republicains-estime-gilles
+        type: presse
+        publieLe: 2021-11-19
+        consulteLe: 2026-12-24
+    - texte: En 2021, le politologue Jean-Yves Camus écrit qu'il vient « d'autres horizons que l'extrême droite » et se reconnaît dans le RPR des années 1980. Il ajoute que la majorité des groupes d'extrême droite situés au-delà du RN le soutiennent, sans qu'il l'ait demandé.
+      source:
+        titre: "Éric Zemmour : un discours qui libère la parole extrémiste"
+        editeur: Fondation Jean-Jaurès
+        url: https://www.jean-jaures.org/publication/eric-zemmour-un-discours-qui-libere-la-parole-extremiste/
+        type: presse
+        publieLe: 2021-11-04
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Diplômé de l'Institut d'études politiques de Paris
+    date: "1979"
+    sources:
+      - titre: La biographie et le CV d'Éric Zemmour
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-deric-zemmour
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Journaliste politique au Quotidien de Paris
+    detail: Il est ensuite éditorialiste à InfoMatin, en 1994 et 1995.
+    date: "1986"
+    sources:
+      - titre: La biographie et le CV d'Éric Zemmour
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-deric-zemmour
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Zemmour, itinéraire d'un bon client
+        editeur: Politis
+        url: https://www.politis.fr/articles/2021/09/zemmour-itineraire-dun-bon-client-43560/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Journaliste politique, puis éditorialiste, au Figaro
+    date: À partir de 1996
+    sources:
+      - titre: La biographie et le CV d'Éric Zemmour
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-deric-zemmour
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Zemmour, itinéraire d'un bon client
+        editeur: Politis
+        url: https://www.politis.fr/articles/2021/09/zemmour-itineraire-dun-bon-client-43560/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Chroniqueur dans « Ça se dispute » (I-Télé) et « On n'est pas couché » (France 2)
+    detail: Il participe à la première émission de 2003 à 2014 et à la seconde de 2006 à 2011.
+    date: 2003 à 2014
+    sources:
+      - titre: La biographie et le CV d'Éric Zemmour
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-deric-zemmour
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Chroniqueur sur RTL et coanimateur de « Zemmour et Naulleau » (Paris Première)
+    detail: Il est chroniqueur sur RTL de 2010 à 2019. L'émission sur Paris Première dure de 2011 à 2022.
+    date: 2010 à 2022
+    sources:
+      - titre: La biographie et le CV d'Éric Zemmour
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-deric-zemmour
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Éditorialiste dans « Face à l'info » sur CNews
+    date: 2019 à 2021
+    sources:
+      - titre: La biographie et le CV d'Éric Zemmour
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-deric-zemmour
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce du nom de son parti, Reconquête
+    detail: Il l'annonce lors de son premier meeting de campagne à Villepinte, cinq jours après sa déclaration de candidature à l'élection présidentielle.
+    date: 5 décembre 2021
+    sources:
+      - titre: Devant 13.000 militants, Éric Zemmour lance officiellement sa campagne
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/127334
+        type: presse
+        publieLe: 2021-12-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Première candidature à l'élection présidentielle
+    detail: Il obtient 7,07 % des suffrages exprimés au premier tour.
+    date: Avril 2022
+    sources:
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Candidat aux élections législatives dans le Var
+    detail: Il arrive troisième dans la 4e circonscription, avec 23,19 % des suffrages exprimés, et n'accède pas au second tour.
+    date: Juin 2022
+    sources:
+      - titre: "Législatives : Éric Zemmour éliminé dès le premier tour dans le Var"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/82914
+        type: presse
+        publieLe: 2022-06-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa deuxième candidature à l'élection présidentielle
+    date: 17 septembre 2026
+    sources:
+      - titre: "Présidentielle 2027 : Éric Zemmour officialise sa candidature"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871
+        type: presse
+        publieLe: 2026-09-17
+        consulteLe: 2026-12-24
+      - titre: Éric Zemmour officialise sa candidature à la présidentielle 2027
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027
+        type: presse
+        publieLe: 2026-09-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes: []
+changements:
+  - sujet: Retraites
+    avant:
+      annee: 2022
+      position: Son programme prévoit de porter l'âge légal de départ de 62 à 64 ans, en ajoutant un trimestre par an à partir de 2023.
+      source:
+        titre: "Présidentielle : le grand écart des propositions sur les retraites"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-le-grand-ecart-des-propositions-sur-les-retraites-107244
+        type: presse
+        publieLe: 2022-03-22
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2026
+      position: Il propose de passer en 20 ou 30 ans de la retraite par répartition à la capitalisation, pour les personnes nées après 1980, et de fixer l'âge de départ à 64 ans, puis à 65 ans à partir de 2032.
+      source:
+        titre: "En direct : primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission « Objectif Élysée 2027 » avec Éric Zemmour"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+    explication: Il explique que « le système par répartition est mauvais » et qu'on « n'a plus la répartition démographique pour ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires:
+  - titre: Prêts de particuliers au parti Reconquête (2021 à 2023)
+    statutJuridique: temoin_assiste
+    resume: Une information judiciaire est ouverte à Paris depuis janvier 2025, après un signalement de la Commission nationale des comptes de campagne. Elle porte sur des prêts accordés par des particuliers à Reconquête entre 2021 et 2023. La loi interdit à un parti d'accepter des prêts effectués à titre habituel par une personne physique. Le 27 novembre 2026, le juge d'instruction a placé Éric Zemmour sous le statut de témoin assisté. Le parquet demandait sa mise en examen. Ce statut signifie qu'il n'est pas poursuivi à ce stade. Il peut changer si des éléments nouveaux apparaissent. Selon son avocat, il « conteste toute infraction pénale ».
+    sources:
+      - titre: Éric Zemmour placé sous le statut de témoin assisté pour des prêts accordés par des particuliers à son parti
+        editeur: ICI
+        url: https://www.ici.fr/infos/faits-divers-justice/eric-zemmour-place-sous-le-statut-de-temoin-assiste-pour-des-prets-accordes-par-des-particuliers-a-son-parti-3795590
+        type: presse
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+      - titre: "Prêts consentis au parti Reconquête : Éric Zemmour placé sous le statut de témoin assisté"
+        editeur: AFP, reprise par Yahoo Actualités
+        url: https://fr.news.yahoo.com/pr%C3%AAts-consentis-au-parti-reconqu%C3%AAte-144748755.html
+        type: presse
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+      - titre: Éric Zemmour placé sous le statut de témoin assisté dans une affaire de prêts consentis par des particuliers à Reconquête
+        editeur: BFMTV, repris par Yahoo Actualités
+        url: https://fr.news.yahoo.com/%C3%A9ric-zemmour-plac%C3%A9-statut-t%C3%A9moin-161101198.html
+        type: presse
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur Pétain et les juifs français (2019)
+    statutJuridique: condamnation_definitive
+    resume: "En octobre 2019, sur CNews, il avait soutenu que le maréchal Pétain avait sauvé les juifs français. Poursuivi pour contestation de crime contre l'humanité, il a été relaxé par le tribunal, puis par la cour d'appel de Paris en mai 2022. La Cour de cassation a annulé cette relaxe. En avril 2025, la cour d'appel l'a condamné à 10 000 euros d'amende. La Cour de cassation a rejeté son pourvoi le 24 novembre 2026 : la condamnation est définitive. Il niait toute contestation de crime contre l'humanité et estimait que ce débat relevait des historiens, pas de la justice."
+    sources:
+      - titre: Condamnation d'Eric Zemmour pour contestation de crime contre l'humanité
+        editeur: Le Club des juristes
+        url: https://www.leclubdesjuristes.com/en-bref/condamnation-deric-zemmour-pour-contestation-de-crime-contre-lhumanite-18651/
+        type: presse
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-24
+      - titre: Eric Zemmour définitivement condamné pour « contestation de l'existence de crime contre l'humanité » après avoir affirmé que le maréchal Pétain « avait sauvé les juifs français »
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html
+        type: presse
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+      - titre: "Pétain « sauveur » des juifs : la relaxe d'Éric Zemmour confirmée en appel"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/83838
+        type: presse
+        publieLe: 2022-05-12
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur l'Institut national d'études démographiques (2021)
+    statutJuridique: condamnation_definitive
+    resume: "Le 2 avril 2021, sur CNews, il avait accusé l'Ined de « trafiquer » les chiffres de l'immigration. Le 29 janvier 2024, le tribunal judiciaire de Paris l'a jugé coupable de complicité de diffamation publique envers une administration publique : 1 500 euros d'amende avec sursis. Il invoquait sa bonne foi, que le tribunal a écartée. La cour d'appel de Paris a confirmé le 11 décembre 2024. La Cour de cassation a rejeté son pourvoi le 27 janvier 2026 : la condamnation est définitive."
+    sources:
+      - titre: "Cour de cassation : Zemmour et CNews définitivement condamnés dans l'affaire Ined"
+        editeur: ActuaLitté
+        url: https://actualitte.com/article/129048/droit-justice/cour-de-cassation-zemmour-et-cnews-definitivement-condamnes-dans-l-affaire-ined
+        type: presse
+        publieLe: 2026-02-01
+        consulteLe: 2026-12-24
+      - titre: "Diffamation envers l'Ined : Éric Zemmour et CNews définitivement condamnés"
+        editeur: Mediaterranee
+        url: https://mediaterranee.com/0322026-diffamation-envers-lined-eric-zemmour-et-cnews-definitivement-condamnes.html
+        type: presse
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur les mineurs étrangers isolés (2020)
+    statutJuridique: condamnation_definitive
+    resume: "Le 29 septembre 2020, sur CNews, il avait dit des mineurs isolés : « ils sont voleurs, ils sont assassins, ils sont violeurs, c'est tout ce qu'ils sont ». Le 17 janvier 2022, le tribunal correctionnel de Paris l'a condamné à 10 000 euros d'amende (100 jours-amende à 100 euros). La cour d'appel a confirmé le 12 septembre 2024. La Cour de cassation a rejeté son pourvoi le 2 décembre 2025 : la condamnation pour complicité d'injure publique et de provocation à la haine est définitive. Son avocat la jugeait « particulièrement injuste », les mineurs isolés n'étant pas, selon lui, « une race ou une ethnie »."
+    sources:
+      - titre: La Cour de cassation confirme deux condamnations d'Éric Zemmour pour complicité d'injure publique, provocation à la haine et pour diffamation
+        editeur: Le Club des juristes
+        url: https://www.leclubdesjuristes.com/en-bref/la-cour-de-cassation-confirme-deux-condamnations-deric-zemmour-pour-complicite-dinjure-publique-provocation-a-la-haine-et-pour-diffamation-13229/
+        type: presse
+        publieLe: 2025-12-03
+        consulteLe: 2026-12-24
+      - titre: Eric Zemmour définitivement condamné pour complicité de provocation à la haine, après ses propos sur des mineurs isolés
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-a-ete-definitivement-condamne-pour-complicite-de-provocation-a-la-haine-apres-ses-propos-tenus-sur-des-mineurs-isoles_7653920.html
+        type: presse
+        publieLe: 2025-12-02
+        consulteLe: 2026-12-24
+      - titre: "Propos sur les mineurs isolés : Éric Zemmour condamné en appel"
+        editeur: Le Club des juristes
+        url: https://www.leclubdesjuristes.com/en-bref/propos-sur-les-mineurs-isoles-eric-zemmour-condamne-en-appel-6861
+        type: presse
+        publieLe: 2024-09-13
+        consulteLe: 2026-12-24
+      - titre: Eric Zemmour condamné et relaxé en appel dans deux affaires distinctes
+        editeur: La Libre Belgique
+        url: https://www.lalibre.be/international/europe/2024/09/12/eric-zemmour-condamne-et-relaxe-en-appel-dans-deux-affaires-distinctes-5Q6K776HTBCJTKNFDMZNLIJN2Y/
+        type: presse
+        publieLe: 2024-09-12
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur l'avocat Patrick Klugman (2022)
+    statutJuridique: condamnation_definitive
+    resume: "En avril 2022, sur France 2, il avait accusé l'avocat Patrick Klugman de vouloir « étouffer l'affaire » de la mort de Jérémie Cohen. Jugé coupable de diffamation, il a été condamné par la cour d'appel, le 5 décembre 2024, à 1 000 euros d'amende. La Cour de cassation a rejeté son pourvoi le 2 décembre 2025 : la condamnation est définitive."
+    sources:
+      - titre: La Cour de cassation confirme deux condamnations d'Éric Zemmour pour complicité d'injure publique, provocation à la haine et pour diffamation
+        editeur: Le Club des juristes
+        url: https://www.leclubdesjuristes.com/en-bref/la-cour-de-cassation-confirme-deux-condamnations-deric-zemmour-pour-complicite-dinjure-publique-provocation-a-la-haine-et-pour-diffamation-13229/
+        type: presse
+        publieLe: 2025-12-03
+        consulteLe: 2026-12-24
+      - titre: Eric Zemmour définitivement condamné pour complicité de provocation à la haine, après ses propos sur des mineurs isolés
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-a-ete-definitivement-condamne-pour-complicite-de-provocation-a-la-haine-apres-ses-propos-tenus-sur-des-mineurs-isoles_7653920.html
+        type: presse
+        publieLe: 2025-12-02
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Discours à la « Convention de la droite » (2019)
+    statutJuridique: condamnation_definitive
+    resume: Le 28 septembre 2019, dans un discours, il avait évoqué des immigrés « colonisateurs » et une « islamisation de la rue ». Condamné à 10 000 euros d'amende en septembre 2020, il a été relaxé en appel en septembre 2021. La Cour de cassation a annulé cette relaxe en février 2023. Le 22 février 2024, la cour d'appel de Paris l'a condamné à 15 000 euros d'amende pour injures publiques et provocation à la haine raciale. Le rejet de son pourvoi, en septembre 2025, a rendu la condamnation définitive.
+    sources:
+      - titre: "Zemmour définitivement condamné pour racisme : « Les lois n'admettent pas que la haine puisse servir de fondement à notre société »"
+        editeur: La Libre Belgique
+        url: https://www.lalibre.be/international/europe/2025/09/17/zemmour-definitivement-condamne-pour-racisme-les-lois-nadmettent-pas-que-la-haine-puisse-servir-de-fondement-a-notre-societe-2UQ2WKE7W5HYXJ3SKA2BHBG4YQ/
+        type: presse
+        publieLe: 2025-09-17
+        consulteLe: 2026-12-24
+      - titre: "Islamophobie : Éric Zemmour définitivement condamné pour ses propos de 2019"
+        editeur: Tunisie Numérique
+        url: https://www.tunisienumerique.com/islamophobie-eric-zemmour-definitivement-condamne-pour-ses-propos-de-2019/
+        type: presse
+        publieLe: 2025-09-17
+        consulteLe: 2026-12-24
+      - titre: Éric Zemmour condamné à 15.000 euros d'amende pour une diatribe anti-immigration en 2019
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/7916
+        type: presse
+        publieLe: 2024-02-22
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur le prénom d'Hapsatou Sy (2018)
+    statutJuridique: condamnation_definitive
+    resume: "En septembre 2018, lors de l'enregistrement d'une émission de C8, il avait dit à la chroniqueuse Hapsatou Sy : « c'est votre prénom qui est une insulte à la France ». Le 12 janvier 2023, le tribunal correctionnel de Paris l'a jugé coupable d'injure publique à caractère raciste : 4 000 euros d'amende et 3 000 euros de dommages et intérêts. Son avocat a dénoncé une décision qui « n'a pas de sens juridique ». La cour d'appel a confirmé le 28 mars 2024. La Cour de cassation a rejeté son pourvoi le 2 septembre 2025 : la condamnation est définitive."
+    sources:
+      - titre: "En France, Hapsatou Sy fait plier Éric Zemmour : condamnation définitive"
+        editeur: Financial Afrik
+        url: https://www.financialafrik.com/2025/09/03/en-france-hapsatou-sy-fait-plier-eric-zemmour-condamnation-definitive/
+        type: presse
+        publieLe: 2025-09-03
+        consulteLe: 2026-12-24
+      - titre: "Prénom d'Hapsatou Sy « insulte à la France » : la condamnation d'Éric Zemmour pour injure raciste confirmée en appel"
+        editeur: Konbini
+        url: https://www.konbini.com/societe/prenom-dhapsatou-sy-insulte-a-la-france-la-condamnation-deric-zemmour-pour-injure-raciste-confirmee-en-appel/
+        type: presse
+        publieLe: 2024-03-28
+        consulteLe: 2026-12-24
+      - titre: Éric Zemmour condamné à 4.000 euros d'amende pour ses propos sur Hapsatou Sy en 2018
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/49443
+        type: presse
+        publieLe: 2023-01-12
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Passage d'un livre sur la déportation d'homosexuels (2021)
+    statutJuridique: relaxe
+    resume: "Dans un essai paru en 2021, il donnait raison à un ancien député pour qui la déportation d'homosexuels depuis la France était une « légende ». Six associations ont porté plainte en mars 2022 pour contestation de crime contre l'humanité. Le 18 septembre 2025, le tribunal correctionnel de Paris l'a relaxé. Le parquet n'a pas fait appel : cette relaxe est définitive. Des associations ont fait appel pour leurs seuls intérêts civils, c'est-à-dire d'éventuels dommages et intérêts. La cour d'appel de Paris a confirmé le jugement le 25 juin 2026. Selon la Ligue des droits de l'Homme, partie civile, un pourvoi en cassation a été formé."
+    sources:
+      - titre: "Il avait contesté la déportation d'homosexuels entre 1940 et 1945 : Éric Zemmour gagne son second procès"
+        editeur: Actu-Juridique, repris par ActeConseil
+        url: https://act-e-conseil.notaires.fr/il-avait-conteste-la-deportation-dhomosexuels-entre-1940-et-1945-eric-zemmour-gagne-son-second-proces/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: Six associations anti-homophobie attaquent Zemmour pour contestation de crime contre l'humanité
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/six-associations-anti-homophobie-attaquent-zemmour-pour-contestation-de-crime-contre-lhumanite-4101225
+        type: presse
+        publieLe: 2022-03-23
+        consulteLe: 2026-12-24
+      - titre: Zemmour nie l'horreur subie par les homosexuels durant la Seconde Guerre mondiale
+        editeur: Ligue des droits de l'Homme (partie civile au procès)
+        url: https://www.ldh-france.org/zemmour-nie-lhorreur-subie-par-les-homosexuels-durant-la-seconde-guerre-mondiale/
+        type: presse
+        publieLe: 2026-05-28
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur une sortie scolaire à Calais (2022)
+    statutJuridique: relaxe
+    resume: L'enseignante Sophie Djigo lui reprochait, ainsi qu'à huit autres personnes, des propos diffamatoires sur une sortie à Calais, où ses étudiants devaient rencontrer des bénévoles d'une association d'aide aux migrants. Il avait parlé de « grand endoctrinement ». Le 9 juin 2026, le tribunal correctionnel de Paris a relaxé les neuf prévenus. Selon une tribune parue dans Politis, il a jugé que ces propos étaient blessants, mais pas diffamatoires. Sophie Djigo a annoncé faire appel. Au 24 décembre 2026, nous n'avons trouvé aucune information sur la suite.
+    sources:
+      - titre: Une professeure de philosophie perd son procès en diffamation contre une dizaine de prévenus, dont Éric Zemmour et des élus du RN
+        editeur: France 3 Hauts-de-France
+        url: https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/calais/j-ai-peur-pour-l-avenir-du-metier-d-enseignant-une-professeur-de-philosophie-perd-son-proces-en-diffamation-contre-une-dizaine-de-prevenus-dont-eric-zemmour-et-des-elus-du-rn-3365806.html
+        type: presse
+        publieLe: 2026-06-10
+        consulteLe: 2026-12-24
+      - titre: Relaxe générale pour les personnalités poursuivies pour diffamation envers Sophie Djigo
+        editeur: ICI
+        url: https://www.ici.fr/hauts-de-france/nord-59/valenciennes/relaxe-generale-pour-les-personnalites-poursuivies-pour-diffamation-envers-sophie-djigo-2873328
+        type: presse
+        publieLe: 2026-06-09
+        consulteLe: 2026-12-24
+      - titre: "Sophie Djigo : un jugement qui met tous les enseignants et chercheurs en danger (tribune)"
+        editeur: Politis
+        url: https://www.politis.fr/articles/2026/06/tribune-sophie-djigo-un-jugement-qui-met-tous-les-enseignants-et-chercheurs-en-danger/
+        type: presse
+        publieLe: 2026-06-17
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Propos sur la délinquance et l'immigration (2022)
+    statutJuridique: relaxe
+    resume: "Le 26 janvier 2022, sur Public Sénat, il avait dit : « Si nous avons une délinquance aussi explosive, c'est à cause de l'immigration ». Il était poursuivi pour provocation à la haine en raison de l'origine. Le 2 juillet 2025, le tribunal correctionnel de Paris l'a relaxé. Selon le tribunal, « aussi excessifs ou provocants que ces propos puissent paraître », ils ne s'appliquent pas à tous les immigrés, « mais à sa seule fraction délinquante ». Selon la Ligue des droits de l'Homme, partie civile, le ministère public n'a pas fait appel et ce jugement est définitif."
+    sources:
+      - titre: Poursuivi pour provocation à la haine en raison de l'origine, Éric Zemmour est relaxé par le tribunal correctionnel de Paris
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/poursuivi-pour-provocation-a-la-haine-en-raison-de-l-origine-eric-zemmour-relaxe_7350891.html
+        type: presse
+        publieLe: 2025-07-02
+        consulteLe: 2026-12-24
+      - titre: "« Délinquance » et « immigration » : la justice relaxe Éric Zemmour"
+        editeur: Bladi.net
+        url: https://www.bladi.net/delinquance-immigration-justice-relaxe-eric-zemmour,115577.html
+        type: presse
+        publieLe: 2025-07-03
+        consulteLe: 2026-12-24
+      - titre: Relaxé, Éric Zemmour échappe à une nouvelle condamnation
+        editeur: Le Courrier de l'Atlas
+        url: https://www.lecourrierdelatlas.com/relaxe-eric-zemmour-echappe-a-une-nouvelle-condamnation/
+        type: presse
+        publieLe: 2025-07-03
+        consulteLe: 2026-12-24
+      - titre: "Amalgame entre immigration et délinquance : Eric Zemmour poursuivi"
+        editeur: Ligue des droits de l'Homme
+        url: https://www.ldh-france.org/amalgame-entre-immigration-et-delinquance-eric-zemmour-poursuivi/
+        type: primaire
+        publieLe: 2023-03-22
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Entretien au journal italien Corriere della Sera (2014)
+    statutJuridique: relaxe
+    resume: Il était poursuivi pour provocation à la haine envers les musulmans, après un entretien paru en octobre 2014 dans ce journal. Condamné à 3 000 euros d'amende en décembre 2015, puis en appel en novembre 2016, il a obtenu l'annulation de cette condamnation par la Cour de cassation. Le 29 novembre 2018, la cour d'appel de Paris l'a relaxé. Elle a jugé qu'il n'était « pas prouvé » qu'il savait que ce journal était publié en France.
+    sources:
+      - titre: "Propos sur les musulmans dans le « Corriere della Sera » : Éric Zemmour relaxé en appel"
+        editeur: Puremédias
+        url: https://www.ozap.com/actu/propos-sur-les-musulmans-dans-le-corriere-della-sera-eric-zemmour-relaxe-en-appel/571411
+        type: presse
+        publieLe: 2018-11-29
+        consulteLe: 2026-12-24
+      - titre: "France : Eric Zemmour relaxé pour « provocation à la haine envers les musulmans »"
+        editeur: Bladi.net
+        url: https://www.bladi.net/eric-zemmour-haine-musulmans,53680.html
+        type: presse
+        publieLe: 2018-11-30
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Chronique sur RTL (2014)
+    statutJuridique: relaxe
+    resume: Il était poursuivi pour diffamation raciale et provocation à la haine raciale, après une chronique de mai 2014 sur RTL où il parlait de « bandes » d'étrangers. Le tribunal correctionnel de Paris l'a relaxé en septembre 2015. Il a jugé que ses propos ne s'appliquaient « qu'à une fraction des communautés visées ». La cour d'appel de Paris a confirmé la relaxe le 22 juin 2016.
+    sources:
+      - titre: Eric Zemmour relaxé en appel pour ses « bandes » d'étrangers
+        editeur: Puremédias
+        url: https://www.ozap.com/actu/eric-zemmour-relaxe-en-appel-pour-ses-bandes-d-etrangers/501233
+        type: presse
+        publieLe: 2016-06-22
+        consulteLe: 2026-12-24
+      - titre: "Chronique évoquant des « bandes » d'étrangers : Eric Zemmour relaxé"
+        editeur: Puremédias
+        url: https://www.ozap.com/actu/chronique-evoquant-des-bandes-d-etrangers-eric-zemmour-relaxe/478292
+        type: presse
+        publieLe: 2015-09-23
+        consulteLe: 2026-12-24
+      - titre: "Éric Zemmour, un habitué des controverses : retour sur ces autres affaires dans lesquelles il a été jugé"
+        editeur: La DH
+        url: https://www.dhnet.be/actu/monde/eric-zemmour-un-habitue-des-controverses-retour-sur-ces-autres-affaires-dans-lesquelles-il-a-ete-juge-61941a367b50a648b2d15b6f
+        type: presse
+        consulteLe: 2026-12-24
+    controleLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+resultats:
+  - scrutin: Élection présidentielle
+    annee: 2022
+    tour: "1"
+    score: 7.07
+    sources:
+      - titre: Décision n° 2022-195 PDR du 13 avril 2022
+        editeur: Conseil constitutionnel
+        url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+        type: primaire
+        publieLe: 2022-04-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections législatives, Var (4e circonscription)
+    annee: 2022
+    tour: "1"
+    score: 23.19
+    sources:
+      - titre: "Législatives : Éric Zemmour éliminé dès le premier tour dans le Var"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/82914
+        type: presse
+        publieLe: 2022-06-12
+        consulteLe: 2026-12-24
+      - titre: "Élections législatives 2022, résultats : Var, 4e circonscription"
+        editeur: Le Courrier de la Mayenne
+        url: https://elections.lecourrierdelamayenne.fr/legislatives/2022/circonscription/83/8304/4eme-circonscription
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+patrimoine:
+  - titre: Déclarations de candidat à venir
+    detail: La HATVP annonce la publication des déclarations de patrimoine et d'intérêts de tous les candidats dans les semaines précédant le premier tour.
+    sources:
+      - titre: "Présidentielle 2027 : la Haute Autorité publiera en janvier 2027 son avis relatif à la variation de patrimoine du Président de la République"
+        editeur: HATVP
+        url: https://www.hatvp.fr/presidentielle-2027/
+        type: primaire
+        publieLe: 2026-12-19
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: Sarah Knafo, à la direction de la campagne
+    detail: "Députée européenne et vice-présidente de Reconquête. Éric Zemmour a déclaré, le 26 novembre 2026 : « c'est elle qui dirige la campagne »."
+    date: Novembre 2026
+    sources:
+      - titre: « C'est ma dernière campagne », annonce le candidat de Reconquête à la présidentielle Eric Zemmour
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: Le Suicide français
+    detail: Éditions Albin Michel. Réédité par Pluriel en mai 2026.
+    date: Octobre 2014
+    sources:
+      - titre: "Éric Zemmour : tous les livres"
+        editeur: Librairie Eyrolles
+        url: https://www.eyrolles.com/Accueil/Auteur/eric-zemmour-62924/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: La France n'a pas dit son dernier mot
+    detail: Éditions Rubempré.
+    date: Septembre 2021
+    sources:
+      - titre: "Éric Zemmour : tous les livres"
+        editeur: Librairie Eyrolles
+        url: https://www.eyrolles.com/Accueil/Auteur/eric-zemmour-62924/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Je n'ai pas dit mon dernier mot
+    detail: Éditions Rubempré.
+    date: Mars 2023
+    sources:
+      - titre: "Éric Zemmour : tous les livres"
+        editeur: Librairie Eyrolles
+        url: https://www.eyrolles.com/Accueil/Auteur/eric-zemmour-62924/
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: La messe n'est pas dite
+    detail: Éditions Fayard.
+    date: Octobre 2025
+    sources:
+      - titre: La messe n'est pas dite
+        editeur: Fayard
+        url: https://www.fayard.fr/livre/la-messe-nest-pas-dite-9782213734224/
+        type: presse
+        publieLe: 2025-10-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: zemmour.svg
+  auteurPhoto: Anh De France, 2022
+  licence: CC0
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Portrait_d'%C3%89ric_Zemmour,_avril_2022.jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24
+incomplet:
+  - affaires

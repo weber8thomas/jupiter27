@@ -1,0 +1,25 @@
+nom: Travail
+ordre: 4
+points:
+  - id: duree-travail
+    titre: Durée du travail
+    question: Faut-il changer la durée du travail, fixée par la loi à 35 heures par semaine ?
+  - id: heures-supplementaires
+    titre: Heures supplémentaires
+    question: Quelles règles pour les heures supplémentaires ?
+  - id: assurance-chomage
+    titre: Assurance chômage
+    question: Faut-il changer la durée ou les conditions d'indemnisation du chômage ?
+  - id: code-travail
+    titre: Code du travail
+    question: Faut-il changer le Code du travail, et comment ?
+  - id: egalite-salariale
+    titre: Égalité salariale
+    question: Quelles mesures pour l'égalité de salaire entre les femmes et les hommes ?
+  - id: apprentissage-formation
+    titre: Apprentissage et formation
+    question: Que faut-il changer pour l'apprentissage et la formation professionnelle ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

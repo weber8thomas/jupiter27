@@ -1,0 +1,203 @@
+theme: agriculture
+point: libre-echange
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: S'opposer aux accords de libre-échange, dont ceux avec le Mercosur et l'Inde.
+    detail: Son programme prévoit aussi d'évaluer les accords déjà appliqués et d'imposer des normes sociales et écologiques aux produits importés.
+    citation: Il entend notamment s'opposer aux accords de libre-échange, citant ceux avec le Mercosur ou l'Inde, qu'il juge "destructeurs"
+    groupe: Refuser ou rompre des accords
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun, 5e édition : économie et échanges"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Suspendre l'accord avec le Mercosur et refuser tout nouvel accord qui menace une filière agricole.
+    detail: Position de son parti, le PCF, dans une déclaration du 22 juillet 2026.
+    citation: la suspension de l’accord entre l’Union européenne et le Mercosur et le refus de tout nouvel accord de libre-échange menaçant une filière agricole
+    groupe: Refuser ou rompre des accords
+    sources:
+      - titre: Déclaration du PCF sur la loi d'urgence agricole
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/42662/attachments/original/1784722015/Declaration-finale-loi-agricole22072026.pdf
+        type: candidat
+        publieLe: 2026-07-22
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: S'opposer à l'accord avec le Mercosur et demander l'avis de la Cour de justice de l'Union européenne.
+    detail: Texte déposé à l'Assemblée nationale en septembre 2025 par des députés de plusieurs groupes. Elle en est signataire. Son parti, Génération Écologie, a repris cette demande en janvier 2026.
+    citation: à s’opposer au sein du Conseil de l’Union européenne à l’adoption des propositions de décisions relatives à la signature, l’application provisoire et la conclusion de l’accord de partenariat entre l’Union européenne et les pays du Mercosur […] à solliciter l’avis de la Cour de justice de l’Union européenne
+    groupe: Refuser ou rompre des accords
+    sources:
+      - titre: Proposition de résolution européenne n° 1785 visant à empêcher la ratification de l'accord avec le Mercosur
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b1785_proposition-resolution-europeenne.pdf
+        type: primaire
+        publieLe: 2025-09-15
+        consulteLe: 2026-12-24
+      - titre: "Accord avec le Mercosur : la France doit saisir la Cour de justice de l'Union européenne"
+        editeur: Génération Écologie
+        url: https://www.generationecologie.fr/2026/01/09/accord-avec-le-mercosur-la-france-doit-saisir-la-cour-de-justice-de-lunion-europeenne/
+        type: candidat
+        publieLe: 2026-01-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Imposer aux importations les mêmes normes par des mesures miroirs et sortir des logiques de libre-échange.
+    citation: en imposant des mesures miroirs dans les accords commerciaux et en sortant des logiques de libre-échange
+    groupe: Imposer les mêmes normes aux importations
+    sources:
+      - titre: "Livret programmatique : la révolution écologique"
+        editeur: Raphaël Glucksmann 2027 (glucks2027.fr)
+        url: https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf
+        type: candidat
+        publieLe: 2026-11-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Ne signer aucun accord sans clauses miroirs et refuser le traité avec le Mercosur.
+    citation: "Gabriel Attal veut intégrer systématiquement des clauses miroir dans les accords commerciaux que la France signe : les produits importés doivent respecter les mêmes normes que ceux de nos producteurs. Il défend la même exigence à l'échelle européenne, avec une politique agricole commune ambitieuse et son opposition ferme au traité Mercosur."
+    groupe: Imposer les mêmes normes aux importations
+    sources:
+      - titre: Clauses miroir dans les accords commerciaux
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/clauses-miroir-systematiques
+        type: candidat
+        publieLe: 2026-06-04
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Rétablir l'équilibre avec les produits importés par des contrôles et des clauses miroirs.
+    citation: la concurrence est aujourd'hui faussée en faveur de produits hors Union européenne, soumis à moins de contraintes pour les émissions de carbone comme pour les pesticides. Il faut rétablir l'équilibre par des contrôles, par la traçabilité, par des clauses miroirs
+    groupe: Imposer les mêmes normes aux importations
+    sources:
+      - titre: Pour la souveraineté agricole et alimentaire
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html
+        type: candidat
+        publieLe: 2026-02-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Garder l'essentiel de l'accord avec le Mercosur mais en sortir l'élevage.
+    detail: Son programme prévoit aussi des clauses miroirs obligatoires pour les produits importés.
+    citation: il fallait garder l'essentiel de l'accord du Mercosur, qu'il décrit comme un bon accord pour les semenciers, et discuter avec les partenaires sud-américains pour sortir l'élevage de l'accord général
+    groupe: Sortir l'agriculture ou l'élevage des accords
+    sources:
+      - titre: Quel candidat défend les agriculteurs ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Notre programme : agriculture"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Imposer dans tous les accords commerciaux des clauses de réciprocité sur les normes.
+    citation: Porter au niveau européen l'imposition systématique de clauses de réciprocité dans tous les accords commerciaux.
+    groupe: Imposer les mêmes normes aux importations
+    sources:
+      - titre: Contrôler davantage les importations et exiger la réciprocité
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la
+        type: candidat
+        publieLe: 2026-09-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Rompre les accords signés par l'Union européenne, dont ceux avec le Canada et le Mercosur.
+    citation: Rompre les accords déloyaux de libre-échange signés par la Commission de Bruxelles, CETA, Nouvelle-Zélande, Kenya, Ukraine et Mercosur en application du compromis de Luxembourg.
+    groupe: Refuser ou rompre des accords
+    sources:
+      - titre: "Projet : agriculture"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/agriculture/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Sortir l'agriculture des accords de libre-échange et imposer des clauses miroirs.
+    detail: La mesure figure dans son projet pour les outre-mer. En décembre 2025, elle s'est opposée à l'accord avec le Mercosur.
+    citation: L'exception agriculturelle sortira l'agriculture des accords de libre-échange qui sacrifient les producteurs. Des clauses miroirs fermeront le marché aux produits cultivés sans respecter les normes françaises.
+    groupe: Sortir l'agriculture ou l'élevage des accords
+    sources:
+      - titre: "La France au grand large : une vision pour l'outre-mer"
+        editeur: Marine Le Pen 2027 (marinelepen.com)
+        url: https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
+      - titre: "Accord UE-Mercosur : « C'est un acte de violence majeur contre l'agriculture », tranche Marine Le Pen"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/875698
+        type: presse
+        publieLe: 2025-12-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

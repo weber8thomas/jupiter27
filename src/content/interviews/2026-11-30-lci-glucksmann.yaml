@@ -1,0 +1,14 @@
+media: LCI
+date: 2026-11-30
+invite: Raphaël Glucksmann
+candidat: glucksmann
+url: https://www.youtube.com/watch?v=HVt_wNVy17U
+video:
+  plateforme: youtube
+  id: HVt_wNVy17U
+  integrable: true
+statut: relu
+emission: Le Grand Entretien
+relecture:
+  par: agents IA
+  le: 2026-12-24

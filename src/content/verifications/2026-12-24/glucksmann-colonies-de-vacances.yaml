@@ -1,0 +1,68 @@
+date: 2026-12-24
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-18-le-grand-continent-glucksmann
+citation: 5 millions d'enfants partaient en colos chaque année au début des années 1980, ils sont 800 000 aujourd'hui.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: Elle retrouve le pic de 1,6 à 1,7 million de départs en 1983 et la même baisse, de l'ordre de 1,6 à 1,3 million. Elle juge le chiffre de 800 000 plausible si l'on ne compte que les séjours de plus de trois jours, sans avoir pu le confirmer pour 2025.
+resume: Le nombre de départs a baissé, mais pas dans ces proportions. Le pic officiel est d'environ 1,6 million de départs en 1983, et non 5 millions. On en compte 1,3 million en 2024-2025.
+chiffres:
+  - valeur: 1,6 million
+    libelle: de départs en séjours collectifs de vacances en 1983, année du pic (Assemblée nationale, 2013)
+  - valeur: 1,3 million
+    libelle: de départs en colonie en 2024-2025 (Injep, cité par la Banque des Territoires)
+  - valeur: 855 444
+    libelle: départs en séjours de vacances d'au moins cinq jours en 2018-2019 (ministère, annexe d'un rapport de l'Assemblée)
+explication: |-
+  Raphaël Glucksmann compare le début des années 1980, avec 5 millions d'enfants partis en colonie chaque année, et aujourd'hui, avec 800 000.
+
+  Pour les années 1980, les sources officielles donnent un chiffre environ trois fois plus bas. Un rapport de l'Assemblée nationale de 2013 situe le pic en 1983, avec plus de 1,6 million de départs dans l'année. Un entretien publié en 2026 par le Comité d'histoire des ministères de la Jeunesse et des Sports donne pratiquement 1,7 million pour la même année. Le CNRS a publié en 2016 un article qui parle de près de 4 millions d'enfants et de jeunes, mais pour les années 1960. Le rapport de 2013 indique, lui, un maximum de 1,35 million pour les seules colonies d'été de cette période.
+
+  Pour aujourd'hui, l'Injep compte 1,3 million de départs en 2024-2025, soit 4 % de moins en un an. Ce total comprend aussi des séjours courts. Si on garde seulement les séjours de vacances d'au moins cinq jours, il y avait 855 444 départs en 2018-2019. Le chiffre de 800 000 est proche de ce périmètre plus étroit.
+
+  La baisse est donc confirmée, mais elle est bien plus faible que celle annoncée. De plus, ces statistiques comptent des départs et non des enfants : un enfant qui part deux fois est compté deux fois.
+
+  D'où peut venir le chiffre de 5 millions ? En mars 1999, une réponse ministérielle parle de « plus de 5 millions » de jeunes accueillis chaque année. Mais elle additionne les colonies et les centres de loisirs sans hébergement, qui en recevaient à eux seuls plus de 4 millions.
+sources:
+  - titre: Rapport d'information n° 1236 sur l'accessibilité des jeunes aux séjours collectifs et de loisirs
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/14/pdf/rap-info/i1236.pdf
+    type: primaire
+    publieLe: 2013-07-10
+    consulteLe: 2026-12-24
+  - titre: "Rapport n° 2722, annexe 2 : statistiques du secteur des colonies de vacances, 2009-2010 à 2018-2019"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/15/rapports/cion-cedu/l15b2722_rapport-fond.pdf
+    type: primaire
+    publieLe: 2020-02-26
+    consulteLe: 2026-12-24
+  - titre: Interview de Luc Greffier, à l'occasion des 150 ans des colonies de vacances
+    editeur: Ministère des Sports
+    url: https://www.sports.gouv.fr/sites/default/files/2026-07/interview-de-luc-greffier-49885.pdf
+    type: primaire
+    consulteLe: 2026-12-24
+  - titre: Le nombre de places en accueils périscolaires continue de croître
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/le-nombre-de-places-en-accueils-periscolaires-continue-de-croitre
+    type: presse
+    publieLe: 2026-02-27
+    consulteLe: 2026-12-24
+  - titre: Les jolies colonies de vacances, c'est fini ?
+    editeur: CNRS Le Journal
+    url: https://lejournal.cnrs.fr/print/1274
+    type: presse
+    publieLe: 2016-07-01
+    consulteLe: 2026-12-24
+  - titre: "Question écrite n° 23044 : centres de vacances et de loisirs (11e législature)"
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/11/questions/QANR5L11QE23044.pdf
+    type: primaire
+    consulteLe: 2026-12-24
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

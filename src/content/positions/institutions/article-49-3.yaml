@@ -1,0 +1,141 @@
+theme: institutions
+point: article-49-3
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Supprimer l'article 49.3 dans le cadre d'une nouvelle Constitution.
+    citation: Abolir les procédures de « votes forcés » du Parlement comme l’article 49.3 de la Constitution de la Ve République
+    groupe: Supprimer
+    sources:
+      - titre: "L'Avenir en commun, partie 5, chapitre 1 : le pouvoir au peuple"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Supprimer l'article 49.3 et n'autoriser la censure d'un gouvernement que si une autre majorité est prête.
+    detail: C'est ce qu'il appelle la « motion de censure constructive ».
+    citation: la motion de censure constructive, c’est-à-dire l’impossibilité de renverser un gouvernement si l’on n’a pas une majorité alternative à proposer et, cela va de pair, la suppression du 49.3.
+    groupe: Supprimer
+    sources:
+      - titre: Comment Raphaël Glucksmann veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
+      - titre: "« Jupiter c'est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne
+        type: presse
+        publieLe: 2026-12-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: attal
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Garder l'article 49.3 et l'utiliser avec parcimonie.
+    detail: Il indique l'avoir utilisé une fois en un peu plus de trois ans comme Premier ministre.
+    citation: Le 49.3 peut être utilisé de cette manière, à condition de ne pas l’être trop souvent. Je considère donc que, dès lors qu’un instrument existe, il peut être utilisé, avec responsabilité, et avec parcimonie quand il est contraignant.
+    groupe: Garder
+    sources:
+      - titre: Comment Édouard Philippe veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ne se priver d'aucun des outils prévus par la Constitution, dont le 49.3.
+    detail: Il répondait à une question sur l'usage du 49.3, des gouvernements minoritaires et des ordonnances.
+    citation: Toute la Constitution, rien que la Constitution. Je ne vois pas au nom de quoi le président de la République, je devrais dire l’exécutif, Premier ministre compris, se priverait d’outils que la Constitution met à sa disposition.
+    groupe: Garder
+    sources:
+      - titre: Comment Bruno Retailleau veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Garder l'article 49.3 et s'en servir « à bon escient ».
+    detail: Elle dit que cet outil doit rester exceptionnel et qu'il a été conçu pour contraindre sa propre majorité.
+    citation: Le 49.3 et les ordonnances sont des outils que le général de Gaulle a précisément mis à la disposition du gouvernement, et il n’y a pas de raison de s’en priver a priori. Il faut juste s’en servir à bon escient.
+    groupe: Garder
+    sources:
+      - titre: Comment Marine Le Pen veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

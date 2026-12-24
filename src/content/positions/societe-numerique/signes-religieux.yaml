@@ -1,0 +1,193 @@
+theme: societe-numerique
+point: signes-religieux
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Laisser le port de signes religieux libre dans l'espace public.
+    detail: Son programme prévoit aussi de mettre fin aux règlements qui interdisent les signes religieux dans les compétitions et les établissements sportifs.
+    citation: Le voile, la kippa, les crucifix sont des choix libres dans l'espace public
+    groupe: Ne pas interdire le voile dans l'espace public
+    sources:
+      - titre: Amende pour le voile, une mesure du RN inconstitutionnelle ?
+        editeur: Le Courrier de l'Atlas
+        url: https://www.lecourrierdelatlas.com/amende-voile-rn-inconstitutionnelle/
+        type: presse
+        publieLe: 2026-09-07
+        consulteLe: 2026-12-24
+      - titre: "Plan thématique : Comment nous allons défendre un sport populaire"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/plans-thematiques/sport/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Ne pas interdire le voile dans l'espace public, et y condamner plutôt les propos racistes.
+    citation: Et je demande justement que dans l'espace public, chaque mot, chaque geste raciste, antisémite et homophobe soit immédiatement dénoncé et condamné. C'est ça qu'il faut interdire partout et pas le voile.
+    groupe: Ne pas interdire le voile dans l'espace public
+    sources:
+      - titre: "Fête de l'Humanité 2026 : discours de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+        type: candidat
+        publieLe: 2026-09-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Ne pas interdire le voile dans l'espace public.
+    detail: Il réagissait à la proposition d'interdire le port du voile dans l'espace public.
+    citation: De son côté, Raphaël Glucksmann a affirmé que respecter la laïcité ne consiste pas à faire « la police des vêtements ». […] Cette proposition de Marine Le Pen « est la négation même de la laïcité », a-t-il jugé.
+    groupe: Ne pas interdire le voile dans l'espace public
+    sources:
+      - titre: Amende pour le voile, une mesure du RN inconstitutionnelle ?
+        editeur: Le Courrier de l'Atlas
+        url: https://www.lecourrierdelatlas.com/amende-voile-rn-inconstitutionnelle/
+        type: presse
+        publieLe: 2026-09-07
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Créer un délit pour ceux qui contraignent des fillettes à porter le voile dans l'espace public.
+    detail: Il s'est dit en désaccord avec une interdiction du voile pour toutes les femmes dans l'espace public. Il avait proposé de l'interdire avant 15 ans.
+    citation: Créer un délit pour […] ceux qui contraignent des fillettes à porter le voile […] dans l'espace public.
+    groupe: Punir ceux qui imposent le voile à des mineures
+    sources:
+      - titre: Programme de Gabriel Attal
+        editeur: Site de campagne de Gabriel Attal
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "France : l'extrême droite critiquée pour vouloir à nouveau interdire le voile"
+        editeur: TelQuel avec AFP
+        url: https://telquel.ma/instant-t/2026/09/01/france-lextreme-droite-critiquee-pour-vouloir-a-nouveau-interdire-le-voile_2005098/
+        type: presse
+        publieLe: 2026-09-01
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Appliquer les lois actuelles sur le voile à l'école et sur le voile intégral.
+    citation: L'ancien Premier ministre Edouard Philippe (droite), également candidat, a appelé à « respecter » les lois actuelles sur l'interdiction du voile à l'école et l'interdiction du voile intégral.
+    groupe: Appliquer les lois actuelles
+    sources:
+      - titre: "France : l'extrême droite critiquée pour vouloir à nouveau interdire le voile"
+        editeur: TelQuel avec AFP
+        url: https://telquel.ma/instant-t/2026/09/01/france-lextreme-droite-critiquee-pour-vouloir-a-nouveau-interdire-le-voile_2005098/
+        type: presse
+        publieLe: 2026-09-01
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Interdire le voile à l'université.
+    citation: expulsion des prêcheurs radicaux, interdiction du voile à l'université, campagne républicaine de contre-discours.
+    groupe: Interdire dans l'enseignement supérieur
+    sources:
+      - titre: "Sécurité : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/securite/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Interdire les signes religieux ostensibles à l'université.
+    detail: La loi de 2004 interdit ces signes aux élèves des écoles, collèges et lycées publics. Il veut aussi l'étendre aux accompagnateurs des sorties scolaires.
+    citation: Étendre à l'université la laïcité de la loi de 2004, interdire les signes religieux ostensibles, charte de la laïcité contraignante dans chaque université
+    groupe: Interdire dans l'enseignement supérieur
+    sources:
+      - titre: Garantir le respect de la laïcité
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/ancrer-la-republique-dans-les-amphitheatres-assurer-le
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Protéger les professeurs et faire respecter la laïcité, sans rien céder
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Interdire tous les signes religieux visibles dans le service public, notamment à l'université et à l'hôpital.
+    citation: Interdire tous les signes religieux visibles dans le service public, notamment dans les universités et les hôpitaux, et refuser tout accommodement.
+    groupe: Interdire dans l'enseignement supérieur
+    sources:
+      - titre: "Notre projet : immigration et assimilation"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    detail: Son projet permettrait aussi aux entreprises d'interdire les signes religieux ostentatoires dans leur règlement intérieur.
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Soumettre à référendum une loi qui sanctionne le port du voile dans l'espace public.
+    detail: Le député RN Jean-Philippe Tanguy a précisé que la sanction serait une amende.
+    citation: Je soumettrai aux Français par référendum une grande loi de lutte contre les idéologies islamistes avec de nombreuses mesures puissantes, y compris la pénalisation du voile islamiste dans l'espace public
+    groupe: Interdire le voile dans l'espace public
+    sources:
+      - titre: "France : l'extrême droite critiquée pour vouloir à nouveau interdire le voile"
+        editeur: TelQuel avec AFP
+        url: https://telquel.ma/instant-t/2026/09/01/france-lextreme-droite-critiquee-pour-vouloir-a-nouveau-interdire-le-voile_2005098/
+        type: presse
+        publieLe: 2026-09-01
+        consulteLe: 2026-12-24
+      - titre: "Sanctionner le port du voile par une amende : le RN maintient sa proposition polémique et inconstitutionnelle"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/sanctionner-le-port-du-voile-par-une-amende-le-rn-maintient-sa-proposition-polemique-et-inconstitutionnelle
+        type: presse
+        publieLe: 2026-08-31
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

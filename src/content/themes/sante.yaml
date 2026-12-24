@@ -1,0 +1,25 @@
+nom: Santé
+ordre: 5
+points:
+  - id: deserts-medicaux
+    titre: Déserts médicaux
+    question: Comment améliorer l'accès aux médecins dans les zones qui en manquent ?
+  - id: hopital
+    titre: Moyens de l'hôpital
+    question: Que changer dans les moyens et l'organisation de l'hôpital public ?
+  - id: reste-a-payer
+    titre: Reste à payer des patients
+    question: Comment les soins des patients doivent-ils être remboursés ?
+  - id: sante-mentale
+    titre: Santé mentale
+    question: Quelles mesures prendre pour les soins de santé mentale ?
+  - id: grand-age
+    titre: Grand âge et Ehpad
+    question: Comment accompagner les personnes âgées en perte d'autonomie ?
+  - id: fin-de-vie
+    titre: Fin de vie
+    question: Faut-il maintenir l'aide à mourir autorisée par la loi d'août 2026 ?
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

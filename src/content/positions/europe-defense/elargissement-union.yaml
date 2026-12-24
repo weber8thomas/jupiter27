@@ -1,0 +1,165 @@
+theme: europe-defense
+point: elargissement-union
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: S'opposer aux textes qui prévoient l'entrée de l'Ukraine dans l'Union.
+    detail: Son programme cite le droit de veto sur les projets d'élargissement parmi ses moyens d'action au Conseil européen.
+    citation: Jean-Luc Mélenchon s’oppose aux livraisons de missiles à longue portée, à l’envoi de forces combattantes et aux textes prévoyant l’adhésion de l’Ukraine à l’UE.
+    groupe: Refuser
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun : se libérer du libéralisme en Europe"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Refuser l'entrée de l'Ukraine, qu'il présente comme une menace pour l'agriculture française.
+    detail: Propos tenus au Salon de l'agriculture en février 2025.
+    citation: Il s’est montré hostile à l’adhésion de l’Ukraine à l’Union européenne, car elle représente une « menace » pour l’agriculture française.
+    groupe: Refuser
+    sources:
+      - titre: « Pour l'agriculture, la première menace, c'est l'Ukraine », affirme Fabien Roussel
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/economie/pour-lagriculture-la-premiere-menace-cest-lukraine-affirme-fabien-roussel
+        type: presse
+        publieLe: 2025-02-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Faire entrer l'Ukraine progressivement, pour protéger les intérêts français, notamment agricoles.
+    detail: Il veut aussi préparer un retour du Royaume-Uni dans l'Union, si les Britanniques le souhaitent.
+    citation: Gabriel Attal propose une adhésion progressive de l'Ukraine, pour protéger nos intérêts, notamment agricoles. L'Ukraine aurait ainsi le temps d'atteindre nos exigences.
+    groupe: Accepter par étapes
+    sources:
+      - titre: "« Le destin de l'Ukraine est européen » : Gabriel Attal sur BFMTV depuis Kyiv"
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen
+        type: candidat
+        publieLe: 2026-12-19
+        consulteLe: 2026-12-24
+      - titre: "Retour du Royaume-Uni dans l'UE : la proposition"
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Arrimer solidement l'Ukraine à l'Union européenne.
+    detail: Son programme ne précise pas la forme de ce lien. Selon le Kyiv Post, il a soutenu l'entrée de l'Ukraine dans l'Union lors d'une visite à Kiev en mai 2026.
+    citation: Pour Édouard Philippe, l’Ukraine a vocation à intégrer l’OTAN et à être arrimée solidement à l’Union européenne.
+    groupe: Rapprocher l'Ukraine de l'Union
+    sources:
+      - titre: "Le programme : défense"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/defense
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+      - titre: "Analysis: Just How Likely Is Le Pen to Win?"
+        editeur: Kyiv Post
+        url: https://www.kyivpost.com/analysis/83785
+        type: presse
+        publieLe: 2026-09-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Préparer une entrée de l'Ukraine « à droits graduels », avec des étapes et des seuils.
+    detail: Il juge aussi nécessaire de réformer la gouvernance de l'Union et les règles d'élargissement.
+    citation: proposer un cadre durable de rapprochement entre l’Ukraine et l’Union Européenne créant des jalons et des seuils pour la mise en œuvre d’une adhésion à droits graduels.
+    groupe: Accepter par étapes
+    sources:
+      - titre: "Réussir à nouveau, chapitre 11 : protégeons les Français"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Réussir à nouveau, chapitre 10 : retrouvons notre levier d'Archimède européen"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: retailleau
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Refuser tout nouvel élargissement de l'Union.
+    citation: Elle privilégie des coopérations librement consenties entre États, notamment dans les domaines industriel et militaire, et refuse tout nouvel élargissement de l'UE.
+    groupe: Refuser
+    sources:
+      - titre: "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,46 @@
+---
+import { BLOCS, type Bloc, NOMS_BLOCS, parts, position, rayonPoint } from '../lib/echiquier';
+
+/** L’axe en cinq zones égales, imprimé en deux encres. `ici` désigne la zone d’une personne. */
+interface Props {
+  ici?: Bloc;
+}
+const { ici } = Astro.props;
+const MAILLE = 8;
+const base = `e${Math.random().toString(36).slice(2, 7)}`;
+---
+
+<div class="grid grid-cols-5" role="img" aria-label={ici ? `Place sur l’échiquier : ${NOMS_BLOCS[ici]}` : "L’échiquier, de l’extrême gauche à l’extrême droite"}>
+  {
+    BLOCS.map((bloc) => {
+      const { rouge, bleu } = parts(position(bloc));
+      return (
+        <div class="flex min-w-0 flex-col">
+          {ici && (
+            <span class="flex h-9 items-end justify-center">
+              {bloc === ici && (
+                <svg viewBox="0 0 20 22" class="stroke-encre h-7 w-7 fill-none" stroke-width="3" aria-hidden="true">
+                  <path d="M10 1V19M3 12l7 8 7-8" />
+                </svg>
+              )}
+            </span>
+          )}
+          <svg class="isolate h-11 w-full" aria-hidden="true">
+            {[
+              ['rouge', rouge, 20, 'fill-rouge'],
+              ['bleu', bleu, 65, 'fill-bleu'],
+            ].map(([nom, part, angle, classe]) => (
+              <>
+                <pattern id={`${base}-${bloc}-${nom}`} width={MAILLE} height={MAILLE} patternUnits="userSpaceOnUse" patternTransform={`rotate(${angle})`}>
+                  <circle cx={MAILLE / 2} cy={MAILLE / 2} r={rayonPoint(Number(part), MAILLE)} class={String(classe)} />
+                </pattern>
+                <rect width="100%" height="100%" fill={`url(#${base}-${bloc}-${nom})`} class="mix-blend-multiply" />
+              </>
+            ))}
+          </svg>
+          <span class:list={['font-titre px-1 pt-2 text-center text-[clamp(0.72rem,2.6vw,1.05rem)] leading-tight', bloc === ici ? 'font-extrabold' : 'font-medium', ici && bloc !== ici && 'text-encre-douce']}>{NOMS_BLOCS[bloc]}</span>
+        </div>
+      );
+    })
+  }
+</div>

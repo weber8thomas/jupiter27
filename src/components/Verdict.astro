@@ -1,0 +1,35 @@
+---
+import type { VERDICTS } from '../lib/schemas';
+import { NOMS_VERDICTS } from '../lib/verdicts';
+
+/**
+ * Toujours à l’encre noire. Les deux encres de l’échiquier sont interdites ici :
+ * un verdict ne doit jamais prendre la teinte d’un camp.
+ */
+interface Props {
+  verdict: (typeof VERDICTS)[number];
+}
+const COCHE = 'M5 13 10 18 19 7';
+const VISUELS = {
+  vrai: { signe: COCHE, fond: '' },
+  plutot_vrai: { signe: COCHE, fond: 'trame-claire' },
+  trompeur: { signe: 'M12 4V14M12 19V19.4', fond: 'trame-dense' },
+  faux: { signe: 'M6 6 18 18M18 6 6 18', fond: 'bg-noir' },
+  inverifiable: { signe: 'M8 9A4 4 0 1 1 13.6 12.7C12.5 13.3 12 13.9 12 15M12 19V19.4', fond: '' },
+} as const;
+const { verdict } = Astro.props;
+const { signe, fond } = VISUELS[verdict];
+const nom = NOMS_VERDICTS[verdict];
+const plein = verdict === 'faux';
+const bord = verdict === 'inverifiable' ? 'border-dashed' : 'border-solid';
+---
+
+<strong class:list={['font-titre border-noir inline-flex items-stretch border-3 leading-none font-extrabold tracking-tight', bord, plein ? 'bg-noir text-carte' : 'bg-carte text-noir']}>
+  <span class:list={['flex w-[1.5em] items-center justify-center border-r-3', bord, plein ? 'border-carte' : 'border-noir', fond]}>
+    <svg viewBox="0 0 24 24" aria-hidden="true" class="my-[0.3em] block size-[0.9em] fill-none" stroke-linecap="round" stroke-linejoin="round">
+      {!plein && <path d={signe} class="stroke-carte" stroke-width="8" />}
+      <path d={signe} stroke="currentColor" stroke-width="3.6" />
+    </svg>
+  </span>
+  <span class="flex items-center px-[0.4em]">{nom}</span>
+</strong>

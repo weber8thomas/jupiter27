@@ -1,0 +1,160 @@
+theme: securite-justice
+point: peines-minimales
+cases:
+  - etat: non_publiee
+    candidat: melenchon
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: roussel
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Fixer des seuils minimaux et réduire à quatre les types de peines.
+    citation: Réduire à quatre les types de peines avec des seuils minimaux.
+    groupe: Oui, pour chaque type de peine
+    sources:
+      - titre: Ma vision pour la France (programme)
+        editeur: Site de campagne de Gabriel Attal
+        url: https://doc.attal.app/programme.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Rétablir des peines planchers pour les infractions les plus graves, en particulier les atteintes aux dépositaires de l'autorité publique.
+    detail: Le programme cite les pompiers, les policiers, les gendarmes et les professeurs.
+    citation: Édouard Philippe veut des peines minimales et certaines pour les infractions les plus graves, en particulier les atteintes aux personnes dépositaires de l’autorité publique
+    groupe: Oui, pour certains faits ou les récidivistes
+    sources:
+      - titre: "Le programme : justice"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/justice
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre.
+    citation: Le rétablissement des peines planchers "pour les récidivistes et les agresseurs des forces de l'ordre"
+    groupe: Oui, pour certains faits ou les récidivistes
+    sources:
+      - titre: "Présidentielle 2027 : que propose le candidat David Lisnard ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
+      - titre: "Sécurité : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/securite/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Imposer aux juges des peines minimales pour les infractions les plus graves, après une révision de la Constitution.
+    detail: La révision inscrirait le droit à la sécurité dans la Constitution et serait soumise à référendum.
+    citation: les peines minimales que les juges devront obligatoirement prononcer pour les infractions les plus graves
+    groupe: Oui, pour certains faits ou les récidivistes
+    sources:
+      - titre: Inscrire le droit à la sécurité dans la Constitution
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Rétablir et élargir les peines planchers pour les agressions contre les policiers, gendarmes, pompiers, enseignants et soignants.
+    detail: Le projet prévoit aussi au moins dix ans de réclusion pour la détention d'armes de guerre liée au terrorisme, au grand banditisme ou au trafic de stupéfiants.
+    citation: Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants, soignants.
+    groupe: Oui, pour certains faits ou les récidivistes
+    sources:
+      - titre: "Notre projet : justice"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/justice/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Rétablir les peines planchers.
+    detail: Son tract ne précise pas les infractions. Dans sa lettre aux sapeurs-pompiers, elle défend des peines minimales pour toute agression contre eux.
+    citation: RENFORCER LA RÉPONSE PÉNALE […] Rétablissement des peines plancher
+    groupe: Oui, sans précision des faits
+    sources:
+      - titre: "Tract « Défendons la République » : nos mesures pour protéger les Français"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Lettre ouverte de Marine Le Pen aux sapeurs-pompiers de France
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/materiel-de-campagne/01a2408f-d545-7a5e-96ee-77af3129426b/telecharger
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Instaurer des peines planchers.
+    detail: La page ne précise pas les infractions concernées.
+    citation: Peines plancher et loi anti-casseurs. Fin des aménagements de peine et de l’excuse de minorité.
+    groupe: Oui, sans précision des faits
+    sources:
+      - titre: Nos priorités pour les Français
+        editeur: Site de campagne d'Éric Zemmour
+        url: https://www.ericzemmour.fr/priorites
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

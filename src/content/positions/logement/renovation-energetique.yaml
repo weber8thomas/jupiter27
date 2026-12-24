@@ -1,0 +1,217 @@
+theme: logement
+point: renovation-energetique
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Isoler au moins 700 000 logements par an et interdire de louer les logements les plus énergivores.
+    detail: Les aides à la rénovation dépendraient des revenus des ménages.
+    citation: Refaire l'isolation d'au moins 700 000 logements par an […] interdire réellement la location des passoires thermiques
+    groupe: Investir pour accélérer la rénovation
+    sources:
+      - titre: "Plan d'investissement : BTP et logement"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/plans-investissement/btp-logement/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Consacrer 5 milliards d'euros de plus par an à la rénovation énergétique.
+    citation: Pour aider les propriétaires à rénover et à remettre leurs biens sur le marché, il prévoit 5 milliards d'euros supplémentaires par an pour la rénovation énergétique.
+    groupe: Investir pour accélérer la rénovation
+    sources:
+      - titre: "Présidentielle 2027 : quelles sont les propositions des candidats pour relancer l'immobilier ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+      - titre: Au Grand Oral de la FNAIM, Fabien Roussel s'est engagé à construire deux millions de logements en cinq ans
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: batho
+    resume: Investir dans la rénovation des logements pour réduire les factures et la consommation d'énergie.
+    detail: Elle a critiqué la remise en cause de l'aide publique MaPrimeRénov'.
+    citation: Pour réduire les factures et vaincre la spirale de l'explosion de la dette, il faut investir dans la sortie des énergies fossiles et la sobriété par la rénovation des logements
+    groupe: Investir pour accélérer la rénovation
+    sources:
+      - titre: "Sécurité climatique : transition énergétique et paix"
+        editeur: Site de campagne de Delphine Batho
+        url: https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "L'interview de Delphine Batho : « Nous sommes dans une situation d'insécurité climatique qui nous concerne tous »"
+        editeur: Objectif Sud
+        url: https://www.objectifsud.fr/environnement/linterview-delphine-batho-nous-sommes-dans-une-situation-dinsecurite-climatique-qui-nous-concerne-tous-164678.php
+        type: presse
+        publieLe: 2026-05-29
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Accélérer la rénovation des logements les plus énergivores et simplifier les normes des travaux.
+    detail: Proposition du projet de Place publique, son parti, présenté en juin 2025.
+    citation: Mettre la rénovation énergétique au cœur de notre stratégie et accélérer la rénovation des passoires […] thermiques simplifiant et refondant les normes pour […] faciliter les travaux
+    groupe: Investir pour accélérer la rénovation
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Fixer un cadre stable sur cinq ans pour la rénovation énergétique, par une loi de programmation.
+    detail: Il souhaite aussi favoriser la rénovation par étapes et simplifier l'accès des artisans au label exigé pour les aides.
+    citation: "Deuxième priorité : donner de la visibilité à la rénovation énergétique. Gabriel Attal propose une loi de programmation pour le logement sur cinq ans afin d'offrir un cadre plus stable aux particuliers comme aux professionnels."
+    groupe: Donner un cadre stable aux travaux
+    sources:
+      - titre: Gabriel Attal veut libérer l'accès au logement et relancer le secteur du bâtiment
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/actualites/gabriel-attal-veut-liberer-l-acces-au-logement-et-relancer-le-secteur-du-batiment
+        type: candidat
+        publieLe: 2026-09-29
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : quelles sont les propositions de Gabriel Attal pour le logement ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1414778-presidentielle-2027-quelles-sont-les-propositions-de-gabriel-attal-pour-le-logement
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Suspendre pendant le quinquennat l'interdiction de louer les logements les plus énergivores.
+    detail: Les maires distribueraient les aides à la rénovation énergétique.
+    citation: un moratoire sur l'interdiction de location des passoires thermiques pendant la durée du quinquennat
+    groupe: Suspendre les interdictions de louer
+    sources:
+      - titre: "Programme : logement"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/logement
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer le diagnostic de performance énergétique (DPE).
+    detail: Ce diagnostic sert aujourd'hui à interdire peu à peu la location des logements les plus énergivores. Il s'oppose à ces interdictions.
+    citation: David Lisnard souhaite supprimer le diagnostic de performance énergétique (DPE), devenu un élément central de la réglementation immobilière.
+    groupe: Supprimer les interdictions de louer liées au DPE
+    sources:
+      - titre: "Présidentielle 2027 : quelles sont les propositions de David Lisnard pour le logement ?"
+        editeur: Journal de l'Agence
+        url: https://www.journaldelagence.com/1414680-presidentielle-2027-quelles-sont-les-propositions-de-david-lisnard-pour-le-logement
+        type: presse
+        publieLe: 2026-11-11
+        consulteLe: 2026-12-24
+      - titre: "David Lisnard face à la crise du logement : « Il est temps de briser cette spirale infernale ! »"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/david-lisnard-face-a-la-crise-du-logement-il-est-temps-de-briser-cette-spirale-infernale/
+        type: candidat
+        publieLe: 2025-12-05
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Garder le diagnostic de performance énergétique (DPE) comme information, sans interdiction de louer.
+    detail: Il prévoit aussi la fin de l'aide publique MaPrimeRénov'.
+    citation: Le DPE restera obligatoire et informatif pour les locataires comme pour les acquéreurs, mais il ne pourra plus fonder une interdiction administrative de louer.
+    groupe: Supprimer les interdictions de louer liées au DPE
+    sources:
+      - titre: Lever les interdictions de louer liées au DPE
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/lever-les-interdictions-de-louer-liees-au-dpe
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : Bruno Retailleau s'engage sur un plan d'économies de près de 200 milliards d'euros, s'il est élu"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu
+        type: presse
+        publieLe: 2026-10-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Abandonner l'interdiction de louer un logement à cause de son diagnostic de performance énergétique (DPE).
+    citation: Abandonner l'interdiction de location de logements sur la base du DPE pour remettre sur le marché les petits logements qui bénéficient aux étudiants et aux plus modestes.
+    groupe: Supprimer les interdictions de louer liées au DPE
+    sources:
+      - titre: "Projet : logement"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/logement/
+        type: candidat
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer les interdictions de louer liées au diagnostic de performance énergétique (DPE), qui resterait une information.
+    detail: L'aide publique MaPrimeRénov' serait remplacée par un prêt à taux zéro pour financer les travaux.
+    citation: Le DPE restera un outil d'information mais ne permettra plus d'interdire la location.
+    groupe: Supprimer les interdictions de louer liées au DPE
+    sources:
+      - titre: "Libérer la construction : Marine Le Pen présente son plan pour le logement"
+        editeur: Site de campagne de Marine Le Pen
+        url: https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement
+        type: candidat
+        publieLe: 2026-11-19
+        consulteLe: 2026-12-24
+      - titre: "Logement : les premières propositions de Marine Le Pen pour 2027"
+        editeur: Batiweb
+        url: https://www.batiweb.com/actualites/legislation/marine-le-pen-propositions-logement-2027-49281
+        type: presse
+        publieLe: 2026-09-14
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

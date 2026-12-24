@@ -1,0 +1,42 @@
+---
+import Interview from '../components/Interview.astro';
+import Page from '../layouts/Page.astro';
+import { lireCandidats, lireInterviews, lireVerifications } from '../lib/contenu';
+
+const interviews = await lireInterviews();
+const candidats = await lireCandidats();
+const verifications = await lireVerifications();
+const CHAMP = 'border-bleu bg-carte h-12 w-full border-3 px-3 text-lg';
+---
+
+<Page titre="Interviews" description="Les interviews des candidats à la présidentielle 2027, avec les propos vérifiés.">
+  <div data-filtrable class="flex flex-col gap-9">
+    <section class="flex max-w-3xl flex-col gap-5">
+      <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Les interviews</h1>
+      <p class="text-xl">Du plus récent au plus ancien. Touchez une carte pour l’ouvrir. Rien n’est envoyé à YouTube avant votre clic.</p>
+      {
+        interviews.length > 0 && (
+          <label class="font-titre flex flex-col gap-1.5 font-bold">
+            Candidat
+            <select data-filtre="candidat" class={CHAMP}>
+              <option value="">Tous</option>
+              {candidats.map((c) => <option value={c.id}>{c.nom}</option>)}
+            </select>
+          </label>
+        )
+      }
+    </section>
+    <p data-vide hidden={interviews.length > 0}>Aucune interview recensée pour ce choix.</p>
+    <ul class="grid gap-x-8 gap-y-5 lg:grid-cols-2">
+      {
+        interviews.map((i) => (
+          <li data-ligne data-candidat={i.candidat} class="flex flex-col">
+            <Interview interview={i} candidat={candidats.find((c) => c.id === i.candidat)} />
+            {i.video?.integrable && <a href={i.url} class="self-start py-2 text-base">Page de {i.media}</a>}
+            {verifications.filter((v) => v.interview === i.id).map((v) => <a href={`/verifications/${v.id}`} class="self-start py-2 text-base">Un propos vérifié dans cette interview</a>)}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Page>

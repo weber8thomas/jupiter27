@@ -1,0 +1,198 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque/opsz.css';
+@import '@fontsource/spectral/latin-400.css';
+@import '@fontsource/spectral/latin-400-italic.css';
+@import '@fontsource/spectral/latin-600.css';
+
+/*
+ * Le Carnet 27 : une risographie en deux encres.
+ * Le rouge et le bleu portent l'échiquier et l'habillage. Le noir porte les verdicts, et eux seuls.
+ */
+@theme {
+  --font-titre: 'Bricolage Grotesque Variable', sans-serif;
+  --font-serif: Spectral, Georgia, serif;
+
+  --color-papier: #f3f4ef;
+  --color-carte: #fbfbf7;
+  --color-encre: #1a2b66;
+  --color-encre-douce: #4a5580;
+  --color-filet: #a9b4d8;
+  --color-bleu: #22409a;
+  --color-rouge: #d5332a;
+  --color-rouge-pale: #f08078;
+  --color-noir: #16181f;
+}
+
+@utility trame-claire {
+  background: radial-gradient(var(--color-noir) 1.2px, transparent 1.5px) 0 0 / 6px 6px;
+}
+
+@utility trame-dense {
+  background: radial-gradient(var(--color-noir) 2.3px, transparent 2.6px) 0 0 / 6px 6px;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-encre);
+    outline-offset: 3px;
+  }
+}
+
+@utility trame-bleue {
+  background: radial-gradient(var(--color-bleu) 2.4px, transparent 2.8px) 0 0 / 6px 6px;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 1.5rem;
+  }
+  a {
+    color: var(--color-bleu);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 4px;
+  }
+  a:hover {
+    color: #b0231b;
+  }
+  summary {
+    cursor: pointer;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+@layer components {
+  .bouton {
+    @apply font-titre border-bleu bg-carte text-bleu inline-flex min-h-12 cursor-pointer items-center justify-center border-3 px-5 text-[1.05rem] leading-tight font-bold no-underline;
+  }
+  .bouton:hover {
+    @apply bg-bleu/12 text-bleu;
+  }
+  .bouton-plein {
+    @apply bg-bleu text-carte;
+  }
+  .bouton-plein:hover {
+    @apply bg-encre text-carte;
+  }
+  .bouton[aria-pressed='true'],
+  .bouton[aria-current] {
+    @apply bg-bleu text-carte;
+  }
+  .cadre {
+    @apply bg-carte border-bleu border-2 p-[clamp(1.1rem,2.8vw,2.2rem)];
+  }
+  .rubrique {
+    @apply border-bleu flex flex-col gap-5 border-t-4 pt-5;
+  }
+}
+
+@utility trame-ciel {
+  background: radial-gradient(var(--color-filet) 1.4px, transparent 1.7px) 0 0 / 7px 7px;
+}
+
+@layer components {
+  /* Une colonne par candidat dès que la place le permet, sinon les réponses s'empilent. */
+  .colonnes {
+    display: grid;
+    gap: 1.25rem 1.5rem;
+  }
+  @media (width >= 48rem) {
+    .colonnes {
+      grid-template-columns: repeat(var(--colonnes), minmax(0, 1fr));
+    }
+  }
+}
+
+/* Un aplat qui va d'un bord à l'autre de l'écran, sans élargir la page. */
+@utility pleine-largeur {
+  box-shadow: 0 0 0 100vmax var(--aplat);
+  clip-path: inset(0 -100vmax);
+  background: var(--aplat);
+}
+
+@layer components {
+  /* Bas d'aplat : trois rangs de points de plus en plus petits, comme un bord de trame. */
+  .bord-trame {
+    height: 30px;
+    margin-inline: calc(50% - 50vw);
+    background:
+      radial-gradient(circle at 6px 5px, var(--aplat) 4.6px, transparent 5px) 0 0 / 12px 10px repeat-x,
+      radial-gradient(circle at 6px 5px, var(--aplat) 3.2px, transparent 3.6px) 6px 10px / 12px 10px repeat-x,
+      radial-gradient(circle at 6px 5px, var(--aplat) 1.8px, transparent 2.2px) 0 20px / 12px 10px repeat-x;
+  }
+  .bulle {
+    position: relative;
+    border: 3px solid var(--color-bleu);
+    background: var(--color-carte);
+    padding: 0.9rem 1.1rem;
+    margin-top: 0.9rem;
+  }
+  .bulle::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: clamp(6px, calc(var(--x, 50%) - 10px), calc(100% - 28px));
+    width: 18px;
+    height: 18px;
+    border: solid var(--color-bleu);
+    border-width: 3px 0 0 3px;
+    background: linear-gradient(135deg, var(--color-carte) 50%, transparent 50%);
+    rotate: 45deg;
+  }
+  .bulle.sans-pointe::before {
+    display: none;
+  }
+  .rang-glissant {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: min(80%, 21rem);
+    gap: 0.9rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.7rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-bleu) transparent;
+  }
+  .rang-glissant > * {
+    scroll-snap-align: start;
+    min-width: 0;
+  }
+  @media (width >= 64rem) {
+    .rang-glissant {
+      grid-auto-flow: row;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      overflow: visible;
+      padding-bottom: 0;
+    }
+  }
+}
+
+@layer components {
+  /* Sur téléphone, un sous-menu tient sur une ligne qui glisse, et peut rester en haut de l'écran. */
+  @media (width < 48rem) {
+    .ruban {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 0.4rem;
+      margin-inline: -1.25rem;
+      padding: 0.55rem 1.25rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .ruban > * {
+      flex: none;
+      white-space: nowrap;
+    }
+    .ruban-fixe {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: var(--color-papier);
+      border-bottom: 2px solid var(--color-filet);
+    }
+  }
+}

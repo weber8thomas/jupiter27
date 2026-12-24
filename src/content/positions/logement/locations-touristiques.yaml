@@ -1,0 +1,140 @@
+theme: logement
+point: locations-touristiques
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Limiter ces locations à 60 jours par an, avec des quotas et des interdictions dans certaines zones.
+    citation: limitant les locations de meublés touristiques de type Airbnb à 60 jours par an, fixer un quota de locations touristiques dans les zones en tension, interdire la location de meublés touristiques dans l'hypercentre des grandes métropoles et supprimer leur niche fiscale
+    groupe: Limiter davantage ces locations
+    sources:
+      - titre: "Programme, chapitre 3 : Une France sans déserts de droits"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Exiger la création d'autant de surface de logement que celle louée aux touristes, dans les villes concernées.
+    citation: "encadrant les locations touristiques de type Airbnb : dans les villes concernées, il faudrait créer autant de surface de logement que celle louée aux touristes."
+    groupe: Limiter davantage ces locations
+    sources:
+      - titre: Remettre 1 million de logements inoccupés sur le marché et produire 2 millions de logements en 5 ans
+        editeur: Site de campagne de Fabien Roussel
+        url: https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Réguler davantage les meublés touristiques, comme au Pays basque et en Suisse.
+    detail: Proposition du projet de Place publique, son parti, présenté en juin 2025.
+    citation: Réguler et maîtriser davantage les meublés touristiques […] comme au Pays basque et en Suisse pour limiter les […] activités des plateformes telles que Airbnb.
+    groupe: Limiter davantage ces locations
+    sources:
+      - titre: Projet de Place publique, Acte I
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        publieLe: 2025-06-23
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Permettre aux maires d'adapter les règles des meublés touristiques à leur territoire.
+    citation: Sur la question des meublés touristiques, Gabriel Attal souhaite renforcer le rôle des collectivités locales. Il défend une plus grande décentralisation des décisions, afin de permettre aux maires d'adapter les règles aux réalités de leur territoire.
+    groupe: Donner plus de pouvoirs aux maires
+    sources:
+      - titre: Gabriel Attal veut permettre à tous les Français de devenir propriétaire
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement
+        type: candidat
+        publieLe: 2026-11-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: villepin
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    statut: relu
+    resume: Encourager les maires à utiliser les outils de la loi de novembre 2024 sur les meublés de tourisme.
+    citation: "les maires seront outillés contre les abus du parc privé : encouragement à l'usage des outils de la loi du 19 novembre 2024 sur les meublés de tourisme"
+    groupe: S'appuyer sur la loi de 2024
+    sources:
+      - titre: Assurer la rentabilité de l'investissement locatif pour relancer l'offre
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/alleger-l-impot-sur-les-loyers
+        type: candidat
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-24
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Donner plus de pouvoirs aux maires et aligner l'abattement fiscal sur celui des locations classiques.
+    citation: Réguler les locations de tourisme type Airbnb en harmonisant l'abattement fiscal par rapport aux locations standards et en donnant davantage de pouvoirs aux maires pour encadrer les biens saisonniers dans leur commune.
+    groupe: Donner plus de pouvoirs aux maires
+    sources:
+      - titre: "Projet : logement"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/logement/
+        type: candidat
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

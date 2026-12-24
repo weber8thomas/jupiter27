@@ -1,0 +1,185 @@
+theme: retraites
+point: capitalisation
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Supprimer les avantages fiscaux de la retraite par capitalisation pour financer la répartition.
+    citation: Supprimer les avantages fiscaux de la retraite par capitalisation pour financer le système par répartition
+    groupe: Ne pas développer la capitalisation
+    sources:
+      - titre: "L'Avenir en commun : À chacun selon ses besoins"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Refuser la retraite par capitalisation.
+    citation: La retraite par capitalisation, c'est le même principe. C'est laisser la finance gagner de l'argent sur le dos des retraités et de leurs cotisations.
+    groupe: Ne pas développer la capitalisation
+    sources:
+      - titre: "Université d'été 2026 : discours de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/ue_26_discours_fr
+        type: candidat
+        publieLe: 2026-08-26
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: glucksmann
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Ajouter une part de capitalisation pour tous, à côté de la répartition.
+    detail: L'État ouvrirait un plan d'épargne retraite de 1 000 euros à la naissance de chaque enfant.
+    citation: Gabriel Attal veut introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition.
+    groupe: Ajouter une part de capitalisation à la répartition
+    sources:
+      - titre: "Retraite : une part de capitalisation fléchée vers l'innovation"
+        editeur: Gabriel Attal 2027
+        url: https://attalpresident.fr/programme/mesures/capitalisation-startups
+        type: candidat
+        publieLe: 2026-06-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Étendre à tous les salariés une épargne retraite collective et ouvrir un plan d'épargne retraite à chaque Français.
+    detail: L'État verserait 500 euros sur ce plan au premier emploi.
+    citation: La capitalisation proposée par Édouard Philippe s'ajoute à la retraite par répartition, qu'il veut sauver. Elle permettra à chaque salarié de se constituer une épargne pour sa retraite, comme les fonctionnaires le font déjà.
+    groupe: Ajouter une part de capitalisation à la répartition
+    sources:
+      - titre: "Programme : retraites"
+        editeur: Édouard Philippe 2027
+        url: https://www.edouardphilippe.fr/programme/retraites
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Créer une part de capitalisation publique, versée sur un compte au nom de chaque Français.
+    detail: Elle s'ajouterait à une retraite par répartition, qui resterait la part principale.
+    citation: une retraite par capitalisation publique à rendement fixe dans le cadre du Fonds France, à hauteur de 15 milliards annuels, versés sur les comptes individuels des Françaises et des Français
+    groupe: Ajouter une part de capitalisation à la répartition
+    sources:
+      - titre: Réussir à nouveau, chapitre 16, proposition 162
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html#proposition-162
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Garder un minimum de pension par répartition et faire évoluer tous les autres régimes vers la capitalisation.
+    detail: "Son programme vise à terme une part de capitalisation d’environ 40 % des retraites. En novembre 2026, il a décrit un système mixte : sur 27 ou 28 points de cotisation, 24 iraient à la répartition et 3 à la capitalisation."
+    citation: faire évoluer tous les autres régimes vers la capitalisation, à partir des cotisations obligatoires des salariés et des employeurs
+    groupe: Remplacer une partie de la répartition par la capitalisation
+    sources:
+      - titre: "Notre programme : réussir une nouvelle ambition française"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Quel âge de départ à la retraite David Lisnard défend-il ?
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/
+        type: candidat
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Ouvrir à chaque salarié un compte de retraite à son nom, en gardant la répartition comme socle.
+    detail: Le compte recevrait 1 % du salaire, versé pour moitié par le salarié et pour moitié par l'employeur.
+    citation: Chaque salarié, du privé comme du public, aura un capital à son nom pour sa retraite, sur un compte individuel bloqué jusqu'à son départ […] La répartition reste le socle de nos retraites
+    groupe: Ajouter une part de capitalisation à la répartition
+    sources:
+      - titre: Donner à chaque salarié un capital pour sa retraite
+        editeur: Bruno Retailleau 2027
+        url: https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Verser 10 000 euros à chaque nouveau-né français, bloqués jusqu'à sa retraite dans un fonds public.
+    citation: Doter chaque nouveau-né français d'un capital de 10 000 euros qui sera bloqué jusqu'à sa retraite et qui sera géré par un fonds public de capitalisation français […] en complément de la retraite par répartition
+    groupe: Ajouter une part de capitalisation à la répartition
+    sources:
+      - titre: "Projet : économie et travail"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/economie-travail/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Créer une part de capitalisation obligatoire, gérée par la Caisse des dépôts, à côté de la répartition.
+    detail: Le fonds recevrait des cotisations patronales existantes, dont celle pour le logement et une partie de celle pour la formation.
+    citation: Marine Le Pen annonce un pilier de capitalisation obligatoire, conçu avec l'UDR d'Éric Ciotti. […] Le fonds de capitalisation sera géré par la Caisse des dépôts
+    groupe: Ajouter une part de capitalisation à la répartition
+    sources:
+      - titre: Marine Le Pen présente sa réforme pour réparer le système de retraites
+        editeur: Marine Le Pen 2027
+        url: https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites
+        type: candidat
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: zemmour
+    resume: Garder la répartition pour les personnes nées avant 1980 et inciter les suivantes à épargner davantage pour leur retraite.
+    citation: Les personnes nées avant 1980 resteraient intégralement dans le système par répartition. Les suivantes seraient incitées à investir davantage dans des plans d'épargne, à la faveur d'une baisse des cotisations.
+    groupe: Remplacer une partie de la répartition par la capitalisation
+    sources:
+      - titre: Faut-il faire payer davantage les retraités les plus aisés ? Ce qu'en pensent les candidats
+        editeur: LCP
+        url: https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les
+        type: presse
+        publieLe: 2026-12-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

@@ -1,0 +1,187 @@
+theme: education
+point: parcoursup
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Supprimer Parcoursup et ouvrir à tous les bacheliers la formation de leur choix, sans sélection.
+    citation: Garantir à tous les bacheliers l'accès sans sélection à la formation de leur choix en démantelant le système Parcoursup et restaurer le droit à la poursuite d'études en master
+    groupe: Supprimer Parcoursup et la sélection
+    sources:
+      - titre: "Programme, chapitre 2 : école, formation et enseignement supérieur"
+        editeur: Site de campagne de Jean-Luc Mélenchon
+        url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Supprimer Parcoursup et la sélection à l'entrée de l'université, et créer une plateforme publique d'orientation.
+    citation: "Parcoursup et MonMaster seront supprimés et la sélection à l'entrée de l'université prendra fin. Une plateforme publique d'orientation prendra le relais : elle informera, conseillera et inscrira chaque élève dans la formation de son choix."
+    groupe: Supprimer Parcoursup et la sélection
+    sources:
+      - titre: Plan jeunesse 2027-2032
+        editeur: Parti communiste français
+        url: https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf
+        type: candidat
+        publieLe: 2026-10-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Remplacer Parcoursup par un autre logiciel, plus égalitaire.
+    citation: Il souhaite également remplacer Parcoursup par un logiciel « beaucoup plus égalitaire et beaucoup moins angoissant »
+    groupe: Supprimer ou remplacer Parcoursup
+    sources:
+      - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
+        editeur: Public Sénat
+        url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Garder Parcoursup et le faire évoluer pour mieux accompagner les lycéens dans leurs choix.
+    citation: Faire évoluer Parcoursup pour qu'il accompagne davantage les lycéens dans leurs choix, et supprimer ou refondre les filières devenues des voies de garage.
+    groupe: Garder Parcoursup en le modifiant
+    sources:
+      - titre: Faire de Parcoursup un vrai outil d'accompagnement
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: philippe
+    resume: Améliorer Parcoursup sans le supprimer.
+    detail: Son programme prévoit aussi que chaque université décide de son mode de sélection.
+    citation: "Édouard Philippe : « L'améliorer, oui ; revenir en arrière, non : avant Parcoursup, l'affectation relevait souvent du tirage au sort. »"
+    groupe: Garder Parcoursup en le modifiant
+    sources:
+      - titre: "Le Pen VS Philippe : bac, Parcoursup, service national, impôts… tout ce qui changerait pour les jeunes"
+        editeur: L'Express Éducation
+        url: https://lexpress-education.com/actualites/presidentielle-2027-le-pen-philippe-promesses-jeunes/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Le programme : école"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/programme/ecole
+        type: candidat
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Transformer Parcoursup en outil d'aide à la décision pour les conseillers d'orientation.
+    citation: en assurant un accompagnement personnalisé et humanisé d'orientation, dans lequel la plateforme Parcoursup sera recalibrée en instrument d'aide à la décision à disposition des conseillers d'orientation.
+    groupe: Garder Parcoursup en le modifiant
+    sources:
+      - titre: Projet France 2027, chapitre 20
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lisnard
+    resume: Supprimer Parcoursup.
+    detail: La mesure figure dans la partie du programme consacrée à la santé. Le 27 octobre 2026, il a dit sur Europe 1 que Parcoursup était « la victime expiatoire facile » et que le vrai problème était de ne pas assumer la sélection.
+    citation: Nous voulons doubler le nombre d'étudiants en médecine d'ici 2030, supprimer Parcoursup, simplifier la LAS/PASS
+    groupe: Supprimer ou remplacer Parcoursup
+    sources:
+      - titre: "Santé : le programme pour 2027"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/notre-programme/sante/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "David Lisnard dans « Objectif Élysée 2027 » : ce qu'il faut retenir"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/en-direct-emeutes-parcoursup-primaire-a-droite-ce-quil-faut-retenir-de-linterview-de-david-lisnard-dans-objectif-elysee-2027-1186743
+        type: presse
+        publieLe: 2026-10-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Refondre Parcoursup pour que les universités choisissent leurs étudiants sur des critères transparents.
+    citation: Les universités, enfin, seront autorisées à choisir leurs étudiants sur des critères transparents, par un Parcoursup refondé en outil d'information et de sélection, intégrant les résultats du baccalauréat qu'il ignore aujourd'hui.
+    groupe: Garder Parcoursup en le modifiant
+    sources:
+      - titre: Rétablir les notes chiffrées
+        editeur: Site de campagne de Bruno Retailleau
+        url: https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et
+        type: candidat
+        publieLe: 2026-09-24
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: dupontaignan
+    resume: Supprimer Parcoursup.
+    detail: Mesure annoncée le 20 octobre 2026. La page de son projet sur l'école parle de réformer Parcoursup.
+    citation: 10 MESURES POUR DÉFENDRE LA JUSTICE SOCIALE 1. Suppression de Parcoursup
+    groupe: Supprimer ou remplacer Parcoursup
+    sources:
+      - titre: "Communiqué : Nicolas Dupont-Aignan à Limoges"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/
+        type: candidat
+        publieLe: 2026-10-20
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: lepen
+    resume: Supprimer Parcoursup et décider de l'entrée dans le supérieur sur la base du seul baccalauréat.
+    citation: "Exit Parcoursup et le contrôle continu : si elle est élue à l'Elysée, Marine Le Pen entend conditionner l'accès aux études supérieures au seul baccalauréat, qui serait avancé au mois de mai"
+    groupe: Supprimer ou remplacer Parcoursup
+    sources:
+      - titre: "Lycée : Le Pen veut supprimer Parcoursup, le contrôle continu et avancer le bac en mai"
+        editeur: Sud Radio avec AFP
+        url: https://www.sudradio.fr/societe/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

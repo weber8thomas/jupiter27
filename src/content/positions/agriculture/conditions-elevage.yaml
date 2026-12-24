@@ -1,0 +1,159 @@
+theme: agriculture
+point: conditions-elevage
+cases:
+  - etat: publiee
+    candidat: melenchon
+    resume: Sortir de l'élevage en cage et imposer un accès au plein air dans toute nouvelle exploitation.
+    citation: Organiserons la sortie de l'élevage en cages et rendrons obligatoire, pour toute nouvelle exploitation, la possibilité pour tous les animaux d'accéder quotidiennement au plein air
+    groupe: Sortir des cages ou de l'élevage intensif
+    sources:
+      - titre: "Plan thématique : condition animale"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/plans-thematiques/condition-animale/
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "L'Avenir en commun, 5e édition : énergie, transports, agriculture"
+        editeur: La France insoumise (melenchon2027.fr)
+        url: https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3/
+        type: candidat
+        publieLe: 2026-11-06
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: roussel
+    resume: Renoncer aux pratiques d'élevage très intensives et développer les fermes qui associent cultures et élevage.
+    detail: Mesure du plan climat du PCF, qu'il a présenté en décembre 2026.
+    citation: renoncement à des pratiques d'élevages très intensives en intrants et équipements, développement de l'agroforesterie et de la polyculture-elevage
+    groupe: Sortir des cages ou de l'élevage intensif
+    sources:
+      - titre: Résumé du plan climat Empreinte 2050 (décembre 2026)
+        editeur: PCF, revue Progressistes
+        url: https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Fabien Roussel présente ses propositions pour l'énergie et le climat, 14 décembre 2026
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/
+        type: candidat
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: batho
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: glucksmann
+    resume: Faire disparaître par étapes l'élevage en cage au niveau européen.
+    detail: Position du projet présenté en juin 2025 avec son parti, Place publique. Le volet de son programme de 2027 sur l'eau, l'agriculture et la biodiversité n'est pas encore publié.
+    citation: "Améliorer les conditions d'élevage : porter […] au niveau européen la disparition par étape de l'élevage en cage, l'interdiction de l'élevage pour la fourrure, ainsi que le renforcement des règles"
+    groupe: Sortir des cages ou de l'élevage intensif
+    sources:
+      - titre: Projet de Place publique, acte I (juin 2025)
+        editeur: Place publique
+        url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann"
+        editeur: Toute l'Europe
+        url: https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/
+        type: presse
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: attal
+    resume: Simplifier les procédures pour agrandir ou mettre aux normes les bâtiments d'élevage.
+    citation: Des procédures allégées pour agrandir ou mettre aux normes les bâtiments d'élevage, sans années de contentieux.
+    groupe: Alléger les règles pour les bâtiments d'élevage
+    sources:
+      - titre: Extension des bâtiments d'élevage simplifiée
+        editeur: Gabriel Attal 2027 (attalpresident.fr)
+        url: https://attalpresident.fr/programme/mesures/extension-batiments-elevage
+        type: candidat
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: philippe
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: villepin
+    resume: Demander aux plus gros élevages davantage de traçabilité, de contrôle et de responsabilité.
+    detail: En échange, ces élevages auraient des aides fiscales ou de location de matériel.
+    citation: Dans l'élevage, la concentration est déjà très forte. […] Ces exploitations doivent en contrepartie assumer des exigences plus élevées en matière de traçabilité, de contrôle et de responsabilité en termes d'impact sur l'environnement et la santé.
+    groupe: Renforcer les contrôles des gros élevages
+    sources:
+      - titre: Pour la souveraineté agricole et alimentaire
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html
+        type: candidat
+        publieLe: 2026-02-25
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lisnard
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: publiee
+    candidat: retailleau
+    resume: Revoir les seuils à partir desquels un élevage est soumis aux règles des installations classées (ICPE).
+    detail: Son site juge les règles françaises plus contraignantes que le cadre européen et veut aligner les normes sur celui-ci.
+    citation: Réviser par ordonnance, dès le début du quinquennat, les seuils ICPE applicables aux élevages.
+    groupe: Alléger les règles pour les bâtiments d'élevage
+    sources:
+      - titre: Aligner les règles agricoles sur l'Europe
+        editeur: Bruno Retailleau 2027 (avecretailleau.fr)
+        url: https://www.avecretailleau.fr/projet/mesure/aligner-les-regles-agricoles-sur-l-europe
+        type: candidat
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: dupontaignan
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: lepen
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - etat: non_publiee
+    candidat: zemmour
+    chercheLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24

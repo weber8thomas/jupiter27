@@ -1,0 +1,14 @@
+media: LCP - Assemblée nationale
+emission: Les candidats face à la presse présidentielle
+date: 2026-12-07
+invite: Jean-Luc Mélenchon
+candidat: melenchon
+url: https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse
+video:
+  plateforme: youtube
+  id: KvWqB0xieQ0
+  integrable: true
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-24

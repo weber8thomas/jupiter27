@@ -1,0 +1,511 @@
+prenom: Bruno
+nom: Retailleau
+parti: Les Républicains
+sigle: LR
+candidature: declaree
+resume: Président des Républicains depuis mai 2025 et sénateur de la Vendée, élu pour la première fois en 2004. Il a été député, président du conseil général de la Vendée, président de la région Pays de la Loire, puis président du groupe LR au Sénat de 2014 à 2024. Il a été ministre de l'Intérieur de septembre 2024 à octobre 2025.
+naissance: 1960
+fonctions:
+  - Président des Républicains
+  - Sénateur de la Vendée
+site: https://www.avecretailleau.fr/
+programme: https://www.avecretailleau.fr/projet
+echiquier:
+  bloc: droite
+  regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Les Républicains » dans le bloc « droite ».
+  sources:
+    - titre: Circulaire du 23 août 2026 relative à l'attribution des nuances aux candidats aux élections sénatoriales
+      editeur: Ministère de l'Intérieur
+      url: https://www.gossement-avocats.com/wp-content/uploads/2026/08/circulaire-Attribution-des-nuances-aux-candidats-des-elections-senatoriales-de-2026.pdf
+      type: primaire
+      publieLe: 2026-08-23
+      consulteLe: 2026-12-24
+  seDit:
+    citation: Je suis libéral mais je crois aussi à l'État.
+    source:
+      titre: "Bruno Retailleau : « Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement »"
+      editeur: Acteurs publics
+      url: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+      type: presse
+      publieLe: 2026-12-16
+      consulteLe: 2026-12-24
+  autresLectures:
+    - texte: En septembre 2022, il se présente comme le porteur d'« une vraie droite », qu'il distingue du macronisme et du lepénisme.
+      source:
+        titre: Au campus LR, Bruno Retailleau défend « une vraie droite » qui a « le courage de dire la vérité »
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/au-campus-lr-bruno-retailleau-defend-une-vraie-droite-qui-a-le-courage-de-dire-la
+        type: presse
+        publieLe: 2022-09-04
+        consulteLe: 2026-12-24
+    - texte: En février 2026, Public Sénat décrit « sa ligne de droite conservatrice, libérale économiquement ».
+      source:
+        titre: "« Je serai le Président de l'ordre, de la justice et de la fierté française » : Bruno Retailleau se déclare candidat à la présidentielle de 2027"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/je-suis-pret-bruno-retailleau-se-declare-candidat-a-lelection-presidentielle-2027
+        type: presse
+        publieLe: 2026-02-12
+        consulteLe: 2026-12-24
+    - texte: En mai 2025, un éditorial de l'hebdomadaire Politis estime que son élection à la tête de LR laisse entrevoir « un nouveau rapprochement entre la droite et l'extrême droite ».
+      source:
+        titre: Avec Bruno Retailleau, Les Républicains officiellement lepénisés
+        editeur: Politis
+        url: https://www.politis.fr/articles/2025/05/parti-pris-avec-bruno-retailleau-les-republicains-officiellement-lepenises/
+        type: presse
+        publieLe: 2025-05-19
+        consulteLe: 2026-12-24
+parcours:
+  - titre: Conseiller général de la Vendée
+    detail: Il siège au conseil général de 1988 à 2015.
+    date: "1988"
+    sources:
+      - titre: "Gouvernement Barnier : Bruno Retailleau, chef des sénateurs LR, nommé ministre de l'Intérieur"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/gouvernement-barnier-bruno-retailleau-chef-des-senateurs-lr-nomme-ministre-de-linterieur-4268813
+        type: presse
+        publieLe: 2024-09-21
+        consulteLe: 2026-12-24
+      - titre: La biographie et le CV de Bruno Retailleau
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-bruno-retailleau
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Député de la Vendée
+    detail: Il siège à l'Assemblée nationale jusqu'en 1997. Il était le suppléant de Philippe de Villiers.
+    date: "1994"
+    sources:
+      - titre: "Gouvernement Barnier : Bruno Retailleau, chef des sénateurs LR, nommé ministre de l'Intérieur"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/gouvernement-barnier-bruno-retailleau-chef-des-senateurs-lr-nomme-ministre-de-linterieur-4268813
+        type: presse
+        publieLe: 2024-09-21
+        consulteLe: 2026-12-24
+      - titre: La biographie et le CV de Bruno Retailleau
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-bruno-retailleau
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu sénateur de la Vendée
+    detail: Il est réélu en 2014, en 2020 et en 2026.
+    date: 26 septembre 2004
+    sources:
+      - titre: M. Bruno Retailleau, sénateur de la Vendée (Pays de la Loire)
+        editeur: Sénat
+        url: https://www.senat.fr/senateur/retailleau_bruno04033b.html
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Président du conseil général de la Vendée
+    detail: Il succède à Philippe de Villiers et exerce cette fonction jusqu'en 2015.
+    date: "2010"
+    sources:
+      - titre: "Gouvernement Barnier : Bruno Retailleau, chef des sénateurs LR, nommé ministre de l'Intérieur"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/gouvernement-barnier-bruno-retailleau-chef-des-senateurs-lr-nomme-ministre-de-linterieur-4268813
+        type: presse
+        publieLe: 2024-09-21
+        consulteLe: 2026-12-24
+      - titre: La biographie et le CV de Bruno Retailleau
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-bruno-retailleau
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Adhésion à l'UMP, devenue Les Républicains
+    detail: Il avait quitté le Mouvement pour la France, le parti de Philippe de Villiers, en 2010.
+    date: "2012"
+    sources:
+      - titre: La biographie et le CV de Bruno Retailleau
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-bruno-retailleau
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Président du groupe UMP, puis LR, au Sénat
+    detail: Il préside le groupe jusqu'à son entrée au gouvernement, en septembre 2024.
+    date: "2014"
+    sources:
+      - titre: "Gouvernement Barnier : Bruno Retailleau, chef des sénateurs LR, nommé ministre de l'Intérieur"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/gouvernement-barnier-bruno-retailleau-chef-des-senateurs-lr-nomme-ministre-de-linterieur-4268813
+        type: presse
+        publieLe: 2024-09-21
+        consulteLe: 2026-12-24
+      - titre: M. Bruno Retailleau, sénateur de la Vendée (Pays de la Loire)
+        editeur: Sénat
+        url: https://www.senat.fr/senateur/retailleau_bruno04033b.html
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu président de la région Pays de la Loire
+    detail: Il quitte cette fonction en 2017 en raison de la loi sur le non-cumul des mandats et garde son siège de sénateur.
+    date: Décembre 2015
+    sources:
+      - titre: Christelle Morançais, nouvelle présidente LR de la région Pays de la Loire
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/christelle-morancais-nouvelle-presidente-lr-de-la-region-pays-de-la-loire-78832
+        type: presse
+        publieLe: 2017-10-19
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Ministre de l'Intérieur
+    detail: Il est nommé dans le gouvernement de Michel Barnier, le 21 septembre 2024. Il garde ce poste dans le gouvernement de François Bayrou, puis dans le premier gouvernement de Sébastien Lecornu. Il quitte le ministère le 13 octobre 2025.
+    date: Septembre 2024 à octobre 2025
+    sources:
+      - titre: "Gouvernement Barnier : Bruno Retailleau, chef des sénateurs LR, nommé ministre de l'Intérieur"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/gouvernement-barnier-bruno-retailleau-chef-des-senateurs-lr-nomme-ministre-de-linterieur-4268813
+        type: presse
+        publieLe: 2024-09-21
+        consulteLe: 2026-12-24
+      - titre: La biographie et le CV de Bruno Retailleau
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-bruno-retailleau
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "« J'ai beaucoup aimé cette maison » : l'émotion de Bruno Retailleau à son départ du ministère de l'Intérieur"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/777539
+        type: presse
+        publieLe: 2025-10-13
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Élu président des Républicains
+    detail: Il obtient 74,3 % des voix des adhérents face à Laurent Wauquiez.
+    date: 18 mai 2025
+    sources:
+      - titre: "Présidence des Républicains : Bruno Retailleau s'impose largement face à Laurent Wauquiez"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidence-des-republicains-bruno-retailleau-s-impose-largement-face-a-laurent-wauquiez
+        type: presse
+        publieLe: 2025-05-18
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Annonce de sa candidature à l'élection présidentielle
+    date: 12 février 2026
+    sources:
+      - titre: "« Je serai le Président de l'ordre, de la justice et de la fierté française » : Bruno Retailleau se déclare candidat à la présidentielle de 2027"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/je-suis-pret-bruno-retailleau-se-declare-candidat-a-lelection-presidentielle-2027
+        type: presse
+        publieLe: 2026-02-12
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Désigné candidat par les adhérents des Républicains
+    detail: Il obtient 73,8 % des suffrages.
+    date: 19 avril 2026
+    sources:
+      - titre: "Présidentielle : les adhérents LR désignent Bruno Retailleau comme candidat"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-bruno-retailleau-designe-candidat-par-les-adherents-lr
+        type: presse
+        publieLe: 2026-04-19
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+votes:
+  - texte: Projet de loi de financement rectificative de la sécurité sociale pour 2023, qui porte la réforme des retraites (texte de la commission mixte paritaire)
+    date: 2023-03-16
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2022/scr2022-251.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi « contrôler l'immigration, améliorer l'intégration » (texte de la commission mixte paritaire)
+    date: 2023-12-19
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2023/scr2023-109.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Projet de loi constitutionnelle relatif à la liberté de recourir à l'interruption volontaire de grossesse
+    date: 2024-02-28
+    chambre: senat
+    vote: contre
+    voteDuGroupe: partage
+    scrutin: https://www.senat.fr/scrutin-public/2023/scr2023-136.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Déclaration du Gouvernement sur l'accord de sécurité franco-ukrainien et la situation en Ukraine
+    date: 2024-03-13
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2023/scr2023-155.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - texte: Motion pour rejeter sans l'examiner la proposition de loi relative au droit à l'aide à mourir (question préalable, nouvelle lecture)
+    date: 2026-07-07
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2025/scr2025-328.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+changements:
+  - sujet: Participation de LR à un gouvernement avec le camp présidentiel
+    avant:
+      annee: 2022
+      position: "Emmanuel Macron souhaite une « alliance » avec LR. Bruno Retailleau répond qu'il n'a pas l'ambition de « faire de LR la énième composante de la Macronie » et ajoute : « Nous ne sommes pas Macron compatibles »."
+      source:
+        titre: "Macron souhaite une « alliance » avec LR : « Ça fait des mois et des mois qu'il fait la danse du ventre », pointe Bruno Retailleau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/macron-souhaite-une-alliance-avec-lr-ca-fait-des-mois-et-des-mois-qu-il-fait-la
+        type: presse
+        publieLe: 2022-10-27
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2024
+      position: Il devient ministre de l'Intérieur dans le gouvernement de Michel Barnier, qui réunit des membres de LR et des partis de l'ex-majorité présidentielle.
+      source:
+        titre: "Gouvernement Barnier : un virage à droite et une place importante réservée aux parlementaires"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/gouvernement-barnier-un-virage-a-droite-et-une-place-de-choix-reservee-aux-parlementaires
+        type: presse
+        publieLe: 2024-09-21
+        consulteLe: 2026-12-24
+    explication: En juillet 2025, dans Valeurs actuelles, il a dit que sa présence n'était « en aucun cas » une adhésion au macronisme, mais « un refus de céder un pouce de terrain à la gauche mélenchoniste ».
+    sourceExplication:
+      titre: Bruno Retailleau dénonce « l'impuissance du macronisme » et impose un rapport de force à Emmanuel Macron
+      editeur: Europe 1
+      url: https://www.europe1.fr/node/765068
+      type: presse
+      consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - sujet: Âge de départ à la retraite
+    avant:
+      annee: 2023
+      position: Il soutient un report de l'âge légal à 64 ans et l'accélération de la réforme Touraine, qui allonge la durée de cotisation.
+      source:
+        titre: "Retraites : « Le point d'atterrissage sera la position sénatoriale du départ à 64 ans », selon Bruno Retailleau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/retraites-le-point-d-atterrissage-sera-la-position-senatoriale-du-depart-a-64
+        type: presse
+        publieLe: 2023-01-05
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2026
+      position: Il propose un âge minimal de départ à 63 ans, avec une décote, et un taux plein à 65 ans, lié ensuite à l'espérance de vie. Il ajoute une part de capitalisation pour les jeunes.
+      source:
+        titre: "Retraites : Bruno Retailleau veut un âge minimal de départ à 63 ans et un taux plein à 65 ans"
+        editeur: LCP
+        url: https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65
+        type: presse
+        publieLe: 2026-09-23
+        consulteLe: 2026-12-24
+    explication: Il dit vouloir « sauver la retraite par répartition ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+affaires: []
+resultats:
+  - scrutin: Élections régionales, Pays de la Loire (tête de liste)
+    annee: 2015
+    tour: "1"
+    score: 33.49
+    sources:
+      - titre: Carte des élections régionales 2015, 1er tour
+        editeur: CartesFrance
+        url: https://www.cartesfrance.fr/geographie/cartes-elections/carte-elections-regionales-2015-premier-tour.html
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections régionales, Pays de la Loire (tête de liste)
+    annee: 2015
+    tour: "2"
+    score: 42.7
+    sources:
+      - titre: Carte des élections régionales 2015, 2e tour
+        editeur: CartesFrance
+        url: https://www.cartesfrance.fr/geographie/cartes-elections/carte-elections-regionales-2015-deuxieme-tour.html
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Régionales 2015 : Pays de la Loire, la région bascule à droite"
+        editeur: Ipsos
+        url: https://www.ipsos.com/fr-fr/node/248961
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections sénatoriales, Vendée (tête de liste)
+    annee: 2020
+    tour: "1"
+    score: 70.77
+    sources:
+      - titre: "Sénatoriales en Vendée : la victoire de Bruno Retailleau renforce l'ancrage de la droite auprès des élus locaux"
+        editeur: Parlons Politique
+        url: https://www.parlons-politique.fr/actualite-nationale/senatoriales-en-vendee-la-victoire-de-bruno-retailleau-renforce-lancrage-de-la-droite-aupres-des-elus-locaux_27941/
+        type: presse
+        consulteLe: 2026-12-24
+      - titre: "Élections sénatoriales : la Macronie se rassure, les écolos forment un groupe"
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/166969
+        type: presse
+        publieLe: 2020-09-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - scrutin: Élections sénatoriales, Vendée (tête de liste)
+    annee: 2026
+    tour: "1"
+    score: 62.48
+    sources:
+      - titre: "Élections sénatoriales 2026 : résultats, Vendée (85)"
+        editeur: Ministère de l'Intérieur
+        url: https://www.resultats-elections.interieur.gouv.fr/Senatoriales2026/ensemble_geographique/52/85/index.html
+        type: primaire
+        publieLe: 2026-09-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+patrimoine:
+  - titre: Déclaration d'intérêts et d'activités de sénateur
+    detail: La HATVP indique que la déclaration est déposée et que sa publication est à venir.
+    sources:
+      - titre: Fiche Bruno Retailleau
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/retailleau-bruno
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Déclaration de situation patrimoniale de sénateur
+    detail: La HATVP indique que la déclaration est déposée et que sa publication en préfecture est à venir.
+    sources:
+      - titre: Fiche Bruno Retailleau
+        editeur: HATVP
+        url: https://www.hatvp.fr/pages_nominatives/retailleau-bruno
+        type: primaire
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+equipe:
+  - titre: Franck Robine, directeur de campagne
+    detail: Il a dirigé son cabinet au ministère de l'Intérieur.
+    date: Septembre 2026
+    sources:
+      - titre: Prêts bancaires, parrainages, locaux de campagne... La campagne présidentielle de Bruno Retailleau s'accélère en coulisses
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/prets-bancaires-parrainages-locaux-de-campagne-la-campagne-presidentielle-de-bruno-retailleau-saccelere-en-coulisses-1067510
+        type: presse
+        publieLe: 2026-09-10
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: Othman Nasrou, coordinateur des porte-parole
+    detail: Il est secrétaire général des Républicains. L'équipe de porte-parole compte notamment les sénatrices Agnès Evren et Laurence Garnier.
+    date: 8 septembre 2026
+    sources:
+      - titre: "Présidentielle : qui sont les porte-parole de Bruno Retailleau ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-qui-sont-les-porte-parole-de-bruno-retailleau
+        type: presse
+        publieLe: 2026-09-08
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+textes:
+  - titre: Refondation
+    detail: Éditions de l'Observatoire.
+    date: Mars 2019
+    sources:
+      - titre: Refondation
+        editeur: Leslibraires.fr
+        url: https://www.leslibraires.fr/livre/9791032906286
+        type: presse
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - titre: De combats et d'espoir
+    detail: Éditions de l'Observatoire. Le livre est composé de lettres adressées à 18 destinataires.
+    date: Présenté en octobre 2026
+    sources:
+      - titre: "Bruno Retailleau : sécurité et présidentielle"
+        editeur: RCF
+        url: https://www.rcf.fr/articles/actualite/bruno-retailleau
+        type: presse
+        publieLe: 2026-10-27
+        consulteLe: 2026-12-24
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+statut: relu
+portrait:
+  fichier: retailleau.svg
+  auteurPhoto: Frédéric Sierakowski, © European Union, 2024
+  licence: Attribution (Conseil de l’Union européenne)
+  urlPhoto: https://commons.wikimedia.org/wiki/File:Bruno_RETAILLEAU_(Minister_for_the_Interior,_France).jpg
+  methode: script
+relecture:
+  par: agents IA
+  le: 2026-12-24
