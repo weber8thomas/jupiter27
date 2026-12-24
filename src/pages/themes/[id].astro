@@ -21,15 +21,15 @@ const positions = await lirePositions();
 <Page titre={theme.nom} description={`${theme.nom} : ce que propose chaque candidat à la présidentielle 2027, point par point, avec les sources.`}>
   <section class="flex flex-col gap-5">
     <h1 class="font-titre text-[clamp(2.8rem,7.4vw,5.6rem)] leading-[0.92] font-extrabold tracking-tight">{theme.nom}</h1>
-    <nav aria-label="Questions du thème" class="font-titre flex flex-wrap gap-2 text-base font-semibold">
-      {theme.points.map((p) => <a href={`#${p.id}`} class="border-bleu bg-carte flex min-h-11 items-center border-2 px-3.5 leading-tight no-underline">{typo(p.titre)}</a>)}
-    </nav>
   </section>
+  <nav aria-label="Questions du thème" class="ruban ruban-fixe font-titre -mt-5 text-base md:flex md:flex-wrap md:gap-2 font-semibold">
+    {theme.points.map((p) => <a href={`#${p.id}`} class="border-bleu bg-carte flex min-h-11 items-center border-2 px-3.5 leading-tight no-underline">{typo(p.titre)}</a>)}
+  </nav>
 
   {
     theme.points.map((p) => {
       const cle = `${theme.id}/${p.id}`;
-      const { reponses, vides } = groupes(positions, cle, candidats);
+      const { reponses, vides, attente } = groupes(positions, cle, candidats);
       return (
         <section id={p.id} class="rubrique !gap-7">
           <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
@@ -66,11 +66,11 @@ const positions = await lirePositions();
               </ul>
             </div>
           ))}
-          {vides.length > 0 && (
+          {([['Rien trouvé à ce stade', vides], ['Pas encore relu', attente]] as const).map(([titre, qui]) => qui.length > 0 && (
             <p class="text-encre-douce lg:pl-[15rem]">
-              Rien trouvé à ce stade : {vides.map((c) => `${c.prenom} ${c.nom}`).join(', ')}.
+              {titre} : {qui.map((c) => `${c.prenom} ${c.nom}`).join(', ')}.
             </p>
-          )}
+          ))}
         </section>
       );
     })

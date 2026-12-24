@@ -7,7 +7,9 @@ description: Remplit ou met à jour les positions des candidats sur les six poin
 
 Usage : `/remplir-theme <thème>`, par exemple `/remplir-theme logement`.
 
-Une case vide vaut mieux qu'une case douteuse. Le site affiche « Pas de position publiée » : ce n'est pas un reproche, c'est une information.
+Une case vide vaut mieux qu'une case douteuse. Le site affiche « Rien trouvé à ce stade » : ce n'est pas un reproche, c'est une information.
+
+Travaille dans le dossier de brouillons, jamais dans `src/content/` : le dépôt est public. `pnpm relecture:recuperer` le recrée à partir de la page privée de relecture (voir le README).
 
 ## La question
 
@@ -29,7 +31,7 @@ Elle est neutre et finit par « ? ». Pas de « enfin », « trop », « vraimen
 Relis chaque case comme le ferait l'équipe du candidat, puis une équipe adverse. Si l'une des deux peut dire « c'est déformé », corrige ou vide la case.
 
 ```bash
-pnpm contenu && pnpm citations
+pnpm contenu <dossier> && pnpm citations <dossier>
 ```
 
-Tout reste en `statut: a_relire` jusqu'à la relecture d'une personne.
+Tout reste en `statut: a_relire`. Refais ensuite la page (`pnpm relecture:preparer <dossier> <page>`) et mets à jour la page privée, sans toucher à sa base. Les cases modifiées y redeviennent à relire ; les autres gardent leur décision.

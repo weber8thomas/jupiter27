@@ -1,35 +1,114 @@
 ---
+import Echiquier from '../components/Echiquier.astro';
+import Interview from '../components/Interview.astro';
 import Portrait from '../components/Portrait.astro';
 import Silhouette from '../components/Silhouette.astro';
 import Source from '../components/Source.astro';
 import Titre from '../components/Titre.astro';
 import Verdict from '../components/Verdict.astro';
 import Page from '../layouts/Page.astro';
+import { faceAFace, questions, rang } from '../lib/accueil';
 import { ECHEANCES, joursAvantVote } from '../lib/calendrier';
-import { casePubliee, lireCandidats, lirePositions, lireThemes, lireVerifications } from '../lib/contenu';
-import { duels } from '../lib/duels';
+import { casePubliee, groupes, lireCandidats, lireInterviews, lirePositions, lireThemes, lireVerifications } from '../lib/contenu';
 import { BLOCS } from '../lib/echiquier';
-import { dateCourte, dateLongue, typo } from '../lib/texte';
+import { dateCourte, soude, typo } from '../lib/texte';
 
 const maintenant = new Date();
 const vote = joursAvantVote(maintenant);
-const aujourdhui = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'full', timeZone: 'Europe/Paris' }).format(maintenant);
+const jour = rang(maintenant);
 const candidats = await lireCandidats();
 const themes = await lireThemes();
 const positions = await lirePositions();
-const [une, ...suite] = await lireVerifications();
-const autres = suite.filter((v) => v.date === une?.date).slice(0, 4);
-const faces = duels(themes, positions, candidats);
-const auteur = une && candidats.find((c) => c.id === une.candidat);
+const liste = questions(themes, candidats, (cle, id) => Boolean(casePubliee(positions, cle, id)));
+const enTete = liste.length ? jour % liste.length : 0;
+const duel = liste.length ? faceAFace(candidats, jour) : undefined;
+const verifications = (await lireVerifications()).slice(0, 5);
+const interviews = (await lireInterviews()).slice(0, 4);
 ---
 
 <Page une titre="Le Carnet 27" description="Présidentielle 2027 : comparer les programmes et vérifier les propos des candidats.">
-  <p slot="date" class="font-titre py-2.5 text-base font-bold first-letter:uppercase">
-    {aujourdhui}.{vote && ` ${vote.tour === 1 ? 'Premier' : 'Second'} tour dans ${vote.jours} jours.`}
-  </p>
+  {
+    vote && (
+      <p slot="date" class="font-titre text-base leading-tight font-bold md:order-last md:basis-full md:pb-1">
+        {vote.tour === 1 ? 'Premier' : 'Second'} tour dans {vote.jours} jours
+      </p>
+    )
+  }
 
   {
-    !une && (
+    liste.length > 0 ? (
+      <section data-questions class="-mt-8 flex flex-col md:-mt-10">
+        <div class="pleine-largeur text-carte flex flex-wrap items-center justify-between gap-x-8 gap-y-3 pt-5 [--aplat:var(--color-bleu)] md:pt-8">
+          <h1 class="font-titre text-xl leading-tight font-bold md:text-2xl">Qui propose quoi ?</h1>
+          <div class="font-titre flex min-w-0 flex-[1_1_18rem] gap-2 md:max-w-md">
+            <label class="min-w-0 flex-1">
+              <span class="sr-only">Choisir un thème</span>
+              <select data-choisir class="border-carte text-carte bg-bleu h-12 w-full border-2 px-3 text-lg font-bold">
+                {liste.map(({ theme }, i) => (
+                  <option value={theme.id} selected={i === enTete}>
+                    {theme.nom}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <button type="button" data-suivante class="bg-carte text-bleu hover:bg-papier min-h-12 flex-none cursor-pointer px-4 text-lg font-bold">
+              Suivante
+            </button>
+          </div>
+        </div>
+        {liste.map(({ theme, point }, i) => {
+          const cle = `${theme.id}/${point.id}`;
+          const { reponses, vides, attente } = groupes(positions, cle, candidats);
+          const rangs = [...reponses.map((r) => ({ ...r, muet: false })), { titre: 'Rien trouvé à ce stade', qui: vides, muet: true }, { titre: 'Pas encore relu', qui: attente, muet: true }].filter((r) => r.qui.length);
+          return (
+            <article data-question={theme.id} hidden={i !== enTete} class="flex flex-col">
+              <h2 class="pleine-largeur text-carte font-titre -mt-px pt-4 pb-6 text-[clamp(2rem,5.4vw,4rem)] leading-[1.02] font-extrabold tracking-tight text-balance [--aplat:var(--color-bleu)] md:pt-7 md:pb-8">{soude(typo(point.question))}</h2>
+              <div class="bord-trame -mt-px [--aplat:var(--color-bleu)]" aria-hidden="true" />
+              <p class="text-encre-douce pt-1 pb-3">Touchez un visage pour lire sa réponse.</p>
+              <div class="flex flex-col gap-x-5 gap-y-5 md:flex-row md:flex-wrap">
+                {rangs.map(({ titre, qui, muet }) => (
+                  <section data-groupe-reponse class="border-bleu flex min-w-0 flex-col gap-3 border-t-3 pt-2.5 md:min-w-28" style={`flex:${qui.length} 1 ${qui.length * 4.9}rem`}>
+                    <h3 class:list={['font-titre text-[1.3rem] leading-tight font-bold md:min-h-[4.6em] md:text-[1.15rem]', muet && 'text-encre-douce']}>{typo(titre)}</h3>
+                    <ul class="grid grid-cols-4 gap-x-2 gap-y-3 min-[480px]:grid-cols-6 md:flex md:flex-wrap md:gap-x-0.5">
+                      {qui.map((c) => (
+                        <li class="min-w-0 md:w-[4.75rem]">
+                          <button type="button" data-visage aria-expanded="false" aria-controls={`r-${theme.id}-${c.id}`} class="group flex w-full cursor-pointer flex-col items-stretch text-center">
+                            <Portrait candidat={c} class="mx-auto w-full max-w-24" />
+                            <span class="font-titre group-aria-expanded:bg-bleu group-aria-expanded:text-carte flex min-h-9 items-center justify-center text-[clamp(0.76rem,3.2vw,0.9rem)] md:text-[0.82rem] leading-[1.1] font-bold group-hover:underline">{c.nom}</span>
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                    {qui.map((c) => {
+                      const r = casePubliee(positions, cle, c.id);
+                      return (
+                        <div id={`r-${theme.id}-${c.id}`} data-bulle hidden class="bulle scroll-mb-24 flex flex-col gap-1">
+                          <a href={`/candidats/${c.id}`} class="text-encre font-titre self-start text-xl leading-tight font-extrabold no-underline hover:underline">
+                            {c.prenom} {c.nom}
+                          </a>
+                          {r ? (
+                            <>
+                              <p class="text-xl leading-snug">{typo(r.resume)}</p>
+                              <Source source={r.sources[0]!} bref />
+                            </>
+                          ) : (
+                            <p>{titre}.</p>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </section>
+                ))}
+              </div>
+              <div data-bulles />
+              <a href={`/themes/${theme.id}#${point.id}`} class="font-titre mt-5 self-start py-1 font-bold">
+                {typo(`Les 6 questions « ${theme.nom} »`)}
+              </a>
+            </article>
+          );
+        })}
+      </section>
+    ) : (
       <section class="flex max-w-2xl flex-col gap-4">
         <h1 class="font-titre text-[clamp(2.4rem,5vw,4rem)] leading-none font-extrabold tracking-tight">{candidats.length ? 'Comparer avant de choisir' : 'Site en préparation'}</h1>
         <p class="text-xl">Comparer les programmes point par point, et vérifier les propos des candidats, sources à l’appui.</p>
@@ -38,39 +117,63 @@ const auteur = une && candidats.find((c) => c.id === une.candidat);
   }
 
   {
-    une && (
-      <section class="flex flex-wrap items-center gap-x-12 gap-y-7">
-        <div class="flex min-w-0 flex-[3_1_30rem] flex-col items-start gap-5">
-          <p class="text-[2.5rem]">
-            <Verdict verdict={une.verdict} />
-          </p>
-          <h1 class="font-titre text-[clamp(2.1rem,4.6vw,3.9rem)] leading-[1.02] font-extrabold tracking-tight text-balance">{typo(`« ${une.citation} »`)}</h1>
-          <p class="text-encre-douce">
-            {[une.auteur, une.media, dateLongue(une.dit)].filter(Boolean).join(', ')}
-          </p>
-          <p class="max-w-[34em] text-[1.35rem] leading-normal">{typo(une.resume)}</p>
-          <a href={`/verifications/${une.id}`} class="bouton bouton-plein">Lire la vérification</a>
+    duel && (
+      <section data-duel class="rubrique">
+        <Titre>Face à face</Titre>
+        <div class="grid grid-cols-2">
+          {duel.map((choisi, i) => (
+            <div data-cote class:list={['border-bleu flex min-w-0 flex-col border-3', i === 1 && '-ml-[3px]']}>
+              <div class="trame-ciel flex flex-1 items-end justify-center overflow-hidden px-3 pt-4">
+                {candidats.map((c) => (
+                  <div data-portrait={c.id} hidden={c !== choisi} class="w-full max-w-60">
+                    <Portrait candidat={c} class="w-full" />
+                  </div>
+                ))}
+              </div>
+              <label class="font-titre border-bleu border-t-3">
+                <span class="sr-only">{i ? 'Second candidat' : 'Premier candidat'}</span>
+                <select class="bg-carte text-encre h-14 w-full px-2 text-[clamp(1rem,4.4vw,1.5rem)] font-extrabold tracking-tight sm:px-4">
+                  {candidats.map((c) => (
+                    <option value={c.id} selected={c === choisi}>
+                      {c.nom}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </div>
+          ))}
         </div>
-        {auteur && <Portrait candidat={auteur} taille="grand" class="mx-auto w-full max-w-[23rem] flex-[2_1_18rem]" />}
+        <a data-aller href="/comparer" class="bouton bouton-plein text-xl">Comparer leurs programmes</a>
       </section>
     )
   }
 
   <section class="rubrique">
-    <Titre suite={candidats.length ? { href: '/candidats', texte: 'Toutes les fiches' } : undefined}>{candidats.length === 12 ? 'Douze candidats, deux encres' : "Deux encres pour l’échiquier"}</Titre>
-    <p class="-mt-2">Plus de rouge, plus à gauche. Plus de bleu, plus à droite.</p>
+    <Titre suite={candidats.length ? { href: '/candidats', texte: 'Toutes les fiches' } : undefined}>De gauche à droite</Titre>
     {
       candidats.length ? (
-        <ul class="grid grid-cols-3 gap-x-2 gap-y-5 min-[480px]:grid-cols-4 md:grid-cols-6 xl:grid-cols-12">
-          {candidats.map((c) => (
-            <li>
-              <a href={`/candidats/${c.id}`} class="text-encre font-titre flex flex-col gap-2 text-center text-[0.95rem] leading-tight font-bold no-underline hover:underline">
-                <Portrait candidat={c} class="w-full" />
-                {c.nom}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <div>
+          <div class="grid grid-cols-5 items-end">
+            {BLOCS.map((bloc) => (
+              <ul class="flex min-w-0 flex-col items-center justify-end gap-x-1 gap-y-2 px-0.5 md:flex-row md:flex-wrap-reverse md:justify-center">
+                {candidats
+                  .filter((c) => c.echiquier.bloc === bloc)
+                  .map((c) => (
+                    <li class="w-full max-w-24 min-w-0 md:w-24">
+                      <a href={`/candidats/${c.id}`} class="text-encre font-titre flex flex-col text-center text-[clamp(0.66rem,2.9vw,0.95rem)] leading-tight font-bold no-underline hover:underline">
+                        <span class="pb-0.5">{c.nom}</span>
+                        <Portrait candidat={c} class="w-full" />
+                      </a>
+                    </li>
+                  ))}
+              </ul>
+            ))}
+          </div>
+          <Echiquier />
+          <p class="text-encre-douce pt-3 text-base">
+            Blocs du ministère de l’Intérieur, parfois contestés. <a href="/methode">Comment nous classons</a>
+          </p>
+        </div>
       ) : (
         <div class="flex max-w-xl gap-3">
           {BLOCS.map((bloc) => (
@@ -82,58 +185,53 @@ const auteur = une && candidats.find((c) => c.id === une.candidat);
   </section>
 
   {
-    (autres.length > 0 || faces.length > 0) && (
-      <div class="flex flex-wrap gap-x-12 gap-y-10">
-        {autres.length > 0 && (
-          <section class="rubrique min-w-0 flex-[3_1_30rem] !gap-2">
-            <Titre suite={{ href: '/verifications', texte: 'Toutes les vérifications' }}>Aussi vérifié</Titre>
-            <ul>
-              {autres.map((v) => (
-                <li class="border-filet border-b-2">
-                  <a href={`/verifications/${v.id}`} class="group text-encre flex flex-wrap gap-x-6 gap-y-2 py-4 no-underline">
-                    <span class="w-48 text-[1.15rem]">
-                      <Verdict verdict={v.verdict} />
+    verifications.length > 0 && (
+      <section class="rubrique">
+        <Titre suite={{ href: '/verifications', texte: 'Toutes les phrases vérifiées' }}>Vrai ou faux ?</Titre>
+        <ul class="rang-glissant" tabindex="0" aria-label="Dernières phrases vérifiées">
+          {verifications.map((v) => {
+            const c = candidats.find((x) => x.id === v.candidat);
+            return (
+              <li>
+                <a href={`/verifications/${v.id}`} class="border-bleu bg-carte text-encre hover:text-encre group flex h-full flex-col gap-3 border-2 p-4 pb-0 no-underline">
+                  <span class="text-[1.35rem]">
+                    <Verdict verdict={v.verdict} />
+                  </span>
+                  <span class="text-[1.2rem] leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
+                  <span class="mt-auto flex items-end justify-between gap-3">
+                    <span class="font-titre pb-4 text-base leading-tight">
+                      <strong class="block">{v.auteur}</strong>
+                      {[v.media, dateCourte(v.dit)].filter(Boolean).join(', ')}
                     </span>
-                    <span class="flex min-w-0 flex-[1_1_18rem] flex-col gap-1">
-                      <span class="text-[1.35rem] leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                      <span class="text-encre-douce text-base">{[v.auteur, v.media, dateCourte(v.dit)].filter(Boolean).join(', ')}</span>
-                    </span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-        {faces.length > 0 && (
-          <section class="rubrique min-w-0 flex-[2_1_20rem]">
-            {faces.map(({ theme, point, camps }, i) => (
-              <div data-face hidden={i > 0} class="flex flex-col gap-5">
-                <Titre>{typo(point.titre)}</Titre>
-                <p class="-mt-2">{typo(point.question)}</p>
-                <div class="grid grid-cols-2 gap-5">
-                  {camps.map((c) => {
-                    const p = casePubliee(positions, `${theme.id}/${point.id}`, c.id)!;
-                    return (
-                      <div class="flex min-w-0 flex-col gap-2">
-                        <Portrait candidat={c} class="w-28" />
-                        <a href={`/candidats/${c.id}`} class="text-encre font-titre text-xl leading-tight font-bold no-underline hover:underline">{c.nom}</a>
-                        <p class="leading-snug">{typo(p.resume)}</p>
-                        <Source source={p.sources[0]!} bref />
-                      </div>
-                    );
-                  })}
-                </div>
-                <a href={`/themes/${theme.id}#${point.id}`} class="bouton self-start">Toutes les réponses</a>
-              </div>
-            ))}
-            {faces.length > 1 && (
-              <button type="button" data-suivant class="bouton bouton-plein self-start">
-                Un autre sujet
-              </button>
-            )}
-          </section>
-        )}
-      </div>
+                    {c && <Portrait candidat={c} class="w-20 flex-none" />}
+                  </span>
+                </a>
+              </li>
+            );
+          })}
+          <li>
+            <a href="/methode" class="bg-bleu text-carte hover:text-carte hover:bg-encre font-titre flex h-full flex-col justify-between gap-6 p-5 no-underline">
+              <span class="text-[1.7rem] leading-[1.05] font-extrabold tracking-tight">Deux sources au moins, deux analyses séparées</span>
+              <span class="font-bold underline underline-offset-4">Comment nous vérifions</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    interviews.length > 0 && (
+      <section class="rubrique">
+        <Titre suite={{ href: '/interviews', texte: 'Toutes les interviews' }}>Dernières interviews</Titre>
+        <ul class="grid gap-x-8 gap-y-4 lg:grid-cols-2">
+          {interviews.map((i) => (
+            <li>
+              <Interview interview={i} candidat={candidats.find((c) => c.id === i.candidat)} titre="h3" />
+            </li>
+          ))}
+        </ul>
+      </section>
     )
   }
 
@@ -141,12 +239,11 @@ const auteur = une && candidats.find((c) => c.id === une.candidat);
     themes.length > 0 && (
       <section class="rubrique">
         <Titre suite={{ href: '/themes', texte: 'Chercher une question' }}>Par thème</Titre>
-        <ul class="border-bleu grid border-2 sm:grid-cols-2 lg:grid-cols-3">
+        <ul class="font-titre grid grid-cols-2 gap-2 md:grid-cols-3 lg:grid-cols-5">
           {themes.map((t) => (
-            <li class="outline-bleu outline-1">
-              <a href={`/themes/${t.id}`} class="bg-carte hover:bg-bleu hover:text-carte flex h-full flex-col gap-1 p-5 no-underline">
-                <strong class="font-titre text-2xl leading-tight">{t.nom}</strong>
-                <span class="text-base leading-snug">{t.points.slice(0, 3).map((p) => p.titre).join(', ')}…</span>
+            <li>
+              <a href={`/themes/${t.id}`} class="border-bleu bg-carte hover:bg-bleu hover:text-carte flex h-full min-h-14 items-center border-2 px-3 py-2 text-[1.05rem] leading-tight font-bold no-underline">
+                {t.nom}
               </a>
             </li>
           ))}

@@ -9,6 +9,9 @@ export const typo = (texte: string) =>
     .replace(/(\d) (milliards?|millions?|euros|ans|mois|heures|points?)(?!\p{L})/gu, '$1\u00a0$2')
     .replace(/(?<!\d)(\d{1,2}(?:er)?) (?=(?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)(?!\p{L}))/gu, '$1\u00a0');
 
+/** Pour un grand titre : « doit-on » reste sur la même ligne. À part de `typo`, car le signe invisible gênerait la recherche. */
+export const soude = (texte: string) => texte.replace(/(?<=\p{L}-)(?=(?:je|tu|ils?|elles?|on|nous|vous|ce)(?!\p{L})|t-(?:il|elle|on))/gu, '\u2060');
+
 const format = (options: Intl.DateTimeFormatOptions) => {
   const f = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', ...options });
   return (jour: string) => typo(f.format(new Date(`${jour}T00:00:00Z`)).replace(/^1 /, '1er '));

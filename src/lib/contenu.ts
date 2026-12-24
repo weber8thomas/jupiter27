@@ -59,14 +59,19 @@ export const casePubliee = (positions: Positions, point: string, candidat: strin
   return c?.etat === 'publiee' ? c : undefined;
 };
 
-/** Les réponses d'un point, rangées par groupe. L'ordre suit celui des candidats, de gauche à droite. */
+/**
+ * Les réponses d'un point, rangées par groupe. L'ordre suit celui des candidats, de gauche à droite.
+ * `vides` : on a cherché sans rien trouver. `attente` : la case n'est pas encore relue. Ne jamais
+ * confondre les deux : dire « rien trouvé » d'une réponse en attente serait faux.
+ */
 export function groupes(positions: Positions, point: string, candidats: FicheCandidat[]) {
   const sortie = new Map<string, FicheCandidat[]>();
   const vides: FicheCandidat[] = [];
+  const attente: FicheCandidat[] = [];
   for (const candidat of candidats) {
     const c = casePubliee(positions, point, candidat.id);
-    if (!c) vides.push(candidat);
+    if (!c) (positions.get(point)?.has(candidat.id) ? vides : attente).push(candidat);
     else sortie.set(c.groupe, [...(sortie.get(c.groupe) ?? []), candidat]);
   }
-  return { reponses: [...sortie].map(([titre, qui]) => ({ titre, qui })), vides };
+  return { reponses: [...sortie].map(([titre, qui]) => ({ titre, qui })), vides, attente };
 }

@@ -12,7 +12,11 @@ function afficher() {
   for (const b of document.querySelectorAll<HTMLElement>('[data-carnet]')) b.setAttribute('aria-pressed', String(ids.includes(b.dataset['carnet']!)));
   barre.hidden = !utile || ids.length === 0;
   barre.querySelector('[data-noms]')!.textContent = ids.length < 2 ? `${ids.length} candidat, ajoutez-en un autre pour comparer` : `${ids.length} candidats`;
-  barre.querySelector<HTMLAnchorElement>('[data-comparer]')!.href = lien(`comparer#${['choix', ...ids].join('--')}`);
+  // Sur téléphone, la barre laisse la place au menu : l'onglet Comparer porte alors le compte et la sélection.
+  for (const a of document.querySelectorAll<HTMLAnchorElement>('[data-comparer]')) a.href = lien(ids.length ? `comparer#${['choix', ...ids].join('--')}` : 'comparer');
+  const badge = document.querySelector<HTMLElement>('[data-badge]')!;
+  badge.hidden = ids.length === 0;
+  badge.textContent = String(ids.length);
 }
 
 document.addEventListener('click', (e) => {
@@ -47,8 +51,10 @@ if (onglets) {
     const actif = liens.some((l) => l.hash === `#${voulu}`) ? voulu : liens[0]!.hash.slice(1);
     for (const l of liens) {
       const ici = l.hash === `#${actif}`;
-      if (ici) l.setAttribute('aria-current', 'true');
-      else l.removeAttribute('aria-current');
+      if (ici) {
+        l.setAttribute('aria-current', 'true');
+        onglets.scrollTo({ left: l.offsetLeft - onglets.clientWidth / 2 + l.clientWidth / 2 });
+      } else l.removeAttribute('aria-current');
       document.getElementById(l.hash.slice(1))!.hidden = !ici;
     }
   };
@@ -58,24 +64,69 @@ if (onglets) {
     e.preventDefault();
     history.replaceState(null, '', l.hash);
     montrer();
+    // Le ruban collé en haut : on remonte au début de la rubrique choisie.
+    const debut = onglets.parentElement!.getBoundingClientRect().top;
+    if (debut < 0) scrollBy({ top: debut, behavior: 'instant' });
   });
   addEventListener('hashchange', montrer);
   montrer();
 }
 
-/* Un désaccord à la fois sur l'accueil. */
-const faces = [...document.querySelectorAll<HTMLElement>('[data-face]')];
-document.querySelector('[data-suivant]')?.addEventListener('click', () => {
-  const i = faces.findIndex((f) => !f.hidden);
-  faces.forEach((f, k) => (f.hidden = k !== (i + 1) % faces.length));
-});
+/* Accueil : une question à la fois, et la réponse de la personne touchée. */
+const zone = document.querySelector<HTMLElement>('[data-questions]');
+if (zone) {
+  const cartes = [...zone.querySelectorAll<HTMLElement>('[data-question]')];
+  const choix = zone.querySelector<HTMLSelectElement>('[data-choisir]')!;
+  const montrer = (id: string) => {
+    for (const c of cartes) c.hidden = c.dataset['question'] !== id;
+    choix.value = id;
+  };
+  choix.addEventListener('change', () => montrer(choix.value));
+  zone.querySelector('[data-suivante]')!.addEventListener('click', () => {
+    const i = cartes.findIndex((c) => !c.hidden);
+    montrer(cartes[(i + 1) % cartes.length]!.dataset['question']!);
+  });
+  zone.addEventListener('click', (e) => {
+    const visage = (e.target as Element).closest<HTMLElement>('[data-visage]');
+    if (!visage) return;
+    const carte = visage.closest<HTMLElement>('[data-question]')!;
+    const ouvrir = visage.getAttribute('aria-expanded') !== 'true';
+    for (const v of carte.querySelectorAll('[data-visage]')) v.setAttribute('aria-expanded', String(ouvrir && v === visage));
+    for (const b of carte.querySelectorAll<HTMLElement>('[data-bulle]')) b.hidden = true;
+    if (!ouvrir) return;
+    const bulle = document.getElementById(visage.getAttribute('aria-controls')!)!;
+    // Sur téléphone, la bulle sort juste sous le visage. Plus large, elle prend toute la ligne du bas.
+    const large = matchMedia('(width >= 48rem)').matches;
+    (large ? carte.querySelector('[data-bulles]')! : visage.closest('[data-groupe-reponse]')!).append(bulle);
+    bulle.hidden = false;
+    const [v, b] = [visage.getBoundingClientRect(), bulle.getBoundingClientRect()];
+    bulle.style.setProperty('--x', `${v.left + v.width / 2 - b.left}px`);
+    bulle.classList.toggle('sans-pointe', b.top - v.bottom > 120);
+    bulle.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  });
+}
+
+/* Accueil : le face-à-face. Une même personne ne peut pas être des deux côtés. */
+const duel = document.querySelector<HTMLElement>('[data-duel]');
+if (duel) {
+  const cotes = [...duel.querySelectorAll<HTMLSelectElement>('select')];
+  const accorder = () => {
+    cotes.forEach((s, i) => {
+      for (const o of s.options) o.disabled = o.value === cotes[1 - i]!.value;
+      for (const v of s.closest('[data-cote]')!.querySelectorAll<HTMLElement>('[data-portrait]')) v.hidden = v.dataset['portrait'] !== s.value;
+    });
+    duel.querySelector<HTMLAnchorElement>('[data-aller]')!.href = lien(`comparer#${['choix', ...cotes.map((s) => s.value)].join('--')}`);
+  };
+  for (const s of cotes) s.addEventListener('change', accorder);
+  accorder();
+}
 
 /* Listes filtrables : recherche dans le texte, et choix par attribut. */
 const simple = (t: string) => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-for (const zone of document.querySelectorAll<HTMLElement>('[data-filtrable]')) {
-  const champs = [...zone.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-filtre]')];
-  const lignes = [...zone.querySelectorAll<HTMLElement>('[data-ligne]')].map((el) => ({ el, texte: simple(el.textContent ?? '') }));
-  const vide = zone.querySelector<HTMLElement>('[data-vide]');
+for (const liste of document.querySelectorAll<HTMLElement>('[data-filtrable]')) {
+  const champs = [...liste.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-filtre]')];
+  const lignes = [...liste.querySelectorAll<HTMLElement>('[data-ligne]')].map((el) => ({ el, texte: simple(el.textContent ?? '') }));
+  const vide = liste.querySelector<HTMLElement>('[data-vide]');
   const filtrer = () => {
     let vus = 0;
     for (const { el, texte } of lignes) {
@@ -83,7 +134,7 @@ for (const zone of document.querySelectorAll<HTMLElement>('[data-filtrable]')) {
       el.hidden = !garde;
       if (garde) vus++;
     }
-    for (const g of zone.querySelectorAll<HTMLElement>('[data-groupe]')) g.hidden = !g.querySelector('[data-ligne]:not([hidden])');
+    for (const g of liste.querySelectorAll<HTMLElement>('[data-groupe]')) g.hidden = !g.querySelector('[data-ligne]:not([hidden])');
     if (vide) vide.hidden = vus > 0;
   };
   for (const c of champs) c.addEventListener('input', filtrer);

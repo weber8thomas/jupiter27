@@ -32,8 +32,11 @@ function Tete({ qui, racine, className }: { qui: Personne; racine: string; class
   );
 }
 
-function Texte({ r }: { r: Reponse | undefined }) {
-  if (!r) return <p className="text-encre-douce leading-snug">Rien trouvé à ce stade</p>;
+const VIDE = 'Rien trouvé à ce stade';
+const ATTENTE = 'Pas encore relu';
+
+function Texte({ r }: { r: Reponse | null | undefined }) {
+  if (!r) return <p className="text-encre-douce leading-snug">{r === null ? VIDE : ATTENTE}</p>;
   return (
     <>
       <p className="leading-snug">{typo(r.resume)}</p>
@@ -110,10 +113,11 @@ export default function Comparer({ candidats, themes, depart }: Props) {
 
   const groupes = new Map<string, Personne[]>();
   const vides: Personne[] = [];
+  const attente: Personne[] = [];
   for (const c of candidats) {
-    const g = table?.[point.id]?.[c.id]?.groupe;
-    if (g) groupes.set(g, [...(groupes.get(g) ?? []), c]);
-    else vides.push(c);
+    const r = table?.[point.id]?.[c.id];
+    if (r) groupes.set(r.groupe, [...(groupes.get(r.groupe) ?? []), c]);
+    else (r === null ? vides : attente).push(c);
   }
 
   return (
@@ -209,7 +213,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
 
           {table && etat.vue === 'tous' && (
             <>
-              <div className="font-titre flex flex-wrap gap-2">
+              <div className="ruban font-titre md:flex md:flex-wrap md:gap-2">
                 {theme.points.map((p) => (
                   <button key={p.id} type="button" aria-pressed={p.id === point.id} onClick={() => changer({ point: p.id })} className={`border-bleu min-h-11 cursor-pointer border-2 px-3.5 text-base leading-tight font-semibold ${p.id === point.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
                     {typo(p.titre)}
@@ -218,9 +222,9 @@ export default function Comparer({ candidats, themes, depart }: Props) {
               </div>
               <p className="text-2xl leading-snug font-semibold">{typo(point.question)}</p>
               <div className="flex flex-col">
-                {[...groupes, ...(vides.length ? [['Rien trouvé à ce stade', vides] as const] : [])].map(([titre, qui]) => (
+                {[...groupes, [VIDE, vides] as const, [ATTENTE, attente] as const].filter(([, qui]) => qui.length).map(([titre, qui]) => (
                   <section key={titre} className="border-filet flex flex-wrap items-center gap-x-7 gap-y-3 border-t-2 py-5">
-                    <h3 className={`font-titre min-w-0 flex-[1_1_12rem] text-[1.35rem] leading-tight font-bold ${qui === vides ? 'text-encre-douce' : ''}`}>{typo(titre)}</h3>
+                    <h3 className={`font-titre min-w-0 flex-[1_1_12rem] text-[1.35rem] leading-tight font-bold ${qui === vides || qui === attente ? 'text-encre-douce' : ''}`}>{typo(titre)}</h3>
                     <ul className="flex flex-[3_1_18rem] flex-wrap gap-x-3 gap-y-4">
                       {qui.map((c) => (
                         <li key={c.id} className="w-[4.9rem]">

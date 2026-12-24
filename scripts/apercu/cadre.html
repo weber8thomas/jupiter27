@@ -47,6 +47,15 @@
         };
         addEventListener('message', (e) => {
           if (e.source !== cadre?.contentWindow || !e.data?.carnet) return;
+          if (e.data.carnet === 'lien') {
+            const page = String(e.data.page);
+            if (!page.startsWith('https://')) return;
+            const lien = Object.assign(document.createElement('a'), { href: page, target: '_blank', rel: 'noopener' });
+            document.body.append(lien);
+            lien.click();
+            lien.remove();
+            return;
+          }
           if (e.data.carnet === 'aller') ouvrir(String(e.data.page));
           else affiche = versNom(String(e.data.page));
           noter();

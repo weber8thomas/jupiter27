@@ -2,7 +2,7 @@
 
 Site grand public sur la présidentielle 2027 : comparer les programmes point par point et vérifier les propos des candidats. En préparation.
 
-> Tant que ce dépôt est public, il ne contient que du code et des exemples fictifs. Aucun brouillon éditorial n'y est déposé.
+> Ce dépôt est public. Il contient du code, des exemples fictifs et des textes relus par une personne. Aucun brouillon n'y entre : ni dans un fichier, ni dans une pull request, ni dans un message de commit.
 
 ## Démarrer
 
@@ -18,9 +18,7 @@ pnpm e2e        # parcours dans un navigateur et accessibilité, avec des person
 pnpm apercu     # préversion privée dans preversion/, avec un bandeau sur chaque page
 ```
 
-`MONTRER_BROUILLONS=oui pnpm dev` et `pnpm apercu` affichent aussi les contenus non relus. `pnpm build`, celui du site public, ne les contient jamais.
-
-`CONTENU=/chemin` fait lire le contenu ailleurs que dans `src/content/`. Tant que le dépôt est public, c'est ainsi que l'on travaille sur de vrais textes.
+Les brouillons vivent dans un dossier hors du dépôt, donné par `CONTENU=/chemin`. `MONTRER_BROUILLONS=oui pnpm dev` et `pnpm apercu` les affichent. `pnpm build`, celui du site public, ne les contient jamais.
 
 ## Direction graphique
 
@@ -49,18 +47,20 @@ Les règles sont dans `src/lib/schemas.ts`. Les principales :
 - chaque affirmation a une source datée ;
 - une vérification a deux sources indépendantes, dont une primaire ;
 - une affaire judiciaire a un statut juridique exact, et une source officielle ou deux médias ;
-- un contenu n'est publié que s'il est marqué `relu`, avec un nom et une date.
+- un contenu n'est publié que s'il est marqué `relu`, avec un nom et une date. `pnpm contenu` refuse tout le reste dans `src/content/`.
 
 `pnpm contenu` contrôle tout sans construire le site. `pnpm citations` vérifie que les citations à relire se trouvent mot pour mot dans la page d'origine (il faut `pdftotext` pour les programmes en PDF).
 
-## Relecture quotidienne
+## Relecture
 
-1. Une pull request étiquetée `relecture` propose les propos du jour, une case par propos.
-2. Le propriétaire du dépôt coche ce qu'il valide, puis fusionne.
-3. L'action « Relecture » marque les éléments cochés comme relus et retire les autres.
+Elle se fait sur une page privée, que seul son propriétaire peut ouvrir.
 
-Format d'une ligne :
+1. `pnpm relecture:preparer <contenu> <page>` découpe les brouillons en éléments : une réponse, un vote, une affaire, un propos vérifié.
+2. Sur la page, une personne choisit pour chacun « C'est bon », « À corriger » ou « Retirer ». Les propos vérifiés et les affaires judiciaires se valident un par un.
+3. `pnpm relecture:appliquer <contenu> <decisions.json>` copie dans `src/content/` ce qui est validé, et rien d'autre. Une réponse attend que sa question et la fiche de la personne soient validées aussi.
 
-```md
-- [ ] **Vrai** « Le propos exact » <!-- relecture:verifications/2027-01-05/identifiant -->
-```
+Une décision vaut pour un texte exact. S'il change d'un mot, il faut le relire. Si un élément déjà en ligne devait disparaître, le script s'arrête et le nomme ; `--retirer` confirme.
+
+`pnpm relecture:recuperer <contenu.json> <contenu> [lots.json]` recrée le dossier de brouillons à partir de la page.
+
+Trois commandes pour Claude Code suivent ces règles : `/verifier-du-jour`, `/remplir-theme` et `/appliquer-relecture`.

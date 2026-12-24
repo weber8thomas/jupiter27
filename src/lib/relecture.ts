@@ -1,58 +1,130 @@
-import { parseDocument } from 'yaml';
+import { createHash } from 'node:crypto';
+import type { Fichier } from './lire-dossier';
+import { LISTES_FICHE } from './schemas';
 
 /**
- * Relecture par cases à cocher.
+ * La relecture se fait hors du dépôt, qui est public.
  *
- * Chaque élément à relire a une ligne dans la description de la pull request :
- *   - [ ] **Trompeur** « … » <!-- relecture:verifications/2027-01-05/exemple -->
- * À la fusion, les éléments cochés passent en « relu », les autres sont retirés.
+ * Le contenu préparé reste dans un dossier privé. Il est découpé en unités : une réponse, une
+ * affaire, un vote, un propos vérifié. Une personne valide chaque unité sur la page de relecture,
+ * et `appliquer` ne laisse entrer dans le dépôt que ce qu'elle a validé.
  */
-export interface LigneRelecture {
-  id: string;
-  coche: boolean;
+type Objet = Record<string, unknown>;
+type Liste = (typeof LISTES_FICHE)[number];
+
+export interface Unite {
+  /** Empreinte du texte. Une décision vaut pour ce texte exact : s'il change, il faut le relire. */
+  cle: string;
+  /** `collection/id` du fichier d'où vient l'unité. */
+  fichier: string;
+  /** Pour un élément de fiche : la liste où il se trouve. */
+  liste?: Liste;
+  donnees: Objet;
 }
 
-const LIGNE = /^\s*[-*] \[([ xX])\] .*<!-- relecture:(\S+) -->\s*$/;
-/** Seules les vérifications quotidiennes passent par ce circuit. Interdit aussi toute remontée de dossier. */
-const IDENTIFIANT = /^verifications\/\d{4}-\d{2}-\d{2}\/[a-z0-9]+(?:-[a-z0-9]+)*$/;
+export const CHOIX = ['ok', 'corriger', 'retirer'] as const;
+export interface Decision {
+  choix: (typeof CHOIX)[number];
+  le: string;
+  note?: string | undefined;
+}
+export type Decisions = ReadonlyMap<string, Decision>;
 
-export function lireLignes(description: string): LigneRelecture[] {
-  const lignes: LigneRelecture[] = [];
-  let dansUnBloc = false;
-  for (const brute of description.split(/\r?\n/)) {
-    if (/^\s*(```|~~~)/.test(brute)) dansUnBloc = !dansUnBloc;
-    const m = dansUnBloc ? null : LIGNE.exec(brute);
-    if (!m) continue;
-    const id = m[2]!;
-    if (!IDENTIFIANT.test(id)) throw new Error(`Identifiant de relecture refusé : ${id}`);
-    if (lignes.some((l) => l.id === id)) throw new Error(`Élément présent deux fois : ${id}`);
-    lignes.push({ id, coche: m[1] !== ' ' });
-  }
-  return lignes;
+const SUIVI = new Set<string>(['statut', 'relecture', 'enRelecture']);
+
+/** Ce que la personne lit vraiment : le contenu sans son suivi, ni les listes relues à part. */
+function propre(donnees: Objet, fiche: boolean): Objet {
+  return Object.fromEntries(Object.entries(donnees).filter(([cle]) => !SUIVI.has(cle) && !(fiche && (LISTES_FICHE as readonly string[]).includes(cle))));
 }
 
-/** Marque un fichier comme relu en gardant ses commentaires et sa mise en forme. */
-export function marquerRelu(yaml: string, par: string, le: string): string {
-  const doc = parseDocument(yaml);
-  if (doc.errors.length) throw doc.errors[0]!;
-  const statut = doc.get('statut');
-  if (statut !== 'a_relire') throw new Error(`Seul un contenu « a_relire » peut être validé (statut actuel : ${String(statut)})`);
-  doc.set('statut', 'relu');
-  doc.set('relecture', { par, le });
-  return doc.toString({ lineWidth: 0 });
+const trier = (v: unknown): unknown =>
+  Array.isArray(v)
+    ? v.map(trier)
+    : v !== null && typeof v === 'object'
+      ? Object.fromEntries(
+          Object.entries(v)
+            .sort(([a], [b]) => (a < b ? -1 : 1))
+            .map(([k, w]) => [k, trier(w)]),
+        )
+      : v;
+
+const empreinte = (fichier: string, liste: string, donnees: Objet) =>
+  createHash('sha256')
+    .update(JSON.stringify([fichier, liste, trier(donnees)]))
+    .digest('hex')
+    .slice(0, 16);
+
+const nomDe = (f: Fichier) => `${f.collection}/${f.id}`;
+const elements = (f: Fichier, cle: string) => ((f.donnees as Objet)[cle] ?? []) as Objet[];
+
+export function decouper(fichiers: Fichier[]): Unite[] {
+  return fichiers.flatMap((f) => {
+    const fichier = nomDe(f);
+    const unite = (brut: Objet, liste?: Liste): Unite => {
+      const donnees = propre(brut, f.collection === 'candidats' && !liste);
+      return { cle: empreinte(fichier, liste ?? '', donnees), fichier, ...(liste && { liste }), donnees };
+    };
+    if (f.collection === 'positions') return elements(f, 'cases').map((c) => unite(c));
+    if (f.collection === 'candidats') return [unite(f.donnees as Objet), ...LISTES_FICHE.flatMap((l) => elements(f, l).map((e) => unite(e, l)))];
+    return [unite(f.donnees as Objet)];
+  });
 }
 
-export interface Plan {
-  valides: string[];
-  retires: string[];
-  absents: string[];
+export interface Resultat {
+  fichiers: Fichier[];
+  /** Validés, mais retenus tant que l'élément dont ils dépendent ne l'est pas. */
+  retenus: { fichier: string; attend: string }[];
 }
 
-export function planifier(lignes: LigneRelecture[], existe: (id: string) => boolean): Plan {
-  const presents = lignes.filter((l) => existe(l.id));
-  return {
-    valides: presents.filter((l) => l.coche).map((l) => l.id),
-    retires: presents.filter((l) => !l.coche).map((l) => l.id),
-    absents: lignes.filter((l) => !existe(l.id)).map((l) => l.id),
+/** Ne garde que ce qui a été validé, et marque chaque élément avec le nom du relecteur et la date. */
+export function appliquer(fichiers: Fichier[], decisions: Decisions, par: string): Resultat {
+  const retenus: Resultat['retenus'] = [];
+  const cleDe = (f: Fichier, brut: Objet, liste?: Liste) => empreinte(nomDe(f), liste ?? '', propre(brut, f.collection === 'candidats' && !liste));
+  const valide = (f: Fichier, brut: Objet, liste?: Liste): Objet | undefined => {
+    const d = decisions.get(cleDe(f, brut, liste));
+    return d?.choix === 'ok' ? { ...brut, statut: 'relu', relecture: { par, le: d.le } } : undefined;
   };
+  const decide = (f: Fichier, brut: Objet, liste: Liste) => {
+    const choix = decisions.get(cleDe(f, brut, liste))?.choix;
+    return choix === 'ok' || choix === 'retirer';
+  };
+  const valides = new Set(fichiers.filter((f) => f.collection !== 'positions' && valide(f, f.donnees as Objet)).map(nomDe));
+  /** Une réponse sans sa question, ou un propos sans la fiche de la personne, n'aurait pas de sens sur le site. */
+  const attend = (f: Fichier, ...besoins: string[]) => {
+    const manque = besoins.find((b) => !valides.has(b));
+    if (manque) retenus.push({ fichier: nomDe(f), attend: manque });
+    return manque !== undefined;
+  };
+
+  const sortie = fichiers.flatMap((f): Fichier[] => {
+    const brut = f.donnees as Objet;
+    if (f.collection === 'positions') {
+      const cases = elements(f, 'cases').flatMap((c) => {
+        const v = valide(f, c);
+        return v && !attend(f, `themes/${brut['theme']}`, `candidats/${c['candidat']}`) ? [v] : [];
+      });
+      return cases.length ? [{ ...f, donnees: { ...brut, cases } }] : [];
+    }
+    const v = valide(f, brut);
+    if (!v) return [];
+    if (f.collection === 'candidats') {
+      const listes = Object.fromEntries(LISTES_FICHE.map((l) => [l, elements(f, l).flatMap((e) => valide(f, e, l) ?? [])]));
+      const enRelecture = LISTES_FICHE.filter((l) => elements(f, l).some((e) => !decide(f, e, l)));
+      return [{ ...f, donnees: { ...v, ...listes, ...(enRelecture.length && { enRelecture }) } }];
+    }
+    if (f.collection === 'interviews' && attend(f, `candidats/${brut['candidat']}`)) return [];
+    if (f.collection === 'verifications' && attend(f, `candidats/${brut['candidat']}`, ...(brut['interview'] ? [`interviews/${brut['interview']}`] : []))) return [];
+    return [{ ...f, donnees: v }];
+  });
+  return { fichiers: sortie, retenus };
+}
+
+/** Chemins de tout ce qui n'est pas « relu », à tous les niveaux. Le dépôt public n'en contient jamais. */
+export function nonRelus(fichiers: Fichier[]): string[] {
+  const chercher = (v: unknown, chemin: string): string[] => {
+    if (v === null || typeof v !== 'object') return [];
+    const ici = !Array.isArray(v) && 'statut' in v && v.statut !== 'relu' ? [chemin] : [];
+    return [...ici, ...Object.entries(v).flatMap(([cle, w]) => chercher(w, `${chemin}.${cle}`))];
+  };
+  return fichiers.flatMap((f) => chercher(f.donnees, nomDe(f)));
 }

@@ -27,11 +27,6 @@ jobs:
           node-version-file: .node-version
           package-manager-cache: false
       - run: corepack enable && pnpm install --frozen-lockfile
-      - name: Aucune case déjà cochée à l'ouverture
-        if: github.event_name == 'pull_request' && github.event.action == 'opened'
-        env:
-          DESCRIPTION: ${{ github.event.pull_request.body }}
-        run: pnpm relecture --vierge
       - run: pnpm check
       - run: pnpm test
       - run: pnpm build

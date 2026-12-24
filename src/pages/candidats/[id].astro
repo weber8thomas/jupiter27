@@ -6,7 +6,8 @@ import Source from '../../components/Source.astro';
 import Verdict from '../../components/Verdict.astro';
 import Page from '../../layouts/Page.astro';
 import { casePubliee, type FicheCandidat, lireCandidats, lirePositions, lireThemes, lireVerifications } from '../../lib/contenu';
-import type { STATUTS_JURIDIQUES } from '../../lib/schemas';
+import { NOMS_CHAMBRES, NOMS_STATUTS, NOMS_VOTES } from '../../lib/libelles';
+import type { LISTES_FICHE } from '../../lib/schemas';
 import { dateLongue, typo } from '../../lib/texte';
 
 export async function getStaticPaths() {
@@ -20,24 +21,18 @@ const nom = `${c.prenom} ${c.nom}`;
 const themes = await lireThemes();
 const positions = await lirePositions();
 const verifications = (await lireVerifications()).filter((v) => v.candidat === c.id);
-const programme = themes.map((theme) => ({ theme, points: theme.points.map((point) => ({ point, reponse: casePubliee(positions, `${theme.id}/${point.id}`, c.id) })) }));
+const programme = themes.map((theme) => ({
+  theme,
+  points: theme.points.map((point) => {
+    const cle = `${theme.id}/${point.id}`;
+    return { point, reponse: casePubliee(positions, cle, c.id), relue: positions.get(cle)?.has(c.id) ?? false };
+  }),
+}));
 const remplis = programme.flatMap((t) => t.points).filter((p) => p.reponse).length;
 const total = themes.length * 6;
-
-const STATUTS: Record<(typeof STATUTS_JURIDIQUES)[number], string> = {
-  enquete_en_cours: 'Enquête en cours',
-  temoin_assiste: 'Témoin assisté, pas mis en examen',
-  mise_en_examen: 'Mise en examen',
-  renvoi_devant_le_tribunal: 'Procès à venir',
-  classement_sans_suite: 'Classement sans suite',
-  non_lieu: 'Non-lieu',
-  relaxe: 'Relaxe',
-  condamnation_non_definitive: 'Condamnation non définitive',
-  condamnation_a_confirmer: 'Condamnation, caractère définitif à confirmer',
-  condamnation_definitive: 'Condamnation définitive',
-};
-const VOTES = { pour: 'Pour', contre: 'Contre', abstention: 'Abstention', absence: 'Absence', partage: 'Partagé' };
-const CHAMBRES = { assemblee: 'Assemblée nationale', senat: 'Sénat', parlement_europeen: 'Parlement européen' };
+const attendues = programme.flatMap((t) => t.points).filter((p) => !p.relue).length;
+const enRelecture = (liste: (typeof LISTES_FICHE)[number]) => c.enRelecture.includes(liste);
+const ATTENTE = 'Cette rubrique n’est pas encore entièrement relue.';
 
 const RUBRIQUES = [
   ['programme', 'Programme'],
@@ -109,7 +104,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
   </section>
 
   <div class="flex flex-wrap items-start gap-x-10 gap-y-7">
-    <nav data-onglets aria-label="Rubriques de la fiche" class="font-titre grid min-w-0 flex-[1_1_13rem] grid-cols-2 gap-1.5 md:grid-cols-1">
+    <nav data-onglets aria-label="Rubriques de la fiche" class="ruban ruban-fixe font-titre min-w-0 max-md:flex-[0_0_calc(100%+2.5rem)] md:grid md:flex-[1_1_13rem] md:gap-1.5">
       {
         RUBRIQUES.map(([id, titre]) => (
           <a href={`#${id}`} class="border-bleu bg-carte aria-current:bg-bleu aria-current:text-carte flex min-h-12 items-center border-2 px-3.5 py-1.5 text-base leading-tight font-semibold no-underline">
@@ -119,11 +114,11 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
       }
     </nav>
 
-    <div class="cadre flex min-h-[35rem] min-w-0 flex-[999_1_36rem] flex-col gap-12">
+    <div class="cadre flex md:min-h-[35rem] min-w-0 flex-[999_1_36rem] flex-col gap-12">
       <section id="programme" class="flex flex-col gap-6">
         <h2 class={H2}>Programme</h2>
         <p>
-          {nom} a une réponse publiée sur {remplis} des {total} questions suivies. Les autres restent marquées « rien trouvé », avec la date de recherche.
+          {nom} a une réponse publiée sur {remplis} des {total} questions suivies.{attendues > 0 && ` Il en reste ${attendues} à relire.`} Quand nous n’avons rien trouvé, la case le dit.
         </p>
         <div>
           {
@@ -139,7 +134,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
                     </span>
                   </summary>
                   <dl class="flex flex-col gap-5 pt-1 pb-7">
-                    {points.map(({ point, reponse }) => (
+                    {points.map(({ point, reponse, relue }) => (
                       <div class="flex flex-col gap-1">
                         <dt class="font-semibold">
                           <a href={`/themes/${theme.id}#${point.id}`} class="text-encre no-underline hover:underline">
@@ -152,7 +147,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
                               {typo(reponse.resume)} <Source source={reponse.sources[0]!} bref />
                             </>
                           ) : (
-                            'Rien trouvé à ce stade.'
+                            relue ? 'Rien trouvé à ce stade.' : 'Pas encore relu.'
                           )}
                         </dd>
                       </div>
@@ -169,7 +164,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
         listes.map(([id, faits]) => (
           <section id={id} class="flex flex-col gap-6">
             <h2 class={H2}>{nomRubrique[id]}</h2>
-            {faits.length === 0 && <p>{RIEN[id]}</p>}
+            {enRelecture(id) ? <p>{ATTENTE}</p> : faits.length === 0 && <p>{RIEN[id]}</p>}
             <ol class="flex flex-col">
               {faits.map((f, i) => (
                 <li class={id === 'parcours' ? 'flex gap-4 sm:gap-6' : 'border-filet flex flex-col gap-1 border-b-2 py-4'}>
@@ -197,18 +192,19 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="votes" class="flex flex-col gap-6">
         <h2 class={H2}>Votes clés</h2>
+        {enRelecture('votes') && <p>{ATTENTE}</p>}
         {
-          c.votes.length === 0 ? (
+          c.votes.length === 0 ? !enRelecture('votes') && (
             <p>Aucun vote au Parlement français ou européen retenu : pas de mandat sur la période, ou scrutins pas encore recensés.</p>
           ) : (
             <ul class="flex flex-col">
               {c.votes.map((v) => (
                 <li class="border-filet flex flex-wrap gap-x-6 gap-y-1 border-b-2 py-4">
-                  <strong class="font-titre w-32 text-2xl leading-tight font-extrabold tracking-tight">{VOTES[v.vote]}</strong>
+                  <strong class="font-titre w-32 text-2xl leading-tight font-extrabold tracking-tight">{NOMS_VOTES[v.vote]}</strong>
                   <div class="flex min-w-0 flex-[1_1_18rem] flex-col gap-0.5">
                     <span class="text-xl leading-snug font-semibold">{typo(v.texte)}</span>
                     <span class="text-encre-douce text-base">
-                      {CHAMBRES[v.chambre]}, {dateLongue(v.date)}.{v.voteDuGroupe && ` Son groupe : ${VOTES[v.voteDuGroupe].toLowerCase()}.`}
+                      {NOMS_CHAMBRES[v.chambre]}, {dateLongue(v.date)}.{v.voteDuGroupe && ` Son groupe : ${NOMS_VOTES[v.voteDuGroupe].toLowerCase()}.`}
                     </span>
                     <a href={v.scrutin} class="py-1 text-base">Voir le scrutin</a>
                   </div>
@@ -221,7 +217,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="changements" class="flex flex-col gap-6">
         <h2 class={H2}>Changements de position</h2>
-        {c.changements.length === 0 && <p>Aucun changement documenté par deux sources datées pour l’instant.</p>}
+        {enRelecture('changements') ? <p>{ATTENTE}</p> : c.changements.length === 0 && <p>Aucun changement documenté par deux sources datées pour l’instant.</p>}
         {
           c.changements.map((x) => (
             <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
@@ -246,8 +242,9 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="justice" class="flex flex-col gap-6">
         <h2 class={H2}>Affaires judiciaires</h2>
+        {enRelecture('affaires') && <p>{ATTENTE}</p>}
         {
-          c.affaires.length === 0 ? (
+          c.affaires.length === 0 ? !enRelecture('affaires') && (
             <p>Aucune procédure visant personnellement {nom} n’a été trouvée dans les sources consultées.</p>
           ) : (
             <p>Toute personne mise en cause est présumée innocente tant qu’elle n’est pas condamnée définitivement.</p>
@@ -258,7 +255,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
             <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
               <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
                 <h3 class="text-[1.35rem] leading-snug font-semibold">{typo(a.titre)}</h3>
-                <span class="border-encre font-titre border-2 px-2.5 py-0.5 text-base font-bold">{STATUTS[a.statutJuridique]}</span>
+                <span class="border-encre font-titre border-2 px-2.5 py-0.5 text-base font-bold">{NOMS_STATUTS[a.statutJuridique]}</span>
               </div>
               <p>{typo(a.resume)}</p>
               <ul class="flex flex-col gap-1">{a.sources.map((s) => <li><Source source={s} /></li>)}</ul>
@@ -270,7 +267,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="scores" class="flex flex-col gap-6">
         <h2 class={H2}>Résultats électoraux</h2>
-        {c.resultats.length === 0 && <p>Aucune candidature en son nom trouvée.</p>}
+        {enRelecture('resultats') ? <p>{ATTENTE}</p> : c.resultats.length === 0 && <p>Aucune candidature en son nom trouvée.</p>}
         <ol class="flex flex-col gap-5">
           {
             c.resultats.map((r) => (

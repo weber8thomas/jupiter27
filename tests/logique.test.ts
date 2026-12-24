@@ -8,7 +8,11 @@ import { relativiser, relativiserCss } from '../src/lib/exporter';
 import { typo } from '../src/lib/texte';
 import { equilibre, ordreVerifications } from '../src/lib/equite';
 import { entreesPubliees, montrerBrouillons, publiable } from '../src/lib/publication';
-import { lireLignes, marquerRelu } from '../src/lib/relecture';
+import { faceAFace } from '../src/lib/accueil';
+import { lireDecisions, lireDocuments } from '../src/lib/documents';
+import type { Fichier } from '../src/lib/lire-dossier';
+import { appliquer, type Decision, decouper, nonRelus } from '../src/lib/relecture';
+import { LISTES_FICHE } from '../src/lib/schemas';
 
 describe('publication', () => {
   const relu = { statut: 'relu', relecture: { par: 'x', le: '2027-01-05' } };
@@ -32,28 +36,58 @@ describe('publication', () => {
 });
 
 describe('relecture', () => {
-  const ligne = (id: string, x = ' ') => `- [${x}] **Vrai** « Propos » <!-- relecture:${id} -->`;
-  it('lit les cases cochées ou non', () => {
-    expect(lireLignes([ligne('verifications/2027-01-05/a', 'x'), 'texte', '- [x] case sans repère', ligne('verifications/2027-01-05/b')].join('\r\n'))).toEqual([
-      { id: 'verifications/2027-01-05/a', coche: true },
-      { id: 'verifications/2027-01-05/b', coche: false },
+  const fichier = (collection: Fichier['collection'], id: string, donnees: unknown): Fichier => ({ collection, id, donnees });
+  const theme = fichier('themes', 'sante', { nom: 'Santé', statut: 'a_relire' });
+  const personne = fichier('candidats', 'a', { nom: 'A', statut: 'a_relire', votes: [{ titre: 'v1', statut: 'a_relire' }, { titre: 'v2', statut: 'a_relire' }], affaires: [{ titre: 'x', statut: 'a_relire' }] });
+  const reponses = fichier('positions', 'sante/soins', { theme: 'sante', point: 'soins', cases: [{ candidat: 'a', resume: 'oui', statut: 'a_relire' }, { candidat: 'b', resume: 'non', statut: 'a_relire' }] });
+  const tout = [theme, personne, reponses];
+  const cles = decouper(tout);
+  const cle = (dans: string) => cles.find((u) => JSON.stringify(u.donnees).includes(dans))!.cle;
+  const dire = (...choix: [string, Decision['choix']][]) => new Map(choix.map(([c, choix]) => [c, { choix, le: '2027-01-06' }]));
+
+  it('découpe le contenu en éléments qui se relisent un par un', () => {
+    expect(cles.map((u) => u.liste ?? u.fichier)).toEqual(['themes/sante', 'candidats/a', 'votes', 'votes', 'affaires', 'positions/sante/soins', 'positions/sante/soins']);
+    expect(cles[1]!.donnees).toEqual({ nom: 'A' });
+  });
+  it('fait perdre sa validation à un texte modifié, mais pas à un simple changement d’ordre ou de suivi', () => {
+    const [change] = decouper([fichier('themes', 'sante', { nom: 'Santé publique', statut: 'a_relire' })]);
+    const [suivi] = decouper([fichier('themes', 'sante', { statut: 'relu', relecture: { par: 'x', le: '2027-01-06' }, nom: 'Santé' })]);
+    expect(change!.cle).not.toBe(cles[0]!.cle);
+    expect(suivi!.cle).toBe(cles[0]!.cle);
+  });
+  it('ne laisse passer que ce qui est validé, et signale ce qui reste à relire', () => {
+    const r = appliquer(tout, dire([cle('Santé'), 'ok'], [cle('"A"'), 'ok'], [cle('v1'), 'ok'], [cle('v2'), 'corriger'], [cle('"x"'), 'retirer'], [cle('oui'), 'ok']), 'relectrice');
+    const relu = { statut: 'relu', relecture: { par: 'relectrice', le: '2027-01-06' } };
+    expect(r.fichiers.map((f) => f.donnees)).toEqual([
+      { nom: 'Santé', ...relu },
+      { nom: 'A', ...relu, votes: [{ titre: 'v1', ...relu }], affaires: [], ...Object.fromEntries(LISTES_FICHE.filter((l) => l !== 'votes' && l !== 'affaires').map((l) => [l, []])), enRelecture: ['votes'] },
+      { theme: 'sante', point: 'soins', cases: [{ candidat: 'a', resume: 'oui', ...relu }] },
     ]);
+    expect(nonRelus(r.fichiers)).toEqual([]);
+    expect(nonRelus(tout)).toContain('candidats/a.votes.0');
   });
-  it('ignore une ligne citée dans un bloc de code', () => {
-    expect(lireLignes(['```', ligne('verifications/2027-01-05/a', 'x'), '```'].join('\n'))).toEqual([]);
+  it('retient une réponse validée tant que sa question ou sa fiche ne l’est pas', () => {
+    const r = appliquer(tout, dire([cle('Santé'), 'ok'], [cle('oui'), 'ok']), 'relectrice');
+    expect(r.fichiers.map((f) => f.collection)).toEqual(['themes']);
+    expect(r.retenus).toEqual([{ fichier: 'positions/sante/soins', attend: 'candidats/a' }]);
   });
-  it.each(['../../package', 'verifications/../../a', 'candidats/camille-exemple', 'verifications/2027-01-05/A'])('refuse l’identifiant %s', (id) => {
-    expect(() => lireLignes(ligne(id, 'x'))).toThrow(/refusé/);
+  it('lit les décisions enregistrées par la page, et refuse ce qui est mal formé', () => {
+    const doc = (id: string, data: unknown) => JSON.stringify({ id, data });
+    const { decisions, par } = lireDecisions(lireDocuments([doc('relecteur', { nom: 'Relectrice' }), doc('lot', { [cles[0]!.cle]: { choix: 'corriger', le: '2027-01-06', note: ' à revoir ' }, [cles[1]!.cle]: null })].join('\n')));
+    expect(par).toBe('Relectrice');
+    expect([...decisions]).toEqual([[cles[0]!.cle, { choix: 'corriger', le: '2027-01-06', note: 'à revoir' }]]);
+    for (const faux of [{ choix: 'relu', le: '2027-01-06' }, { choix: 'ok', le: 'hier' }, 'ok']) expect(() => lireDecisions([{ id: 'lot', donnees: { [cles[0]!.cle]: faux } }])).toThrow(/illisible/);
+    expect(() => lireDecisions([{ id: 'lot', donnees: { 'autre-cle': { choix: 'ok', le: '2027-01-06' } } }])).toThrow(/illisible/);
   });
-  it('refuse un doublon', () => {
-    const l = ligne('verifications/2027-01-05/a');
-    expect(() => lireLignes(`${l}\n${l}`)).toThrow(/deux fois/);
-  });
-  it('garde les commentaires et refuse un fichier déjà relu ou en brouillon', () => {
-    const sortie = marquerRelu('# note\nverdict: vrai\nstatut: a_relire\n', 'relectrice', '2027-01-06');
-    expect(sortie).toBe('# note\nverdict: vrai\nstatut: relu\nrelecture:\n  par: relectrice\n  le: 2027-01-06\n');
-    expect(() => marquerRelu(sortie, 'x', '2027-01-06')).toThrow(/a_relire/);
-    expect(() => marquerRelu('statut: brouillon\n', 'x', '2027-01-06')).toThrow(/a_relire/);
+});
+
+describe('accueil', () => {
+  it('propose chacun aussi souvent que les autres, et jamais deux fois la même personne', () => {
+    const noms = Array.from({ length: 12 }, (_, i) => i);
+    const vus = noms.flatMap((jour) => faceAFace(noms, 20_000 + jour)!);
+    expect(noms.map((n) => vus.filter((v) => v === n).length)).toEqual(noms.map(() => 2));
+    for (const jour of noms) expect(new Set(faceAFace(noms, jour)).size).toBe(2);
+    expect(faceAFace(['seul'], 1)).toBeUndefined();
   });
 });
 

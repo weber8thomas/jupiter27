@@ -106,3 +106,93 @@
     }
   }
 }
+
+/* Un aplat qui va d'un bord à l'autre de l'écran, sans élargir la page. */
+@utility pleine-largeur {
+  box-shadow: 0 0 0 100vmax var(--aplat);
+  clip-path: inset(0 -100vmax);
+  background: var(--aplat);
+}
+
+@layer components {
+  /* Bas d'aplat : trois rangs de points de plus en plus petits, comme un bord de trame. */
+  .bord-trame {
+    height: 30px;
+    margin-inline: calc(50% - 50vw);
+    background:
+      radial-gradient(circle at 6px 5px, var(--aplat) 4.6px, transparent 5px) 0 0 / 12px 10px repeat-x,
+      radial-gradient(circle at 6px 5px, var(--aplat) 3.2px, transparent 3.6px) 6px 10px / 12px 10px repeat-x,
+      radial-gradient(circle at 6px 5px, var(--aplat) 1.8px, transparent 2.2px) 0 20px / 12px 10px repeat-x;
+  }
+  .bulle {
+    position: relative;
+    border: 3px solid var(--color-bleu);
+    background: var(--color-carte);
+    padding: 0.9rem 1.1rem;
+    margin-top: 0.9rem;
+  }
+  .bulle::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: clamp(6px, calc(var(--x, 50%) - 10px), calc(100% - 28px));
+    width: 18px;
+    height: 18px;
+    border: solid var(--color-bleu);
+    border-width: 3px 0 0 3px;
+    background: linear-gradient(135deg, var(--color-carte) 50%, transparent 50%);
+    rotate: 45deg;
+  }
+  .bulle.sans-pointe::before {
+    display: none;
+  }
+  .rang-glissant {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: min(80%, 21rem);
+    gap: 0.9rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.7rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-bleu) transparent;
+  }
+  .rang-glissant > * {
+    scroll-snap-align: start;
+    min-width: 0;
+  }
+  @media (width >= 64rem) {
+    .rang-glissant {
+      grid-auto-flow: row;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      overflow: visible;
+      padding-bottom: 0;
+    }
+  }
+}
+
+@layer components {
+  /* Sur téléphone, un sous-menu tient sur une ligne qui glisse, et peut rester en haut de l'écran. */
+  @media (width < 48rem) {
+    .ruban {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 0.4rem;
+      margin-inline: -1.25rem;
+      padding: 0.55rem 1.25rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .ruban > * {
+      flex: none;
+      white-space: nowrap;
+    }
+    .ruban-fixe {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: var(--color-papier);
+      border-bottom: 2px solid var(--color-filet);
+    }
+  }
+}

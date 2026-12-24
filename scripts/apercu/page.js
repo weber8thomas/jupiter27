@@ -8,6 +8,13 @@
     'click',
     (e) => {
       const lien = e.target.closest?.('a[href]');
+      if (/^https:/i.test(lien?.getAttribute('href') ?? '') && !e.button) {
+        // Une page contenue dans une autre n'a pas le droit d'ouvrir un onglet : le cadre le fait.
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        parent.postMessage({ carnet: 'lien', page: lien.href }, '*');
+        return;
+      }
       if (!interne(lien) || e.button || e.ctrlKey || e.metaKey) return;
       e.preventDefault();
       e.stopImmediatePropagation();

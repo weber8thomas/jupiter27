@@ -18,7 +18,10 @@ export function relativiser(html: string, fichier: string): string {
       const r = relatif(adresse);
       return `${attribut}="${attribut.endsWith('-url') && !r.startsWith('.') ? `./${r}` : r}"`;
     })
-    .replace('data-racine="/" data-ext=""', `data-racine="${racine ? `${racine}/` : ''}" data-ext=".html" data-video="lien"`);
+    .replace('data-racine="/" data-ext=""', `data-racine="${racine ? `${racine}/` : ''}" data-ext=".html" data-video="lien"`)
+    // Dans une page privée, un lecteur vidéo ne peut pas s'afficher : le lien s'ouvre sur YouTube.
+    .replaceAll('Regarder ici', 'Regarder sur YouTube')
+    .replaceAll('Lire la vidéo', 'Voir la vidéo sur YouTube');
 }
 
 /** Les feuilles de style et leurs polices sont dans le même dossier. */

@@ -28,11 +28,57 @@ for (const chemin of PAGES)
   });
 
 test('le menu de l’accueil mène à chaque rubrique', async ({ page }) => {
-  for (const [nom, titre] of [['Candidats', 'Les candidats, de gauche à droite'], ['Comparer', 'Comparer'], ['Thèmes', '15 thèmes, 90 questions'], ['Vérifications', 'Vrai ou faux ?'], ['Interviews', 'Les interviews']] as const) {
+  for (const [nom, titre] of [['Candidats', 'Les candidats, de gauche à droite'], ['Comparer', 'Comparer'], ['Thèmes', '15 thèmes, 90 questions'], ['Vrai ou faux', 'Vrai ou faux ?'], ['Interviews', 'Les interviews']] as const) {
     await page.goto('/');
     await page.getByRole('navigation', { name: 'Rubriques' }).getByRole('link', { name: nom }).click();
     await expect(page.getByRole('heading', { level: 1, name: titre })).toBeVisible();
   }
+});
+
+test('sur téléphone, le menu reste au pouce et compte la sélection', async ({ page }, { project }) => {
+  test.skip(project.name !== 'mobile');
+  await page.goto('/candidats/exemple');
+  const menu = page.getByRole('navigation', { name: 'Rubriques', exact: true });
+  await page.evaluate(() => scrollTo(0, 600));
+  const { y, height } = (await menu.boundingBox())!;
+  expect(Math.round(y + height)).toBe(await page.evaluate(() => innerHeight));
+  for (const lien of await menu.getByRole('link').all()) {
+    const cadre = (await lien.boundingBox())!;
+    expect(Math.min(cadre.width, cadre.height)).toBeGreaterThanOrEqual(44);
+  }
+  await page.getByRole('button', { name: 'Ajouter à mon carnet' }).click();
+  await expect(page.locator('#barre-carnet')).toBeHidden();
+  await expect(menu.locator('[data-badge]')).toHaveText('1');
+  await menu.getByRole('link', { name: /Comparer/ }).click();
+  await expect(page).toHaveURL(/#choix--exemple$/);
+});
+
+test('accueil : changer de question, lire une réponse, préparer un face-à-face', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('[data-question]:visible')).toHaveCount(1);
+  await page.getByLabel('Choisir un thème').selectOption('theme-2');
+  const question = page.locator('[data-question="theme-2"]');
+  await expect(question).toBeVisible();
+  const visage = question.getByRole('button', { name: 'Exemple' });
+  await visage.click();
+  await expect(visage).toHaveAttribute('aria-expanded', 'true');
+  await expect(question.locator('[data-bulle]:visible')).toHaveCount(1);
+  await expect(question.locator('[data-bulle]:visible').getByRole('link').last()).toBeInViewport();
+  await question.getByRole('button', { name: 'Témoin' }).click();
+  await expect(question.locator('[data-bulle]:visible')).toHaveCount(1);
+  await page.getByRole('button', { name: 'Suivante' }).click();
+  await expect(page.locator('[data-question="theme-3"]')).toBeVisible();
+
+  await page.getByLabel('Premier candidat').selectOption('exemple');
+  await expect(page.getByLabel('Second candidat').locator('option[value="exemple"]')).toHaveAttribute('disabled');
+  await page.getByRole('link', { name: 'Comparer leurs programmes' }).click();
+  await expect(page).toHaveURL(/\/comparer#choix--exemple--/);
+});
+
+test('une carte d’interview est un seul grand lien', async ({ page }) => {
+  await page.goto('/interviews');
+  const cartes = page.locator('[data-ligne]:visible');
+  for (const carte of await cartes.all()) await expect(carte.getByRole('link').first()).toHaveAttribute('href', /^https:\/\//);
 });
 
 test('comparer trois candidats, filtrer, partager, revenir', async ({ page }) => {
@@ -40,7 +86,7 @@ test('comparer trois candidats, filtrer, partager, revenir', async ({ page }) =>
   await page.getByRole('button', { name: 'Ajouter à mon carnet' }).click();
   await page.goto('/candidats/temoin');
   await page.getByRole('button', { name: 'Ajouter à mon carnet' }).click();
-  await page.getByRole('link', { name: 'Comparer', exact: true }).last().click();
+  await page.locator('a[data-comparer]:visible').last().click();
 
   await expect(page).toHaveURL(/#choix--exemple--temoin$/);
   await page.getByRole('button', { name: 'Modèle' }).click();
