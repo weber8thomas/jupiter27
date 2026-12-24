@@ -13,7 +13,7 @@ const combien = (cle: string) => candidats.filter((c) => casePubliee(positions, 
   <div data-filtrable class="flex flex-col gap-10">
     <section class="flex max-w-3xl flex-col gap-5">
       <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">{themes.length ? `${themes.length} thèmes, ${themes.length * 6} questions` : 'Les thèmes'}</h1>
-      <p class="text-xl">Les mêmes questions pour tout le monde. Une case vide dit si nous n’avons rien trouvé, ou si la réponse attend sa relecture.</p>
+      <p class="text-xl">Les mêmes questions pour tout le monde. Une case vide dit si nous n’avons rien trouvé, ou si la réponse reste à vérifier.</p>
       <label class="flex flex-col gap-1.5">
         <span class="font-titre font-bold">Chercher une question</span>
         <input type="search" data-filtre="texte" placeholder="Smic, nucléaire, loyers…" class="border-bleu bg-carte h-13 w-full border-3 px-4 text-xl" />

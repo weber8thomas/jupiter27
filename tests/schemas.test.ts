@@ -33,7 +33,7 @@ describe('vérifications', () => {
     ok(schemaVerification.safeParse(verification({ verdict: 'inverifiable', sources: [presse] })));
     refuse(schemaVerification.safeParse(verification({ verdict: 'inverifiable', sources: [] })));
   });
-  it('lie le statut « relu » à une personne et une date', () => {
+  it('lie le statut « relu » à une signature et une date', () => {
     refuse(schemaVerification.safeParse(verification({ statut: 'relu' })), /qui l’a relu/);
     refuse(schemaVerification.safeParse(verification({ relecture: { par: 'x', le: '2027-01-05' } })), /statut/);
   });

@@ -2,7 +2,7 @@
 
 Site grand public sur la présidentielle 2027 : comparer les programmes point par point et vérifier les propos des candidats. En préparation.
 
-> Ce dépôt est public. Il contient du code, des exemples fictifs et des textes relus par une personne. Aucun brouillon n'y entre : ni dans un fichier, ni dans une pull request, ni dans un message de commit.
+> Ce dépôt est public. Il contient du code, des exemples fictifs et des textes contrôlés. Aucun brouillon n'y entre : ni dans un fichier, ni dans une pull request, ni dans un message de commit.
 
 ## Démarrer
 
@@ -47,20 +47,26 @@ Les règles sont dans `src/lib/schemas.ts`. Les principales :
 - chaque affirmation a une source datée ;
 - une vérification a deux sources indépendantes, dont une primaire ;
 - une affaire judiciaire a un statut juridique exact, et une source officielle ou deux médias ;
-- un contenu n'est publié que s'il est marqué `relu`, avec un nom et une date. `pnpm contenu` refuse tout le reste dans `src/content/`.
+- un texte n'est publié que s'il est marqué `relu`, avec une signature et une date. `pnpm contenu` refuse tout le reste dans `src/content/`.
 
 `pnpm contenu` contrôle tout sans construire le site. `pnpm citations` vérifie que les citations à relire se trouvent mot pour mot dans la page d'origine (il faut `pdftotext` pour les programmes en PDF).
 
-## Relecture
+## Contrôle des textes
 
-Elle se fait sur une page privée, que seul son propriétaire peut ouvrir.
+Des agents IA écrivent les textes, d'autres les contrôlent. Aucune personne ne les relit, et le site le dit sur chaque page.
 
-1. `pnpm relecture:preparer <contenu> <page>` découpe les brouillons en éléments : une réponse, un vote, une affaire, un propos vérifié.
-2. Sur la page, une personne choisit pour chacun « C'est bon », « À corriger » ou « Retirer ». Les propos vérifiés et les affaires judiciaires se valident un par un.
-3. `pnpm relecture:appliquer <contenu> <decisions.json>` copie dans `src/content/` ce qui est validé, et rien d'autre. Une réponse attend que sa question et la fiche de la personne soient validées aussi.
+1. Les brouillons partent d'une copie de `src/content/`, dans un dossier hors du dépôt.
+2. Des agents qui n'ont pas écrit les textes rouvrent chaque source. Chacun rend un fichier d'avis : `[{ "cle": "…", "choix": "ok" | "corriger" | "retirer", "note": "…" }]`.
+3. `pnpm valider <brouillons> <avis>` copie dans `src/content/` ce que tous acceptent, et rien d'autre.
 
-Une décision vaut pour un texte exact. S'il change d'un mot, il faut le relire. Si un élément déjà en ligne devait disparaître, le script s'arrête et le nomme ; `--retirer` confirme.
+Les règles, dans `src/lib/relecture.ts` :
 
-`pnpm relecture:recuperer <contenu.json> <contenu> [lots.json]` recrée le dossier de brouillons à partir de la page.
+- une seule objection écarte un texte ;
+- une affaire judiciaire demande l'accord de deux agents ;
+- un avis vaut pour un texte exact : s'il change d'un mot, il faut le contrôler de nouveau ;
+- une réponse attend que sa question et la fiche de la personne soient acceptées ;
+- une fiche dont un élément est écarté dit que la rubrique est incomplète.
 
-Trois commandes pour Claude Code suivent ces règles : `/verifier-du-jour`, `/remplir-theme` et `/appliquer-relecture`.
+Si un texte déjà en ligne devait disparaître, le script s'arrête et le nomme ; `--retirer` confirme.
+
+Deux commandes pour Claude Code suivent ces règles : `/verifier-du-jour` et `/remplir-theme`.

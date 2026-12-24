@@ -59,7 +59,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
         {liste.map(({ theme, point }, i) => {
           const cle = `${theme.id}/${point.id}`;
           const { reponses, vides, attente } = groupes(positions, cle, candidats);
-          const rangs = [...reponses.map((r) => ({ ...r, muet: false })), { titre: 'Rien trouvé à ce stade', qui: vides, muet: true }, { titre: 'Pas encore relu', qui: attente, muet: true }].filter((r) => r.qui.length);
+          const rangs = [...reponses.map((r) => ({ ...r, muet: false })), { titre: 'Rien trouvé à ce stade', qui: vides, muet: true }, { titre: 'À vérifier', qui: attente, muet: true }].filter((r) => r.qui.length);
           return (
             <article data-question={theme.id} hidden={i !== enTete} class="flex flex-col">
               <h2 class="pleine-largeur text-carte font-titre -mt-px pt-4 pb-6 text-[clamp(2rem,5.4vw,4rem)] leading-[1.02] font-extrabold tracking-tight text-balance [--aplat:var(--color-bleu)] md:pt-7 md:pb-8">{soude(typo(point.question))}</h2>

@@ -9,7 +9,7 @@ Usage : `/remplir-theme <thème>`, par exemple `/remplir-theme logement`.
 
 Une case vide vaut mieux qu'une case douteuse. Le site affiche « Rien trouvé à ce stade » : ce n'est pas un reproche, c'est une information.
 
-Travaille dans le dossier de brouillons, jamais dans `src/content/` : le dépôt est public. `pnpm relecture:recuperer` le recrée à partir de la page privée de relecture (voir le README).
+Copie `src/content/` dans un dossier temporaire hors du dépôt et écris-y tes brouillons, en `statut: a_relire`. N'écris jamais `relu` toi-même : `pnpm valider` le fait.
 
 ## La question
 
@@ -31,7 +31,15 @@ Elle est neutre et finit par « ? ». Pas de « enfin », « trop », « vraimen
 Relis chaque case comme le ferait l'équipe du candidat, puis une équipe adverse. Si l'une des deux peut dire « c'est déformé », corrige ou vide la case.
 
 ```bash
-pnpm contenu <dossier> && pnpm citations <dossier>
+pnpm contenu <brouillons> && pnpm citations <brouillons>
 ```
 
-Tout reste en `statut: a_relire`. Refais ensuite la page (`pnpm relecture:preparer <dossier> <page>`) et mets à jour la page privée, sans toucher à sa base. Les cases modifiées y redeviennent à relire ; les autres gardent leur décision.
+## Faire contrôler et publier
+
+Confie les cases nouvelles ou modifiées à un agent neuf, sans lui donner ton avis. Il rouvre chaque source et rend un fichier d'avis au format du README. Corrige ce qu'il signale, redemande un avis sur chaque texte changé, et vide la case quand le doute reste.
+
+```bash
+pnpm valider <brouillons> <avis> && pnpm check && pnpm test && pnpm build
+```
+
+Si une réponse déjà en ligne change, le script la nomme et s'arrête : vérifie que c'est voulu, puis ajoute `--retirer`. Ouvre ensuite une pull request.

@@ -7,7 +7,7 @@ export interface Reponse {
   groupe: string;
   source: { titre: string; editeur: string; url: string };
 }
-/** point → candidat → réponse. `null` : rien trouvé. Absente : pas encore relue. */
+/** point → candidat → réponse. `null` : rien trouvé. Absente : pas encore vérifiée. */
 export type Tableau = Record<string, Record<string, Reponse | null>>;
 
 export function tableau(theme: FicheTheme, positions: Positions, candidats: FicheCandidat[]): Tableau {

@@ -1,6 +1,6 @@
 /**
  * Compte les vérifications par candidat sur une période glissante, pour repérer
- * un candidat trop ou trop peu contrôlé. C'est un signal pour la relecture :
+ * un candidat trop ou trop peu contrôlé. C'est un signal pour choisir les prochains :
  * il ne modifie jamais un verdict.
  */
 export interface Equilibre {

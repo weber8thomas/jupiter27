@@ -20,7 +20,16 @@ const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabo
 <Page titre="Méthode" description="Comment Le Carnet 27 choisit, vérifie et présente ses informations.">
   <section class="flex max-w-3xl flex-col gap-5">
     <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Comment ce carnet est fait</h1>
-    <p class="text-xl">Une intelligence artificielle prépare les textes à partir de sources publiques. Une personne les relit avant toute mise en ligne publique. Voici les règles.</p>
+    <p class="text-xl">Des intelligences artificielles écrivent les textes à partir de sources publiques. D’autres les contrôlent. Aucune personne ne les relit : des erreurs restent possibles. La source est toujours à côté, pour vérifier vous-même.</p>
+  </section>
+
+  <section class="rubrique">
+    <h2 class={H2}>Le contrôle</h2>
+    <div class="flex max-w-[68ch] flex-col gap-4">
+      <p>Un agent qui n’a pas écrit le texte rouvre chaque source et compare. Il accepte, corrige ou écarte. Un texte corrigé est contrôlé de nouveau.</p>
+      <p>Une affaire judiciaire doit être acceptée par deux agents qui ne se consultent pas. Si l’un d’eux a un doute, elle n’est pas affichée, et la fiche dit que la rubrique est incomplète.</p>
+      <p>Une réponse écartée est marquée « À vérifier ». Cela ne veut pas dire que la personne n’a rien proposé.</p>
+    </div>
   </section>
 
   <section class="rubrique">

@@ -31,8 +31,8 @@ const programme = themes.map((theme) => ({
 const remplis = programme.flatMap((t) => t.points).filter((p) => p.reponse).length;
 const total = themes.length * 6;
 const attendues = programme.flatMap((t) => t.points).filter((p) => !p.relue).length;
-const enRelecture = (liste: (typeof LISTES_FICHE)[number]) => c.enRelecture.includes(liste);
-const ATTENTE = 'Cette rubrique n’est pas encore entièrement relue.';
+const incomplet = (liste: (typeof LISTES_FICHE)[number]) => c.incomplet.includes(liste);
+const ATTENTE = 'Cette rubrique est incomplète : une information reste à vérifier.';
 
 const RUBRIQUES = [
   ['programme', 'Programme'],
@@ -147,7 +147,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
                               {typo(reponse.resume)} <Source source={reponse.sources[0]!} bref />
                             </>
                           ) : (
-                            relue ? 'Rien trouvé à ce stade.' : 'Pas encore relu.'
+                            relue ? 'Rien trouvé à ce stade.' : 'À vérifier.'
                           )}
                         </dd>
                       </div>
@@ -164,7 +164,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
         listes.map(([id, faits]) => (
           <section id={id} class="flex flex-col gap-6">
             <h2 class={H2}>{nomRubrique[id]}</h2>
-            {enRelecture(id) ? <p>{ATTENTE}</p> : faits.length === 0 && <p>{RIEN[id]}</p>}
+            {incomplet(id) ? <p>{ATTENTE}</p> : faits.length === 0 && <p>{RIEN[id]}</p>}
             <ol class="flex flex-col">
               {faits.map((f, i) => (
                 <li class={id === 'parcours' ? 'flex gap-4 sm:gap-6' : 'border-filet flex flex-col gap-1 border-b-2 py-4'}>
@@ -192,9 +192,9 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="votes" class="flex flex-col gap-6">
         <h2 class={H2}>Votes clés</h2>
-        {enRelecture('votes') && <p>{ATTENTE}</p>}
+        {incomplet('votes') && <p>{ATTENTE}</p>}
         {
-          c.votes.length === 0 ? !enRelecture('votes') && (
+          c.votes.length === 0 ? !incomplet('votes') && (
             <p>Aucun vote au Parlement français ou européen retenu : pas de mandat sur la période, ou scrutins pas encore recensés.</p>
           ) : (
             <ul class="flex flex-col">
@@ -217,7 +217,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="changements" class="flex flex-col gap-6">
         <h2 class={H2}>Changements de position</h2>
-        {enRelecture('changements') ? <p>{ATTENTE}</p> : c.changements.length === 0 && <p>Aucun changement documenté par deux sources datées pour l’instant.</p>}
+        {incomplet('changements') ? <p>{ATTENTE}</p> : c.changements.length === 0 && <p>Aucun changement documenté par deux sources datées pour l’instant.</p>}
         {
           c.changements.map((x) => (
             <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
@@ -242,9 +242,9 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="justice" class="flex flex-col gap-6">
         <h2 class={H2}>Affaires judiciaires</h2>
-        {enRelecture('affaires') && <p>{ATTENTE}</p>}
+        {incomplet('affaires') && <p>{ATTENTE}</p>}
         {
-          c.affaires.length === 0 ? !enRelecture('affaires') && (
+          c.affaires.length === 0 ? !incomplet('affaires') && (
             <p>Aucune procédure visant personnellement {nom} n’a été trouvée dans les sources consultées.</p>
           ) : (
             <p>Toute personne mise en cause est présumée innocente tant qu’elle n’est pas condamnée définitivement.</p>
@@ -267,7 +267,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="scores" class="flex flex-col gap-6">
         <h2 class={H2}>Résultats électoraux</h2>
-        {enRelecture('resultats') ? <p>{ATTENTE}</p> : c.resultats.length === 0 && <p>Aucune candidature en son nom trouvée.</p>}
+        {incomplet('resultats') ? <p>{ATTENTE}</p> : c.resultats.length === 0 && <p>Aucune candidature en son nom trouvée.</p>}
         <ol class="flex flex-col gap-5">
           {
             c.resultats.map((r) => (

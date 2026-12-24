@@ -33,7 +33,7 @@ function Tete({ qui, racine, className }: { qui: Personne; racine: string; class
 }
 
 const VIDE = 'Rien trouvé à ce stade';
-const ATTENTE = 'Pas encore relu';
+const ATTENTE = 'À vérifier';
 
 function Texte({ r }: { r: Reponse | null | undefined }) {
   if (!r) return <p className="text-encre-douce leading-snug">{r === null ? VIDE : ATTENTE}</p>;

@@ -28,7 +28,7 @@ export type Source = z.infer<typeof schemaSource>;
 
 const editeurs = (sources: Source[]) => new Set(sources.map((s) => s.editeur.trim().toLocaleLowerCase('fr')));
 
-/** Un contenu sans relecture humaine ne sort jamais en production (voir publication.ts). */
+/** Un texte ne sort en production que s'il est « relu », c'est-à-dire contrôlé par des agents qui ne l'ont pas écrit (voir relecture.ts et publication.ts). */
 export const STATUTS = ['brouillon', 'a_relire', 'relu'] as const;
 
 const relisible = {
@@ -209,8 +209,8 @@ export const schemaCandidat = z
     patrimoine: z.array(fait).default([]),
     equipe: z.array(fait).default([]),
     textes: z.array(fait).default([]),
-    /** Listes où il reste des éléments à relire : la fiche le dit au lieu d'affirmer qu'il n'y a rien. Rempli par `pnpm relecture:appliquer`. */
-    enRelecture: z.array(z.enum(LISTES_FICHE)).default([]),
+    /** Listes dont un élément n'a pas passé le contrôle : la fiche le dit au lieu d'affirmer qu'il n'y a rien. Rempli par `pnpm valider`. */
+    incomplet: z.array(z.enum(LISTES_FICHE)).default([]),
     ...relisible,
   })
   .superRefine((candidat, ctx) => verifierRelecture(candidat, ctx));

@@ -9,9 +9,8 @@ import { typo } from '../src/lib/texte';
 import { equilibre, ordreVerifications } from '../src/lib/equite';
 import { entreesPubliees, montrerBrouillons, publiable } from '../src/lib/publication';
 import { faceAFace } from '../src/lib/accueil';
-import { lireDecisions, lireDocuments } from '../src/lib/documents';
 import type { Fichier } from '../src/lib/lire-dossier';
-import { appliquer, type Decision, decouper, nonRelus } from '../src/lib/relecture';
+import { appliquer, type Avis, decouper, lireAvis, nonRelus, SIGNATURE } from '../src/lib/relecture';
 import { LISTES_FICHE } from '../src/lib/schemas';
 
 describe('publication', () => {
@@ -43,7 +42,10 @@ describe('relecture', () => {
   const tout = [theme, personne, reponses];
   const cles = decouper(tout);
   const cle = (dans: string) => cles.find((u) => JSON.stringify(u.donnees).includes(dans))!.cle;
-  const dire = (...choix: [string, Decision['choix']][]) => new Map(choix.map(([c, choix]) => [c, { choix, le: '2027-01-06' }]));
+  const avis = (...choix: [string, Avis['choix']][]) => JSON.stringify(choix.map(([cle, choix]) => ({ cle, choix, note: 'essai' })));
+  const dire = (...textes: string[]) => lireAvis(textes.map((texte, i) => ({ nom: `agent-${i}`, texte })));
+  const relu = { statut: 'relu', relecture: { par: SIGNATURE, le: '2027-01-06' } };
+  const ok = (...noms: string[]) => avis(...noms.map((n): [string, 'ok'] => [cle(n), 'ok']));
 
   it('découpe le contenu en éléments qui se relisent un par un', () => {
     expect(cles.map((u) => u.liste ?? u.fichier)).toEqual(['themes/sante', 'candidats/a', 'votes', 'votes', 'affaires', 'positions/sante/soins', 'positions/sante/soins']);
@@ -55,29 +57,37 @@ describe('relecture', () => {
     expect(change!.cle).not.toBe(cles[0]!.cle);
     expect(suivi!.cle).toBe(cles[0]!.cle);
   });
-  it('ne laisse passer que ce qui est validé, et signale ce qui reste à relire', () => {
-    const r = appliquer(tout, dire([cle('Santé'), 'ok'], [cle('"A"'), 'ok'], [cle('v1'), 'ok'], [cle('v2'), 'corriger'], [cle('"x"'), 'retirer'], [cle('oui'), 'ok']), 'relectrice');
-    const relu = { statut: 'relu', relecture: { par: 'relectrice', le: '2027-01-06' } };
+  it('ne laisse passer que ce qui est accepté, et signale les rubriques incomplètes', () => {
+    const r = appliquer(tout, dire(avis([cle('Santé'), 'ok'], [cle('"A"'), 'ok'], [cle('v1'), 'ok'], [cle('v2'), 'corriger'], [cle('oui'), 'ok'], [cle('non'), 'retirer']), ok('"x"')), '2027-01-06');
     expect(r.fichiers.map((f) => f.donnees)).toEqual([
       { nom: 'Santé', ...relu },
-      { nom: 'A', ...relu, votes: [{ titre: 'v1', ...relu }], affaires: [], ...Object.fromEntries(LISTES_FICHE.filter((l) => l !== 'votes' && l !== 'affaires').map((l) => [l, []])), enRelecture: ['votes'] },
+      { nom: 'A', ...relu, ...Object.fromEntries(LISTES_FICHE.map((l) => [l, []])), votes: [{ titre: 'v1', ...relu }], incomplet: LISTES_FICHE.filter((l) => l === 'votes' || l === 'affaires') },
       { theme: 'sante', point: 'soins', cases: [{ candidat: 'a', resume: 'oui', ...relu }] },
     ]);
     expect(nonRelus(r.fichiers)).toEqual([]);
     expect(nonRelus(tout)).toContain('candidats/a.votes.0');
   });
-  it('retient une réponse validée tant que sa question ou sa fiche ne l’est pas', () => {
-    const r = appliquer(tout, dire([cle('Santé'), 'ok'], [cle('oui'), 'ok']), 'relectrice');
+  it('demande deux agents d’accord pour une affaire judiciaire, et une seule objection suffit à l’écarter', () => {
+    const affaires = (...a: string[]) => (appliquer(tout, dire(...a), '2027-01-06').fichiers[0]!.donnees as { affaires: unknown[] }).affaires.length;
+    expect(affaires(ok('"A"', '"x"'))).toBe(0);
+    expect(affaires(ok('"A"', '"x"'), ok('"x"'))).toBe(1);
+    expect(affaires(ok('"A"', '"x"'), ok('"x"'), avis([cle('"x"'), 'corriger']))).toBe(0);
+    expect(() => dire(ok('"x"', '"x"'))).toThrow(/deux avis/);
+  });
+  it('retient une réponse acceptée tant que sa question ou sa fiche ne l’est pas', () => {
+    const r = appliquer(tout, dire(ok('Santé', 'oui')), '2027-01-06');
     expect(r.fichiers.map((f) => f.collection)).toEqual(['themes']);
     expect(r.retenus).toEqual([{ fichier: 'positions/sante/soins', attend: 'candidats/a' }]);
   });
-  it('lit les décisions enregistrées par la page, et refuse ce qui est mal formé', () => {
-    const doc = (id: string, data: unknown) => JSON.stringify({ id, data });
-    const { decisions, par } = lireDecisions(lireDocuments([doc('relecteur', { nom: 'Relectrice' }), doc('lot', { [cles[0]!.cle]: { choix: 'corriger', le: '2027-01-06', note: ' à revoir ' }, [cles[1]!.cle]: null })].join('\n')));
-    expect(par).toBe('Relectrice');
-    expect([...decisions]).toEqual([[cles[0]!.cle, { choix: 'corriger', le: '2027-01-06', note: 'à revoir' }]]);
-    for (const faux of [{ choix: 'relu', le: '2027-01-06' }, { choix: 'ok', le: 'hier' }, 'ok']) expect(() => lireDecisions([{ id: 'lot', donnees: { [cles[0]!.cle]: faux } }])).toThrow(/illisible/);
-    expect(() => lireDecisions([{ id: 'lot', donnees: { 'autre-cle': { choix: 'ok', le: '2027-01-06' } } }])).toThrow(/illisible/);
+  it('garde un texte déjà en ligne, mais pas s’il a changé en restant marqué « relu »', () => {
+    const enLigne = fichier('themes', 'sante', { nom: 'Santé', ...relu });
+    const change = fichier('themes', 'sante', { nom: 'Santé publique', ...relu });
+    const connus = new Set(decouper([enLigne]).map((u) => u.cle));
+    expect(appliquer([enLigne], new Map(), '2027-02-01', connus).fichiers).toEqual([enLigne]);
+    expect(appliquer([change], new Map(), '2027-02-01', connus).fichiers).toEqual([]);
+  });
+  it('refuse un avis mal formé', () => {
+    for (const faux of ['{}', '[{"cle":"abc","choix":"ok"}]', `[{"cle":"${cles[0]!.cle}","choix":"relu"}]`, '["ok"]']) expect(() => dire(faux)).toThrow(/illisible|liste/);
   });
 });
 

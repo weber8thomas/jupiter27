@@ -65,9 +65,9 @@ const H2 = 'font-titre text-[clamp(1.9rem,4vw,2.6rem)] leading-none font-extrabo
       <h2 class={H2}>Qui a vérifié</h2>
       <p>
         {
-          v.statut === 'relu' && v.relecture
-            ? `Préparé par une IA, refait sans voir le premier verdict, puis relu et validé par ${v.relecture.par} le ${dateLongue(v.relecture.le)}.`
-            : 'Préparé par une IA, puis refait sans voir le premier verdict. Pas encore relu par une personne.'
+          v.relecture
+            ? `Préparé par une IA, refait par une autre sans voir le premier verdict, puis contrôlé par une troisième le ${dateLongue(v.relecture.le)}. Aucune personne ne l’a relu.`
+            : 'Préparé par une IA, puis refait par une autre sans voir le premier verdict. Pas encore contrôlé.'
         }
       </p>
       <p>{accord ? "La seconde analyse arrive au même verdict." : `La seconde analyse conclut : ${NOMS_VERDICTS[v.secondAvis.verdict].toLowerCase()}.`}{v.secondAvis.remarque && ` ${typo(v.secondAvis.remarque)}`}</p>

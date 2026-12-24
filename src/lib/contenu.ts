@@ -7,7 +7,7 @@ import { typo } from './texte';
 export const PREVERSION = process.env['PREVERSION'] === 'oui';
 const brouillons = montrerBrouillons({ DEV: import.meta.env.DEV, MONTRER_BROUILLONS: process.env['MONTRER_BROUILLONS'], PREVERSION: process.env['PREVERSION'] });
 
-/** Seul point d'accès au contenu pour les pages : le filtre de relecture y est toujours appliqué. */
+/** Seul point d'accès au contenu pour les pages : le filtre de contrôle y est toujours appliqué. */
 export async function lire<C extends CollectionKey>(nom: C) {
   return entreesPubliees(await getCollection(nom), brouillons);
 }
@@ -61,7 +61,7 @@ export const casePubliee = (positions: Positions, point: string, candidat: strin
 
 /**
  * Les réponses d'un point, rangées par groupe. L'ordre suit celui des candidats, de gauche à droite.
- * `vides` : on a cherché sans rien trouver. `attente` : la case n'est pas encore relue. Ne jamais
+ * `vides` : on a cherché sans rien trouver. `attente` : la réponse n'a pas passé le contrôle. Ne jamais
  * confondre les deux : dire « rien trouvé » d'une réponse en attente serait faux.
  */
 export function groupes(positions: Positions, point: string, candidats: FicheCandidat[]) {

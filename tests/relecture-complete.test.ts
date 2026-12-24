@@ -8,7 +8,7 @@ import { lireDossier } from '../src/lib/lire-dossier';
 import { decouper } from '../src/lib/relecture';
 import { candidat, verification } from './exemples';
 
-/** Le parcours complet : 5 propos préparés, 3 validés sur la page de relecture, 3 publiés. */
+/** Le parcours complet : 5 propos préparés, 3 acceptés par l'agent de contrôle, 3 publiés. */
 const dossier = mkdtempSync(join(tmpdir(), 'relecture-'));
 const contenu = join(dossier, 'contenu');
 const depot = join(dossier, 'depot');
@@ -17,19 +17,16 @@ const noms = ['un', 'deux', 'trois', 'quatre', 'cinq'];
 const valides = ['un', 'trois', 'cinq'];
 const citation = (nom: string) => `Propos témoin numéro ${nom}.`;
 const lancer = (script: string, ...args: string[]) => execFileSync('node_modules/.bin/tsx', [script, ...args], { encoding: 'utf8', stdio: 'pipe' });
-const APPLIQUER = 'scripts/relecture/appliquer.ts';
-/** Le fichier que la base de la page rend : un document par lot. */
-const decider = (choisir: (nom: string) => string | undefined) => {
-  const unites = decouper(lireDossier(contenu).fichiers);
-  const data = Object.fromEntries(
-    unites.flatMap((u) => {
-      const choix = u.fichier.startsWith('candidats/') ? 'ok' : choisir(u.fichier.split('/').at(-1)!);
-      return choix ? [[u.cle, { choix, le: '2027-01-06' }]] : [];
-    }),
-  );
-  const fichier = join(dossier, 'decisions.json');
-  writeFileSync(fichier, JSON.stringify([{ id: 'relecteur', data: { nom: 'Relectrice' } }, { id: 'lot', data }]));
-  return fichier;
+const VALIDER = 'scripts/valider-brouillons.ts';
+/** Un dossier d'avis : un seul agent, qui accepte la fiche et juge chaque propos. */
+const juger = (choisir: (nom: string) => string | undefined) => {
+  const avis = decouper(lireDossier(contenu).fichiers).flatMap((u) => {
+    const choix = u.fichier.startsWith('candidats/') ? 'ok' : choisir(u.fichier.split('/').at(-1)!);
+    return choix ? [{ cle: u.cle, choix, note: 'essai' }] : [];
+  });
+  const sortie = mkdtempSync(join(dossier, 'avis-'));
+  writeFileSync(join(sortie, 'agent.json'), JSON.stringify(avis));
+  return sortie;
 };
 const pages = (base: string): string =>
   readdirSync(base, { recursive: true, withFileTypes: true })
@@ -46,19 +43,17 @@ beforeAll(() => {
 afterAll(() => rmSync(dossier, { recursive: true, force: true }));
 
 describe('relecture de bout en bout', () => {
-  it('n’écrit dans le dépôt que les propos validés', () => {
-    const decisions = decider((n) => (valides.includes(n) ? 'ok' : n === 'deux' ? 'corriger' : undefined));
-    const sortie = lancer(APPLIQUER, contenu, decisions, depot);
-    expect(sortie).toContain('1 à corriger');
-    expect(sortie).toContain('1 à relire');
+  it('n’écrit dans le dépôt que les propos acceptés', () => {
+    const sortie = lancer(VALIDER, contenu, juger((n) => (valides.includes(n) ? 'ok' : n === 'deux' ? 'corriger' : undefined)), depot);
+    expect(sortie).toMatch(/deux .*: corriger, essai/);
+    expect(sortie).toMatch(/quatre .*: aucun avis/);
     expect(readdirSync(join(depot, jour)).sort()).toEqual(['cinq.yaml', 'trois.yaml', 'un.yaml']);
-    expect(readFileSync(join(depot, jour, 'un.yaml'), 'utf8')).toMatch(/statut: relu[\s\S]*par: Relectrice/);
+    expect(readFileSync(join(depot, jour, 'un.yaml'), 'utf8')).toMatch(/statut: relu[\s\S]*par: agents IA/);
     expect(lancer('scripts/valider-contenu.ts', depot)).toContain('0 problème(s)');
   });
 
   it('s’arrête avant d’effacer un propos déjà en ligne', () => {
-    const decisions = decider((n) => (n === 'un' ? 'ok' : undefined));
-    expect(() => lancer(APPLIQUER, contenu, decisions, depot)).toThrow(/Rien n'a été écrit/);
+    expect(() => lancer(VALIDER, contenu, juger((n) => (n === 'un' ? 'ok' : undefined)), depot)).toThrow(/Rien n'a été écrit/);
     expect(readdirSync(join(depot, jour))).toHaveLength(3);
   });
 
@@ -71,7 +66,7 @@ describe('relecture de bout en bout', () => {
     return sortie;
   };
 
-  it('ne construit que ce qui est relu, même si le contenu privé est donné par erreur', () => {
+  it('ne construit que ce qui est contrôlé, même si les brouillons sont donnés par erreur', () => {
     const site = pages(construire('site', depot, { MONTRER_BROUILLONS: 'oui' }));
     expect(noms.filter((n) => site.includes(citation(n))).sort()).toEqual([...valides].sort());
     expect(site).not.toContain('data-bandeau');
@@ -79,7 +74,7 @@ describe('relecture de bout en bout', () => {
     expect(noms.filter((n) => erreur.includes(citation(n)))).toEqual([]);
   });
 
-  it('montre le contenu non relu dans la préversion, avec un bandeau sur chaque page', () => {
+  it('montre les brouillons dans la préversion, avec un bandeau sur chaque page', () => {
     const sortie = construire('preversion', contenu, { PREVERSION: 'oui' });
     expect(noms.filter((n) => pages(sortie).includes(citation(n)))).toEqual(noms);
     const html = readdirSync(sortie, { recursive: true, withFileTypes: true }).filter((f) => f.name.endsWith('.html'));

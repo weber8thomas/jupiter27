@@ -39,9 +39,13 @@ const PIED = [
   <body class="overflow-x-clip bg-papier text-encre min-h-dvh font-serif text-lg leading-normal">
     <a href="#contenu" class="bg-bleu text-carte sr-only z-20 px-5 py-3 focus:not-sr-only focus:fixed focus:top-2 focus:left-2">Aller au contenu</a>
     {
-      PREVERSION && (
+      PREVERSION ? (
         <aside data-bandeau aria-label="Avertissement" class="bg-noir text-carte font-titre px-4 py-1.5 text-center text-[0.85rem] leading-snug font-medium md:py-2.5 md:text-base">
-          Préversion privée. Contenu préparé par une IA, pas encore relu. À ne pas diffuser.
+          Préversion privée, à ne pas diffuser. Textes écrits et contrôlés par des IA.
+        </aside>
+      ) : (
+        <aside aria-label="Avertissement" class="border-filet font-titre border-b-2 px-4 py-1.5 text-center text-[0.85rem] leading-snug font-medium md:text-base">
+          Textes écrits et contrôlés par des IA. <a href="/methode">Notre méthode</a>
         </aside>
       )
     }

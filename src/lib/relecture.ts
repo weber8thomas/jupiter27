@@ -3,17 +3,18 @@ import type { Fichier } from './lire-dossier';
 import { LISTES_FICHE } from './schemas';
 
 /**
- * La relecture se fait hors du dépôt, qui est public.
+ * Rien n'entre dans le dépôt, qui est public, sans avoir été contrôlé par des agents qui n'ont pas
+ * écrit le texte.
  *
- * Le contenu préparé reste dans un dossier privé. Il est découpé en unités : une réponse, une
- * affaire, un vote, un propos vérifié. Une personne valide chaque unité sur la page de relecture,
- * et `appliquer` ne laisse entrer dans le dépôt que ce qu'elle a validé.
+ * Les brouillons restent dans un dossier à part. Ils sont découpés en unités : une réponse, une
+ * affaire, un vote, un propos vérifié. Chaque agent rend un avis par unité, dans son propre fichier.
+ * `appliquer` ne garde que ce que tous acceptent.
  */
 type Objet = Record<string, unknown>;
 type Liste = (typeof LISTES_FICHE)[number];
 
 export interface Unite {
-  /** Empreinte du texte. Une décision vaut pour ce texte exact : s'il change, il faut le relire. */
+  /** Empreinte du texte. Un avis vaut pour ce texte exact : s'il change, il faut le contrôler de nouveau. */
   cle: string;
   /** `collection/id` du fichier d'où vient l'unité. */
   fichier: string;
@@ -22,17 +23,49 @@ export interface Unite {
   donnees: Objet;
 }
 
-export const CHOIX = ['ok', 'corriger', 'retirer'] as const;
-export interface Decision {
+const CHOIX = ['ok', 'corriger', 'retirer'] as const;
+export interface Avis {
+  cle: string;
   choix: (typeof CHOIX)[number];
-  le: string;
   note?: string | undefined;
+}
+/** Ce que les agents ont dit d'une unité : combien l'acceptent, et la première objection. */
+export interface Decision {
+  accords: number;
+  objection?: { choix: 'corriger' | 'retirer'; note: string };
 }
 export type Decisions = ReadonlyMap<string, Decision>;
 
-const SUIVI = new Set<string>(['statut', 'relecture', 'enRelecture']);
+/** Une erreur sur une affaire judiciaire ferait le plus de tort : il faut deux agents d'accord. */
+const accordsRequis = (liste?: Liste) => (liste === 'affaires' ? 2 : 1);
+const accepte = (d: Decision | undefined, liste?: Liste) => d !== undefined && !d.objection && d.accords >= accordsRequis(liste);
 
-/** Ce que la personne lit vraiment : le contenu sans son suivi, ni les listes relues à part. */
+export const SIGNATURE = 'agents IA';
+
+/** Réunit les avis, un fichier par agent. Tout ce qui est mal formé arrête l'opération. */
+export function lireAvis(fichiers: { nom: string; texte: string }[]): Map<string, Decision> {
+  const decisions = new Map<string, Decision>();
+  for (const { nom, texte } of fichiers) {
+    const vues = new Set<string>();
+    const avis: unknown = JSON.parse(texte);
+    if (!Array.isArray(avis)) throw new Error(`${nom} : il faut une liste d'avis`);
+    for (const a of avis as Partial<Avis>[]) {
+      if (typeof a?.cle !== 'string' || !/^[0-9a-f]{16}$/.test(a.cle) || !a.choix || !CHOIX.includes(a.choix)) throw new Error(`${nom} : avis illisible, ${JSON.stringify(a).slice(0, 80)}`);
+      // Le même agent compte une seule fois.
+      if (vues.has(a.cle)) throw new Error(`${nom} : deux avis pour ${a.cle}`);
+      vues.add(a.cle);
+      const d = decisions.get(a.cle) ?? { accords: 0 };
+      if (a.choix === 'ok') d.accords++;
+      else d.objection ??= { choix: a.choix, note: a.note ?? 'sans précision' };
+      decisions.set(a.cle, d);
+    }
+  }
+  return decisions;
+}
+
+const SUIVI = new Set<string>(['statut', 'relecture', 'incomplet']);
+
+/** Le contenu sans son suivi, ni les listes contrôlées à part. */
 function propre(donnees: Objet, fiche: boolean): Objet {
   return Object.fromEntries(Object.entries(donnees).filter(([cle]) => !SUIVI.has(cle) && !(fiche && (LISTES_FICHE as readonly string[]).includes(cle))));
 }
@@ -72,21 +105,21 @@ export function decouper(fichiers: Fichier[]): Unite[] {
 
 export interface Resultat {
   fichiers: Fichier[];
-  /** Validés, mais retenus tant que l'élément dont ils dépendent ne l'est pas. */
+  /** Acceptés, mais retenus tant que l'élément dont ils dépendent ne l'est pas. */
   retenus: { fichier: string; attend: string }[];
 }
 
-/** Ne garde que ce qui a été validé, et marque chaque élément avec le nom du relecteur et la date. */
-export function appliquer(fichiers: Fichier[], decisions: Decisions, par: string): Resultat {
+/**
+ * Ne garde que ce que les agents acceptent, et ce qui était déjà en ligne sans changement.
+ * `enLigne` : les clés du contenu actuel. Un brouillon marqué « relu » mais modifié n'y est pas,
+ * il lui faut donc de nouveaux avis.
+ */
+export function appliquer(fichiers: Fichier[], decisions: Decisions, le: string, enLigne: ReadonlySet<string> = new Set()): Resultat {
   const retenus: Resultat['retenus'] = [];
-  const cleDe = (f: Fichier, brut: Objet, liste?: Liste) => empreinte(nomDe(f), liste ?? '', propre(brut, f.collection === 'candidats' && !liste));
   const valide = (f: Fichier, brut: Objet, liste?: Liste): Objet | undefined => {
-    const d = decisions.get(cleDe(f, brut, liste));
-    return d?.choix === 'ok' ? { ...brut, statut: 'relu', relecture: { par, le: d.le } } : undefined;
-  };
-  const decide = (f: Fichier, brut: Objet, liste: Liste) => {
-    const choix = decisions.get(cleDe(f, brut, liste))?.choix;
-    return choix === 'ok' || choix === 'retirer';
+    const cle = empreinte(nomDe(f), liste ?? '', propre(brut, f.collection === 'candidats' && !liste));
+    if (brut['statut'] === 'relu' && enLigne.has(cle)) return brut;
+    return accepte(decisions.get(cle), liste) ? { ...brut, statut: 'relu', relecture: { par: SIGNATURE, le } } : undefined;
   };
   const valides = new Set(fichiers.filter((f) => f.collection !== 'positions' && valide(f, f.donnees as Objet)).map(nomDe));
   /** Une réponse sans sa question, ou un propos sans la fiche de la personne, n'aurait pas de sens sur le site. */
@@ -109,8 +142,10 @@ export function appliquer(fichiers: Fichier[], decisions: Decisions, par: string
     if (!v) return [];
     if (f.collection === 'candidats') {
       const listes = Object.fromEntries(LISTES_FICHE.map((l) => [l, elements(f, l).flatMap((e) => valide(f, e, l) ?? [])]));
-      const enRelecture = LISTES_FICHE.filter((l) => elements(f, l).some((e) => !decide(f, e, l)));
-      return [{ ...f, donnees: { ...v, ...listes, ...(enRelecture.length && { enRelecture }) } }];
+      // La fiche dit qu'une rubrique est incomplète, au lieu de laisser croire qu'il n'y a rien.
+      const avant = (brut['incomplet'] ?? []) as Liste[];
+      const incomplet = LISTES_FICHE.filter((l) => avant.includes(l) || listes[l]!.length < elements(f, l).length);
+      return [{ ...f, donnees: { ...v, ...listes, ...(incomplet.length && { incomplet }) } }];
     }
     if (f.collection === 'interviews' && attend(f, `candidats/${brut['candidat']}`)) return [];
     if (f.collection === 'verifications' && attend(f, `candidats/${brut['candidat']}`, ...(brut['interview'] ? [`interviews/${brut['interview']}`] : []))) return [];
@@ -119,7 +154,7 @@ export function appliquer(fichiers: Fichier[], decisions: Decisions, par: string
   return { fichiers: sortie, retenus };
 }
 
-/** Chemins de tout ce qui n'est pas « relu », à tous les niveaux. Le dépôt public n'en contient jamais. */
+/** Chemins de tout ce qui n'est pas contrôlé, à tous les niveaux. Le dépôt public n'en contient jamais. */
 export function nonRelus(fichiers: Fichier[]): string[] {
   const chercher = (v: unknown, chemin: string): string[] => {
     if (v === null || typeof v !== 'object') return [];

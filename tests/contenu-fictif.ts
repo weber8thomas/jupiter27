@@ -9,12 +9,14 @@ import { autrePresse, candidat, position, presse, primaire, theme, verification 
 const racine = process.argv[2];
 if (!racine) throw new Error('usage : tsx tests/contenu-fictif.ts <dossier>');
 rmSync(racine, { recursive: true, force: true });
+// Astro garde le contenu déjà lu, même quand son schéma change.
+if (process.env['CACHE']) rmSync(process.env['CACHE'], { recursive: true, force: true });
 const ecrire = (chemin: string, donnees: object) => {
   const fichier = join(racine, `${chemin}.yaml`);
   mkdirSync(dirname(fichier), { recursive: true });
   writeFileSync(fichier, stringify(donnees));
 };
-const relu = { statut: 'relu' as const, relecture: { par: 'relectrice', le: '2027-01-05' } };
+const relu = { statut: 'relu' as const, relecture: { par: 'agents IA', le: '2027-01-05' } };
 const fait = (titre: string, date: string) => ({ titre, date, detail: 'Détail inventé pour les essais.', sources: [presse], ...relu });
 
 const PERSONNES = ['Exemple', 'Témoin', 'Modèle', 'Essai', 'Gabarit', 'Maquette', 'Patron', 'Canevas', 'Croquis', 'Épreuve', 'Brouillon', 'Esquisse'];

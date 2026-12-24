@@ -13,9 +13,7 @@
     "check": "astro check && tsc --noEmit",
     "test": "vitest run",
     "contenu": "tsx scripts/valider-contenu.ts",
-    "relecture:preparer": "tsx scripts/relecture/preparer.ts",
-    "relecture:recuperer": "tsx scripts/relecture/recuperer.ts",
-    "relecture:appliquer": "tsx scripts/relecture/appliquer.ts",
+    "valider": "tsx scripts/valider-brouillons.ts",
     "citations": "tsx scripts/controler-citations.ts",
     "e2e": "playwright test",
     "apercu": "PREVERSION=oui astro build && tsx scripts/exporter.ts"

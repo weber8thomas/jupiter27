@@ -1,5 +1,5 @@
 /**
- * Retire tout ce qu'un humain n'a pas relu, à tous les niveaux d'un contenu.
+ * Retire tout ce qui n'a pas passé le contrôle, à tous les niveaux d'un contenu.
  *
  * Règle : un objet qui porte un `statut` n'est gardé que s'il vaut « relu ».
  * Elle s'applique aussi aux éléments imbriqués (une affaire dans une fiche,
@@ -19,9 +19,9 @@ export function publiable<T>(valeur: T): T | undefined {
 }
 
 /**
- * Deux cas seulement montrent un contenu non relu : `pnpm dev` quand on le demande, et la
+ * Deux cas seulement montrent un texte non contrôlé : `pnpm dev` quand on le demande, et la
  * préversion privée (`pnpm apercu`), qui porte un bandeau sur chaque page. Le build
- * normal, celui du site public, ne contient jamais que du contenu relu.
+ * normal, celui du site public, ne contient jamais que des textes contrôlés.
  *
  * `DEV` doit valoir exactement `true` : une variable d'environnement du même nom, toujours
  * un texte, ne peut donc pas ouvrir le verrou.
