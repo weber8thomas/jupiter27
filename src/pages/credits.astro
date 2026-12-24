@@ -10,11 +10,11 @@ const LICENCES: Record<string, string> = {
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/deed.fr',
   CC0: 'https://creativecommons.org/publicdomain/zero/1.0/deed.fr',
 };
-const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight';
+const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none font-extrabold tracking-tight';
 ---
 
 <Page titre="Crédits" description={`Photos, données et polices utilisées par ${NOM}.`}>
-  <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Crédits</h1>
+  <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Crédits</h1>
   {
     portraits.length > 0 && (
       <section class="rubrique">

@@ -1,5 +1,6 @@
 ---
 import Comparer from '../components/Comparer';
+import Partager from '../components/Partager.astro';
 import Page from '../layouts/Page.astro';
 import { tableau } from '../lib/comparer';
 import { lireCandidats, lirePositions, lireThemes } from '../lib/contenu';
@@ -11,7 +12,7 @@ const depart = themes[0] && tableau(themes[0], await lirePositions(), candidats)
 ---
 
 <Page titre="Comparer" description="Comparer de deux à quatre candidats à la présidentielle 2027, thème par thème et point par point.">
-  <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight" data-sans-barre>Comparer</h1>
+  <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight" data-sans-barre>Comparer</h1>
   {
     depart ? (
       <Comparer
@@ -24,6 +25,7 @@ const depart = themes[0] && tableau(themes[0], await lirePositions(), candidats)
       <p>Aucun programme n’est encore ouvert à la comparaison.</p>
     )
   }
+  {depart && <Partager texte="Partager cette comparaison" />}
   <p class="text-encre-douce text-base">
     Votre sélection reste dans votre navigateur. « Réponses proches » veut dire que nous les avons rangées dans le même groupe : <a href="/methode">la méthode explique comment</a>.
   </p>

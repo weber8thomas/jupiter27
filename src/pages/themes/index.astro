@@ -6,13 +6,31 @@ import { typo } from '../../lib/texte';
 const themes = await lireThemes();
 const candidats = await lireCandidats();
 const positions = await lirePositions();
+/** Mots courants que les titres n'emploient pas. Ils servent à la recherche seulement. */
+const AUTRES_MOTS: Record<string, string> = {
+  'pouvoir-achat': 'salaire inflation prix essence',
+  'impots-dette': 'budget deficit fiscalite taxe',
+  retraites: 'pension age depart',
+  travail: 'emploi chomage',
+  sante: 'medecin hopital securite sociale',
+  education: 'ecole professeur etudiant universite',
+  environnement: 'climat ecologie pollution',
+  energie: 'electricite nucleaire eolien petrole',
+  agriculture: 'paysan agriculteur',
+  logement: 'loyer hlm immobilier',
+  'securite-justice': 'police prison delinquance',
+  immigration: 'migrant etranger frontiere asile',
+  'europe-defense': 'armee ukraine union europeenne',
+  institutions: 'democratie referendum constitution vote',
+  'societe-numerique': 'laicite culture internet ecran medias',
+};
 const combien = (cle: string) => candidats.filter((c) => casePubliee(positions, cle, c.id)).length;
 ---
 
 <Page titre="Thèmes" description="Les questions de la présidentielle 2027, thème par thème, avec la réponse de chaque candidat.">
   <div data-filtrable class="flex flex-col gap-10">
     <section class="flex max-w-3xl flex-col gap-5">
-      <h1 class="font-titre text-[clamp(2.6rem,6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">{themes.length ? `${themes.length} thèmes, ${themes.length * 6} questions` : 'Les thèmes'}</h1>
+      <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">{themes.length ? `${themes.length} thèmes, ${themes.length * 6} questions` : 'Les thèmes'}</h1>
       <p class="text-xl">Les mêmes questions pour tout le monde. Une case vide dit si nous n’avons rien trouvé, ou si la réponse reste à vérifier.</p>
       <label class="flex flex-col gap-1.5">
         <span class="font-titre font-bold">Chercher une question</span>
@@ -23,7 +41,7 @@ const combien = (cle: string) => candidats.filter((c) => casePubliee(positions, 
     <div class="columns-1 gap-10 md:columns-2 xl:columns-3">
       {
         themes.map((t) => (
-          <section data-groupe class="rubrique mb-9 break-inside-avoid !gap-3">
+          <section data-groupe data-mots={`${t.nom} ${AUTRES_MOTS[t.id] ?? ''}`} class="rubrique mb-9 break-inside-avoid !gap-3">
             <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">
               <a href={`/themes/${t.id}`}>{t.nom}</a>
             </h2>

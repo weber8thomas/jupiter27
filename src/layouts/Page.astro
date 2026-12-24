@@ -70,6 +70,9 @@ const PIED = [
         </aside>
       )
     }
+    <noscript>
+      <p class="bg-noir text-carte font-titre px-4 py-2 text-center text-base">Sans JavaScript, les boutons et les filtres ne marchent pas. Tout reste lisible <a href="/themes" class="text-carte">par thème</a> et <a href="/candidats" class="text-carte">par candidat</a>.</p>
+    </noscript>
     <div class="mx-auto flex max-w-[1200px] flex-col gap-8 px-5 pt-4 pb-28 sm:px-10 md:gap-10 md:pt-5">
       <header class="flex flex-col gap-2">
         <!-- Au-dessus du grand titre : ses lettres débordent de leur ligne et capteraient les clics. -->
@@ -83,7 +86,7 @@ const PIED = [
                   href={href}
                   data-comparer={href === '/comparer' ? '' : undefined}
                   aria-current={chemin === href ? 'page' : chemin.startsWith(`${href}/`) ? 'true' : undefined}
-                  class="md:aria-current:text-encre max-md:aria-current:bg-bleu max-md:aria-current:text-carte max-md:text-encre relative py-2.5 aria-current:decoration-4 max-md:flex max-md:min-w-0 max-md:flex-1 max-md:flex-col max-md:items-center max-md:gap-1 max-md:pt-2 max-md:pb-2 max-md:text-[clamp(0.68rem,3.1vw,0.85rem)] max-md:leading-none max-md:whitespace-nowrap max-md:no-underline"
+                  class="md:courant:text-encre max-md:courant:bg-bleu max-md:courant:text-carte max-md:text-encre relative py-2.5 courant:decoration-4 max-md:flex max-md:min-w-0 max-md:flex-1 max-md:flex-col max-md:items-center max-md:gap-1 max-md:pt-2 max-md:pb-2 max-md:text-[min(3.1vw,0.85rem)] max-md:leading-none max-md:whitespace-nowrap max-md:no-underline"
                 >
                   <svg viewBox="0 0 24 24" class="size-6 fill-none stroke-current md:hidden" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">
                     <path d={dessin} />
@@ -114,6 +117,7 @@ const PIED = [
         </span>
       </div>
     </aside>
+    <p id="annonce" role="status" class="bg-noir text-carte font-titre fixed inset-x-4 bottom-20 z-20 mx-auto max-w-md px-4 py-3 text-center text-lg leading-snug font-bold empty:p-0"></p>
     <script>
       import '../scripts/page';
     </script>

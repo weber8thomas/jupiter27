@@ -5,7 +5,8 @@ import { citationPresente } from '../src/lib/citations';
 import { BLOCS, parts, position, rayonPoint } from '../src/lib/echiquier';
 import { accord, ecrireEtat, lireEtat } from '../src/lib/etat-comparer';
 import { relativiser, relativiserCss } from '../src/lib/exporter';
-import { typo } from '../src/lib/texte';
+import { versSite } from '../src/lib/liens';
+import { de, typo } from '../src/lib/texte';
 import { equilibre, ordreVerifications } from '../src/lib/equite';
 import { entreesPubliees, montrerBrouillons, publiable } from '../src/lib/publication';
 import { faceAFace } from '../src/lib/accueil';
@@ -62,7 +63,7 @@ describe('relecture', () => {
     const r = appliquer(tout, dire(avis([cle('Santé'), 'ok'], [cle('"A"'), 'ok'], [cle('v1'), 'ok'], [cle('v2'), 'corriger'], [cle('oui'), 'ok'], [cle('non'), 'retirer']), ok('"x"')), '2027-01-06');
     expect(r.fichiers.map((f) => f.donnees)).toEqual([
       { nom: 'Santé', ...relu },
-      { nom: 'A', ...relu, ...Object.fromEntries(LISTES_FICHE.map((l) => [l, []])), votes: [{ titre: 'v1', ...relu }], incomplet: LISTES_FICHE.filter((l) => l === 'votes' || l === 'affaires') },
+      { nom: 'A', ...relu, ...Object.fromEntries(LISTES_FICHE.map((l) => [l, []])), votes: [{ titre: 'v1', ...relu }], incomplet: ['votes'] },
       { theme: 'sante', point: 'soins', cases: [{ candidat: 'a', resume: 'oui', ...relu }] },
     ]);
     expect(nonRelus(r.fichiers)).toEqual([]);
@@ -183,11 +184,11 @@ describe('échiquier', () => {
 describe('état de la page Comparer', () => {
   const reperes = { themes: [{ id: 'sante', points: [{ id: 'a' }, { id: 'b' }] }, { id: 'impots-dette', points: [{ id: 'c' }] }], candidats: ['un', 'deux', 'trois', 'quatre', 'cinq'].map((id) => ({ id })) };
   it('fait l’aller-retour avec l’adresse', () => {
-    for (const ancre of ['#impots-dette--un--deux', '#sante--point--b']) expect(ecrireEtat(lireEtat(ancre, reperes))).toBe(ancre);
+    for (const ancre of ['#impots-dette--un--deux', '#impots-dette--un--deux--ecarts', '#sante--point--b']) expect(ecrireEtat(lireEtat(ancre, reperes))).toBe(ancre);
   });
   it('ignore ce qu’il ne connaît pas, les doublons et le cinquième nom', () => {
     expect(lireEtat('#sante--un--un--inconnu--deux--trois--quatre--cinq', reperes).choix).toEqual(['un', 'deux', 'trois', 'quatre']);
-    expect(lireEtat('#<script>--x', reperes)).toEqual({ theme: 'sante', point: 'a', choix: [], vue: 'tous' });
+    expect(lireEtat('#<script>--x', reperes)).toEqual({ theme: 'sante', point: 'a', choix: [], vue: 'tous', ecarts: false });
   });
   it('reprend le carnet quand l’adresse ne dit rien', () => {
     expect(lireEtat('', reperes, ['deux', 'un'])).toMatchObject({ choix: ['deux', 'un'], vue: 'cote' });
@@ -217,6 +218,19 @@ describe('typographie', () => {
 
   it('garde un signe ou une unité avec son mot', () => {
     expect(typo('« Oui » : 20 % et 1 200 euros ?')).toBe('«\u00a0Oui\u00a0»\u00a0: 20\u00a0% et 1\u00a0200\u00a0euros\u00a0?');
+  });
+});
+
+describe('liens vers les interviews', () => {
+  it('dit si le lien mène au média de l’interview ou à un autre site', () => {
+    expect(versSite('https://lcp.fr/a', 'LCP - Assemblée nationale')).toBe('Ouvrir sur LCP');
+    expect(versSite('https://fr.hespress.com/a', 'LCI')).toBe('Compte rendu sur Hespress');
+    expect(versSite('https://www.youtube.com/watch?v=x', 'CNews')).toBe('Ouvrir sur YouTube');
+    expect(versSite('https://www.lefigaro.fr/a', 'Le Figaro')).toBe('Ouvrir sur Le Figaro');
+    expect(versSite('https://www.exemple.fr/a', 'Le Figaro')).toBe('Compte rendu sur exemple.fr');
+  });
+  it('écrit « d’ » devant une voyelle', () => {
+    expect([de('Édouard'), de('Marine')]).toEqual(['d’Édouard', 'de Marine']);
   });
 });
 

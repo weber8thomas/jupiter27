@@ -19,5 +19,8 @@ const format = (options: Intl.DateTimeFormatOptions) => {
 export const dateLongue = format({ day: 'numeric', month: 'long', year: 'numeric' });
 export const dateCourte = format({ day: 'numeric', month: 'long' });
 
+/** « d’Édouard », « de Marine ». */
+export const de = (nom: string) => (/^[aeiouyéèêëàâîïôûœ]/i.test(nom) ? `d’${nom}` : `de ${nom}`);
+
 export const nombre = (n: number) => n.toLocaleString('fr-FR');
 export const pluriel = (n: number, mot: string) => `${nombre(n)} ${mot}${n > 1 ? 's' : ''}`;

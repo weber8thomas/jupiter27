@@ -1,5 +1,6 @@
 import { faceAFace, rang } from '../lib/accueil';
 import { compteARebours } from '../lib/calendrier';
+import { annoncer } from './annonce';
 import { basculer, ecrireCarnet, lien, lireCarnet, suivreCarnet } from './carnet';
 
 const NOMS: Record<string, string> = {};
@@ -74,6 +75,8 @@ if (onglets) {
   montrer();
 }
 
+/* Au retour en arrière, le navigateur remet les menus sur leur ancien choix sans le dire : l'événement `pageshow` remet le reste d'accord. */
+
 /* Accueil : le site n'est pas reconstruit tous les jours, mais ce qui dépend de la date doit rester juste. */
 const jour = rang(new Date());
 const rebours = document.querySelector<HTMLElement>('[data-rebours]');
@@ -94,6 +97,7 @@ if (zone) {
   };
   if (zone.dataset['jour'] !== String(jour)) montrer(cartes[jour % cartes.length]!.dataset['question']!);
   choix.addEventListener('change', () => montrer(choix.value));
+  addEventListener('pageshow', () => montrer(choix.value));
   zone.querySelector('[data-suivante]')!.addEventListener('click', () => {
     const i = cartes.findIndex((c) => !c.hidden);
     montrer(cartes[(i + 1) % cartes.length]!.dataset['question']!);
@@ -132,25 +136,51 @@ if (duel) {
     duel.querySelector<HTMLAnchorElement>('[data-aller]')!.href = lien(`comparer#${['choix', ...cotes.map((s) => s.value)].join('--')}`);
   };
   for (const s of cotes) s.addEventListener('change', accorder);
+  addEventListener('pageshow', accorder);
   accorder();
 }
 
+/* Partager : le menu du téléphone s'il existe, sinon le lien est copié. La préversion privée n'a pas d'adresse à donner. */
+if (document.documentElement.dataset['video'] !== 'lien')
+  for (const bouton of document.querySelectorAll<HTMLButtonElement>('[data-partager]')) {
+    bouton.hidden = false;
+    bouton.addEventListener('click', async () => {
+      try {
+        if (navigator.share) return await navigator.share({ title: document.title, url: location.href });
+        await navigator.clipboard.writeText(location.href);
+        annoncer('Lien copié.');
+      } catch (e) {
+        // Fermer le menu sans choisir n'est pas une erreur.
+        if ((e as Error).name !== 'AbortError') annoncer('Copiez l’adresse de la page pour la partager.');
+      }
+    });
+  }
+
 /* Listes filtrables : recherche dans le texte, et choix par attribut. */
 const simple = (t: string) => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+/** Les mots cherchés, sans pluriel ni petits mots : « les impôts » trouve « impôt ». */
+const mots = (t: string) => simple(t).split(/[^a-z0-9]+/).filter((m) => m && !/^(?:de|du|des|le|la|les|et|d|l|a|au|aux|sur|en)$/.test(m)).map((m) => (m.length > 3 ? m.replace(/[sx]$/, '') : m));
 for (const liste of document.querySelectorAll<HTMLElement>('[data-filtrable]')) {
   const champs = [...liste.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-filtre]')];
-  const lignes = [...liste.querySelectorAll<HTMLElement>('[data-ligne]')].map((el) => ({ el, texte: simple(el.textContent ?? '') }));
+  const lignes = [...liste.querySelectorAll<HTMLElement>('[data-ligne]')].map((el) => ({
+    el,
+    texte: simple(el.textContent ?? ''),
+    groupe: simple(el.closest<HTMLElement>('[data-mots]')?.dataset['mots'] ?? ''),
+  }));
   const vide = liste.querySelector<HTMLElement>('[data-vide]');
   const filtrer = () => {
-    let vus = 0;
-    for (const { el, texte } of lignes) {
-      const garde = champs.every((c) => !c.value || (c.dataset['filtre'] === 'texte' ? simple(c.value).trim().split(/\s+/).every((mot) => texte.includes(mot)) : el.dataset[c.dataset['filtre']!] === c.value));
-      el.hidden = !garde;
-      if (garde) vus++;
-    }
+    const cherches = champs.filter((c) => c.dataset['filtre'] === 'texte').flatMap((c) => mots(c.value));
+    const choix = champs.filter((c) => c.dataset['filtre'] !== 'texte' && c.value);
+    const dans = (texte: string) => cherches.every((mot) => texte.includes(mot));
+    const permis = lignes.filter(({ el }) => choix.every((c) => el.dataset[c.dataset['filtre']!] === c.value));
+    // Les mots sont dans la ligne, ou dans le nom du thème. À défaut seulement, à cheval sur les deux.
+    const nets = permis.filter((l) => dans(l.texte) || dans(l.groupe));
+    const vus = new Set((nets.length ? nets : permis.filter((l) => dans(`${l.texte} ${l.groupe}`))).map((l) => l.el));
+    for (const { el } of lignes) el.hidden = !vus.has(el);
     for (const g of liste.querySelectorAll<HTMLElement>('[data-groupe]')) g.hidden = !g.querySelector('[data-ligne]:not([hidden])');
-    if (vide) vide.hidden = vus > 0;
+    if (vide) vide.hidden = vus.size > 0;
   };
   for (const c of champs) c.addEventListener('input', filtrer);
+  addEventListener('pageshow', filtrer);
   filtrer();
 }

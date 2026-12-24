@@ -59,14 +59,14 @@ const listes = [
   ['textes', c.textes],
 ] as const;
 const nomRubrique = Object.fromEntries(RUBRIQUES);
-const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold tracking-tight';
+const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none font-extrabold tracking-tight';
 ---
 
 <Page titre={nom} description={`${nom} (${c.parti}) : programme, parcours, votes, résultats et sources pour la présidentielle 2027.`}>
   <section class="flex flex-wrap items-end gap-x-11 gap-y-5">
-    <Portrait candidat={c} taille="grand" class="w-[clamp(10rem,42vw,16.5rem)] flex-none" />
+    <Portrait candidat={c} taille="grand" class="w-[clamp(min(10rem,42vw),42vw,16.5rem)] flex-none" />
     <div class="flex min-w-0 flex-[1_1_24rem] flex-col gap-4">
-      <h1 class="font-titre text-[clamp(2.9rem,7.4vw,5.8rem)] leading-[0.92] font-extrabold tracking-tight">{nom}</h1>
+      <h1 class="font-titre text-[clamp(min(2.9rem,12.3vw),7.4vw,5.8rem)] leading-[0.92] font-extrabold tracking-tight">{nom}</h1>
       <p class="font-titre text-xl font-bold">{typo(c.parti)}</p>
       {c.resume && <p class="max-w-[56ch] text-xl leading-normal">{typo(c.resume)}</p>}
       <div class="flex flex-wrap items-center gap-3">
@@ -81,7 +81,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
     <h2 id="place" class="sr-only">Place sur l’échiquier</h2>
     <Echiquier ici={c.echiquier.bloc} />
     <details class="group">
-      <summary class="font-titre py-2 font-bold">Pourquoi cette place, et qui la conteste</summary>
+      <summary class="font-titre py-2 font-bold">Pourquoi cette place{c.echiquier.autresLectures.length > 0 && ', et qui la conteste'}</summary>
       <div class="flex max-w-[70ch] flex-col gap-3 pt-2">
         <p>{typo(c.echiquier.regle)}</p>
         {
@@ -98,6 +98,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
             </p>
           ))
         }
+        {c.echiquier.autresLectures.length === 0 && <p>Nous n’avons pas trouvé de contestation publique de ce classement.</p>}
         <ul class="flex flex-col gap-1">{c.echiquier.sources.map((s) => <li><Source source={s} /></li>)}</ul>
       </div>
     </details>
@@ -107,7 +108,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
     <nav data-onglets aria-label="Rubriques de la fiche" class="ruban ruban-fixe font-titre min-w-0 max-md:flex-[0_0_calc(100%+2.5rem)] md:grid md:flex-[1_1_13rem] md:gap-1.5">
       {
         RUBRIQUES.map(([id, titre]) => (
-          <a href={`#${id}`} class="border-bleu bg-carte aria-current:bg-bleu aria-current:text-carte flex min-h-12 items-center border-2 px-3.5 py-1.5 text-base leading-tight font-semibold no-underline">
+          <a href={`#${id}`} class="border-bleu bg-carte courant:bg-bleu courant:text-carte flex min-h-12 items-center border-2 px-3.5 py-1.5 text-base leading-tight font-semibold no-underline">
             {titre}
           </a>
         ))
@@ -118,7 +119,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
       <section id="programme" class="flex flex-col gap-6">
         <h2 class={H2}>Programme</h2>
         <p>
-          {nom} a une réponse publiée sur {remplis} des {total} questions suivies.{attendues > 0 && ` Il en reste ${attendues} à relire.`} Quand nous n’avons rien trouvé, la case le dit.
+          {nom} a une réponse publiée sur {remplis} des {total} questions suivies.{attendues > 0 && (attendues === 1 ? ' Une autre attend un contrôle.' : ` ${attendues} autres attendent un contrôle.`)} Quand nous n’avons rien trouvé, la case le dit.
         </p>
         <div>
           {
@@ -126,7 +127,7 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
               const n = points.filter((p) => p.reponse).length;
               return (
                 <details class="border-filet group border-b-2" open={theme.ordre === 1}>
-                  <summary class="font-titre flex items-baseline justify-between gap-4 py-3.5 text-xl leading-tight font-bold [&::-webkit-details-marker]:hidden">
+                  <summary class="font-titre flex flex-wrap items-baseline justify-between gap-x-4 py-3.5 text-xl leading-tight font-bold [&::-webkit-details-marker]:hidden">
                     <span class="group-open:underline group-open:underline-offset-4">{theme.nom}</span>
                     <span class="text-encre-douce flex flex-none items-center gap-3 text-base font-medium">
                       {n} sur 6
@@ -195,12 +196,12 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
         {incomplet('votes') && <p>{ATTENTE}</p>}
         {
           c.votes.length === 0 ? !incomplet('votes') && (
-            <p>Aucun vote au Parlement français ou européen retenu : pas de mandat sur la période, ou scrutins pas encore recensés.</p>
+            <p>Aucun vote à montrer. Cette rubrique ne suit que les votes au Parlement français ou européen.</p>
           ) : (
             <ul class="flex flex-col">
               {c.votes.map((v) => (
                 <li class="border-filet flex flex-wrap gap-x-6 gap-y-1 border-b-2 py-4">
-                  <strong class="font-titre w-32 text-2xl leading-tight font-extrabold tracking-tight">{NOMS_VOTES[v.vote]}</strong>
+                  <strong class="font-titre w-32 text-2xl leading-tight font-extrabold tracking-tight">{NOMS_VOTES[v.vote]}{/^motion de censure/i.test(v.texte) && v.vote === 'pour' && ' la censure'}</strong>
                   <div class="flex min-w-0 flex-[1_1_18rem] flex-col gap-0.5">
                     <span class="text-xl leading-snug font-semibold">{typo(v.texte)}</span>
                     <span class="text-encre-douce text-base">
@@ -242,14 +243,9 @@ const H2 = 'font-titre text-[clamp(2rem,5vw,2.9rem)] leading-none font-extrabold
 
       <section id="justice" class="flex flex-col gap-6">
         <h2 class={H2}>Affaires judiciaires</h2>
-        {incomplet('affaires') && <p>{ATTENTE}</p>}
-        {
-          c.affaires.length === 0 ? !incomplet('affaires') && (
-            <p>Aucune procédure visant personnellement {nom} n’a été trouvée dans les sources consultées.</p>
-          ) : (
-            <p>Toute personne mise en cause est présumée innocente tant qu’elle n’est pas condamnée définitivement.</p>
-          )
-        }
+        {/* Le même texte sur toutes les fiches : il ne doit rien laisser entendre sur une personne en particulier. */}
+        {c.affaires.length === 0 && <p>Aucune affaire à afficher.</p>}
+        <p>Pour chaque candidat, nous n’affichons que les procédures qui le visent personnellement, confirmées par une source officielle ou deux médias. Cette liste peut donc être incomplète. Toute personne mise en cause est présumée innocente tant qu’elle n’est pas condamnée définitivement.</p>
         {
           c.affaires.map((a) => (
             <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
