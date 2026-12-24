@@ -24,7 +24,7 @@ interface Props {
 
 function Tete({ qui, racine, className }: { qui: Personne; racine: string; className: string }) {
   return qui.portrait ? (
-    <img src={`${racine}portraits/${qui.id}.webp`} alt="" width={300} height={400} className={`block aspect-3/4 object-contain object-bottom ${className}`} />
+    <img src={`${racine}portraits/${qui.id}.webp`} alt="" width={360} height={390} className={`block aspect-12/13 object-contain object-bottom ${className}`} />
   ) : (
     <svg viewBox="0 0 100 122" aria-hidden="true" className={`fill-filet block ${className}`}>
       <path d="M50 6C69 6 76 24 72 43C69 59 62 69 50 69C38 69 31 59 28 43C24 24 31 6 50 6ZM4 122C4 98 20 86 39 81L40 62L60 62L61 81C80 86 96 98 96 122Z" />

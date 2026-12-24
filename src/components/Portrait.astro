@@ -16,8 +16,8 @@ const fichier = candidat.portrait && casePortrait(candidat.id);
 
 {
   fichier ? (
-    <img src={`/portraits/${candidat.id}.${taille === 'grand' ? 'svg' : 'webp'}`} alt="" width="300" height="400" loading={taille === 'grand' ? 'eager' : 'lazy'} decoding="async" class:list={['block aspect-3/4 object-contain object-bottom', classe]} />
+    <img src={`/portraits/${candidat.id}.${taille === 'grand' ? 'svg' : 'webp'}`} alt="" width="360" height="390" loading={taille === 'grand' ? 'eager' : 'lazy'} decoding="async" class:list={['block aspect-12/13 object-contain object-bottom', classe]} />
   ) : (
-    <Silhouette id={`s-${candidat.id}-${Math.random().toString(36).slice(2, 7)}`} bloc={candidat.echiquier.bloc} alt="" class={`aspect-3/4 ${classe ?? ''}`} />
+    <Silhouette id={`s-${candidat.id}-${Math.random().toString(36).slice(2, 7)}`} bloc={candidat.echiquier.bloc} alt="" class={`aspect-12/13 ${classe ?? ''}`} />
   )
 }
