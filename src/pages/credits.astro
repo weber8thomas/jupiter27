@@ -3,6 +3,12 @@ import Page from '../layouts/Page.astro';
 import { lireCandidats } from '../lib/contenu';
 
 const portraits = (await lireCandidats()).filter((c) => c.portrait);
+/** Le texte des licences courantes : les Creative Commons demandent d’en donner le lien. */
+const LICENCES: Record<string, string> = {
+  'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/deed.fr',
+  'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/deed.fr',
+  CC0: 'https://creativecommons.org/publicdomain/zero/1.0/deed.fr',
+};
 const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabold tracking-tight';
 ---
 
@@ -18,7 +24,7 @@ const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabo
             <li class="border-filet flex flex-wrap justify-between gap-x-6 gap-y-1 border-b-2 py-3">
               <strong>{c.prenom} {c.nom}</strong>
               <span>
-                <a href={c.portrait!.urlPhoto}>{c.portrait!.auteurPhoto}</a>, {c.portrait!.licence}
+                <a href={c.portrait!.urlPhoto}>{c.portrait!.auteurPhoto}</a>, {LICENCES[c.portrait!.licence] ? <a href={LICENCES[c.portrait!.licence]}>{c.portrait!.licence}</a> : c.portrait!.licence}
               </span>
             </li>
           ))}
@@ -30,7 +36,7 @@ const H2 = 'font-titre text-[clamp(1.8rem,4vw,2.5rem)] leading-none font-extrabo
   <section class="rubrique">
     <h2 class={H2}>Données</h2>
     <ul class="flex max-w-[68ch] flex-col gap-3">
-      <li><a href="https://presitracker2027.fr">PresiTracker2027</a>, mise à jour du 24 décembre 2026, Licence Ouverte 2.0. Sert à repérer les mesures. Chaque réponse est ensuite relue dans sa page d’origine.</li>
+      <li><a href="https://presitracker2027.fr">PresiTracker2027</a>, mise à jour du 24 décembre 2026, Licence Ouverte 2.0. Sert à repérer les mesures. Chaque réponse est ensuite contrôlée dans sa page d’origine.</li>
       <li><a href="https://www.data.gouv.fr/datasets/programmes-de-lelection-presidentielle-francaise-2027">Ratio 2027</a>, mise à jour du 23 décembre 2026, Licence Ouverte. Même usage.</li>
       <li>Votes : Assemblée nationale, Sénat et Parlement européen. Déclarations : Haute Autorité pour la transparence de la vie publique. Résultats : ministère de l’Intérieur et Conseil constitutionnel.</li>
     </ul>
