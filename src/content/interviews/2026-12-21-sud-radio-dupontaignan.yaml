@@ -6,12 +6,18 @@ candidat: dupontaignan
 url: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
 extraits:
   - sujet: Budget 2027
-    passage: Les indemnités journalières des personnes qui ont un cancer vont être fiscalisées à 50 %, des ALD, des affections de longue durée, les accidents du travail à 100 %.
+    passage: Le pays est en train de crever, le budget 2027 fait souffrir les Français, on est en récession. […] Les indemnités journalières des personnes qui ont un cancer vont être fiscalisées à 50 %, des ALD, des affections de longue durée, les accidents du travail à 100 %. […] quand ils ont une grosse indemnité pour toute une vie passée dans une entreprise […] l'État va leur en piquer 41 % puisqu'ils explosent les plafonds.
     page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
     notes:
+      - mots: on est en récession
+        texte: Selon l'Insee, le PIB a baissé au deuxième puis au troisième trimestre 2026 (- 0,2 %). C'est la définition courante d'une récession.
+        verification: 2026-12-25/dupontaignan-recession
       - mots: vont être fiscalisées à 50 %
         texte: C'est ce que prévoit le budget adopté le 18 décembre 2026. La moitié de ces indemnités entre dans le revenu imposable. Ce n'est pas un taux d'impôt.
         verification: 2026-12-25/dupontaignan-indemnites-journalieres
+      - mots: l'État va leur en piquer 41 %
+        texte: Selon le budget 2027, pas encore promulgué, l'impôt ne porterait que sur la part au-dessus de 48 060 euros. Et 41 % est une tranche du barème, pas un taux sur toute l'indemnité.
+        verification: 2026-12-25/dupontaignan-indemnites-de-depart
   - sujet: Élections municipales de 2026
     passage: Après, il est disruptif parce qu'il est maire comme moi. D'ailleurs, on a été les deux seuls réélus à 80 % dès le premier tour.
     page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
@@ -36,6 +42,19 @@ extraits:
       - mots: 55 % de Français de l'époque qui ont voté non au référendum
         texte: Le « non » au traité constitutionnel européen a obtenu 54,67 % des suffrages exprimés le 29 mai 2005.
         verification: 2026-12-25/dupontaignan-referendum-2005
+  - sujet: Union européenne et commerce
+    passage: Mme von der Leyen a fait un accord avec l'Inde […] il y aura des permis de travail gratuits pendant un an pour faire venir des ingénieurs indiens en France, payés dix fois moins. […] il faut que la commande publique aille en priorité aux entreprises françaises. Je le dis aussi. Mais l'Union européenne le refuse. C'est interdit dans les traités. […] il y a eu Airbus, d'ailleurs fait en dehors de la CEE
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+    notes:
+      - mots: ingénieurs indiens en France, payés dix fois moins
+        texte: L'accord prévoit des séjours de 12 mois au plus pour certains contrats. Il maintient les règles des pays européens sur les salaires minimums. Il n'est pas encore en vigueur.
+        verification: 2026-12-25/dupontaignan-accord-avec-linde
+      - mots: C'est interdit dans les traités
+        texte: Le droit européen interdit de choisir une entreprise parce qu'elle est française. Les règles constitutionnelles françaises s'y opposent aussi.
+        verification: 2026-12-25/dupontaignan-commande-publique
+      - mots: Airbus, d'ailleurs fait en dehors de la CEE
+        texte: Airbus est né d'un accord entre la France et l'Allemagne signé le 29 mai 1969. La Banque européenne d'investissement a prêté de l'argent en 1971.
+        verification: 2026-12-25/dupontaignan-airbus-hors-cee
 statut: relu
 relecture:
   par: agents IA

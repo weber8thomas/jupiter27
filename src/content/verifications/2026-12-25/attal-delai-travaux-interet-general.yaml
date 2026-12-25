@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-12-02
+  ou: Livret « Prenons un temps d'avance »
+sujet: Délai des travaux d'intérêt général
+citation: Des travaux d'intérêt général exécutés dans les 3 mois en cas d'incivilité ou de délit, contre 16 en moyenne aujourd'hui.
+pageCitation: https://doc.parti.re/2026/Un%20temps%20d'avance.pdf
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le ministère de la Justice donne bien 16 mois en moyenne, mais pour les mesures achevées en 2017. Ce délai va jusqu'à la fin de la mesure et inclut les sursis assortis d'un travail d'intérêt général. Pour les seules peines de travail d'intérêt général, c'était 14 mois.
+resume: C'est le chiffre officiel. La Cour des comptes relève un délai moyen de plus de 16 mois pour exécuter un travail d'intérêt général. Le ministère de la Justice donnait aussi 16 mois.
+chiffres:
+  - valeur: plus de 16 mois
+    libelle: délai moyen d'exécution d'un travail d'intérêt général (Cour des comptes, mars 2025)
+  - valeur: 18 mois
+    libelle: délai maximum prévu par le code pénal (ministère de la Justice)
+explication: |-
+  Le travail d'intérêt général est une peine : la personne condamnée travaille sans être payée pour une commune, un service public ou une association.
+
+  Dans un rapport de mars 2025, la Cour des comptes juge les délais d'exécution trop élevés, « atteignant en moyenne plus de 16 mois ». Une étude plus ancienne du ministère de la Justice donnait le même chiffre : 16 mois. Elle comptait le temps entre le jugement et la fin du dossier.
+
+  Le code pénal fixe un maximum : la peine doit être exécutée dans les 18 mois. Le délai de 3 mois cité dans la phrase est une proposition de Gabriel Attal. Nous ne vérifions ici que la durée actuelle.
+sources:
+  - titre: Évaluation de deux peines alternatives à l'incarcération
+    editeur: Cour des comptes
+    url: https://www.ccomptes.fr/fr/publications/evaluation-de-deux-peines-alternatives-lincarceration
+    type: primaire
+    publieLe: 2025-03-04
+    consulteLe: 2026-12-25
+  - titre: "Infostat Justice n° 176 : le travail d'intérêt général"
+    editeur: Ministère de la Justice
+    url: https://www.justice.gouv.fr/sites/default/files/2023-04/stat_Infostat_176_0.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Travail d'intérêt général : des résultats « peu probants » sur la récidive"
+    editeur: Banque des territoires
+    url: https://www.banquedesterritoires.fr/travail-dinteret-general-des-resultats-peu-probants-sur-la-recidive
+    type: presse
+    publieLe: 2025-03-05
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

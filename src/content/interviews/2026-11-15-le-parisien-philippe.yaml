@@ -1,0 +1,24 @@
+media: Le Parisien
+date: 2026-11-15
+invite: Édouard Philippe
+candidat: philippe
+url: https://www.leparisien.fr/elections/presidentielle/edouard-philippe-le-temps-de-travail-doit-pouvoir-etre-negocie-dans-lentreprise-15-11-2026-XBXJXNDKPZALPBOLULDIV7W5JE.php
+extraits:
+  - sujet: Coût du logement
+    passage: Le pire ennemi du pouvoir d'achat des Français aujourd'hui, c'est le logement, qui est devenu tellement cher qu'il contraint comme jamais toutes les autres dépenses
+    page: https://www.franceinfo.fr/politique/edouard-philippe/presidentielle-2027-edouard-philippe-veut-batir-quatre-millions-de-logements-supplementaires-en-10-ans_8283821.html
+    notes:
+      - mots: il contraint comme jamais toutes les autres dépenses
+        texte: En moyenne, le logement prend 16,8 % des revenus début 2024, contre 18,3 % début 2014. Pour le quart des ménages le plus modeste, c'est 32,1 %, selon l'Insee.
+        verification: 2026-12-25/philippe-poids-du-logement
+  - sujet: Aide au premier achat
+    passage: la suppression des taxes qu'on appelle les frais de notaire pour les moins de 35 ans, et un prêt à taux zéro à chaque nouvel enfant
+    page: https://www.franceinfo.fr/politique/edouard-philippe/presidentielle-2027-edouard-philippe-veut-batir-quatre-millions-de-logements-supplementaires-en-10-ans_8283821.html
+    notes:
+      - mots: la suppression des taxes qu'on appelle les frais de notaire
+        texte: Son programme limite cette mesure au premier achat. Les autres frais resteraient à la charge de l'acheteur.
+        point: logement/aide-a-l-achat
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

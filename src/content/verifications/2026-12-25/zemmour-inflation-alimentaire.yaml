@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-11-29
+  ou: Message sur Telegram
+sujet: Hausse des prix alimentaires
+citation: Serge Papin, le ministre du Pouvoir d'achat, annonce 4 % d'inflation alimentaire et la juge inévitable.
+pageCitation: https://t.me/s/EricZemmourOfficiel/8158
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Fin novembre 2026, Serge Papin a bien dit que l'inflation alimentaire était « inévitable ». Pour les 4 % en 2027, il a jugé plausible un chiffre avancé d'abord par Michel-Édouard Leclerc : c'est une hypothèse, pas une annonce ferme."
+resume: Le ministre a jugé possible une hausse d'environ 4 % en 2027, en reprenant le chiffre d'un distributeur. Il a aussi dit que l'inflation dans l'alimentaire était inévitable. C'est une estimation pour 2027.
+chiffres:
+  - valeur: Environ 4 %
+    libelle: de hausse moyenne jugée possible en 2027 par le ministre (Économie Matin)
+  - valeur: + 1,3 %
+    libelle: sur un an pour les prix alimentaires en novembre 2026, estimation provisoire (Insee)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 29 novembre 2026. Il résume deux prises de parole du ministre.
+
+  Le 27 novembre 2026, sur TF1, Serge Papin a jugé plausible une hausse des prix alimentaires d'environ 4 % en moyenne en 2027. Il reprenait un chiffre avancé par Michel-Édouard Leclerc. Il a ensuite déclaré à La Tribune Dimanche : « l'inflation dans l'alimentaire est inévitable ».
+
+  Le mot « inévitable » porte sur la hausse des prix, pas précisément sur le chiffre de 4 %. Il s'agit d'une prévision pour 2027. En novembre 2026, les prix alimentaires ont augmenté de 1,3 % sur un an, selon une estimation provisoire de l'Insee.
+sources:
+  - titre: Inflation alimentaire en 2027, Serge Papin juge possible une hausse autour de 4 %
+    editeur: Économie Matin
+    url: https://www.economiematin.fr/?p=244907
+    type: presse
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+  - titre: "« L'inflation alimentaire est inévitable » : le ministre du Commerce annonce des courses plus chères en 2027"
+    editeur: Econostrum
+    url: https://econostrum.info/?p=144964
+    type: presse
+    publieLe: 2026-11-29
+    consulteLe: 2026-12-25
+  - titre: En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an
+    editeur: Insee
+    url: https://insee.fr/fr/statistiques/9161375
+    type: primaire
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

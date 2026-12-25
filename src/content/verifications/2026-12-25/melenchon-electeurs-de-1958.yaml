@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-11-06
+  ou: Introduction de son programme, L'Avenir en commun
+sujet: Électeurs de 1958 encore en vie
+citation: Quand elle a été adoptée le 28 septembre 1958, seuls les Français nés avant 1937 ont pu donner leur avis. 1 % de ceux-là sont encore vivants à cette heure.
+pageCitation: https://melenchon2027.fr/programme/livre/introduction
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: L'Insee compte environ 1,25 million d'habitants nés avant 1937 au 1er janvier 2026. En 1958, la métropole avait 26,6 millions d'inscrits. Même en retirant les personnes arrivées en France depuis, la part encore en vie est plutôt de 3 à 4 % que de 1 %.
+resume: "Il fallait bien avoir 21 ans pour voter en 1958. Mais les survivants sont plus nombreux que 1 %. Environ un million de personnes de 90 ans ou plus vivent en France, pour 26,6 millions d'électeurs en métropole en 1958 : près de 4 %."
+chiffres:
+  - valeur: 1,04 million
+    libelle: personnes de 90 ans ou plus en France au 1er janvier 2026 (Insee)
+  - valeur: 26,6 millions
+    libelle: électeurs inscrits en métropole au référendum du 28 septembre 1958
+  - valeur: 45,8 millions
+    libelle: électeurs inscrits en comptant aussi l'outre-mer de l'époque
+explication: |-
+  Le 28 septembre 1958, il fallait avoir 21 ans pour voter. Les électeurs les plus jeunes étaient donc nés en 1937. L'idée générale est juste : la quasi-totalité des électeurs de 1958 sont morts.
+
+  Le chiffre de 1 % est trop bas. Au 1er janvier 2026, l'Insee compte 766 177 personnes de 90 à 94 ans et 270 999 de 95 ans ou plus. Cela fait 1,04 million de personnes nées avant 1936. En métropole, elles sont 1,02 million, soit 3,8 % des 26,6 millions d'inscrits de 1958.
+
+  Ce calcul est un ordre de grandeur. Certaines de ces personnes n'étaient pas françaises ou pas inscrites en 1958. Mais la part resterait de 2,3 % en prenant les 45,8 millions d'inscrits de tous les territoires de l'époque. Elle dépasse 1 % dans les deux cas.
+sources:
+  - titre: Estimation de la population au 1er janvier 2026, par région, sexe et âge
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8721456
+    type: primaire
+    publieLe: 2026-01-13
+    consulteLe: 2026-12-25
+  - titre: Référendum sur la Constitution de 1958
+    editeur: Digithèque MJP, université de Perpignan
+    url: https://mjp.univ-perp.fr/france/ref1958.htm
+    type: verification
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

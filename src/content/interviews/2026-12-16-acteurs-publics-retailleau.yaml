@@ -18,9 +18,15 @@ extraits:
         texte: Son programme prévoit de ne pas remplacer 400 000 départs à la retraite d'agents publics en cinq ans.
         point: impots-dette/depenses-publiques
   - sujet: Agents publics et IA
-    passage: Les trois grandes inspections générales de l'État ont par ailleurs estimé qu'environ 1,13 million de postes d'agents publics étaient exposés à l'intelligence artificielle, dont 700 000 très fortement.
+    passage: environ 41 % des tâches des agents publics pourraient être économisées grâce à l'intelligence artificielle. Au Royaume-Uni, une étude menée sur un échantillon de 20 000 fonctionnaires a montré que les agents dont les tâches étaient les plus exposées pouvaient gagner environ 26 % de temps. […] Les trois grandes inspections générales de l'État ont par ailleurs estimé qu'environ 1,13 million de postes d'agents publics étaient exposés à l'intelligence artificielle, dont 700 000 très fortement.
     page: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
     notes:
+      - mots: environ 41 % des tâches des agents publics pourraient être économisées
+        texte: L'institut britannique cité parle de tâches que l'IA pourrait aider à faire, et non de tâches en moins.
+        verification: 2026-12-25/retailleau-ia-41-pour-cent-des-taches
+      - mots: pouvaient gagner environ 26 % de temps
+        texte: L'étude britannique trouve un gain moyen de 26 minutes par jour, et non de 26 %.
+        verification: 2026-12-25/retailleau-etude-britannique-ia
       - mots: environ 1,13 million de postes d'agents publics étaient exposés à l'intelligence artificielle, dont 700 000 très fortement
         texte: Ces chiffres sont dans le rapport de 2026. Il mesure une exposition possible, et non des gains de temps ou des postes en moins.
         verification: 2026-12-25/retailleau-agents-publics-et-ia
@@ -41,6 +47,13 @@ extraits:
       - mots: concernent de plus en plus de mineurs
         texte: 464 mineurs ont été mis en cause en 2025, contre 207 en 2016. Leur part parmi les mis en cause est restée stable, autour de 12 %.
         verification: 2026-12-25/retailleau-tentatives-d-homicide
+  - sujet: Postes en préfecture
+    passage: J'ai d'ailleurs été celui qui a remis des effectifs dans les préfectures lorsque j'étais ministre de l'Intérieur. Nous avons obtenu des équivalents temps plein supplémentaires, 104 exactement en 2025.
+    page: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+    notes:
+      - mots: 104 exactement en 2025
+        texte: Le bilan officiel compte 101 postes ajoutés, pris sur d'autres services du ministère.
+        verification: 2026-12-25/retailleau-postes-en-prefecture
 statut: relu
 relecture:
   par: agents IA

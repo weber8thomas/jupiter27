@@ -1,0 +1,38 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-12-08
+  ou: Réponses écrites au questionnaire de l'association SINGA
+sujet: Rapport de 2023 sur l'aide médicale d'État
+citation: Les rapports d’évaluation sur l’AME (Evin-Stefanini, 2023) ont conclu à l’absence d’effet d’appel.
+pageCitation: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-dominique-de-villepin-au-questionnaire-singa/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le rapport de décembre 2023 écrit que l'AME « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration ». Il ajoute qu'elle contribue au maintien d'étrangers dans la clandestinité, et que l'offre de soins en général compte sans doute parmi d'autres facteurs.
+resume: C'est exact. Le rapport remis en décembre 2023 écrit que l'aide médicale d'État « n'apparaît pas comme un facteur d'attractivité ». Il précise que la comparaison avec les autres pays est difficile, et qu'elle contribue au maintien de certains étrangers en situation irrégulière.
+chiffres:
+  - valeur: "2023"
+    libelle: année du rapport Evin-Stefanini, qui ne retient pas l'AME comme facteur d'attractivité
+explication: |-
+  L'aide médicale d'État (AME) paie les soins des étrangers en situation irrégulière qui ont peu de revenus. Claude Evin et Patrick Stefanini ont rendu leur rapport au gouvernement en décembre 2023. Une partie a pour titre : « L'AME n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration ».
+
+  La suite du même titre apporte une nuance : « mais elle contribue au maintien en situation de clandestinité d'étrangers dont elle est parfois le seul droit ». Les auteurs précisent aussi que comparer les pays européens est délicat, et que l'offre de soins fait probablement partie d'un ensemble de facteurs qui orientent les parcours.
+sources:
+  - titre: Rapport sur l'aide médicale de l'État
+    editeur: Claude Evin et Patrick Stefanini, pour le gouvernement
+    url: https://www.vie-publique.fr/files/rapport/pdf/292122.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: « L’aide médicale d’État n’apparaît pas comme un facteur d’attractivité » pour l’immigration, selon un rapport commandé par le gouvernement
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/laide-medicale-detat-napparait-pas-comme-un-facteur-dattractivite-pour-limmigration-selon-un-rapport-commande-par-le-gouvernement
+    type: presse
+    publieLe: 2023-12-04
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-09-12-fete-de-l-humanite-roussel
+sujet: Montant du Smic net
+citation: Le SMIC à 1 420 € net ne permet plus de vivre dignement.
+pageCitation: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+verdict: plutot_vrai
+secondAvis:
+  verdict: faux
+  remarque: Depuis le 1er juin 2026, le Smic net était d’environ 1 478 euros par mois pour un temps plein, et non 1 420 euros. Il était déjà de 1 443 euros en janvier 2026. Dire s’il permet de vivre dignement relève de l’opinion.
+resume: L'ordre de grandeur est bon, mais le montant est trop bas. Le Smic net était de 1 478 euros par mois au moment du discours, soit 58 euros de plus. L'avis sur le niveau de vie n'entre pas dans notre vérification.
+chiffres:
+  - valeur: 1 477,93 euros
+    libelle: Smic net par mois à temps plein depuis le 1er juin 2026 (Service Public)
+  - valeur: 1 501,94 euros
+    libelle: Smic net par mois à temps plein depuis le 1er décembre 2026 (Service Public)
+explication: |-
+  Le discours date du 12 septembre 2026. À ce moment-là, le Smic net pour un temps plein était de 1 477,93 euros par mois. Il avait été relevé le 1er juin 2026. Avant cette date, il était de 1 443,11 euros.
+
+  Le montant cité, 1 420 euros, est donc trop bas de 58 euros. Depuis, le Smic a encore augmenté : il est de 1 501,94 euros net depuis le 1er décembre 2026.
+
+  Nous avons vérifié le montant. Dire s'il permet de vivre dignement est un avis.
+sources:
+  - titre: Le Smic augmente au 1er juin 2026
+    editeur: Service Public
+    url: https://www.service-public.gouv.fr/particuliers/actualites/A18916
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Smic (salaire minimum interprofessionnel de croissance)
+    editeur: Service Public
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F2300
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Augmentation du Smic : 1 502 euros net au 1er décembre, sans vote du Parlement"
+    editeur: NosParlementaires
+    url: https://nosparlementaires.fr/actualites/augmenter-le-smic-ce-que-le-parlement-a-vote
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

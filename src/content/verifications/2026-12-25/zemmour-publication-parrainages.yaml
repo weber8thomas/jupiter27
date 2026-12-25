@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-11-24
+  ou: Message sur Telegram
+sujet: Publication des parrainages des maires
+citation: la loi Hollande, qui publie le nom des maires parrains
+pageCitation: https://t.me/s/EricZemmourOfficiel/8118
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: La loi organique du 25 avril 2016, votée sous François Hollande, impose de publier le nom de tous les élus qui parrainent un candidat. Avant, seuls 500 noms par candidat, tirés au sort, étaient publiés.
+resume: C'est exact. Une loi de 2016, votée sous François Hollande, impose de publier tous les noms des élus qui parrainent un candidat. Avant, 500 noms par candidat étaient déjà publiés, après un tirage au sort.
+chiffres:
+  - valeur: 25 avril 2016
+    libelle: date de la loi qui impose la publication de tous les parrainages (Assemblée nationale)
+  - valeur: "500"
+    libelle: noms par candidat publiés avant cette loi, après tirage au sort (Assemblée nationale)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 24 novembre 2026. Un candidat à la présidentielle doit être présenté par au moins 500 élus. Cela s'appelle un parrainage.
+
+  La loi organique du 25 avril 2016 a changé la règle. François Hollande était alors président. Depuis l'élection de 2017, le Conseil constitutionnel publie le nom de tous les élus qui parrainent un candidat, au moins deux fois par semaine.
+
+  Avant cette loi, les noms n'étaient pas tous secrets : 500 noms par candidat étaient tirés au sort puis publiés. Nous vérifions ici la règle, pas ses effets sur le choix des maires.
+sources:
+  - titre: Réponse à la question écrite n° 5709
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5709.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Élection présidentielle : la liste des parrains publiée chaque mardi et vendredi"
+    editeur: Maire-info
+    url: https://www.maire-info.com/election-presidentielle-la-liste-des-parrains-publiee-chaque-mardi-et-vendredi-article2-19908
+    type: presse
+    publieLe: 2016-09-13
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-singa-glucksmann
+sujet: Aide médicale d'État et arrivées en France
+citation: La théorie selon laquelle l'AME engendrerait un appel d'air vers la France est une fable qu'aucune étude sérieuse ne vient confirmer.
+pageCitation: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le rapport Évin-Stefanini, remis au gouvernement en décembre 2023, conclut que l'AME n'apparaît pas comme un facteur d'attractivité pour l'immigration. Il ajoute une nuance : elle contribue au maintien en situation irrégulière de personnes déjà présentes."
+resume: Le rapport officiel de décembre 2023 conclut que l'AME n'apparaît pas comme un facteur d'attractivité. Mais un autre rapport officiel, en 2019, jugeait que la couverture santé participait « sans doute » à l'attractivité de la France. Aucun des deux ne démontre un appel d'air.
+chiffres:
+  - valeur: Décembre 2023
+    libelle: "rapport Evin-Stefanini : l'AME n'apparaît pas comme un facteur d'attractivité"
+  - valeur: Octobre 2019
+    libelle: "rapport des inspections IGF et IGAS : la couverture santé participe « sans doute » à l'attractivité"
+  - valeur: 25,8 %
+    libelle: des étrangers en situation irrégulière interrogés citent la santé parmi leurs raisons de migrer (enquête Premiers pas, citée en 2019)
+explication: |-
+  L'aide médicale d'État (AME) paie les soins de personnes étrangères en situation irrégulière. En 2023, le gouvernement a demandé un rapport à Claude Evin, ancien ministre, et à Patrick Stefanini, conseiller d'État honoraire. Leur conclusion : l'AME « n'apparaît pas comme un facteur d'attractivité pour les candidats à l'immigration ». Ils ajoutent que l'offre de soins en général fait « probablement partie d'un ensemble de facteurs », avec la langue ou les perspectives d'emploi. Ils notent aussi que l'AME contribue au maintien en France de personnes en situation irrégulière.
+
+  Un rapport officiel plus ancien est moins net. En octobre 2019, les inspections des finances et des affaires sociales écrivaient que la couverture santé de ces personnes « participe sans doute de l'attractivité de notre pays pour les migrants ». Pour elles, la migration pour soins n'est « clairement pas un phénomène marginal ».
+
+  Ce rapport cite une enquête menée auprès d'étrangers en situation irrégulière. La santé fait partie des raisons de migrer pour 25,8 % d'entre eux, loin derrière les raisons économiques (59,3 %). Le rapport de 2023 retient 9,5 % à partir de la même enquête. Ces chiffres portent sur la santé en général, et non sur l'AME.
+
+  Nous n'avons pas trouvé d'étude qui démontre un appel d'air créé par l'AME.
+sources:
+  - titre: Rapport sur l'aide médicale de l'État, Claude Evin et Patrick Stefanini
+    editeur: Gouvernement (Vie publique)
+    url: https://www.vie-publique.fr/files/rapport/pdf/292122.pdf
+    type: primaire
+    publieLe: 2023-12-04
+    consulteLe: 2026-12-25
+  - titre: L'accès aux soins des étrangers en situation irrégulière en France
+    editeur: Fondation Jean-Jaurès
+    url: https://www.jean-jaures.org/publication/lacces-aux-soins-des-etrangers-en-situation-irreguliere-en-france-une-analyse-critique-des-projets-de-reforme-de-laide-medicale-de-letat/
+    type: presse
+    publieLe: 2024-02-08
+    consulteLe: 2026-12-25
+  - titre: "L'aide médicale d'État : diagnostic et propositions, octobre 2019"
+    editeur: Inspection générale des finances et Inspection générale des affaires sociales (Vie publique)
+    url: https://www.vie-publique.fr/files/rapport/pdf/271649.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

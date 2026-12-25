@@ -1,0 +1,35 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+sujet: Référendum et Constitution
+citation: La Constitution dispose que la souveraineté s'exerce par les représentants et par le référendum. Il n'est pas écrit « ou », il est écrit « et ».
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Elle reprend fidèlement l'article 3 de la Constitution : le peuple exerce la souveraineté nationale « par ses représentants et par la voie du référendum ». Le mot employé est bien « et »."
+resume: "C'est bien ce que dit l'article 3 : le peuple exerce la souveraineté nationale « par ses représentants et par la voie du référendum ». Le mot employé est « et »."
+chiffres:
+  - valeur: Article 3
+    libelle: « La souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum. »
+explication: |-
+  L'article 3 de la Constitution de 1958 dit : « La souveraineté nationale appartient au peuple qui l'exerce par ses représentants et par la voie du référendum. » Marine Le Pen le résume bien.
+
+  Le texte ne dit pas à quel rythme il faut organiser des référendums. L'article 11 dit qui peut en décider et sur quels sujets. Le président peut le faire sur proposition du gouvernement ou des deux assemblées.
+sources:
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La Constitution de la Cinquième République
+    editeur: Élysée
+    url: https://www.elysee.fr/la-presidence/la-constitution-de-la-cinquieme-republique
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

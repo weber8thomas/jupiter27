@@ -1,0 +1,39 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-14-le-grand-continent-retailleau
+sujet: Date des élections après une dissolution
+citation: je dissoudrai l'Assemblée le 15 mai. Le premier tour aura lieu 22 jours plus tard, le 6 juin, dans le délai de 20 à 40 jours que fixe la Constitution
+pageCitation: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'article 12 de la Constitution prévoit des élections 20 à 40 jours après la dissolution. Du 15 mai au 6 juin 2027, il y a 22 jours, et le 6 juin est un dimanche.
+resume: Le calcul et la règle sont exacts. La Constitution prévoit des élections entre 20 et 40 jours après une dissolution. Du 15 mai au 6 juin 2027, il y a 22 jours.
+chiffres:
+  - valeur: 20 à 40 jours
+    libelle: entre la dissolution et les élections (article 12 de la Constitution)
+  - valeur: 22 jours
+    libelle: entre le 15 mai et le 6 juin 2027 (notre calcul)
+explication: |-
+  L'article 12 de la Constitution permet au président de dissoudre l'Assemblée nationale. Les élections ont alors lieu « vingt jours au moins et quarante jours au plus après la dissolution ».
+
+  Avec une dissolution le 15 mai 2027, le premier tour peut donc avoir lieu du 4 au 24 juin (notre calcul). Le 6 juin est un dimanche et entre dans ce délai.
+
+  Nous vérifions ici la règle et le calcul, et non le projet du candidat. Avant de dissoudre, le président doit aussi consulter le Premier ministre et les présidents des deux assemblées.
+sources:
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Constitution, titre II : le Président de la République"
+    editeur: Sénat
+    url: https://www.senat.fr/reglement/pouvoirs_publics6.html
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

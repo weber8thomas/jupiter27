@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-12-02
+  ou: Livret « Prenons un temps d'avance »
+sujet: Coût d'usage de la voiture électrique
+citation: Passer à une voiture électrique pour un rouleur moyen (10 000 km/an) permet d'économiser 1 000 €/an.
+pageCitation: https://doc.parti.re/2026/Un%20temps%20d'avance.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "L'ordre de grandeur est bon : un comparateur calcule environ 930 euros d'écart par an pour 10 000 km, et l'écart grandit quand l'essence dépasse 2 euros. Mais cela suppose une recharge à domicile et ne compte pas le prix d'achat de la voiture."
+resume: "Le calcul tient pour une voiture rechargée à domicile : environ 1 000 euros d'écart par an avec l'essence. L'économie est plus faible sur les bornes rapides, et le prix d'achat n'est pas compté."
+chiffres:
+  - valeur: 6,72 litres
+    libelle: consommation moyenne d'une voiture à essence aux 100 km en 2024 (CCFA)
+  - valeur: 1,91 €
+    libelle: prix moyen du litre de SP95-E10 fin novembre 2026 (notre calcul, données publiques des stations)
+  - valeur: 2,90 €
+    libelle: d'électricité pour 100 km, en recharge à domicile (EDF)
+  - valeur: 990 €
+    libelle: d'écart pour 10 000 km (notre calcul)
+explication: |-
+  Une voiture à essence consomme en moyenne 6,72 litres aux 100 kilomètres (chiffre de 2024). Fin novembre 2026, le litre de SP95-E10 coûtait environ 1,91 euro. Pour 10 000 kilomètres, cela fait environ 1 280 euros.
+
+  EDF estime le coût d'une recharge à domicile à 2,90 euros pour 100 kilomètres, soit 290 euros pour 10 000 kilomètres. L'écart est donc d'environ 990 euros. Le livret de Gabriel Attal précise lui aussi que son calcul suppose une recharge à domicile.
+
+  Deux limites. Sur une borne publique rapide, EDF compte environ 25 euros pour 50 kWh, soit autour de 7,50 euros pour 100 kilomètres : l'économie est alors environ deux fois plus faible. Et ce calcul ne porte que sur l'énergie. Il ne compte ni le prix d'achat de la voiture, ni l'installation d'une borne, ni l'entretien.
+sources:
+  - titre: "Prix des carburants en France : données ouvertes (fichier annuel 2026)"
+    editeur: Ministère de l'Économie
+    url: https://www.prix-carburants.gouv.fr/rubrique/opendata/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Quel est le coût de recharge d'une voiture électrique ?
+    editeur: EDF
+    url: https://particulier.edf.fr/fr/accueil/guide-energie/electricite/cout-recharge-voiture-electrique.html
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: La circulation routière en France, édition 2025
+    editeur: CCFA
+    url: https://ccfa.fr/wp-content/uploads/2026/05/CCFA-2025-FR-53-54.pdf
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

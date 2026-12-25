@@ -1,0 +1,64 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-09-16-le-telegramme-retailleau
+sujet: Commerce agricole de la France
+citation: En vingt ans, notre balance commerciale agricole est passée d'un excédent de 12 milliards d'euros à un déficit de 200 millions d'euros.
+pageCitation: https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "La chute est réelle : en 2025, le solde agroalimentaire est proche de zéro (environ +200 millions d'euros, ou -335 millions dans un autre calcul). Mais les 12 milliards d'excédent datent de 2011 ; en 2005, l'excédent était de 7,8 milliards selon le ministère de l'Agriculture."
+resume: La chute est réelle, mais les repères sont décalés. L'excédent de 12 milliards date de 2011 et 2012 ; en 2005, il était de 7,8 milliards. En 2025, les douanes comptent encore un excédent de 200 millions. D'autres calculs donnent un léger déficit.
+chiffres:
+  - valeur: + 200 millions
+    libelle: "d'euros : solde des produits agricoles et alimentaires en 2025 (Douanes)"
+  - valeur: 11,9 milliards
+    libelle: "d'euros : excédent le plus haut, en 2011-2012 (Sénat)"
+  - valeur: "- 300 millions"
+    libelle: "d'euros : solde des seuls produits agricoles bruts en 2025 (Douanes)"
+explication: |-
+  La balance commerciale compare ce que la France vend à l'étranger et ce qu'elle y achète. Pour les produits agricoles et alimentaires, l'excédent a augmenté à partir de 2004. Il était de 7,8 milliards d'euros en 2005, selon le ministère de l'Agriculture. Il a atteint 11,9 milliards d'euros en 2011-2012, puis il a baissé.
+
+  En 2025, il restait 200 millions d'euros d'excédent, le niveau le plus bas depuis au moins 2000. Le solde des seuls produits bruts, comme les céréales ou les fruits, était en déficit de 300 millions. Mais les 12 milliards comprennent aussi les produits transformés, comme le vin ou le fromage.
+
+  Sur une autre période de douze mois, de décembre 2024 à novembre 2025, le Sénat donne un déficit de 515 millions. Pour l'année 2025, l'Académie d'agriculture donne un déficit de 335 millions, dans un autre calcul qui compte les produits de la mer. Le solde est donc passé près de zéro, tantôt au-dessus, tantôt au-dessous.
+sources:
+  - titre: Le chiffre du commerce extérieur, analyse annuelle 2025
+    editeur: Douanes (ministère de l'Économie)
+    url: https://lekiosque.finances.gouv.fr/fichiers/Etudes/Thematiques/A2025.pdf
+    type: primaire
+    publieLe: 2026-02-06
+    consulteLe: 2026-12-25
+  - titre: Compétitivité de la ferme France, rapport d'information n° 905
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r21-905/r21-9051.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: L'essentiel du rapport d'information n° 317 (2025-2026)
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r25-317/r25-317-syn.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Moins 5 milliards d'euros : le solde agricole et agroalimentaire français s'effondre à 200 millions d'euros en 2025"
+    editeur: Réussir
+    url: https://www.reussir.fr/moins-5-milliards-deuros-le-solde-agricole-et-agroalimentaire-francais-seffondre-200-millions
+    type: presse
+    publieLe: 2026-02-06
+    consulteLe: 2026-12-25
+  - titre: Commerce extérieur agroalimentaire, fiche n° 10.02.Q06, révisée en août 2026
+    editeur: Académie d'agriculture de France
+    url: https://academie-agriculture.fr/sites/default/files/publications/encyclopedie/commerce_exterieur_agroalimentaire.pdf
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "France : les boissons, moteur de la bonne santé du commerce agroalimentaire"
+    editeur: Webmanagercenter
+    url: https://www.webmanagercenter.com/2006/08/16/17632/france-les-boissons-moteur-de-la-bonne-sante-du-commerce-agroalimentaire/
+    type: presse
+    publieLe: 2006-08-16
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

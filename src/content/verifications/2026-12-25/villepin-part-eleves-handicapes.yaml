@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-09-01
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Part des élèves en situation de handicap
+citation: les enfants handicapés représentent désormais environ 4 à 5 % des élèves
+pageCitation: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le ministère de l'Éducation nationale compte 563 400 élèves en situation de handicap en 2024, soit 4,7 % des élèves, contre 1,9 % en 2006.
+resume: C'est exact. À la rentrée 2024, 4,7 % des élèves étaient en situation de handicap. Ils étaient 1,9 % en 2006.
+chiffres:
+  - valeur: 4,7 %
+    libelle: des élèves étaient en situation de handicap à la rentrée 2024
+  - valeur: 1,9 %
+    libelle: en 2006
+explication: |-
+  Le ministère de l'Éducation nationale a compté 563 400 élèves en situation de handicap à la rentrée 2024. Cela représente 4,7 % des élèves. En 2006, ils étaient 232 400, soit 1,9 %.
+
+  Ce total comprend les élèves scolarisés en milieu ordinaire, au nombre de 496 800, et ceux des établissements hospitaliers et médico-sociaux.
+sources:
+  - titre: "Note d’information n° 25.63 : évolution de la scolarité en milieu ordinaire des élèves en situation de handicap"
+    editeur: Ministère de l'Éducation nationale
+    url: https://www.education.gouv.fr/sites/default/files/document/depp-ni-2025-63-230137-0-pdf-474739.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "2006-2024 : comment l'école s'est ouverte aux élèves handicapés"
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/2006-2024-comment-lecole-sest-ouverte-aux-eleves-handicapes
+    type: presse
+    publieLe: 2025-11-06
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

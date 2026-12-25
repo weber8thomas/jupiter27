@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-09-01
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Origine sociale des enseignants
+citation: Les enseignants sont majoritairement issus des couches favorisées de la population
+pageCitation: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Selon une étude publiée par le ministère, 51 % des enseignants avaient en 2015 un parent cadre ou de profession intermédiaire, contre 29 % des actifs. La majorité est donc courte et inclut les classes moyennes : un enseignant sur trois est enfant d'ouvrier ou d'employé."
+resume: En 2015, 51 % des enseignants avaient un parent cadre ou de profession intermédiaire, contre 29 % des actifs. C'est une courte majorité. Si l'on ne compte que les parents cadres, c'est 23 %.
+chiffres:
+  - valeur: 51 %
+    libelle: des enseignants avaient un parent cadre ou de profession intermédiaire en 2015, contre 29 % des actifs
+  - valeur: 23 %
+    libelle: avaient un parent cadre, contre 12 % des actifs
+  - valeur: 34 %
+    libelle: avaient un parent ouvrier ou employé, contre 53 % des actifs
+explication: |-
+  Une étude publiée en 2020 par le ministère de l'Éducation nationale compare les enseignants à l'ensemble des personnes en emploi. Elle porte sur l'année 2015. Un enseignant sur deux avait un parent cadre ou de profession intermédiaire. L'étude conclut à une origine sociale nettement favorisée par rapport aux autres actifs.
+
+  Tout dépend de ce qu'on appelle « couches favorisées ». Les professions intermédiaires comprennent par exemple les infirmiers et les techniciens. Sans elles, la part des enseignants dont un parent est cadre tombe à 23 %. C'est le double de la moyenne, mais pas une majorité.
+
+  L'étude montre aussi que 34 % des enseignants avaient un parent ouvrier ou employé. Nous n'avons pas trouvé de chiffre plus récent sur ce sujet.
+sources:
+  - titre: L'origine sociale des enseignant.e.s comparée à la population active occupée en 2015
+    editeur: Ministère de l'Éducation nationale
+    url: https://www.education.gouv.fr/sites/default/files/document/L%E2%80%99origine%20sociale%20des%20enseignant.e.s%20compar%C3%A9e%20%C3%A0%20la%20population%20active%20occup%C3%A9e%20en%202015-291684.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Enseignants : portrait de groupe"
+    editeur: Le Café pédagogique
+    url: https://www.cafepedagogique.net/2020/11/19/enseignants-portrait-de-groupe/
+    type: presse
+    publieLe: 2020-11-19
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

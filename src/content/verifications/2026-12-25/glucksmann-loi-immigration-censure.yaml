@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-singa-glucksmann
+sujet: Loi immigration et Conseil constitutionnel
+citation: de nombreuses dispositions ont déjà été censurées par le Conseil Constitutionnel
+pageCitation: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le 25 janvier 2024, le Conseil constitutionnel a censuré 35 des 86 articles de la loi, en tout ou en partie. La plupart (32) l'ont été pour une raison de procédure, sans jugement sur le fond.
+resume: C'est exact. Le 25 janvier 2024, le Conseil constitutionnel a censuré, en totalité ou en partie, 35 des 86 articles de la loi immigration. Pour 32 d'entre eux, c'est la procédure qui était en cause.
+chiffres:
+  - valeur: 35 sur 86
+    libelle: articles censurés, en totalité ou en partie
+  - valeur: "32"
+    libelle: articles censurés car sans lien suffisant avec le projet de loi de départ
+explication: |-
+  Le Conseil constitutionnel a rendu sa décision le 25 janvier 2024, avant la publication de la loi. Il a écarté 35 articles sur 86, en totalité ou en partie.
+
+  Pour 32 articles, il n'a pas jugé le contenu. Il a estimé que ces ajouts des parlementaires n'avaient pas assez de lien avec le texte de départ. Ils pourraient donc être votés de nouveau dans une autre loi.
+
+  Trois articles ont été censurés sur le fond, dont celui qui prévoyait des quotas d'immigration fixés par le Parlement. Le reste de la loi est entré en vigueur : elle a été publiée le 26 janvier 2024.
+sources:
+  - titre: Décision n° 2023-863 DC du 25 janvier 2024
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm
+    type: primaire
+    publieLe: 2024-01-25
+    consulteLe: 2026-12-25
+  - titre: "Loi immigration : le Conseil constitutionnel censure largement le texte voté en fin d'année dernière"
+    editeur: LCP
+    url: https://lcp.fr/actualites/loi-immigration-le-conseil-constitutionnel-censure-largement-le-texte-vote-en-fin-d
+    type: presse
+    publieLe: 2024-01-25
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

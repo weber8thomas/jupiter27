@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-10-15
+  ou: Lettre aux Français sur les finances publiques
+sujet: Dette publique depuis juin 2024
+citation: "Depuis la dissolution de juin 2024, tout s'est accéléré : la dette publique a augmenté de 300 milliards d'euros"
+pageCitation: https://doc.parti.re/2026/Lettre-finances-publiques.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Selon l'Insee, la dette est passée de 3 228 milliards d'euros fin juin 2024 à 3 595 milliards fin juin 2026. La hausse est donc d'environ 367 milliards : l'ordre de grandeur est bon, mais le chiffre cité est en dessous de la réalité."
+resume: La hausse est même un peu plus forte. La dette publique est passée de 3 228 milliards d'euros fin juin 2024 à 3 596 milliards fin juin 2026. Cela fait environ 367 milliards de plus en deux ans.
+chiffres:
+  - valeur: 3 228,4 milliards
+    libelle: d'euros de dette publique fin juin 2024 (Insee)
+  - valeur: 3 595,5 milliards
+    libelle: d'euros fin juin 2026 (Insee)
+  - valeur: + 367 milliards
+    libelle: d'euros en deux ans (notre calcul)
+explication: |-
+  L'Assemblée nationale a été dissoute le 9 juin 2024. Fin juin 2024, l'Insee comptait 3 228,4 milliards d'euros de dette publique. Fin juin 2026, dernier chiffre connu au moment de la lettre, il en comptait 3 595,5 milliards.
+
+  La hausse est donc d'environ 367 milliards d'euros. Le chiffre de 300 milliards est en dessous de la réalité.
+
+  La dette augmentait déjà avant la dissolution : + 58,2 milliards d'euros au premier trimestre 2024, puis + 68,9 milliards au deuxième. Ces chiffres ne disent pas quelle part de la hausse vient de la dissolution.
+sources:
+  - titre: Dette trimestrielle des administrations publiques, deuxième trimestre 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9053525
+    type: primaire
+    publieLe: 2026-09-29
+    consulteLe: 2026-12-25
+  - titre: Dette trimestrielle des administrations publiques, deuxième trimestre 2024
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8260877
+    type: primaire
+    publieLe: 2024-09-27
+    consulteLe: 2026-12-25
+  - titre: La France face à une dette publique de 3 228,4 milliards, un record
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/la-france-face-a-une-dette-publique-de-3-2284-milliards-un-record-cest-comme-monter-leverest-a-mains-nues-et-sans-crampon
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

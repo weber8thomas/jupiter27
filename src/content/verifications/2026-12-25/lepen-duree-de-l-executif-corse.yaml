@@ -1,0 +1,59 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-06-16
+  ou: Assemblée nationale
+sujet: Durée au pouvoir de l'exécutif corse
+citation: donner à un exécutif au pouvoir en Corse depuis dix ans une satisfaction symbolique
+pageCitation: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/deuxieme-seance-du-mardi-16-juin-2026
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Les nationalistes dirigent l'exécutif corse depuis le 17 décembre 2015, soit dix ans et demi à la date du discours. Gilles Simeoni l'a présidé jusqu'en avril 2026.
+resume: "C'est exact : les nationalistes dirigent la Corse depuis décembre 2015. Gilles Simeoni a dirigé l'exécutif de la Corse de décembre 2015 à avril 2026. Son successeur, élu le 4 mai 2026, est issu de la même majorité."
+chiffres:
+  - valeur: Décembre 2015
+    libelle: arrivée de Gilles Simeoni à la tête de l'exécutif de la Corse
+  - valeur: 21 avril 2026
+    libelle: date de sa démission (Collectivité de Corse)
+explication: |-
+  Nous vérifions seulement la durée. En décembre 2015, les nationalistes corses ont pris la tête de la région. Gilles Simeoni est devenu président du conseil exécutif. Il a été réélu en janvier 2018, puis en 2021.
+
+  Il a démissionné le 21 avril 2026, après son élection à la mairie de Bastia. L'Assemblée de Corse a élu Gilles Giovannangeli le 4 mai 2026. Gilles Simeoni l'avait présenté comme son successeur.
+
+  Au moment du discours, en juin 2026, le président avait donc changé, mais les nationalistes dirigeaient la Corse depuis dix ans et demi.
+sources:
+  - titre: "Rapport n° 2026/E2/076 : démission du président du conseil exécutif"
+    editeur: Collectivité de Corse
+    url: https://www.isula.corsica/assemblea/docs/rapports/2026E2-076.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Talamoni et Simeoni, élus à la tête de la super-région Corse
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/talamoni-et-simeoni-elus-a-la-tete-de-la-super-region-corse-81217
+    type: presse
+    publieLe: 2018-01-02
+    consulteLe: 2026-12-25
+  - titre: "Gilles Simeoni : « Pendant ces dix ans, j'ai essayé de faire au mieux »"
+    editeur: Corse Net Infos
+    url: https://www.corsenetinfos.corsica/Gilles-Simeoni-Pendant-ces-dix-ans-j-ai-essaye-de-faire-au-mieux-dans-l-interet-du-peuple-corse_a90323.html
+    type: presse
+    publieLe: 2026-04-21
+    consulteLe: 2026-12-25
+  - titre: Gilles Giovannangeli élu à la tête de l'exécutif corse
+    editeur: Corse Net Infos
+    url: https://www.corsenetinfos.corsica/Gilles-Giovannangeli-elu-a-la-tete-de-l-executif-corse-entre-continuite-et-nouveaux-equilibres_a90497.html
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Bastia : le nouveau conseil municipal installé autour de Gilles Simeoni, nouveau maire"
+    editeur: Corse Net Infos
+    url: https://www.corsenetinfos.corsica/Bastia-le-nouveau-conseil-municipal-installe-autour-de-Gilles-Simeoni-nouveau-maire_a89923.html
+    type: presse
+    publieLe: 2026-03-28
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

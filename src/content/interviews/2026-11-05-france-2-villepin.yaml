@@ -15,6 +15,13 @@ extraits:
       - mots: un impôt plus large comme la CSG
         texte: Son programme prévoit de transférer plus de 200 milliards d'euros de cotisations vers la CSG en dix ans.
         point: pouvoir-achat/smic-bas-salaires
+  - sujet: Smic
+    passage: Il y a bien sûr le SMIC qui suit l'inflation et qui, malheureusement, ne suit pas toujours la croissance, mais je crois qu'il faut essayer d'agir autrement et par la redistribution des actionnaires vers les salariés.
+    page: https://www.franceinfo.fr/politique/les-propos-qu-il-tient-sont-une-incitation-au-racisme-assure-dominique-de-villepin-apres-les-paroles-d-edouard-philippe-sur-les-francais-issus-de-l-immigration_8268926.html
+    notes:
+      - mots: ne suit pas toujours la croissance
+        texte: C'est exact. De 2017 à 2025, le Smic a gagné 1,9 % une fois l'inflation retirée, contre environ 6 % pour la richesse produite par habitant.
+        verification: 2026-12-25/villepin-smic-inflation-croissance
 statut: relu
 relecture:
   par: agents IA

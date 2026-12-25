@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-valeurs-actuelles-lisnard
+sujet: Nombre de chômeurs en France
+citation: Notre priorité doit être de remettre au travail les quelque quatre millions de chômeurs français
+pageCitation: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+verdict: plutot_vrai
+secondAvis:
+  verdict: faux
+  remarque: "L'Insee compte 2,6 millions de chômeurs au troisième trimestre 2026. France Travail recense 3,35 millions d'inscrits sans aucune activité, et 5,85 millions en ajoutant ceux qui travaillent un peu. On n'approche de quatre millions qu'en ajoutant aux inscrits sans activité ceux qui ont travaillé 78 heures ou moins dans le mois : 4,2 millions au deuxième trimestre."
+resume: Le chiffre dépend de la définition. France Travail compte environ 4,2 millions d'inscrits sans emploi ou ayant peu travaillé dans le mois. L'Insee compte 2,6 millions de chômeurs, selon la définition internationale.
+chiffres:
+  - valeur: 4,2 millions
+    libelle: d'inscrits en catégories A et B au 2e trimestre 2026 (notre calcul, données Dares)
+  - valeur: 3,3 millions
+    libelle: d'inscrits en catégorie A, sans aucun emploi, au 2e trimestre 2026 (Dares)
+  - valeur: 2,6 millions
+    libelle: de chômeurs au sens international au 3e trimestre 2026 (Insee)
+explication: |-
+  Il existe deux façons de compter. L'Insee suit la définition internationale : être sans emploi, disponible et en recherche active. Il compte 2,6 millions de chômeurs au troisième trimestre 2026, soit 8,2 % des actifs.
+
+  L'autre mesure porte sur les inscrits à France Travail. Au deuxième trimestre 2026, 3,3 millions n'avaient aucun emploi (catégorie A). En ajoutant ceux qui avaient travaillé 78 heures ou moins dans le mois (catégorie B), on arrive à 4,2 millions. Avec la catégorie C, le total atteint 5,8 millions.
+
+  Ces chiffres portent sur les personnes qui vivent en France, quelle que soit leur nationalité. David Lisnard ne précise pas la mesure qu'il utilise.
+sources:
+  - titre: Le taux de chômage au troisième trimestre 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9118603
+    type: primaire
+    publieLe: 2026-11-10
+    consulteLe: 2026-12-25
+  - titre: Inscrits à France Travail au 2e trimestre 2026 (tableau France, données Dares)
+    editeur: Dreets Auvergne-Rhône-Alpes
+    url: https://auvergne-rhone-alpes.dreets.gouv.fr/sites/dreets-auv-ra/files/2026-07/2026_T2_defm_trim_publi_reg84_0.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Chômage : la hausse se poursuit, voici les chiffres du 3e trimestre"
+    editeur: Econostrum
+    url: https://econostrum.info/chomage-hausse-se-poursuit-chiffres-3e-trimestre/
+    type: presse
+    publieLe: 2026-10-29
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

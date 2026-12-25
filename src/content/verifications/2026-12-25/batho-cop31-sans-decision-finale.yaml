@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-11-23
+  ou: Communiqué sur son site de campagne
+sujet: Fin des négociations de la COP31
+citation: L'impossibilité d'adopter une décision finale n'est pas le fait d'un concours de circonstances. […] La majorité des pays, qui voulait avancer, a buté sur la règle du consensus.
+pageCitation: https://www.delphinebatho.fr/cop31-un-echec-revelateur/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: La COP31 s'est bien terminée sans accord final, faute de consensus, surtout à cause du désaccord sur les énergies fossiles. Mais ce sont l'Union européenne et d'autres pays qui ont rejeté le dernier texte, car il ne citait pas ces énergies. Des décisions techniques ont été adoptées.
+resume: "C'est exact : la COP31 s'est terminée sans accord sur le texte final. Le président de la conférence a constaté que les décisions n'étaient pas adoptées, faute de consensus. L'Union européenne et d'autres pays avaient refusé un texte jugé trop faible."
+chiffres:
+  - valeur: 22 novembre 2026
+    libelle: fin de la COP31 à Antalya, sans accord final
+explication: |-
+  La COP31 est la conférence de l'ONU sur le climat, réunie en novembre 2026 à Antalya, en Turquie. Le compte rendu de l'ONU cite son président, Murat Kurum : il n'y a pas d'accord sur le texte et « ces décisions n'ont pas été adoptées ».
+
+  Dans ces conférences, un texte passe par consensus : l'opposition de quelques pays suffit à le bloquer. Le texte proposé ne parlait pas de la sortie des énergies fossiles. L'Union européenne et le Panama, entre autres, l'ont refusé pour cette raison ou parce qu'ils le jugeaient trop faible.
+
+  Selon franceinfo, une majorité d'États jugeait inadmissible un accord qui ne parle pas de la sortie du pétrole, du gaz et du charbon. Notre vérification porte sur l'absence d'accord, la règle suivie et la position de cette majorité. Les causes que Delphine Batho en donne relèvent de son analyse.
+sources:
+  - titre: COP31 ends without climate pact as UN chief warns there is no ambiguity in science
+    editeur: Nations unies
+    url: https://www.un.org/en/desa/cop31-ends-without-climate-pact-as-un-chief-warns-there-is-no-ambiguity-in-science
+    type: primaire
+    publieLe: 2026-11-23
+    consulteLe: 2026-12-25
+  - titre: La COP31 n'atteint aucun consensus sur un pacte d'Antalya
+    editeur: Xinhua
+    url: https://french.news.cn/20261123/fcb53286277246759d0031692065bb8b/c.html
+    type: presse
+    publieLe: 2026-11-23
+    consulteLe: 2026-12-25
+  - titre: "COP31 : pourquoi la conférence d'Antalya s'est achevée sans accord, et ce que ça change pour la France"
+    editeur: Greenwatt
+    url: https://www.greenwatt.fr/cop31-pourquoi-la-conference-dantalya-sest-achevee-sans-accord-et-ce-que-ca-change-pour-la-france/
+    type: presse
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+  - titre: La COP31 s'achève sans accord, les pays n'ont pas réussi à s'entendre sur une sortie des énergies fossiles
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/environnement/crise-climatique/cop-climat/la-cop31-s-acheve-sans-accord-les-pays-n-ont-pas-reussi-a-s-entendre-sur-une-sortie-des-energies-fossiles_8296788.html
+    type: presse
+    publieLe: 2026-11-23
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

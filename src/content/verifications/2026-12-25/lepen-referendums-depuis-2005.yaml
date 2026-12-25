@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+sujet: Usage du référendum depuis 2005
+citation: Ce sont les élites qui ont décidé, après 2005, de ne quasiment plus jamais y recourir.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le référendum du 29 mai 2005 sur la Constitution européenne est le dernier organisé à l'échelle nationale. Depuis, il n'y a eu que des consultations locales, comme les trois votes en Nouvelle-Calédonie entre 2018 et 2021.
+resume: "Sur les faits, c'est exact : aucun référendum national n'a eu lieu depuis celui du 29 mai 2005. Des votes locaux ont eu lieu, par exemple trois en Nouvelle-Calédonie. Les raisons de cette absence relèvent de l'opinion."
+chiffres:
+  - valeur: 29 mai 2005
+    libelle: date du dernier référendum national, sur la Constitution européenne
+  - valeur: 54,67 %
+    libelle: de « non » à ce référendum (Public Sénat)
+explication: |-
+  Le 29 mai 2005, les électeurs ont rejeté le traité sur la Constitution européenne. Le Conseil constitutionnel a compté 15,4 millions de « non » et 12,8 millions de « oui ».
+
+  Aucun président n'a organisé de référendum national depuis, rappelle Public Sénat. Seuls des votes locaux ont eu lieu, comme les trois votes sur l'indépendance de la Nouvelle-Calédonie, en 2018, 2020 et 2021.
+
+  Nous vérifions seulement cette absence. Dire que « les élites » l'ont décidée est une opinion.
+sources:
+  - titre: "Décision n° 2005-38 REF : résultats du référendum du 29 mai 2005"
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2005/200538REF.htm
+    type: primaire
+    publieLe: 2005-06-01
+    consulteLe: 2026-12-25
+  - titre: 20 ans après, la plaie encore vive du référendum sur la Constitution européenne
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/20-ans-apres-la-plaie-encore-vive-du-referendum-sur-la-constitution-europeenne
+    type: presse
+    publieLe: 2025-05-29
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

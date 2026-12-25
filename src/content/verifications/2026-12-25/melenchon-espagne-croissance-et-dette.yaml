@@ -1,0 +1,57 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-10-14
+  ou: Conférence de presse sur le budget
+sujet: Croissance et dette en Espagne
+citation: "[L'Espagne est] dans la croissance pure et le recul de sa dette"
+pageCitation: https://lcp.fr/actualites/contre-budget-lfi-propose-1064-milliards-d-euros-de-recettes-supplementaires-et-817
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: L'économie espagnole progresse de 2,7 % sur un an au troisième trimestre 2026. Selon Eurostat, la dette est passée de 119,3 % du PIB en 2020 à 100,5 % en 2025. Elle recule donc par rapport à la richesse du pays, mais son montant en euros continue d'augmenter.
+resume: "L'économie espagnole a grandi de 2,8 % en 2025. Sa dette recule par rapport à la richesse du pays : 100,3 % du PIB en septembre 2026, soit 2,7 points de moins en un an. Mais en euros, la dette continue d'augmenter."
+chiffres:
+  - valeur: 2,8 %
+    libelle: croissance de l'économie espagnole en 2025 (INE)
+  - valeur: 100,3 % du PIB
+    libelle: dette publique de l'Espagne en septembre 2026, en baisse de 2,7 points en un an (Banque d'Espagne)
+  - valeur: +3,4 %
+    libelle: hausse de la dette espagnole en euros sur un an, en septembre 2026 (Banque d'Espagne)
+explication: |-
+  Selon LCP, la phrase porte sur l'Espagne, qui aurait adopté « un budget de croissance écologique et sociale ». L'institut espagnol de statistiques mesure une croissance de 2,8 % en 2025. Au troisième trimestre 2026, elle est de 2,7 % sur un an.
+
+  La dette se mesure en général par rapport au PIB, la richesse produite en un an. Sur ce critère, elle recule bien : 100,3 % en septembre 2026, contre environ 103 % un an plus tôt. En euros, elle a augmenté de 3,4 %. La part baisse parce que l'économie grandit plus vite que la dette.
+
+  Le lien avec le budget reste à discuter. Faute de nouvelle loi, le gouvernement espagnol a prolongé pour 2027 les budgets déjà en vigueur en 2026. Les chiffres ne disent pas quelle part de la croissance vient de cette politique.
+sources:
+  - titre: La deuda de las Administraciones Públicas se situó en septiembre de 2026 en el 100,3 % del PIB
+    editeur: Banque d'Espagne
+    url: https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/deuda-aapp-septiembre26.html
+    type: primaire
+    publieLe: 2026-11-17
+    consulteLe: 2026-12-25
+  - titre: Contabilidad Nacional Trimestral de España, cuarto trimestre de 2025
+    editeur: INE, institut espagnol de statistiques
+    url: https://ine.es/dyngs/Prensa/CNTR4T25.htm
+    type: primaire
+    publieLe: 2026-03-26
+    consulteLe: 2026-12-25
+  - titre: Contabilidad Nacional Trimestral de España, tercer trimestre de 2026
+    editeur: INE, institut espagnol de statistiques
+    url: https://www.ine.es/dyngs/Prensa/CNTR3T26.htm
+    type: primaire
+    publieLe: 2026-12-23
+    consulteLe: 2026-12-25
+  - titre: Prórroga para 2027 de los Presupuestos Generales del Estado vigentes en 2026
+    editeur: Ministère des Finances d'Espagne
+    url: https://www.hacienda.gob.es/gl-ES/Prensa/Noticias/Paginas/2026/20261221-NP-PRORROGA-PGE-2027.aspx
+    type: primaire
+    publieLe: 2026-12-21
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

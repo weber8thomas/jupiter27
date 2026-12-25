@@ -1,0 +1,18 @@
+media: ICI Mayenne
+emission: L'invité
+date: 2026-11-26
+invite: Raphaël Glucksmann
+candidat: glucksmann
+url: https://www.ici.fr/emissions/l-invite-ici-mayenne/presidentielle-2027-raphael-glucksmann-vient-annoncer-un-conseil-des-territoires-en-mayenne-7833840
+extraits:
+  - sujet: Médecins en Mayenne et à Paris
+    passage: quand on habite en Mayenne, il y a 67 médecins pour 100.000 habitants, et quand on habite à Paris, il y en a 240, et ce n'est pas normal.
+    page: https://www.ici.fr/emissions/l-invite-ici-mayenne/presidentielle-2027-raphael-glucksmann-vient-annoncer-un-conseil-des-territoires-en-mayenne-7833840
+    notes:
+      - mots: 67 médecins pour 100.000 habitants, et quand on habite à Paris, il y en a 240
+        texte: Paris a 240 généralistes pour 100 000 habitants. Sur la même base, la Mayenne en a 110, selon l'Insee. Avec tous les médecins, c'est 942 contre 196.
+        verification: 2026-12-25/glucksmann-medecins-mayenne-paris
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

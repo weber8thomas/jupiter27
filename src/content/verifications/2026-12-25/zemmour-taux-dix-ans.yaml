@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-19
+  ou: Message sur Telegram
+sujet: Taux d'emprunt de la France à 10 ans
+citation: notre taux à 10 ans a dépassé 5 % en octobre, du jamais-vu depuis 2002
+pageCitation: https://t.me/s/EricZemmourOfficiel/8259
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le taux français à dix ans a dépassé 5 % le 21 octobre 2026, un niveau inédit depuis 2002. Ce passage a été court : la moyenne du mois d'octobre est de 4,89 %, selon la Banque centrale européenne."
+resume: C'est exact. Le taux auquel la France emprunte sur 10 ans a dépassé 5 % le 21 octobre 2026, un niveau inédit depuis 2002. Ce seuil avait déjà été brièvement atteint le 2 octobre sur certaines plateformes. Le taux est ensuite repassé sous 5 %.
+chiffres:
+  - valeur: 5,07 %
+    libelle: en séance le 21 octobre 2026, au plus haut de la journée (Saxo)
+  - valeur: 4,89 %
+    libelle: moyenne du mois d'octobre 2026 (Banque centrale européenne)
+  - valeur: "2002"
+    libelle: dernière année où ce niveau avait été atteint (Bloomberg, cité par FranceTransactions)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 19 décembre 2026. Il s'agit du taux d'intérêt demandé à l'État quand il emprunte sur 10 ans.
+
+  Le 21 octobre 2026, ce taux est monté jusqu'à 5,07 % pendant la journée, selon la banque Saxo. C'était inédit depuis 2002. Le seuil de 5 % avait déjà été brièvement atteint le 2 octobre sur certaines plateformes d'échange, selon FranceTransactions.
+
+  Ce passage au-dessus de 5 % a été court. Sur tout le mois d'octobre, la moyenne calculée par la Banque centrale européenne est de 4,89 %. En novembre, elle est de 4,81 %.
+sources:
+  - titre: Taux d'intérêt à long terme de la France, série mensuelle
+    editeur: Banque centrale européenne
+    url: https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.FR.L.L40.CI.0000.EUR.N.Z
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Le taux à 10 ans franchit les 5 %, la confiance des marchés sous pression
+    editeur: Saxo
+    url: https://www.home.saxo/fr-fr/content/articles/macro/oat-10y-22102026
+    type: presse
+    publieLe: 2026-10-22
+    consulteLe: 2026-12-25
+  - titre: Le taux de la dette française dépasse désormais les 5 % sur 10 ans
+    editeur: FranceTransactions
+    url: https://www.francetransactions.com/actus/news-taux/dette-france-rendement-record.html
+    type: presse
+    publieLe: 2026-10-21
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

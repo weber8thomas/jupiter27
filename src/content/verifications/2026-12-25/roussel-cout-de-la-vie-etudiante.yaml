@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-09-12-fete-de-l-humanite-roussel
+sujet: Coût de la vie étudiante
+citation: Et le coût de la vie pour un étudiant, lui, a augmenté de 35 % sur la même période.
+pageCitation: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le chiffre vient de l’enquête 2026 du syndicat étudiant Unef, qui estime la hausse à environ 35 % depuis 2017. C’est le calcul d’un syndicat, avec sa propre méthode : nous n’avons pas trouvé de mesure officielle équivalente."
+resume: Le syndicat étudiant Unef calcule une hausse de 35,84 % depuis 2017. C'est l'estimation d'un syndicat, pas une statistique officielle. Pour toute la population, les prix ont augmenté de 23 %.
+chiffres:
+  - valeur: +35,84 %
+    libelle: hausse du coût de la vie étudiante depuis 2017 (Unef)
+  - valeur: +23 %
+    libelle: hausse des prix pour l'ensemble de la population entre août 2017 et août 2026 (calcul à partir des indices de l'Insee)
+explication: |-
+  Le chiffre vient de l'enquête annuelle de l'Unef, un syndicat étudiant. Celle d'août 2026 calcule une hausse de 35,84 % depuis 2017. C'est bien la période citée par Fabien Roussel juste avant.
+
+  Cette estimation est faite par un syndicat, avec sa propre méthode. Elle prend en compte, par exemple, les loyers, les transports et les frais d'inscription. Nous n'avons pas trouvé de mesure officielle du coût de la vie étudiante sur cette période.
+
+  À titre de comparaison, les prix payés par l'ensemble des ménages ont augmenté d'environ 23 % entre août 2017 et août 2026, selon les indices de l'Insee.
+sources:
+  - titre: Enquête 2026 sur le coût de la vie étudiante
+    editeur: Unef
+    url: https://unef.fr/wp-content/uploads/2026/08/Enquete-UNEF-2026-VF.pdf
+    type: primaire
+    publieLe: 2026-08-17
+    consulteLe: 2026-12-25
+  - titre: Indice des prix à la consommation, ensemble des ménages, France
+    editeur: Insee
+    url: https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/011814630?startPeriod=2017-08
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Le coût de la vie étudiante a augmenté de plus de 35 % depuis 2017, selon l'Unef
+    editeur: CNews
+    url: https://www.cnews.fr/france/2026-08-17/le-cout-de-la-vie-etudiante-augmente-de-plus-de-35-depuis-lelection-demmanuel
+    type: presse
+    publieLe: 2026-08-17
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

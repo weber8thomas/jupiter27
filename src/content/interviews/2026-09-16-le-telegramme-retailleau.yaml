@@ -1,0 +1,20 @@
+media: Le Télégramme
+date: 2026-09-16
+invite: Bruno Retailleau
+candidat: retailleau
+url: https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/
+extraits:
+  - sujet: Agriculture
+    passage: En vingt ans, notre balance commerciale agricole est passée d'un excédent de 12 milliards d'euros à un déficit de 200 millions d'euros. Et nous avons perdu, en dix ans, 100 000 exploitations agricoles.
+    page: https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/
+    notes:
+      - mots: un excédent de 12 milliards d'euros à un déficit de 200 millions d'euros
+        texte: L'excédent a atteint 11,9 milliards en 2011-2012. En 2025, les douanes comptent un excédent de 200 millions. L'Académie d'agriculture trouve un déficit de 335 millions, dans un autre calcul.
+        verification: 2026-12-25/retailleau-commerce-agricole
+      - mots: nous avons perdu, en dix ans, 100 000 exploitations agricoles
+        texte: C'est la baisse entre 2010 et 2020, en France métropolitaine.
+        verification: 2026-12-25/retailleau-exploitations-agricoles
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

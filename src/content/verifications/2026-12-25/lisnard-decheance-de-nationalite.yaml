@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-valeurs-actuelles-lisnard
+sujet: "Retrait de la nationalité : le droit actuel"
+citation: Le droit permet déjà, pendant une certaine durée après la naturalisation, de retirer la nationalité dans les cas de terrorisme, notamment.
+pageCitation: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Les articles 25 et 25-1 du code civil le permettent pour une personne devenue française, condamnée notamment pour terrorisme. Le délai est de quinze ans pour le terrorisme et de dix ans dans les autres cas prévus. La mesure est exclue si elle rend la personne apatride.
+resume: C'est exact. Le Code civil permet de déchoir une personne devenue française, si elle a été condamnée pour terrorisme. Les faits doivent être antérieurs à l'acquisition de la nationalité ou commis dans les quinze ans qui suivent.
+chiffres:
+  - valeur: 15 ans
+    libelle: délai après l'acquisition de la nationalité, en cas de terrorisme (Code civil, article 25-1)
+  - valeur: 10 ans
+    libelle: délai pour les autres motifs prévus par la loi (réponse ministérielle, 2023)
+explication: |-
+  Les articles 25 et 25-1 du Code civil fixent les règles. Une personne qui a acquis la nationalité française peut en être déchue après une condamnation pour terrorisme. Il faut un décret, pris sur avis conforme du Conseil d'État.
+
+  Les faits doivent avoir été commis avant l'acquisition de la nationalité ou dans les quinze ans qui suivent. La déchéance doit être prononcée moins de quinze ans après les faits. Elle ne peut pas rendre une personne apatride.
+
+  La loi prévoit aussi ce délai de quinze ans pour les atteintes aux intérêts fondamentaux de la Nation. Pour les autres motifs, le délai est de dix ans. Le Conseil d'État a rappelé ces règles en juillet 2026.
+sources:
+  - titre: Décision n° 503999 du 2 juillet 2026
+    editeur: Conseil d'État
+    url: https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-07-02/503999
+    type: primaire
+    publieLe: 2026-07-02
+    consulteLe: 2026-12-25
+  - titre: Réponse à la question écrite n° 162 sur la déchéance de nationalité
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE162.pdf
+    type: primaire
+    publieLe: 2023-02-14
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

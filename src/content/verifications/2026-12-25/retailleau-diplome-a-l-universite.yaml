@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+prononce:
+  le: 2026-10-27
+  ou: HEC Débats, Jouy-en-Josas
+sujet: Étudiants sans diplôme à l'université
+citation: Qui aurait le courage de dire que la moitié des étudiants entrent à l'université et qu'une moitié en ressort, cinq ans plus tard, sans diplôme ?
+pageCitation: https://www.publicsenat.fr/actualites/politique/nous-allons-vivre-un-moment-historique-bruno-retailleau-appelle-la-jeunesse-a-prendre-part-a-la-pre
+verdict: plutot_vrai
+secondAvis:
+  verdict: faux
+  remarque: L'université accueille bien un peu plus de la moitié des étudiants. Mais, cinq ans après le bac, 72 % des bacheliers 2014 inscrits en licence avaient un diplôme du supérieur et 19 % étaient sortis sans diplôme, selon le ministère. Ce n'est donc pas la moitié.
+resume: L'ordre de grandeur est juste. Parmi les étudiants entrés en première année de licence en 2019, 47 % n'avaient aucun diplôme cinq ans plus tard. Mais tous n'avaient pas quitté les études. Les sortis sans diplôme représentent 30 % des entrants.
+chiffres:
+  - valeur: 47 %
+    libelle: des entrants en licence en 2019 sans aucun diplôme cinq ans plus tard (rapport du Sénat, données du ministère)
+  - valeur: 30 %
+    libelle: des entrants de 2019 ont quitté l'enseignement supérieur sans diplôme (rapport du Sénat)
+  - valeur: 28 %
+    libelle: sans diplôme au bout de cinq ans, dans une étude plus ancienne sur les bacheliers de 2014
+explication: |-
+  Un rapport du Sénat de septembre 2026 écrit que « près d'un étudiant sur deux » entré en licence après le bac n'a aucun diplôme cinq ans après. Il s'appuie sur les données du ministère de l'Enseignement supérieur. Une partie de ces étudiants sans diplôme étudie encore. Ceux qui ne sont plus inscrits représentent 30 % des entrants.
+
+  Une étude plus ancienne du ministère donne un résultat plus bas. Elle a suivi des bacheliers de 2014 inscrits en licence. Cinq ans après, 72 % avaient un diplôme, donc 28 % n'en avaient pas. Les deux chiffres ne portent pas sur les mêmes années ni sur le même groupe d'étudiants.
+
+  Ces chiffres portent sur les étudiants inscrits en licence. Pour la première partie de la phrase, le même rapport du Sénat donne un chiffre proche. L'université accueillait 54,2 % des étudiants en 2024-2025.
+sources:
+  - titre: "Universités : assumer l'excellence, rapport n° 943, tome I"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r25-943-1/r25-943-11.pdf
+    type: primaire
+    publieLe: 2026-09-07
+    consulteLe: 2026-12-25
+  - titre: Note d'information du SIES n° 2021-06, suivi des bacheliers de 2014
+    editeur: Ministère de l'Enseignement supérieur (SIES)
+    url: https://www.enseignementsup-recherche.gouv.fr/sites/default/files/imported_files/documents/NI2021.6-_Panel.num_%281%29_1409980.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Fin du droit d'accès pour les bacheliers, hausse des frais d'inscription : le traitement de choc du Sénat pour redresser l'université"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/education/fin-du-droit-dacces-pour-les-bacheliers-hausse-des-frais-dinscription-refonte-des-bourses-le-traitement-de-choc-du-senat-pour-redresser-luniversite
+    type: presse
+    publieLe: 2026-09-09
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-02
+  ou: Message sur Telegram
+sujet: Sondage sur l'immigration négative
+citation: "l'immigration négative : chaque année, il y aura plus de départs que d'arrivées. 83 % des Français la veulent."
+pageCitation: https://t.me/s/EricZemmourOfficiel/8170
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Le chiffre vient d'un sondage CSA publié le 28 juin 2026. D'après les médias qui l'ont publié, il portait sur le renvoi d'étrangers criminels, délinquants ou chômeurs de longue durée, et non sur l'objectif d'avoir chaque année plus de départs que d'arrivées.
+resume: "Le sondage existe : 83 % se disent « pour » l'immigration dite négative. Mais CNews, qui l'a commandé, la définit comme le renvoi de certains étrangers, comme les délinquants, et non comme plus de départs que d'arrivées chaque année."
+chiffres:
+  - valeur: 83 %
+    libelle: sont pour le renvoi de certaines catégories d'étrangers (sondage CSA pour CNews, Europe 1 et le JDD, juin 2026)
+  - valeur: 1 010
+    libelle: personnes interrogées les 23 et 24 juin 2026 (CSA)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 2 décembre 2026. Il définit l'immigration négative comme une année où les départs dépassent les arrivées.
+
+  Le chiffre vient d'un sondage de l'institut CSA, publié le 28 juin 2026 par CNews, Europe 1 et le JDD. Selon CNews, 83 % des Français sont « pour » l'immigration dite négative.
+
+  Mais CNews donne à ces mots un autre sens : le renvoi de certaines catégories d'étrangers, notamment les délinquants, les criminels ou les chômeurs de longue durée. Cette définition ne parle pas du nombre total de départs et d'arrivées. Nous n'avons pas trouvé le texte exact de la question posée. Avec ce qui est publié, on ne peut pas en déduire que 83 % des Français veulent plus de départs que d'arrivées chaque année.
+sources:
+  - titre: "Sondage : 83% des Français souhaitent le renvoi de certains étrangers présents en France"
+    editeur: CNews, commanditaire du sondage
+    url: https://www.cnews.fr/france/2026-06-28/sondage-83-des-francais-souhaitent-le-renvoi-de-certains-etrangers-presents-en
+    type: primaire
+    publieLe: 2026-06-28
+    consulteLe: 2026-12-25
+  - titre: "Sondage : 83 % des Français approuvent le renvoi de certains étrangers présents en France"
+    editeur: Epoch Times
+    url: https://www.epochtimes.fr/sondage-83-des-francais-approuvent-le-renvoi-de-certains-etrangers-presents-en-france-notamment-de-delinquants-et-de-criminels-3294768.html
+    type: presse
+    publieLe: 2026-06-29
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

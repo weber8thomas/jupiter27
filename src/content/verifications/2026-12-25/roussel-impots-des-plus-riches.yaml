@@ -1,0 +1,58 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-09-12-fete-de-l-humanite-roussel
+sujet: Impôts payés par les plus riches
+citation: ces mêmes financiers, ces mêmes actionnaires, on les voit pleurer dans les médias parce qu'ils paieraient plus d'impôts alors que dans la réalité, ils en payent moins que nous.
+pageCitation: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "C'est juste en proportion, et seulement tout en haut : selon l'IPP (données 2016), le taux global passe de 46 % pour les 0,1 % les plus riches à 26 % pour environ 75 foyers de milliardaires. En euros, ils paient bien plus. Et pour le seul impôt sur le revenu, l'Insee trouve un taux de 25,7 % chez les très hauts revenus, contre 6,0 % en moyenne (2022)."
+resume: "C'est juste en part du revenu, tout en haut : environ 26 % pour les 75 foyers les plus riches, contre 52 % pour le Français moyen, selon l'économiste Gabriel Zucman. Ce calcul est contesté. En euros, les plus riches paient bien plus que les autres."
+chiffres:
+  - valeur: 26 %
+    libelle: taux global d'impôts directs des 75 foyers les plus riches, en 2016 (IPP)
+  - valeur: 52 %
+    libelle: part du revenu versée en moyenne par les Français, tous impôts et cotisations compris (Gabriel Zucman)
+  - valeur: 25,7 %
+    libelle: taux moyen d'impôt sur le revenu des 0,1 % de foyers aux plus hauts revenus, en 2022 (Insee)
+explication: |-
+  Fabien Roussel parle des financiers et des actionnaires. L'Institut des politiques publiques (IPP) a calculé le taux d'imposition des plus riches en 2016. Il compte aussi les bénéfices et les impôts des sociétés que ces personnes contrôlent. Le taux monte jusqu'à 46 % pour les 0,1 % les plus riches, puis redescend à 26 % pour les 75 foyers les plus riches.
+
+  L'économiste Gabriel Zucman compare ce taux à celui du Français moyen : environ 52 % du revenu, avec tous les impôts et toutes les cotisations. Ce mode de calcul est contesté par d'autres économistes. Sans les cotisations de retraite, le taux moyen est de 41 %, selon lui.
+
+  La phrase ne vaut pas pour tous les actionnaires ni pour tous les foyers aisés. Pour le seul impôt sur le revenu, les 0,1 % de foyers aux plus hauts revenus versaient en moyenne 25,7 % de leurs revenus en 2022. Pour l'ensemble des foyers, le taux est de 6,7 % sur les revenus de 2025. En euros, les plus riches paient aussi bien plus que les autres.
+sources:
+  - titre: "Finances publiques, redistribution et services publics : quelques questions"
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8996930
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport n° 930 sur l'impôt plancher sur le patrimoine des ultra riches
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b0930_rapport-fond.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Quels impôts les milliardaires paient-ils ? (résumé de la note n° 92 de l'IPP)
+    editeur: RePEc
+    url: https://ideas.repec.org/p/hal/journl/halshs-04164899.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Comment taxer les ultrariches ? Cadrer le débat sur l'impôt plancher
+    editeur: Le Grand Continent
+    url: https://legrandcontinent.eu/fr/2025/07/02/taxe-zucman-reponses/
+    type: presse
+    publieLe: 2025-07-02
+    consulteLe: 2026-12-25
+  - titre: Entre 2003 et 2022, le revenu des plus aisés augmente plus vite que celui des autres foyers mais avec une forte volatilité (France, portrait social)
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8612588
+    type: primaire
+    publieLe: 2025-11-18
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

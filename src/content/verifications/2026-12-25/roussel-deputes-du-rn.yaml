@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-12-06
+  ou: Discours à Avion (Pas-de-Calais)
+sujet: Nombre de députés du RN
+citation: Le RN a 120 députés. Il est le premier parti de France.
+pageCitation: https://liberte-actus.fr/politique/vie-politique/article/une-france-courage-une-france-honnete
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "L’Assemblée nationale compte 120 députés dans le groupe RN : 117 membres et 3 apparentés. C’est le groupe le plus nombreux de l’Assemblée."
+resume: C'est exact. Le groupe du Rassemblement national compte 120 députés, dont 3 apparentés. C'est le groupe le plus nombreux de l'Assemblée nationale.
+chiffres:
+  - valeur: "120"
+    libelle: députés dans le groupe du Rassemblement national, dont 3 apparentés (Assemblée nationale)
+  - valeur: "89"
+    libelle: députés dans le deuxième groupe, Ensemble pour la République, dont 17 apparentés (Assemblée nationale)
+explication: |-
+  Le site de l'Assemblée nationale donne la composition des groupes. Celui du Rassemblement national compte 117 membres et 3 apparentés, soit 120 députés. Un apparenté est un député rattaché au groupe sans en être membre à part entière.
+
+  C'est le premier groupe de l'Assemblée. Le deuxième, Ensemble pour la République, compte 89 députés.
+
+  Fabien Roussel parle de « premier parti de France » juste après avoir cité ce nombre de députés. C'est ce classement que nous avons vérifié. L'expression peut aussi désigner le nombre d'adhérents ou de voix, qui sont d'autres mesures.
+sources:
+  - titre: Effectif des groupes politiques
+    editeur: Assemblée nationale
+    url: https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Groupe Rassemblement national : statistiques"
+    editeur: Datan
+    url: https://datan.fr/groupes/legislature-17/rn/statistiques
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

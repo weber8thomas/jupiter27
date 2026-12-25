@@ -1,0 +1,56 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-09-17
+  ou: Discours de Reims sur l'Europe
+sujet: Prix du gaz à la rentrée 2026
+citation: Le prix du gaz augmente pour la deuxième fois en deux mois.
+pageCitation: https://doc.parti.re/2026/Discours_Europe.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le prix repère de la Commission de régulation de l'énergie est passé de 162,89 euros le mégawattheure en août 2026 à 172,05 en septembre, puis 182,88 en octobre : deux hausses de suite. Il avait un peu baissé en août."
+resume: C'est exact pour le prix repère, publié chaque mois par le régulateur. Il a augmenté de 5,6 % en septembre 2026. Une nouvelle hausse de 6,3 % était annoncée pour octobre.
+chiffres:
+  - valeur: + 5,6 %
+    libelle: pour le prix repère du gaz en septembre 2026 (Médiateur national de l'énergie)
+  - valeur: + 6,3 %
+    libelle: en octobre 2026 (Médiateur national de l'énergie)
+  - valeur: "- 0,8 %"
+    libelle: en août 2026 (Médiateur national de l'énergie)
+explication: |-
+  Depuis la fin des tarifs réglementés du gaz, la Commission de régulation de l'énergie publie chaque mois un prix repère. Il a baissé de 0,8 % en août 2026, puis augmenté de 5,6 % en septembre.
+
+  Le 10 septembre, une semaine avant le discours, une hausse de 6,3 % a été annoncée pour le 1er octobre. Cela fait bien deux hausses en deux mois.
+
+  Le prix repère ne s'applique pas à tout le monde. Les fournisseurs restent libres de leurs prix, et les clients qui ont une offre à prix fixe ne sont pas touchés tout de suite.
+sources:
+  - titre: "Septembre 2026 : publication du prix repère du gaz par la CRE"
+    editeur: Médiateur national de l'énergie
+    url: https://www.energie-info.fr/septembre-2026-publication-du-prix-repere-du-gaz-par-la-cre/
+    type: primaire
+    publieLe: 2026-08-12
+    consulteLe: 2026-12-25
+  - titre: "Octobre 2026 : publication du prix repère du gaz par la CRE"
+    editeur: Médiateur national de l'énergie
+    url: https://www.energie-info.fr/octobre-2026-publication-du-prix-repere-du-gaz-par-la-cre/
+    type: primaire
+    publieLe: 2026-09-10
+    consulteLe: 2026-12-25
+  - titre: "Août 2026 : publication du prix repère du gaz par la CRE"
+    editeur: Médiateur national de l'énergie
+    url: https://www.energie-info.fr/8260-2/?pdf=8260
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Gaz : la facture moyenne 2026 supérieure de 120 euros à 2025, calcule le régulateur"
+    editeur: AFP et Connaissance des Énergies
+    url: https://www.connaissancedesenergies.org/afp/gaz-la-facture-moyenne-2026-superieure-de-120-euros-a-2025-calcule-le-regulateur-de-lenergie-260915
+    type: presse
+    publieLe: 2026-09-15
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

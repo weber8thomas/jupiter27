@@ -35,6 +35,22 @@ extraits:
       - mots: sortir des énergies fossiles
         texte: Il prévoit une sortie totale des énergies fossiles d'ici 2050.
         point: energie/petrole-gaz
+  - sujet: Votes du Rassemblement national
+    passage: Ils votent contre le rétablissement de l'ISF. Ils votent contre la hausse du SMIC que nous avons proposée. Ils votent contre le dégel du point d'indice des fonctionnaires. Ils votent contre une taxe supplémentaire sur les patrimoines de plus de 100 millions d'euros.
+    page: https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html
+    notes:
+      - mots: contre le rétablissement de l'ISF
+        texte: Le 16 octobre 2026, les 29 députés RN présents ont voté contre le retour de l'ISF. Le RN proposait un impôt sur la fortune financière à la place.
+        verification: 2026-12-25/roussel-votes-rn-isf
+      - mots: contre la hausse du SMIC que nous avons proposée
+        texte: Le 20 juillet 2022, 69 députés RN ont voté contre un Smic à 1 500 euros net, demandé notamment par les communistes. En novembre 2026, 25 ont voté contre un Smic à 1 700 euros net, proposé par les écologistes.
+        verification: 2026-12-25/roussel-votes-rn-smic
+      - mots: contre le dégel du point d'indice des fonctionnaires
+        texte: "Le seul vote direct que nous avons trouvé date de juillet 2022 : 43 députés RN se sont abstenus et 6 ont voté contre."
+        verification: 2026-12-25/roussel-votes-rn-point-indice
+      - mots: contre une taxe supplémentaire sur les patrimoines
+        texte: Les députés RN ont voté contre cette taxe en octobre 2025 et en octobre 2026. Ils s'étaient abstenus en février 2025.
+        verification: 2026-12-25/roussel-votes-rn-taxe-patrimoines
 statut: relu
 relecture:
   par: agents IA

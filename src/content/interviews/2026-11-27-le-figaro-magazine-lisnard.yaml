@@ -1,0 +1,48 @@
+media: Le Figaro Magazine
+emission: Entretien avec Carl Meeus
+date: 2026-11-27
+invite: David Lisnard
+candidat: lisnard
+url: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+extraits:
+  - sujet: Justice des mineurs
+    passage: Il faut réduire l’excuse de minorité, non plus à 50 %, mais à 20 % maximum d’atténuation de la peine et réduire l’âge de responsabilité pénale à 16 ans.
+    page: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+    notes:
+      - mots: non plus à 50 %
+        texte: "C'est la règle actuelle : un mineur risque au plus la moitié de la peine de prison prévue pour un majeur. Le juge peut l'écarter à partir de 16 ans, à titre exceptionnel."
+        verification: 2026-12-25/lisnard-excuse-de-minorite
+  - sujet: Prisons
+    passage: Prenez l’exemple des Pays-Bas. Ce pays réussit à avoir 13 points de moins que nous de dépenses publiques, à avoir une meilleure couverture sociale que nous, et de vrais résultats en matière d’insécurité. Leurs prisons ne sont plus pleines. Une place de prison en France coûte 130 euros par jour au contribuable.
+    page: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+    notes:
+      - mots: 13 points de moins que nous de dépenses publiques
+        texte: L'écart est de 12 points de PIB en 2025, selon Eurostat.
+        verification: 2026-12-25/lisnard-pays-bas-prisons
+      - mots: Leurs prisons ne sont plus pleines.
+        texte: En 2025, le gouvernement des Pays-Bas a pris des mesures contre la surpopulation de ses prisons, occupées à plus de 99,5 %.
+        verification: 2026-12-25/lisnard-pays-bas-prisons
+      - mots: coûte 130 euros par jour
+        texte: Une journée de détention a coûté 129,33 euros en moyenne en 2024, selon le ministère de la Justice.
+        verification: 2026-12-25/lisnard-cout-journee-de-prison
+  - sujet: Titres de séjour
+    passage: L’année dernière, entre les titres de séjour supplémentaires, 380 000, et les droits d’asile, on a accepté légalement plus de 500 000 personnes en France. Une fois et demie la population de la Corse. […] Je rappelle que dans les titres de séjour accordés, seuls 13 % le sont pour des motifs professionnels. 87 %, c’est du regroupement familial, de l’immigration de peuplement.
+    page: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+    notes:
+      - mots: on a accepté légalement plus de 500 000 personnes
+        texte: La France a délivré 384 230 premiers titres en 2025, réfugiés compris. Le total de 500 000 suppose d'y ajouter les demandes d'asile, même refusées.
+        verification: 2026-12-25/lisnard-entrees-legales-2025
+      - mots: 87 %, c’est du regroupement familial
+        texte: Ces 87 % réunissent les études (31 %), la famille (24 %), l'humanitaire (24 %) et des motifs divers.
+        verification: 2026-12-25/lisnard-motifs-des-titres-de-sejour
+  - sujet: Droit d'asile
+    passage: Enfin on doit revoir le droit d’asile. Nous sommes le pays au monde qui accueille le plus de droits d’asile.
+    page: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+    notes:
+      - mots: le pays au monde qui accueille le plus
+        texte: En 2025, l'Allemagne a accordé plus de protections que la France. Les États-Unis ont reçu le plus de nouvelles demandes.
+        verification: 2026-12-25/lisnard-asile-rang-de-la-france
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

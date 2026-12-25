@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+sujet: Débats sur le budget à l'Assemblée
+citation: Jusqu'à l'an dernier, si j'ai bonne mémoire, on n'avait même pas discuté d'un budget depuis quatre ans. On allait de 49.3 en 49.3…
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Le 49.3 a bien servi à faire adopter les budgets de ces dernières années. Mais à l'automne 2024, les députés ont débattu et modifié pendant plusieurs semaines la partie recettes du budget 2025, avant de la rejeter par 362 voix contre 192. Dire qu'on n'avait « même pas discuté » d'un budget est donc inexact.
+resume: "Le 49.3 a bien servi pour les budgets 2023, 2024 et 2025. Mais les députés ont débattu : 92 heures en séance pour le budget 2023, puis plusieurs semaines sur la partie recettes du budget 2025, qu'ils ont rejetée par un vote."
+chiffres:
+  - valeur: 92 h 38
+    libelle: de débat en séance sur le budget 2023, en première lecture (Assemblée nationale)
+  - valeur: 362 contre 192
+    libelle: le vote du 12 novembre 2024 qui a rejeté la partie recettes du budget 2025 (LCP)
+explication: |-
+  L'article 49.3 permet au gouvernement de faire adopter un texte sans vote. Il a servi pour le budget 2023, puis pour le budget 2024, dès le 18 octobre 2023 sur la partie recettes. Il a encore servi en février 2025 pour adopter le budget 2025. Les débats ont donc été raccourcis.
+
+  Ils ont pourtant existé. En 2022, l'Assemblée a passé 92 heures et 38 minutes en séance sur le budget 2023, contre 210 heures un an plus tôt, deux durées que le rapporteur juge difficiles à comparer. Elle a examiné 1 214 amendements sur 6 971.
+
+  À l'automne 2024, les députés ont débattu de la partie recettes du budget 2025 et l'ont rejetée par 362 voix contre 192. Ils n'ont pas examiné les dépenses.
+sources:
+  - titre: Rapport n° 623 sur le projet de loi de finances pour 2023
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/rapports/cion_fin/l16b0623_rapport-fond.pdf
+    type: primaire
+    publieLe: 2022-12-15
+    consulteLe: 2026-12-25
+  - titre: "Budget 2024 : Élisabeth Borne annonce le recours au 49.3 sur la partie recettes"
+    editeur: LCP
+    url: https://lcp.fr/actualites/budget-2024-elisabeth-borne-annonce-le-recours-au-493-sur-la-partie-recettes-du-projet
+    type: presse
+    publieLe: 2023-10-18
+    consulteLe: 2026-12-25
+  - titre: "Budget 2025 : l'Assemblée nationale a rejeté la partie recettes"
+    editeur: LCP
+    url: https://lcp.fr/actualites/budget-2025-l-assemblee-nationale-a-rejete-la-partie-recettes-l-ensemble-du-texte-va
+    type: presse
+    publieLe: 2024-11-12
+    consulteLe: 2026-12-25
+  - titre: Les motions de censure défendues par LFI rejetées, le budget 2025 adopté à l'Assemblée
+    editeur: LCP
+    url: https://lcp.fr/actualites/les-motions-de-censure-defendues-par-lfi-contre-le-budget-de-l-etat-et-celui-de-la-secu
+    type: presse
+    publieLe: 2025-02-05
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

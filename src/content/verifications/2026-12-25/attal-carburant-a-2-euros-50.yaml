@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-09-17
+  ou: Discours de Reims sur l'Europe
+sujet: Prix des carburants en septembre 2026
+citation: Dans certaines stations, les prix frôlent voire dépassent déjà les 2 euros 50 le litre.
+pageCitation: https://doc.parti.re/2026/Discours_Europe.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le 18 septembre 2026, plus de 700 stations vendaient le gazole à plus de 2,50 euros, selon la presse. Le prix moyen était plus bas : 2,39 euros selon les données publiques de prix-carburants.gouv.fr. Il parle bien de « certaines stations »."
+resume: "C'est exact. Le jour du discours, près de 700 stations vendaient le gazole à plus de 2,50 euros le litre, sur plus de 9 000. Le prix moyen était plus bas : un peu plus de 2,38 euros."
+chiffres:
+  - valeur: près de 700
+    libelle: stations avec un gazole à plus de 2,50 euros le litre le 17 septembre 2026 (AFP)
+  - valeur: "702"
+    libelle: stations avec au moins un carburant à 2,50 euros ou plus ce soir-là (notre calcul, données publiques)
+  - valeur: 2,38 €
+    libelle: prix moyen du litre de gazole le même jour (AFP)
+explication: |-
+  Les stations-service doivent déclarer leurs prix sur un site public. Le 17 septembre 2026, jour du discours de Reims, l'AFP a compté près de 700 stations où le gazole dépassait 2,50 euros le litre. Dans 70 d'entre elles, il dépassait 2,70 euros.
+
+  Nous avons refait le compte avec le fichier public des prix. Sur environ 9 400 stations, 702 affichaient au moins un carburant à 2,50 euros ou plus. C'est le gazole dans presque tous les cas.
+
+  C'est donc vrai pour environ une station sur treize. En moyenne, le litre de gazole coûtait un peu plus de 2,38 euros. L'essence était moins chère.
+sources:
+  - titre: "Prix des carburants en France : données ouvertes (fichier annuel 2026)"
+    editeur: Ministère de l'Économie
+    url: https://www.prix-carburants.gouv.fr/rubrique/opendata/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Le gazole retrouve son pic de 2,38 euros en France
+    editeur: AFP et Connaissance des Énergies
+    url: https://www.connaissancedesenergies.org/afp/le-prix-moyen-du-gazole-en-france-proche-de-son-record-260917
+    type: presse
+    publieLe: 2026-09-17
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

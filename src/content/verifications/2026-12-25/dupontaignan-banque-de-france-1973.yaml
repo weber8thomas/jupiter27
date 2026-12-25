@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+prononce:
+  le: 2026-09-19
+  ou: Discours à Yerres
+sujet: Prêts de la Banque de France avant 1973
+citation: Emprunter à zéro pour cent auprès de la banque de France comme on le faisait avant la loi de 1973
+pageCitation: https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/
+verdict: plutot_vrai
+secondAvis:
+  verdict: trompeur
+  remarque: "Avant 1973, la Banque de France prêtait bien à l'État, souvent gratuitement, mais à très court terme et dans une limite fixée. La loi de 1973 n'y a pas mis fin : la convention qui a suivi gardait 10,5 milliards de francs sans intérêt. L'interdiction de ces avances vient du traité de Maastricht."
+resume: Avant 1973, la Banque de France prêtait bien à l'État sans intérêt, jusqu'à un plafond. Mais cette pratique n'a pas pris fin avec la loi de 1973. Une part gratuite a existé jusqu'en 1993.
+chiffres:
+  - valeur: 10,5 milliards
+    libelle: de francs de prêts sans intérêt, plafond fixé par la convention de septembre 1973
+  - valeur: 20,5 milliards
+    libelle: "de francs : plafond total des concours à l'État, dont 10 milliards avec intérêt"
+  - valeur: "1993"
+    libelle: année de la loi qui a mis fin à ces prêts
+explication: |-
+  Avant la loi du 3 janvier 1973, l'État pouvait obtenir des prêts et des avances de la Banque de France, pour l'essentiel gratuits. Ils étaient plafonnés. En 1970, ce plafond était de 8,9 milliards de francs, soit environ 2 % du PIB. L'État empruntait donc aussi ailleurs.
+
+  La loi de 1973 a gardé ces avances. Elle les a renvoyées à une convention, signée le 17 septembre 1973. Celle-ci prévoit jusqu'à 20,5 milliards de francs. Sur ce total, 10,5 milliards sont sans intérêt.
+
+  La fin de ces prêts date de la loi du 4 août 1993, qui a rendu la Banque de France indépendante. Elle suit le traité de Maastricht.
+sources:
+  - titre: Rapport sur la convention du 17 septembre 1973 entre l'État et la Banque de France
+    editeur: Sénat
+    url: https://www.senat.fr/rap/1973-1974/i1973_1974_0090.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: L'État livré aux financiers ?
+    editeur: La Vie des idées
+    url: https://laviedesidees.fr/L-Etat-livre-aux-financiers
+    type: presse
+    publieLe: 2014-07-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

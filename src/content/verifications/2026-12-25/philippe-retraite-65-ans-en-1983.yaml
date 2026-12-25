@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+prononce:
+  le: 2026-09-29
+  ou: "vidéo « Retraites : ma réforme pour sauver le système », YouTube"
+sujet: Âge de départ à la retraite en 1983
+citation: 65 ans, c'était l'âge de départ à la retraite en 1983
+pageCitation: https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de
+verdict: trompeur
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Jusqu'au 31 mars 1983, il fallait en général attendre 65 ans pour une retraite à taux plein. On pouvait toutefois partir dès 60 ans avec une pension réduite, ou à taux plein dans certains cas. Le 1er avril 1983, le taux plein est passé à 60 ans, avec 37 ans et demi de cotisation.
+resume: 1983 est l'année du passage à 60 ans. Avant, il fallait en général attendre 65 ans pour une retraite sans baisse. À partir du 1er avril 1983, on pouvait partir à 60 ans à taux plein, avec 37 ans et demi de cotisation.
+chiffres:
+  - valeur: 1er avril 1983
+    libelle: date d'entrée en vigueur de la retraite à 60 ans à taux plein (LégiSocial)
+  - valeur: 37,5 ans
+    libelle: de cotisation demandés pour partir à 60 ans sans baisse de pension (Conseil d'orientation des retraites)
+  - valeur: 63 ans
+    libelle: âge moyen de départ des salariés du privé en 1982 (Conseil d'orientation des retraites)
+explication: |-
+  L'âge de 65 ans correspond à la règle d'avant. Depuis 1945, un salarié du privé pouvait demander sa retraite dès 60 ans, mais avec une pension plus basse. Pour l'avoir sans baisse, il devait en général attendre 65 ans.
+
+  L'ordonnance du 26 mars 1982 a changé cette règle. Depuis le 1er avril 1983, un salarié pouvait partir à 60 ans à taux plein s'il avait cotisé 37 ans et demi. La phrase décrit donc les trois premiers mois de 1983, pas le reste de l'année.
+
+  L'âge de 65 ans est resté un repère après 1983. Les personnes qui n'avaient pas assez cotisé devaient l'attendre pour éviter une baisse de leur pension. En moyenne, les salariés du privé partaient à 63 ans en 1982.
+sources:
+  - titre: Évolution historique et projetée de l'âge de départ à la retraite, document de travail du secrétariat général
+    editeur: Conseil d'orientation des retraites
+    url: https://www.cor-retraites.fr/sites/default/files/2019-06/doc-4439.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Les grandes dates de la retraite en France
+    editeur: La retraite en clair
+    url: https://www.la-retraite-en-clair.fr/retraite-france-monde/retraite-france-evenements-marquants/grandes-dates-retraite-france
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: L'histoire des réformes de la retraite depuis 1982
+    editeur: LégiSocial
+    url: https://www.legisocial.fr/actualites-sociales/5832-histoire-reformes-retraite-1982.html
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

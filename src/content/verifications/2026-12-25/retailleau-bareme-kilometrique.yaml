@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-09-12-le-jdd-retailleau
+sujet: Barème kilométrique
+citation: il faut réévaluer le barème kilométrique car il est gelé depuis trois ans
+pageCitation: https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le barème en vigueur est celui de l'arrêté du 27 mars 2023. Il n'a pas été relevé depuis et, en 2026, il est resté inchangé pour la troisième année de suite.
+resume: "C'est exact. La dernière hausse du barème date de 2023 : elle était de 5,4 %. Il n'a pas changé en 2024, en 2025 ni en 2026."
+chiffres:
+  - valeur: 3 ans
+    libelle: "sans hausse : 2024, 2025 et 2026"
+  - valeur: + 5,4 %
+    libelle: la dernière hausse, en 2023
+explication: |-
+  Le barème kilométrique sert à calculer les frais de voiture que l'on peut déduire de ses revenus. Il concerne les personnes qui choisissent de déclarer leurs frais réels aux impôts.
+
+  Il a augmenté de 10 % en 2022, puis de 5,4 % en 2023. Depuis, les montants sont les mêmes. Une question écrite d'un député au gouvernement le signale aussi, en avril 2026.
+
+  Nous vérifions le gel du barème. Dire s'il faut l'augmenter est un choix politique.
+sources:
+  - titre: "Question écrite n° 14103 : dégel du barème kilométrique"
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14103.pdf
+    type: primaire
+    publieLe: 2026-04-07
+    consulteLe: 2026-12-25
+  - titre: "Impôts 2026 : le barème kilométrique est gelé pour la 3ème année consécutive !"
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/impot/actualites/108318/impots-2026-le-bareme-kilometrique-est-gele-pour-la-3eme-annee-consecutive
+    type: presse
+    publieLe: 2026-04-09
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

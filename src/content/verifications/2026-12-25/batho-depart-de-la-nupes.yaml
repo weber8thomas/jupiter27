@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Génération Écologie et la Nupes en 2023
+citation: Et Génération Écologie, ma formation politique, avait quitté la NUPES, donc l'ancêtre du Nouveau Front populaire, après le 7 octobre
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le 11 octobre 2023, Génération Écologie a voté sa rupture avec la Nupes tant que Jean-Luc Mélenchon en resterait membre. Le parti reprochait à La France insoumise de ne pas qualifier le Hamas d'organisation terroriste.
+resume: C'est exact. Le 11 octobre 2023, quatre jours après l'attaque du Hamas en Israël, Génération Écologie a annoncé qu'elle ne participerait plus à la Nupes tant que Jean-Luc Mélenchon en resterait membre.
+chiffres:
+  - valeur: 11 octobre 2023
+    libelle: date de la résolution de Génération Écologie
+  - valeur: 4 jours
+    libelle: après l'attaque du 7 octobre 2023 (notre calcul)
+explication: |-
+  La Nupes était l'alliance des partis de gauche pour les élections législatives de 2022. Le 11 octobre 2023, Génération Écologie a publié une résolution. Elle y écrit qu'elle « ne participera plus à la Nupes tant que Jean-Luc Mélenchon en restera membre ». Le texte critique les positions de responsables de La France insoumise après l'attaque du 7 octobre.
+
+  Le départ était donc présenté avec une condition. À l'Assemblée nationale, le groupe où siégeait Delphine Batho s'appelait alors « Écologiste-NUPES ».
+sources:
+  - titre: Pour une clarification politique immédiate
+    editeur: Génération Écologie
+    url: https://www.generationecologie.fr/2023/10/11/pour-une-clarification-politique-immediate/
+    type: candidat
+    publieLe: 2023-10-11
+    consulteLe: 2026-12-25
+  - titre: Génération écologie quitte la Nupes
+    editeur: Libre Journal
+    url: https://librejournal.fr/article/generation-ecologie-quitte-la-nupes/
+    type: presse
+    publieLe: 2023-10-12
+    consulteLe: 2026-12-25
+  - titre: Modifications à la composition des groupes en 2023
+    editeur: Assemblée nationale
+    url: https://www2.assemblee-nationale.fr/16/les-groupes-politiques/modifications-a-la-composition-des-groupes/2023
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

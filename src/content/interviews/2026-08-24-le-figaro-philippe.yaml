@@ -1,0 +1,20 @@
+media: Le Figaro
+date: 2026-08-24
+invite: Édouard Philippe
+candidat: philippe
+url: https://www.lefigaro.fr/elections/presidentielles/edouard-philippe-au-figaro-j-envisage-une-augmentation-de-20-de-la-remuneration-moyenne-des-enseignants-en-cinq-ans-20260824
+extraits:
+  - sujet: Nombre d'élèves et salaires
+    passage: Avec près d'un million d'élèves en moins, nous avons les moyens de continuer à réduire les effectifs dans les classes là où c'est nécessaire et de mieux rémunérer les professeurs sans dégrader les finances publiques
+    page: https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose
+    notes:
+      - mots: Avec près d'un million d'élèves en moins
+        texte: "C'est une prévision du ministère : environ 940 000 élèves de moins entre les rentrées 2026 et 2031."
+        verification: 2026-12-25/philippe-un-million-d-eleves-en-moins
+      - mots: mieux rémunérer les professeurs
+        texte: Son programme prévoit d'augmenter le salaire des enseignants de 20 % en moyenne pendant le quinquennat.
+        point: education/salaire-des-enseignants
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

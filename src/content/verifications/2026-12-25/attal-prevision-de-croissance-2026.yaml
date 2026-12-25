@@ -1,0 +1,55 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-09-17
+  ou: Discours de Reims sur l'Europe
+sujet: Prévision de croissance pour 2026
+citation: Notre prévision de croissance vient d'être abaissée de moitié. A 0,4% à peine. Et pour l'expliquer l'INSEE cite explicitement la fermeture du détroit.
+pageCitation: https://doc.parti.re/2026/Discours_Europe.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "L'Insee a bien abaissé sa prévision pour 2026 à 0,4 % en septembre. Elle était de 0,7 % : la baisse est de 43 %, un peu moins de la moitié. L'Insee cite la fermeture du détroit d'Ormuz, mais aussi les canicules et une demande intérieure faible."
+resume: L'Insee a bien abaissé sa prévision pour 2026 à 0,4 %, contre 0,7 % en juin. C'est un peu moins qu'une division par deux. Il cite le détroit d'Ormuz, mais aussi d'autres causes propres à la France.
+chiffres:
+  - valeur: 0,4 %
+    libelle: de croissance prévue en 2026 (Insee, septembre 2026)
+  - valeur: 0,7 %
+    libelle: dans la prévision précédente, en juin (Public Sénat)
+  - valeur: "- 43 %"
+    libelle: entre les deux prévisions (notre calcul)
+explication: |-
+  Le 10 septembre 2026, l'Insee a publié sa note sur l'économie. Il y prévoit 0,4 % de croissance en France pour l'année. En juin, il prévoyait 0,7 %. La baisse est de 43 %, proche de la moitié. Le lendemain, le gouvernement a lui aussi abaissé sa prévision, à 0,5 %. Le budget 2026 avait été construit sur 1 % : c'est deux fois moins.
+
+  La note cite bien le détroit d'Ormuz : son blocage a fait monter les prix de l'énergie. Mais ce n'est pas la seule explication. L'Insee cite aussi les vagues de chaleur, qui coûteraient 0,1 point de croissance, un marché du travail plus dégradé qu'ailleurs et le budget de l'État.
+
+  Ces autres causes comptent dans la comparaison avec les voisins. L'Insee prévoit pour la France une croissance trois fois plus faible que celle de la zone euro, elle aussi touchée par le prix de l'énergie.
+sources:
+  - titre: Note de conjoncture, septembre 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/fichier/9050757/ndc-sept-2026.pdf
+    type: primaire
+    publieLe: 2026-09-10
+    consulteLe: 2026-12-25
+  - titre: Comment la France enchaîne les mauvaises nouvelles sur le front économique
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/aujourdhui-on-est-sur-un-tableau-inquietant-comment-la-france-enchaine-les-mauvaises-nouvelles-sur-le-front-economique
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Le gouvernement « divise par deux » son estimation de croissance pour 2026
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/nous-navons-plus-de-gras-le-gouvernement-divise-par-deux-son-estimation-de-croissance-pour-2026
+    type: presse
+    publieLe: 2026-09-11
+    consulteLe: 2026-12-25
+  - titre: Rapport général sur le projet de loi de finances pour 2027, tome I
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tI.raw
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

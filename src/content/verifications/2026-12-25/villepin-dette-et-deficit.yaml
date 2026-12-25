@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: Dette et déficit publics
+citation: à l’heure d’une dette proche de 120 % du PIB et d’un déficit supérieur à 5 %
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'Insee mesure une dette d'environ 119 % du PIB mi-2026 et un déficit de 5,1 % en 2025. Pour 2026, le gouvernement prévoit un déficit de 5,4 %.
+resume: C'est exact. Selon l'Insee, la dette publique atteignait 119,0 % du PIB fin juin 2026. Le déficit de 2025 était de 5,1 % du PIB.
+chiffres:
+  - valeur: 119,0 %
+    libelle: "du PIB : dette publique à la fin du deuxième trimestre 2026 (Insee)"
+  - valeur: 5,1 %
+    libelle: "du PIB : déficit public de 2025 (Insee)"
+explication: |-
+  L'Insee mesure la dette publique tous les trois mois. À la fin juin 2026, elle atteignait 119,0 % du produit intérieur brut (PIB), la richesse produite en un an. C'était le dernier chiffre connu le jour de l'entretien.
+
+  Le déficit est mesuré sur une année entière. En 2025, il était de 152,5 milliards d'euros, soit 5,1 % du PIB. Il était de 5,8 % en 2024.
+
+  Depuis l'entretien, l'Insee a publié un chiffre plus récent : 119,6 % du PIB à la fin septembre 2026.
+sources:
+  - titre: À la fin du deuxième trimestre 2026, le ratio de dette publique s’établit à 119,0 % du PIB
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9053525
+    type: primaire
+    publieLe: 2026-09-29
+    consulteLe: 2026-12-25
+  - titre: Comptes nationaux des administrations publiques, premiers résultats, année 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8956575
+    type: primaire
+    publieLe: 2026-03-27
+    consulteLe: 2026-12-25
+  - titre: La dette publique de la France explose à 119,6 % du PIB au troisième trimestre
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/la-dette-publique-de-la-france-explose-a-1196-du-pib-au-troisieme-trimestre
+    type: presse
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

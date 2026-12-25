@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-18-le-grand-continent-glucksmann
+sujet: Aide des États-Unis à l'Ukraine
+citation: les États-Unis ont cessé d'aider les Ukrainiens
+pageCitation: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "L'institut de Kiel mesure une chute de 99 % de l'aide militaire américaine en 2025. L'arrêt n'est pas total : le Congrès a autorisé 400 millions de dollars par an pour 2026 et 2027, et des armes américaines arrivent encore, payées par les Européens."
+resume: "C'est juste pour les dons d'armes : l'aide militaire américaine a baissé de 99 % en 2025, selon l'institut de Kiel. Mais les États-Unis continuent de fournir des armes à l'Ukraine, payées par des pays européens."
+chiffres:
+  - valeur: "- 99 %"
+    libelle: d'aide militaire américaine à l'Ukraine en 2025 (institut de Kiel)
+  - valeur: 3,7 milliards d'euros
+    libelle: d'armes américaines achetées en 2025 pour l'Ukraine par des pays de l'Otan (institut de Kiel)
+explication: |-
+  L'institut de Kiel, en Allemagne, compte les aides versées à l'Ukraine par chaque pays. En 2025, l'aide militaire des États-Unis a baissé de 99 %. Aucun nouveau don d'armes n'a été décidé cette année-là par le président américain.
+
+  Les livraisons d'armes américaines n'ont pas cessé pour autant. Elles sont désormais vendues : des pays de l'Otan les achètent pour l'Ukraine. Ces achats ont atteint 3,7 milliards d'euros en 2025.
+
+  En août 2026, l'institut notait que les armes américaines gardaient un rôle important dans l'aide européenne, par exemple pour la défense antiaérienne.
+sources:
+  - titre: "Ukraine Support Tracker: Europe leads on aid, US weapons remain key"
+    editeur: Institut de Kiel pour l'économie mondiale
+    url: https://nachrichten.idw-online.de/2026/08/13/ukraine-support-tracker-europe-leads-on-aid-us-weapons-remain-key
+    type: primaire
+    publieLe: 2026-08-13
+    consulteLe: 2026-12-25
+  - titre: US military aid to Ukraine dropped 99% in 2025, report finds
+    editeur: The Kyiv Independent
+    url: https://kyivindependent.com/us-military-aid-to-ukraine-dropped-99-in-2025-report-finds
+    type: presse
+    publieLe: 2026-02-11
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-11-15-le-parisien-philippe
+sujet: Poids du logement dans le budget
+citation: Le pire ennemi du pouvoir d'achat des Français aujourd'hui, c'est le logement, qui est devenu tellement cher qu'il contraint comme jamais toutes les autres dépenses
+pageCitation: https://www.franceinfo.fr/politique/edouard-philippe/presidentielle-2027-edouard-philippe-veut-batir-quatre-millions-de-logements-supplementaires-en-10-ans_8283821.html
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Le logement est bien le premier poste de dépense des ménages : 27,8 % de leur consommation en 2024. Mais son poids n'est pas inédit : il dépassait 28 % de 2012 à 2022. La part du revenu qui y est consacrée a baissé en dix ans, de 18,3 à 16,8 %, même si elle a augmenté pour le quart le plus modeste."
+resume: "Le logement est bien la première dépense des ménages. Mais son poids moyen n'est pas à un record : 16,8 % des revenus début 2024, contre 18,3 % début 2014. Pour le quart le plus modeste, il dépasse 32 %."
+chiffres:
+  - valeur: 16,8 %
+    libelle: des revenus des ménages vont à leur logement début 2024, aides déduites, contre 18,3 % début 2014 (Insee)
+  - valeur: 32,1 %
+    libelle: des revenus pour le quart des ménages les plus modestes, début 2024 (Insee)
+  - valeur: 27,8 %
+    libelle: de la consommation des ménages va au logement en 2024, contre 28,6 % en 2015 (Insee)
+explication: |-
+  Le logement est le premier poste de dépenses des ménages, loin devant l'alimentation et les transports. Sa part dans la consommation était de 21,5 % en 1984. Elle est de 27,8 % en 2024. Sur quarante ans, elle a donc augmenté.
+
+  Mais elle n'est pas à son plus haut. Elle était de 28,6 % de 2013 à 2015, et de 30,2 % en 2020, année du Covid. Une autre mesure de l'Insee compare les dépenses de logement aux revenus. Elle baisse aussi : 16,8 % début 2024, contre 18,3 % dix ans plus tôt. La cause principale est la suppression de la taxe d'habitation.
+
+  Ces moyennes cachent des écarts. Les locataires du parc privé dépensent environ 25 % de leurs revenus pour se loger. Pour les ménages les plus modestes, la part a augmenté en dix ans, selon l'Insee.
+sources:
+  - titre: Le logement pèse moins sur le budget des ménages en 2024 qu'il y a dix ans, sauf pour les plus modestes, Insee Première n° 2128
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9053584
+    type: primaire
+    publieLe: 2026-09-23
+    consulteLe: 2026-12-25
+  - titre: Dépenses de logement
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8612568
+    type: primaire
+    publieLe: 2025-11-18
+    consulteLe: 2026-12-25
+  - titre: Le poids du logement recule dans le budget des ménages
+    editeur: La finance pour tous
+    url: https://www.lafinancepourtous.com/2026/10/02/le-poids-du-logement-recule-dans-le-budget-des-menages/
+    type: presse
+    publieLe: 2026-10-02
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

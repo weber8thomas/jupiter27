@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-valeurs-actuelles-lisnard
+sujet: Heures et jours de classe par an
+citation: La France propose un volume annuel de cours comparable, voire parfois supérieur, à celui d’autres pays, mais le concentre sur trop peu de journées.
+pageCitation: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: À l'école élémentaire, la France prévoit 864 heures de cours par an, contre 742 en moyenne dans l'Union européenne et 804 dans l'OCDE. Elle les répartit sur 162 jours, contre 170 à 190 en moyenne en Europe. Quelques pays, comme le Danemark ou les Pays-Bas, ont davantage d'heures.
+resume: C'est exact à l'école élémentaire. La France prévoit 864 heures de cours par an, plus que la moyenne de l'Union européenne. Elles sont réparties sur 162 jours, contre 170 à 190 en moyenne en Europe.
+chiffres:
+  - valeur: 864 heures
+    libelle: de cours obligatoires par an à l'école élémentaire en France (Eurydice)
+  - valeur: 742 heures
+    libelle: en moyenne dans l'Union européenne en 2025 (Eurydice, cité par Toute l'Europe)
+  - valeur: 162 jours
+    libelle: de classe par an en France, contre 170 à 190 en moyenne en Europe (Toute l'Europe)
+explication: |-
+  Eurydice est le réseau européen d'information sur l'école. Il compte 864 heures de cours obligatoires par an à l'école élémentaire en France. La moyenne de l'Union européenne est de 742 heures en 2025.
+
+  Le volume français dépasse celui de l'Espagne (789 heures) et de l'Allemagne (725 heures). Il est inférieur à celui du Danemark (1 000 heures) et des Pays-Bas (940 heures).
+
+  Ces heures sont réparties sur 162 jours de classe par an. La moyenne européenne va de 170 à 190 jours, selon Toute l'Europe. Ces chiffres d'heures portent sur l'école élémentaire, pas sur le collège ni le lycée.
+sources:
+  - titre: Enseignement et apprentissage au niveau primaire
+    editeur: Eurydice
+    url: https://eurydice.eacea.ec.europa.eu/fr/eurypedia/france/enseignement-et-apprentissage-au-niveau-primaire
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La durée des vacances scolaires en Europe
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/?p=240210
+    type: presse
+    publieLe: 2026-09-07
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-08-27-afp-philippe
+sujet: Arrêts maladie en Espagne
+citation: En Espagne, on indemnise mieux les congés longs. En revanche, on est plus dur avec les congés courts.
+pageCitation: https://lcp.fr/actualites/chomage-edouard-philippe-veut-abaisser-la-duree-d-indemnisation-a-douze-mois-maximum
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "L'Espagne verse 75 % du salaire de référence dès le 21e jour, contre 50 % en France. Pour les arrêts courts, la nuance est forte : trois jours de carence dans les deux pays, puis 60 % en Espagne. La France y ajoute un complément de l'employeur dès le 8e jour, après un an d'ancienneté."
+resume: En Espagne, l'indemnité passe de 60 % à 75 % du salaire de référence à partir du 21e jour. Les trois premiers jours ne sont pas payés. Mais ce délai de trois jours existe aussi en France.
+chiffres:
+  - valeur: 75 %
+    libelle: du salaire de référence en Espagne à partir du 21e jour d'arrêt (ministère espagnol du Travail)
+  - valeur: 60 %
+    libelle: du salaire de référence en Espagne du 4e au 20e jour (ministère espagnol du Travail)
+  - valeur: 50 %
+    libelle: du salaire de référence en France, dans la limite de 1,4 Smic (Service Public)
+  - valeur: 3 jours
+    libelle: non indemnisés au début d'un arrêt maladie, en Espagne comme en France (Service Public, PayFit)
+explication: |-
+  Pour une maladie ordinaire, l'Espagne ne verse rien les trois premiers jours. Elle verse ensuite 60 % du salaire de référence jusqu'au 20e jour, puis 75 %. En France, la Sécurité sociale verse 50 % du salaire de référence, avec un plafond. L'Espagne indemnise donc mieux les arrêts longs.
+
+  Sur les arrêts courts, l'Espagne paie moins au début qu'ensuite. Mais la règle de base n'y est pas plus dure qu'en France. Les trois premiers jours ne sont pas indemnisés dans les deux pays, et le taux du 4e au 20e jour est plus élevé en Espagne.
+
+  Les compléments versés par l'employeur changent la comparaison. En France, il doit en verser un à partir du 8e jour d'arrêt, si le salarié a au moins un an d'ancienneté. Le salarié peut alors toucher 90 % de son salaire brut, pendant 30 à 90 jours selon son ancienneté.
+sources:
+  - titre: La incapacidad temporal en España, Actualidad Internacional Sociolaboral n° 238
+    editeur: Ministère espagnol du Travail
+    url: https://www.mites.gob.es/ficheros/ministerio/mundo/revista_ais/238/La_incapacidad_temporal_en_Espana.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Arrêt maladie : indemnités journalières versées au salarié"
+    editeur: Service Public
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F3053
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Baja por enfermedad común: todo lo que debes saber"
+    editeur: PayFit
+    url: https://payfit.com/es/contenido-practico/baja-enfermedad-comun/
+    type: presse
+    publieLe: 2026-09-08
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

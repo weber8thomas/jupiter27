@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-11-23
+  ou: Communiqué sur son site de campagne
+sujet: La France au sommet des dirigeants de la COP31
+citation: la France, pays hôte de l'Accord de Paris, a déserté la séquence des chefs d'État à l'ouverture de la COP31 à Antalya
+pageCitation: https://www.delphinebatho.fr/cop31-un-echec-revelateur/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Emmanuel Macron n'a pas participé au sommet des dirigeants. Son gouvernement a invoqué le 11 novembre et un sommet européen en Irlande. L'Allemagne, l'Italie et l'Espagne étaient aussi annoncées absentes. La ministre Monique Barbut a parlé pour la France à la COP31 le 18 novembre.
+resume: "C'est exact : la France était annoncée absente du sommet des dirigeants, les 11 et 12 novembre. Emmanuel Macron présidait le 11 la cérémonie de l'Armistice à Paris. L'Allemagne, l'Italie et l'Espagne étaient aussi annoncées absentes. La ministre a représenté la France au reste de la COP."
+chiffres:
+  - valeur: 11 novembre 2026
+    libelle: premier jour du sommet des dirigeants, et cérémonie de l'Armistice présidée par Emmanuel Macron à Paris
+  - valeur: 18 novembre 2026
+    libelle: publication du discours de la ministre Monique Barbut à la COP31
+explication: |-
+  Le sommet des dirigeants s'est tenu les 11 et 12 novembre 2026, au début de la COP31. L'AFP a relevé l'absence des dirigeants français, allemand et italien. Le jour de l'ouverture, Euronews annonçait la France absente de ce sommet, comme l'Allemagne, l'Espagne, l'Italie, le Danemark, l'Irlande et les Pays-Bas. Le gouvernement français l'a expliquée par les cérémonies du 11 novembre et par un sommet de dirigeants en Irlande le lendemain. L'Élysée confirme que le président était à l'Arc de Triomphe le 11.
+
+  La France n'était pas absente de la conférence. La ministre de la Transition écologique, Monique Barbut, y a prononcé la déclaration nationale. L'absence porte donc sur la partie réservée aux chefs d'État et de gouvernement, celle dont parle Delphine Batho.
+sources:
+  - titre: "COP31 sur le climat : les chefs d'État entrent en scène, avec de nombreux absents"
+    editeur: Arab News en français (AFP)
+    url: https://www.arabnews.fr/international/cop31-sur-le-climat-les-chefs-d%C3%A9tat-entrent-en-sc%C3%A8ne-avec-de-nombreux-absents-3000594
+    type: presse
+    publieLe: 2026-11-11
+    consulteLe: 2026-12-25
+  - titre: Cérémonie de commémoration du 108e anniversaire de l'Armistice du 11 novembre 1918
+    editeur: Élysée
+    url: https://www.elysee.fr/emmanuel-macron/2026/11/11/ceremonie-de-commemoration-du-108e-anniversaire-de-larmistice-du-11-novembre-1918
+    type: primaire
+    publieLe: 2026-11-11
+    consulteLe: 2026-12-25
+  - titre: "COP 31 : déclaration nationale de Monique Barbut"
+    editeur: Ministère de la Transition écologique
+    url: https://www.ecologie.gouv.fr/presse/cop-31-declaration-nationale-monique-barbut-ministre-transition-ecologique-biodiversite
+    type: primaire
+    publieLe: 2026-11-18
+    consulteLe: 2026-12-25
+  - titre: "COP31 à Antalya : plusieurs dirigeants clés de l'UE absents du sommet"
+    editeur: Euronews
+    url: https://fr.euronews.com/2026/11/11/cop31-a-antalya-plusieurs-dirigeants-cles-de-lue-absents-du-sommet
+    type: presse
+    publieLe: 2026-11-11
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

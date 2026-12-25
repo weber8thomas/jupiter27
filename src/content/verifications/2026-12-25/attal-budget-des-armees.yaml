@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-12-02
+  ou: Livret « Prenons un temps d'avance »
+sujet: Budget des armées depuis 2017
+citation: Entre 2017 et 2027, la France a doublé le budget de ses armées.
+pageCitation: https://doc.parti.re/2026/Un%20temps%20d'avance.pdf
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Hors pensions, le budget passe de 32,7 milliards d'euros en 2017 à 63,4 milliards prévus en 2027, soit 1,94 fois plus. C'est presque un doublement, sans tenir compte de l'inflation. Le montant 2027 est celui du projet de budget.
+resume: Le budget des armées passe de 32,7 milliards d'euros en 2017 à 63,4 milliards prévus pour 2027, hors pensions. C'est presque exactement le double, sans tenir compte de la hausse des prix.
+chiffres:
+  - valeur: 32,7 milliards
+    libelle: d'euros prévus pour les armées en 2017, hors pensions (Sénat)
+  - valeur: 63,4 milliards
+    libelle: d'euros prévus pour 2027, hors pensions (Sénat)
+  - valeur: x 1,94
+    libelle: entre 2017 et 2027 (notre calcul)
+explication: |-
+  Le budget prévu pour les armées en 2017 était de 32,7 milliards d'euros, hors pensions des anciens militaires. Le projet de budget pour 2027 prévoit 63,4 milliards, hors pensions aussi. Le montant est multiplié par 1,94.
+
+  Le budget de l'État pour 2027 a été définitivement adopté le 18 décembre 2026, sans vote sur l'ensemble du texte (article 49.3), après la publication du livret. Le Conseil constitutionnel a été saisi le 21 décembre. La loi ne peut pas être promulguée avant sa décision, que nous n'avons pas trouvée au 25 décembre. Le montant de 63,4 milliards est celui du projet présenté à l'automne.
+
+  Ces montants ne tiennent pas compte de la hausse des prix. Une fois l'inflation retirée, la hausse est plus faible qu'un doublement.
+sources:
+  - titre: "Projet de loi de finances pour 2027, mission « Défense » : l'essentiel"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l26-156-39/l26-156-39-syn.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Budget 2027 : les mesures annoncées en réponse à la mobilisation des jeunes seront financées"
+    editeur: L'Étudiant
+    url: https://www.letudiant.fr/educpros/actualite/budget-2027-les-mesures-annoncees-en-reponse-a-la-mobilisation-des-jeunes-seront-financees.html
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Projet de loi de finances pour 2017 : défense"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l16-140-38/l16-140-381.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Loi de finances 2027 : six saisines du Conseil constitutionnel"
+    editeur: LégiFiscal
+    url: https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html
+    type: presse
+    publieLe: 2026-12-22
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

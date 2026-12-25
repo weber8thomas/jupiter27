@@ -1,0 +1,41 @@
+media: AFP
+date: 2026-08-27
+invite: Édouard Philippe
+candidat: philippe
+url: https://www.franceinfo.fr/elections/presidentielle/edouard-philippe-veut-faire-comme-l-allemagne-et-limiter-a-12-mois-l-indemnisation-chomage-des-moins-de-50-ans_8164973.html
+extraits:
+  - sujet: Durée du chômage
+    passage: Sur l'assurance chômage, ma direction, c'est de faire comme l'Allemagne. Douze mois d'indemnisation maximum pour les moins de 50 ans
+    page: https://www.franceinfo.fr/elections/presidentielle/edouard-philippe-veut-faire-comme-l-allemagne-et-limiter-a-12-mois-l-indemnisation-chomage-des-moins-de-50-ans_8164973.html
+    notes:
+      - mots: Douze mois d'indemnisation maximum pour les moins de 50 ans
+        texte: C'est la règle en Allemagne. La durée y monte ensuite avec l'âge, jusqu'à 24 mois à partir de 58 ans.
+        verification: 2026-12-25/philippe-chomage-allemagne-douze-mois
+  - sujet: Coût des arrêts de travail
+    passage: L'évolution actuelle des arrêts de travail liés à la maladie, c'est, en valeur, une augmentation de presque 40% entre 2019 et 2025 […] pas simplement pour les comptes – ça l'est, de l'ordre de 17 milliards d'euros
+    page: https://lcp.fr/actualites/chomage-edouard-philippe-veut-abaisser-la-duree-d-indemnisation-a-douze-mois-maximum
+    notes:
+      - mots: une augmentation de presque 40% entre 2019 et 2025
+        texte: Le gouvernement donne une hausse de 45 %, accidents du travail compris. Pour la maladie seule, elle est d'environ 38 % entre 2019 et 2024.
+        verification: 2026-12-25/philippe-arrets-de-travail-depuis-2019
+      - mots: de l'ordre de 17 milliards d'euros
+        texte: Le total est de 17,8 milliards d'euros en 2025, accidents du travail et maladies professionnelles compris, selon le Sénat.
+        verification: 2026-12-25/philippe-arrets-de-travail-17-milliards
+  - sujet: Arrêts maladie en Espagne
+    passage: En Espagne, on indemnise mieux les congés longs. En revanche, on est plus dur avec les congés courts. On peut s'inspirer de cette logique
+    page: https://lcp.fr/actualites/chomage-edouard-philippe-veut-abaisser-la-duree-d-indemnisation-a-douze-mois-maximum
+    notes:
+      - mots: on est plus dur avec les congés courts
+        texte: L'Espagne verse 60 % du salaire de référence du 4e au 20e jour, puis 75 %. Les trois premiers jours ne sont pas indemnisés, comme en France.
+        verification: 2026-12-25/philippe-arrets-maladie-espagne
+  - sujet: Politique de l'offre
+    passage: indispensable de renouer avec une vraie politique de l'offre, mise en place par François Hollande et accélérée quand […] était Premier ministre avec Emmanuel Macron
+    page: https://lcp.fr/actualites/chomage-edouard-philippe-veut-abaisser-la-duree-d-indemnisation-a-douze-mois-maximum
+    notes:
+      - mots: une vraie politique de l'offre, mise en place par François Hollande
+        texte: François Hollande a annoncé cette politique le 14 janvier 2014, avec des baisses de charges pour les entreprises.
+        verification: 2026-12-25/philippe-politique-de-l-offre-hollande
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

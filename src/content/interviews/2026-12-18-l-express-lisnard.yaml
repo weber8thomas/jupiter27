@@ -10,7 +10,7 @@ extraits:
     page: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
     notes:
       - mots: créanciers étrangers à près de 60 %
-        texte: Fin mars 2026, 57,5 % de la dette négociable de l'État était détenue hors de France. Pour toute la dette publique, le FMI estime cette part à 52,7 % fin 2025.
+        texte: Fin juin 2026, 58,4 % des titres de dette publique à long terme étaient détenus hors de France, selon la Banque de France. Pour toute la dette publique, le FMI estime cette part à 52,7 % fin 2025.
         verification: 2026-12-25/lisnard-dette-creanciers-etrangers
   - sujet: Dissuasion nucléaire
     passage: Nous avons, enfin, notre siège permanent au Conseil de sécurité de l’ONU, et notre dissuasion nucléaire, dont la décision d’engagement ne se partage pas, même si la portée de notre parapluie peut, elle, contribuer à la sécurité de nos partenaires européens.
@@ -26,6 +26,13 @@ extraits:
       - mots: y compris au sein du commandement intégré
         texte: Il souhaite que la France reste dans l'Otan et que les Européens dépendent moins des États-Unis pour leur défense.
         point: europe-defense/place-otan
+  - sujet: Votes européens
+    passage: nous serons en mesure de fixer des objectifs raisonnables, partagés par un maximum de partenaires, au moins quinze Etats représentant au moins 65 % de la population, pour réunir les majorités qualifiées
+    page: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
+    notes:
+      - mots: au moins quinze Etats représentant au moins 65 %
+        texte: C'est la règle de vote au Conseil de l'Union européenne pour les textes proposés par la Commission.
+        verification: 2026-12-25/lisnard-majorite-qualifiee
 statut: relu
 relecture:
   par: agents IA

@@ -1,0 +1,63 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Son étiquette aux législatives de 2024
+citation: Moi, je n'ai pas été élue avec l'étiquette du Nouveau Front populaire en 2024.
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Ses professions de foi de 2024 ne citent pas le Nouveau Front populaire : elle s'y dit « candidate de rassemblement de la Gauche, des Écologistes ». Mais franceinfo et France 3 la présentaient alors comme investie par cette alliance."
+resume: Ses deux professions de foi de 2024 ne citent pas le Nouveau Front populaire. Mais son parti avait annoncé le 14 juin 2024 qu'il rejoignait cette alliance. Elle était investie par elle, selon France Bleu, et plusieurs médias l'ont présentée sous cette étiquette.
+chiffres:
+  - valeur: 14 juin 2024
+    libelle: Génération Écologie annonce rejoindre le Nouveau Front populaire (site du parti)
+  - valeur: 0 mention
+    libelle: du Nouveau Front populaire dans ses deux professions de foi de 2024 (notre lecture)
+explication: |-
+  Une profession de foi est la feuille envoyée aux électeurs avant le vote. L'Assemblée nationale conserve les siennes. Au premier tour, Delphine Batho s'y présente comme « candidate de rassemblement de la Gauche, des Écologistes et des Démocrates pour la défense de la République ». Le Nouveau Front populaire n'est cité ni au premier ni au second tour.
+
+  Mais le 14 juin 2024, son parti, Génération Écologie, a annoncé qu'il « rejoint le nouveau Front Populaire ». Il disait soutenir les candidatures de l'alliance qui respectent ses valeurs.
+
+  France Bleu écrivait le 24 juin 2024 qu'elle était « investie par le Nouveau Front populaire ». Franceinfo la disait candidate « sous les couleurs du Nouveau Front populaire ». France 3 l'a aussi présentée avec la mention « Génération Écologie - Nouveau Front populaire ». Elle était donc candidate avec l'investiture de l'alliance, sans mettre son nom sur ces documents de campagne.
+sources:
+  - titre: Profession de foi de Delphine Batho, premier tour des législatives de 2024
+    editeur: Assemblée nationale
+    url: https://www2.assemblee-nationale.fr/static/barodet/Barodet-2024/Professions_de_foi_par_d%C3%A9partement/79_Deux-S%C3%A8vres_3%20circonscriptions/79-7902-BATHO%20Delphine_T1.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Profession de foi de Delphine Batho, second tour des législatives de 2024
+    editeur: Assemblée nationale
+    url: https://www2.assemblee-nationale.fr/static/barodet/Barodet-2024/Professions_de_foi_par_d%C3%A9partement/79_Deux-S%C3%A8vres_3%20circonscriptions/79-7902-BATHO%20Delphine_T2.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Législatives 2024 : dans la circonscription de Delphine Batho, le RN peut-il créer la surprise ?"
+    editeur: France Bleu
+    url: https://www.francebleu.fr/infos/politique/legislatives-2024-dans-la-circonscription-de-delphine-batho-le-rn-peut-il-creer-la-surprise-1390387
+    type: presse
+    publieLe: 2024-06-24
+    consulteLe: 2026-12-25
+  - titre: "Carte. Résultats législatives 2024 dans les Deux-Sèvres : les trois députés sortants réélus"
+    editeur: France 3 Nouvelle-Aquitaine
+    url: https://france3-regions.franceinfo.fr/nouvelle-aquitaine/deux-sevres/niort/carte-legislatives-2024-dans-les-deux-sevres-decouvrez-les-resultats-et-les-candidats-elus-dans-votre-circonscription-2998235.html
+    type: presse
+    publieLe: 2024-07-07
+    consulteLe: 2026-12-25
+  - titre: Génération Écologie se joint au Nouveau Front Populaire pour battre l'extrême droite
+    editeur: Génération Écologie
+    url: https://www.generationecologie.fr/2024/06/14/generation-ecologie-se-joint-au-nouveau-front-populaire-pour-battre-lextreme-droite/
+    type: candidat
+    publieLe: 2024-06-14
+    consulteLe: 2026-12-25
+  - titre: "Législatives : \"Ce qui est en jeu le 30 juin, c'est l'indépendance de la France\", avance la députée écologiste Delphine Batho"
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/elections/legislatives/legislatives-ce-qui-est-en-jeu-le-30-juin-c-est-l-independance-de-la-france-avance-la-deputee-ecologiste-delphine-batho_6597732.html
+    type: presse
+    publieLe: 2024-06-11
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,56 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-12-08
+  ou: Réponses écrites au questionnaire de l'association SINGA
+sujet: Nombre de lois sur l'immigration
+citation: Avec plus de trente lois depuis 1980
+pageCitation: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-dominique-de-villepin-au-questionnaire-singa/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le total dépend des textes retenus. La Commission nationale consultative des droits de l'homme comptait 29 lois de 1980 à 2023, avant celle de 2024. Vie publique, hors lois sur la nationalité, en compte « plus de 20 ». « Plus de trente » est donc une estimation haute.
+resume: "C'est exact si l'on part du décompte d'une commission officielle : 29 lois sur l'immigration de 1980 à fin 2023. Avec celles de janvier 2024, d'août 2025 et de juillet 2026, on arrive à 32. Le total change selon les textes que l'on compte."
+chiffres:
+  - valeur: "32"
+    libelle: "lois de 1980 à juillet 2026 (notre calcul : 29 selon la CNCDH, plus celles de janvier 2024, d'août 2025 et de juillet 2026)"
+  - valeur: 29e
+    libelle: "projet de loi depuis 1980 : rang donné à la loi de 2024 par un rapport de l'Assemblée nationale"
+explication: |-
+  Il n'existe pas de liste officielle unique. En novembre 2023, la Commission nationale consultative des droits de l'homme (CNCDH) comptait 29 lois sur l'immigration votées depuis 1980. Trois lois au moins s'y ajoutent : celle du 26 janvier 2024, celle du 11 août 2025 sur la rétention d'étrangers condamnés pour des faits graves, puis celle du 27 juillet 2026, qui allonge la rétention de certains étrangers condamnés. Cela fait 32.
+
+  Un rapport de l'Assemblée nationale arrive à un total un peu plus bas : il présente le texte de 2024 comme le 29e projet de loi depuis 1980. Avec les lois de 2025 et de 2026, cela ferait 31. Dans les deux cas, on dépasse trente lois, soit environ une tous les dix-huit mois.
+sources:
+  - titre: Lettre du président de la CNCDH sur le projet de loi immigration
+    editeur: CNCDH
+    url: https://www.cncdh.fr/sites/default/files/2023-11/Lettre%20PDT%20CNCDH%20PJL%20Immigration%2C%20nov%202023.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport d'information n° 1860 portant observations sur le projet de loi pour contrôler l'immigration, améliorer l'intégration
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/rapports/due/l16b1860_rapport-information.pdf
+    type: primaire
+    publieLe: 2023-11-15
+    consulteLe: 2026-12-25
+  - titre: "Maintien en rétention des personnes condamnées pour des faits d'une particulière gravité : dossier législatif de la loi n° 2025-796 du 11 août 2025"
+    editeur: Sénat
+    url: https://www.senat.fr/dossier-legislatif/ppl24-298.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Renforcer la sécurité, la rétention administrative et la prévention des risques d'attentat : dossier législatif de la loi n° 2026-667 du 27 juillet 2026"
+    editeur: Sénat
+    url: https://www.senat.fr/dossier-legislatif/ppl25-597.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Loi « Philippine » : le Conseil constitutionnel valide l'allongement de la rétention administrative des étrangers jugés dangereux"
+    editeur: LCP
+    url: https://lcp.fr/index%2ephp/actualites/loi-philippine-le-conseil-constitutionnel-valide-l-allongement-de-la-retention
+    type: presse
+    publieLe: 2026-07-23
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

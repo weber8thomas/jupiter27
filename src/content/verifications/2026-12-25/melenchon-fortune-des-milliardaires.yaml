@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-11-07
+  ou: Discours au Bourget
+sujet: Fortune des milliardaires
+citation: 53 milliardaires qui possèdent autant que 32 millions de Français
+pageCitation: https://institutmontaigne.org/expressions/paroles-de-candidats-au-bourget-jean-luc-melenchon-et-la-defense-des-causes-communes
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le chiffre vient d'un rapport de l'ONG Oxfam France de janvier 2026 : 53 milliardaires y possèdent plus que 32 millions de personnes réunies. C'est une estimation d'association, car aucune statistique officielle ne mesure la fortune des milliardaires."
+resume: Le chiffre vient d'un rapport de l'association Oxfam publié en janvier 2026. C'est une estimation, qui s'appuie sur un classement de presse et sur l'Insee. Les données de l'Insee confirment que la moitié la moins riche possède une faible part du patrimoine.
+chiffres:
+  - valeur: 53 milliardaires
+    libelle: plus riches que plus de 32 millions de personnes réunies, selon Oxfam France (janvier 2026)
+  - valeur: 7,2 %
+    libelle: du patrimoine brut détenu par la moitié des ménages la moins dotée, début 2024 (Insee)
+explication: |-
+  Oxfam France écrit en janvier 2026 que les 53 milliardaires français sont plus riches que plus de 32 millions de personnes réunies. C'est près de la moitié de la population. Jean-Luc Mélenchon reprend ce calcul fidèlement.
+
+  L'Insee mesure le patrimoine de tous les ménages. Début 2024, la moitié la mieux dotée en possède 92,8 %. L'autre moitié en détient donc 7,2 %. Ce tableau ne donne pas de chiffre sur les seuls milliardaires.
+
+  La fortune des milliardaires est une estimation. Il s'agit surtout d'entreprises et d'actions, dont la valeur change vite. Le résultat dépend donc de la date et du classement choisi.
+sources:
+  - titre: Répartition de la masse totale de patrimoine brut entre les ménages
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2502915
+    type: primaire
+    publieLe: 2026-04-07
+    consulteLe: 2026-12-25
+  - titre: "Les ultra-riches disposent aujourd'hui d'un accès privilégié aux sphères du pouvoir : Oxfam alerte sur l'explosion des grandes fortunes"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/les-ultra-riches-disposent-aujourdhui-dun-acces-privilegie-aux-spheres-du-pouvoir-oxfam-alerte-sur-lexplosion-des-grandes-fortunes
+    type: presse
+    publieLe: 2026-01-19
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

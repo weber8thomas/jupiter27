@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-16-acteurs-publics-retailleau
+sujet: Tâches des agents publics et IA
+citation: De grands instituts, comme l'Alan Turing Institute, estiment qu'environ 41 % des tâches des agents publics pourraient être économisées grâce à l'intelligence artificielle.
+pageCitation: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Le chiffre vient bien de l'Alan Turing Institute, mais il porte sur le secteur public britannique. L'étude dit que l'IA pourrait aider à réaliser jusqu'à 41 % des tâches, pas que ces tâches seraient économisées.
+resume: Le chiffre de 41 % existe, mais il mesure autre chose. L'institut britannique estime que l'IA pourrait aider à faire jusqu'à 41 % des tâches du secteur public. Il ne dit pas que ces tâches disparaîtraient.
+chiffres:
+  - valeur: 41 %
+    libelle: au plus des tâches du secteur public britannique que l'IA pourrait aider à faire (Alan Turing Institute)
+  - valeur: 49 %
+    libelle: dans l'éducation, contre 33 % dans la santé
+explication: |-
+  L'Alan Turing Institute a publié cette étude en juin 2025. Le gouvernement britannique la résume ainsi : l'IA « pourrait soutenir jusqu'à 41 % des tâches » du secteur public. Elle porte sur le Royaume-Uni.
+
+  Soutenir une tâche n'est pas l'économiser. L'agent la fait encore, avec l'aide d'un outil. Le temps gagné peut donc être bien plus petit que 41 %.
+
+  Dans l'interview, ce chiffre sert à appuyer une baisse du nombre de postes. L'étude mesure une aide possible. Elle ne compte pas de postes en moins.
+sources:
+  - titre: Landmark government trial shows AI could save civil servants nearly 2 weeks a year
+    editeur: Gouvernement britannique
+    url: https://www.gov.uk/government/news/landmark-government-trial-shows-ai-could-save-civil-servants-nearly-2-weeks-a-year
+    type: primaire
+    publieLe: 2025-06-02
+    consulteLe: 2026-12-25
+  - titre: Generative AI can help optimize 41% of public employees' time according to The Alan Turing Institute
+    editeur: Consortium AOC (administration ouverte de Catalogne)
+    url: https://www.aoc.cat/en/blog/2025/ia-generativa-alan-turing/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

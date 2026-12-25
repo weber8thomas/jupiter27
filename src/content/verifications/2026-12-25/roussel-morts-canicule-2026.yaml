@@ -1,0 +1,52 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-09-12-fete-de-l-humanite-roussel
+sujet: Morts pendant les canicules de 2026
+citation: avec la canicule, ce sont 8 000 morts que notre pays a malheureusement enregistré
+pageCitation: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Santé publique France compte 5 764, 1 243 puis 817 décès en trop pendant trois canicules de l’été, soit environ 7 800. Ce sont des chiffres provisoires, toutes causes confondues : tous ces décès ne sont pas forcément dus à la chaleur."
+resume: L'ordre de grandeur est exact. Santé publique France estime à 7 824 les décès en plus de la normale pendant les trois canicules de l'été. Ce bilan est provisoire et compte toutes les causes de décès.
+chiffres:
+  - valeur: 7 824
+    libelle: décès en plus de la normale pendant les trois canicules, du 17 juin au 20 août 2026 (Santé publique France)
+  - valeur: 5 764
+    libelle: de ces décès pendant la première canicule, du 17 juin au 2 juillet (Santé publique France)
+explication: |-
+  Santé publique France a publié un bilan pour chaque canicule de l'été : au moins 5 764 décès en plus de la normale du 17 juin au 2 juillet, 1 243 du 3 au 22 juillet et 817 du 27 juillet au 20 août. Le total est de 7 824, soit près de 8 000.
+
+  Ces chiffres comparent les décès constatés à ceux attendus à cette période. Ils comptent toutes les causes de décès. On ne peut donc pas encore dire que chacun est dû à la chaleur.
+
+  Ce bilan est provisoire.
+sources:
+  - titre: Excès de mortalité durant la canicule du 27 juillet au 20 août 2026
+    editeur: Santé publique France
+    url: https://www.santepubliquefrance.fr/sites/default/files/2026-09/bullnat_canicule_mortalite_20260916.pdf
+    type: primaire
+    publieLe: 2026-09-16
+    consulteLe: 2026-12-25
+  - titre: Excès de mortalité durant la canicule du 3 au 22 juillet 2026
+    editeur: Santé publique France
+    url: https://www.santepubliquefrance.fr/climat/fortes-chaleurs-canicule/bulletin-national/canicule-et-sante-exces-de-mortalite-durant-lepisode-de-canicule-du-3-au-22-juillet-2026
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Excès de mortalité durant la canicule du 17 juin au 2 juillet 2026
+    editeur: Santé publique France
+    url: https://www.santepubliquefrance.fr/sites/default/files/2026-07/bullnat_canicule_mortalite_20260722_1.pdf
+    type: primaire
+    publieLe: 2026-07-22
+    consulteLe: 2026-12-25
+  - titre: "Canicules en France : près de 8 000 décès en excès selon un bilan provisoire"
+    editeur: Vidal
+    url: https://www.vidal.fr/actualites/38320-canicules-en-france-pres-de-8-000-deces-en-exces-selon-un-bilan-provisoire.html
+    type: presse
+    publieLe: 2026-09-17
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

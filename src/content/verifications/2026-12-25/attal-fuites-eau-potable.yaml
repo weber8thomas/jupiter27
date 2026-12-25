@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-08-10
+  ou: Déplacement à Argelès-sur-Mer
+sujet: Fuites dans les réseaux d'eau potable
+citation: Un litre d'eau sur cinq se perd dans des fuites, c'est le gâchis du siècle.
+pageCitation: https://attalpresident.fr/actualites/gabriel-attal-plan-eau-argeles-sur-mer
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "L'observatoire national des services d'eau donne le même ordre de grandeur : environ un litre sur cinq est perdu dans les fuites des réseaux d'eau potable en 2024 (21 %)."
+resume: C'est le chiffre officiel pour l'eau potable. En 2024, 79,2 % de l'eau mise dans les réseaux est arrivée jusqu'aux usagers. Pour cinq litres distribués, environ un litre se perd dans des fuites.
+chiffres:
+  - valeur: 79,2 %
+    libelle: de l'eau mise dans les réseaux d'eau potable est utilisée, en 2024 (observatoire national de l'eau)
+  - valeur: 81,2 %
+    libelle: en 2023 (même source)
+  - valeur: 1 litre sur 5
+    libelle: perdu en moyenne (même source)
+explication: |-
+  L'observatoire national des services d'eau publie ces chiffres chaque année. En 2024, le rendement moyen des réseaux d'eau potable était de 79,2 %. Le rapport écrit que, pour cinq litres d'eau mis en distribution, un litre revient à la nature sans passer par le consommateur.
+
+  Ce chiffre porte sur l'eau potable qui circule dans les tuyaux publics. Il ne concerne pas l'eau prélevée directement par les agriculteurs ou les usines.
+
+  C'est une moyenne. Un usager sur dix dépend d'un réseau dont le rendement est inférieur à 58 %, et un sur dix d'un réseau au-dessus de 92 %. « Le gâchis du siècle » est une opinion : nous ne vérifions que le chiffre.
+sources:
+  - titre: Rapport national sur les services publics d'eau et d'assainissement, données 2024
+    editeur: Observatoire national des services d'eau et d'assainissement (Eaufrance)
+    url: https://www.eaufrance.fr/sites/default/files/documents/rapport_sispea_2024_vf.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Fuites sur les réseaux d'eau : l'UFC-Que choisir pointe les responsabilités de l'État"
+    editeur: Maire-info
+    url: https://www.maire-info.com/eau-assainissement/fuites-sur-les-reseaux-deau-ufc-que-choisir-pointe-les-responsabilites-etat-article-27663
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

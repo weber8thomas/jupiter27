@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Ampleur des pertes agricoles de 2026
+citation: des événements climatiques extrêmes […] qui sont à l'origine de la plus grave catastrophe agricole depuis 1945
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: inverifiable
+secondAvis:
+  verdict: inverifiable
+  remarque: L'expression vient de l'agroclimatologue Serge Zaka, fin août 2026. Nous n'avons pas trouvé de classement officiel remontant à 1945. La Commission des comptes de l'agriculture chiffre les pertes à 6 milliards d'euros, un peu plus de 7 % des volumes, et les juge « très significatives ».
+resume: Un spécialiste du climat agricole emploie ces mots. Mais nous n'avons pas trouvé de classement officiel des pertes depuis 1945. L'Insee confirme une forte baisse en 2026. Pour certaines cultures, elle dépasse celles de 1976 et 2003, pour d'autres non.
+chiffres:
+  - valeur: "- 5,7 %"
+    libelle: de production agricole en volume en 2026, toutes productions confondues (Insee)
+  - valeur: "- 27,5 %"
+    libelle: pour les fourrages en 2026, contre - 24,3 % en 1976 et - 23,2 % en 2003 (Insee)
+  - valeur: "- 16,2 %"
+    libelle: pour les céréales en 2026, contre - 8,7 % en 1976 et - 20,7 % en 2003 (Insee)
+explication: |-
+  L'agroclimatologue Serge Zaka a parlé, fin août 2026, de « la plus grande catastrophe agricole nationale depuis 1945 ». C'est l'avis d'un spécialiste, donné avant la publication des comptes de l'année.
+
+  L'Insee a publié ces comptes le 16 décembre. En 2026, le volume de la production agricole baisse de 5,7 %. L'institut compare aussi 2026 aux sécheresses de 1976 et de 2003. Les fourrages et les betteraves ont davantage baissé en 2026. Les céréales avaient plus baissé en 2003, et les pommes de terre en 1976.
+
+  Le résultat dépend donc de la mesure choisie : volumes, revenus ou montant des pertes. Nous n'avons pas trouvé de source publique qui compare toutes les années depuis 1945.
+sources:
+  - titre: Le compte prévisionnel de l'agriculture en 2026, Insee Première n° 2142
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9200790
+    type: primaire
+    publieLe: 2026-12-16
+    consulteLe: 2026-12-25
+  - titre: "Rendements au plus bas, exploitations dans le rouge : après la sécheresse historique de l'été, l'agriculture française est en pleine crise existentielle"
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/rendements-au-plus-bas-exploitations-dans-le-rouge-apres-la-secheresse-historique-de-l-ete-l-agriculture-francaise-est-en-pleine-crise-existentielle_8172080.html
+    type: presse
+    publieLe: 2026-09-04
+    consulteLe: 2026-12-25
+  - titre: "Sécheresse 2026 : la relative bonne tenue des cours amortit la baisse des volumes"
+    editeur: Pleinchamp
+    url: https://www.pleinchamp.com/actualite/secheresse-2026-la-relative-bonne-tenue-des-cours-amortit-la-baisse-des-volumes
+    type: presse
+    publieLe: 2026-12-17
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

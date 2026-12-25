@@ -1,0 +1,59 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-18-le-grand-continent-glucksmann
+sujet: Pays opposés à l'usage des avoirs russes
+citation: Et c'est bloqué, là aussi, par un seul pays, la Belgique en l'occurrence.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "La Belgique est le principal opposant et demandait encore des garanties en septembre 2026. Mais elle n'était pas seule : en décembre 2025, l'Italie, la Bulgarie et Malte ont demandé avec elle d'autres solutions, et la Hongrie était aussi critique."
+resume: "La Belgique est le principal pays réticent, car la plupart de ces avoirs sont chez elle. Mais elle n'est pas seule : la France, l'Italie, la Hongrie, la Tchéquie et la Bulgarie le sont aussi, selon La Libre en septembre 2026."
+chiffres:
+  - valeur: 5 autres pays
+    libelle: "cités comme réticents en septembre 2026 : France, Italie, Tchéquie, Hongrie et Bulgarie (La Libre)"
+  - valeur: 90 milliards d'euros
+    libelle: prêtés à l'Ukraine par un emprunt commun, sans toucher aux avoirs russes
+explication: |-
+  En décembre 2025, la Commission européenne proposait un prêt à l'Ukraine appuyé sur les avoirs russes gelés. La plupart sont en Belgique, chez Euroclear. Le gouvernement belge craignait des représailles et des procès. Il demandait des garanties très larges aux autres pays.
+
+  Selon l'Institut Jacques Delors, les réserves belges ont aussi été soutenues par l'Italie, Malte et la Bulgarie, et de manière moins forte par la France. Le 19 décembre 2025, les dirigeants européens ont choisi une autre solution : un emprunt commun de 90 milliards d'euros.
+
+  Le sujet est revenu fin août 2026. La Suède, l'Espagne, les Pays-Bas et la Pologne ont demandé d'étudier de nouveau l'usage de ces avoirs. La Belgique demande toujours des garanties. Mais selon La Libre, la France, l'Italie, la Tchéquie, la Hongrie et la Bulgarie sont aussi réticentes.
+
+  Le journal ajoute que, sur le papier, la décision pourrait être prise sans l'accord belge, à la majorité qualifiée, mais que c'est politiquement inenvisageable. En octobre 2026, le Premier ministre belge a affirmé qu'il n'existait pas de majorité de pays pour débloquer ces avoirs.
+sources:
+  - titre: Coopération renforcée concernant l'établissement d'un prêt en faveur de l'Ukraine, résumé
+    editeur: Parlement européen
+    url: https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1881587
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Soutien de l'UE à l'Ukraine en 2026 : la saga du prêt de réparation de guerre"
+    editeur: Institut Jacques Delors
+    url: https://institutdelors.eu/content/uploads/2026/02/PP320_EU_support_Ukraine_2026_Montoya_FR.pdf
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: L'UE opte pour un emprunt commun plutôt que les avoirs russes
+    editeur: VRT NWS
+    url: https://www.vrt.be/vrtnws/fr/2025/12/19/l_ue-opte-pour-un-emprunt-commun-plutot-que-les-avoirs-russes/
+    type: presse
+    publieLe: 2025-12-19
+    consulteLe: 2026-12-25
+  - titre: Pourquoi la question de l'utilisation des avoirs russes immobilisés pour l'Ukraine revient maintenant à l'agenda européen
+    editeur: La Libre
+    url: https://www.lalibre.be/international/europe/2026/09/01/pourquoi-la-question-de-lutilisation-des-avoirs-russes-immobilises-pour-lukraine-revient-maintenant-a-lagenda-europeen-IVOK2XQDPND63CJ6W2EQHJECVU/
+    type: presse
+    publieLe: 2026-09-01
+    consulteLe: 2026-12-25
+  - titre: De Wever is certain EU-Commission will not reopen debate on Russian assets at Euroclear (en anglais)
+    editeur: Belga
+    url: https://belgashare.be/newsrooms/70/press-releases/37866/de-wever-is-certain-eu-commission-will-not-reopen-debate-on-russian-assets-at-euroclear/
+    type: presse
+    publieLe: 2026-10-21
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-11-06
+  ou: Introduction de son programme, L'Avenir en commun
+sujet: Évolution des salaires
+citation: Les salaires, avec la vie chère, ont reculé, tandis que des fortunes colossales et inédites s'accumulaient dans les mains de quelques-uns.
+pageCitation: https://melenchon2027.fr/programme/livre/introduction
+verdict: plutot_vrai
+secondAvis:
+  verdict: trompeur
+  remarque: "Hausse des prix déduite, le salaire net moyen du privé a bien baissé en 2022 (-1,3 %) et en 2023 (-1,0 %), selon l'Insee. Il est ensuite remonté en 2024 et 2025, et a retrouvé son niveau de 2021. Sur une longue période, il a augmenté : +15,5 % depuis 1996."
+resume: Les salaires du privé ont bien perdu du pouvoir d'achat en 2022 et 2023, et de nouveau en 2026. Mais ils ont progressé en 2024 et 2025. En 2025, le salaire net moyen était un peu plus élevé qu'en 2017, hausse des prix déduite.
+chiffres:
+  - valeur: -1,3 % puis -1,0 %
+    libelle: évolution du salaire net moyen du privé en 2022, puis en 2023, prix déduits (Insee)
+  - valeur: +0,8 % puis +1,5 %
+    libelle: même mesure en 2024, puis en 2025 (Insee)
+  - valeur: -1,1 %
+    libelle: évolution du salaire de base du privé en un an, au 3e trimestre 2026, prix déduits (Dares)
+  - valeur: +2,5 %
+    libelle: hausse du salaire net moyen du privé entre 2017 et 2025, prix déduits, calculée à partir des indices Insee
+explication: |-
+  La phrase ne précise pas de période. L'Insee suit le salaire net moyen du secteur privé, une fois la hausse des prix déduite. Il a baissé de 1,3 % en 2022 et de 1,0 % en 2023. Il a augmenté de 0,8 % en 2024 et de 1,5 % en 2025.
+
+  En 2025, ce salaire est revenu à son niveau de 2021. Il dépasse d'environ 2,5 % celui de 2017. En 2026, la situation s'est dégradée à nouveau. Le salaire de base a perdu 1,1 % de pouvoir d'achat en un an au troisième trimestre, selon des données provisoires du ministère du Travail.
+
+  Sur les fortunes, l'association Oxfam estime que celle des milliardaires français a doublé depuis 2017.
+sources:
+  - titre: Les salaires dans le secteur privé en 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9087193
+    type: primaire
+    publieLe: 2026-10-22
+    consulteLe: 2026-12-25
+  - titre: "Salaires du privé : le pouvoir d'achat du salaire de base recule de 1,1 % sur un an"
+    editeur: Économie Matin
+    url: https://www.economiematin.fr/salaires-base-prive-pouvoir-achat-baisse-t3-2026-dares-061126
+    type: presse
+    publieLe: 2026-11-06
+    consulteLe: 2026-12-25
+  - titre: "Les ultra-riches disposent aujourd'hui d'un accès privilégié aux sphères du pouvoir : Oxfam alerte sur l'explosion des grandes fortunes"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/les-ultra-riches-disposent-aujourdhui-dun-acces-privilegie-aux-spheres-du-pouvoir-oxfam-alerte-sur-lexplosion-des-grandes-fortunes
+    type: presse
+    publieLe: 2026-01-19
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

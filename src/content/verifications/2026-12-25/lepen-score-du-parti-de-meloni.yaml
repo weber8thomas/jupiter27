@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+sujet: Score du parti de Giorgia Meloni
+citation: Je rappelle que, dans beaucoup de pays européens, on prend souvent la tête du gouvernement avec des partis ne représentant guère plus de 25 % du corps électoral. Ce sont des systèmes différents, avec des coalitions bien sûr, mais c'est avec 25 % que Giorgia Meloni est Première ministre.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le parti de Giorgia Meloni a obtenu 26 % des suffrages exprimés aux législatives de 2022, et sa coalition 43,8 %. Ces 26 % portent sur les votants, pas sur l'ensemble du corps électoral : la participation était de 64 %."
+resume: "Le parti de Giorgia Meloni a obtenu 26 % des voix en 2022. Ce sont 26 % des votes exprimés, pas des électeurs inscrits : sur l'ensemble du corps électoral, c'est environ 16 %. Sa coalition a réuni 44 % des voix."
+chiffres:
+  - valeur: 26 %
+    libelle: des votes exprimés pour Fratelli d'Italia à la Chambre des députés en 2022
+  - valeur: 16 %
+    libelle: des électeurs inscrits en Italie (notre calcul, données de la Chambre des députés)
+  - valeur: 44 %
+    libelle: des votes exprimés pour la coalition de droite dont ce parti fait partie
+explication: |-
+  Le 25 septembre 2022, Fratelli d'Italia, le parti de Giorgia Meloni, a obtenu 7,3 millions de voix sur 28,1 millions de votes exprimés, soit 26 %. Le chiffre cité est juste.
+
+  Mais le « corps électoral » désigne tous les électeurs inscrits. L'Italie en comptait 46,1 millions, hors étranger. Rapporté à ce total, le parti représentait environ 16 % des électeurs.
+
+  Marine Le Pen parle aussi de coalitions. Celle de Giorgia Meloni, avec la Ligue et Forza Italia, a obtenu 44 % des voix et la majorité dans les deux chambres.
+sources:
+  - titre: "Élections du 25 septembre 2022 : votes par liste, tableau national (en italien)"
+    editeur: Chambre des députés d'Italie
+    url: https://documenti.camera.it/leg19/risultatiElettorali2022/UGE/VotiListe/ItaliaVotiListeCIRC.csv
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Parliamentary 2022 Italy
+    editeur: Fondation Robert Schuman
+    url: https://www.robert-schuman.eu/en/observatoire/1972
+    type: presse
+    publieLe: 2022-09-27
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

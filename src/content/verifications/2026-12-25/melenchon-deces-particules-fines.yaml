@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-08-23
+  ou: Discours de Châteauneuf-sur-Isère
+sujet: Décès liés aux particules fines
+citation: Cette pollution liée à la présence de particules fines dans l'air, qui naturellement ne surgissent pas du néant, provoque 40000 morts par an dans notre pays.
+pageCitation: https://www.institutmontaigne.org/expressions/paroles-de-candidats-jean-luc-melenchon-aux-amfi-entre-radicalite-et-conquete-du-pouvoir
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Santé publique France estime que près de 40 000 décès par an sont liés aux particules fines chez les personnes de 30 ans et plus. Cette estimation porte sur les années 2016 à 2019.
+resume: "C'est l'estimation de Santé publique France : près de 40 000 décès par an attribuables aux particules fines. Elle porte sur la période 2016 à 2019 et sur les personnes de 30 ans et plus."
+chiffres:
+  - valeur: 40 000
+    libelle: décès par an attribuables aux particules fines, en métropole, de 2016 à 2019 (Santé publique France)
+  - valeur: 7 %
+    libelle: de la mortalité totale sur cette période, contre 9 % en 2007-2008 (Santé publique France)
+explication: |-
+  Les particules fines sont de très petites poussières présentes dans l'air. Santé publique France estime que près de 40 000 décès par an leur sont attribuables. Le ministère de la Transition écologique reprend ce chiffre en 2026.
+
+  Il s'agit d'une estimation statistique, pas d'un comptage de personnes. Elle porte sur les années 2016 à 2019, en métropole, et sur les personnes de 30 ans et plus. La part de ces décès a baissé : 7 % de la mortalité, contre 9 % en 2007-2008.
+sources:
+  - titre: "Pollution de l'air ambiant : nouvelles estimations de son impact sur la santé des Français"
+    editeur: Santé publique France
+    url: https://www.santepubliquefrance.fr/presse/pollution-de-lair-ambiant-nouvelles-estimations-de-son-impact-sur-la-sante-des-francais
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Améliorer la qualité de l'air, un enjeu de santé publique
+    editeur: Ministère de la Transition écologique
+    url: https://www.ecologie.gouv.fr/dossiers/comprendre-qualite-lair-que-lon-respire/ameliorer-qualite-lair-enjeu-sante-publique
+    type: primaire
+    publieLe: 2025-08-27
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

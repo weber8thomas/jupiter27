@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-14-le-grand-continent-retailleau
+sujet: Délai entre les élections de 2022
+citation: il a étiré le temps, 49 ou 50 jours je crois, entre ces deux tours
+pageCitation: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le second tour de la présidentielle a eu lieu le 24 avril 2022 et le premier tour des législatives le 12 juin 2022, soit 49 jours plus tard.
+resume: C'est exact. Le second tour de la présidentielle a eu lieu le 24 avril 2022, et le premier tour des législatives le 12 juin 2022. Il y a 49 jours entre les deux.
+chiffres:
+  - valeur: 49 jours
+    libelle: entre le 24 avril et le 12 juin 2022 (notre calcul)
+explication: |-
+  Bruno Retailleau parle du temps passé entre le second tour de la présidentielle de 2022 et le premier tour des législatives. Le premier vote a eu lieu le 24 avril 2022 et le second le 12 juin 2022, soit 49 jours, ou sept semaines.
+
+  Quelques territoires d'outre-mer et des Français de l'étranger ont voté un peu plus tôt, dès le 4 juin pour les premiers.
+
+  Il n'y a pas eu de dissolution en 2022. Les législatives ont eu lieu à la date prévue, à la fin du mandat normal des députés.
+sources:
+  - titre: Décret n° 2022-648 du 25 avril 2022 portant convocation des électeurs pour les législatives
+    editeur: Préfecture de la Savoie
+    url: https://www.savoie.gouv.fr/contenu/telechargement/38910/276200/file/D%C3%A9cret%20n%C2%B02022-648%20du%2025%20avril%202022%20portant%20convocation%20des%20%C3%A9lecteurs.pdf
+    type: primaire
+    publieLe: 2022-04-26
+    consulteLe: 2026-12-25
+  - titre: Décision n° 2022-197 PDR du 27 avril 2022, résultats de l'élection présidentielle
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm
+    type: primaire
+    publieLe: 2022-04-27
+    consulteLe: 2026-12-25
+  - titre: "Élections législatives : s'inscrire avant le 6 mai"
+    editeur: Maire-info
+    url: https://www.maire-info.com/elections-legislatives-sinscrire-avant-le-6-mai-article2-26360
+    type: presse
+    publieLe: 2022-04-26
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-11-12
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: États signataires de l'appel sur l'IA
+citation: Les 32 États signataires de l’Appel au contrôle de l’IA de frontière
+pageCitation: https://lafrancehumaniste.fr/articles/conference-de-la-paix.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: La liste publiée par le gouvernement norvégien, avec les dates d'adhésion, donne 32 États au 12 novembre 2026, plus la Commission européenne. D'autres pays ont signé ensuite.
+resume: C'est exact à la date de la chronique. L'appel, lancé en septembre 2026 par 20 pays, comptait 32 États le 12 novembre, dont la France. Il en compte 37 depuis décembre.
+chiffres:
+  - valeur: "32"
+    libelle: États signataires au 12 novembre 2026 (notre calcul, liste du gouvernement norvégien)
+  - valeur: "20"
+    libelle: États au lancement, en septembre 2026
+  - valeur: "37"
+    libelle: États début décembre 2026 (notre calcul, même liste)
+explication: |-
+  Cet appel demande des règles communes et plus de contrôle pour les modèles d'IA les plus puissants. Vingt pays et la Commission européenne l'ont lancé en septembre 2026. La Norvège publie la liste des signataires, avec leurs dates.
+
+  Douze États se sont ajoutés avant le 12 novembre, dont la France le 23 septembre. Cela fait 32 États, sans compter la Commission européenne. L'Arménie, la Pologne, le Pérou, le Costa Rica et Monaco ont signé après la chronique.
+sources:
+  - titre: A call for control of frontier AI models
+    editeur: Gouvernement norvégien
+    url: https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: 20 countries propose global oversight body to manage AI dangers
+    editeur: Al Jazeera
+    url: https://www.aljazeera.com/news/2026/9/20/20-countries-propose-global-oversight-body-to-manage-ai-dangers
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

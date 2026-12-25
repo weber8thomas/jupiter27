@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-12-17
+  ou: Communiqué sur son site de campagne
+sujet: Taxe sur l'électricité solaire partagée
+citation: Je dénonce également la suppression du mécanisme d'exonération d'accise pour les projets d'autoconsommation collective.
+pageCitation: https://www.delphinebatho.fr/energies-renouvelables-letat-doit-respecter-ses-engagements/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'article 19 octies du budget 2027 supprime le tarif nul d'accise pour l'électricité partagée qui passe par le réseau public, donc pour presque tous ces projets. L'électricité consommée sur le site où elle est produite reste exonérée. La mesure a été votée au Sénat, puis reprise par le gouvernement.
+resume: C'est exact. Le budget 2027 met fin à la taxe à taux zéro sur l'électricité partagée par le réseau public. Le taux zéro reste pour l'électricité consommée là où elle est produite. La loi n'était pas encore promulguée.
+chiffres:
+  - valeur: 27 novembre 2026
+    libelle: vote de la mesure au Sénat (pv magazine)
+  - valeur: 2 ans
+    libelle: de durée pour cette exonération, créée par le budget 2025 (pv magazine)
+explication: |-
+  L'autoconsommation collective permet à des voisins, des entreprises ou des communes de partager l'électricité d'une même installation, le plus souvent solaire. L'accise est une taxe sur l'électricité. Depuis le budget 2025, elle était nulle pour ces projets quand l'installation faisait moins de 1 mégawatt.
+
+  Le Sénat a adopté le 27 novembre 2026 un amendement qui limite ce taux zéro à l'électricité consommée sur son lieu de production, sans passer par le réseau public. Ses auteurs mettent en avant l'état des finances publiques. La mesure est restée dans le budget adopté définitivement le 18 décembre.
+
+  L'exonération ne disparaît donc pas partout. Mais une opération collective passe en général par le réseau public, et elle sera taxée.
+sources:
+  - titre: Amendement n° I-2631 rect. au projet de loi de finances pour 2027
+    editeur: Sénat
+    url: https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2631.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: L'exonération d'accise en ACC, c'est fini !
+    editeur: pv magazine France
+    url: https://www.pv-magazine.fr/2026/12/15/lexoneration-daccise-en-acc-cest-fini/
+    type: presse
+    publieLe: 2026-12-15
+    consulteLe: 2026-12-25
+  - titre: "Budget 2027 adopté : ce qui change pour le photovoltaïque"
+    editeur: Les Énergies renouvelables
+    url: https://www.les-energies-renouvelables.eu/article/actualites/reglementations/budget-2027-adopte-photovoltaique-s06-s10-2982/
+    type: presse
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

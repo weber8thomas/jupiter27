@@ -1,0 +1,35 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-12-21-sud-radio-dupontaignan
+sujet: Commande publique et entreprises françaises
+citation: il faut que la commande publique aille en priorité aux entreprises françaises. Je le dis aussi. Mais l'Union européenne le refuse. C'est interdit dans les traités.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le droit européen interdit de réserver ou de donner la priorité à une entreprise parce qu'elle est française, au nom de l'égalité de traitement. Nuance : des critères sociaux ou environnementaux restent permis, et la Commission a proposé en septembre 2026 une préférence européenne, non nationale."
+resume: C'est exact. Le droit européen interdit de choisir une entreprise parce qu'elle est française. Le gouvernement l'a écrit en réponse à un député. Les règles constitutionnelles françaises s'y opposent aussi.
+explication: |-
+  Une collectivité ou l'État ne peut pas réserver un marché aux entreprises françaises. Dans une réponse à un député, le gouvernement a écrit que de tels critères ne respecteraient pas les règles européennes. Le principe d'égalité de traitement interdit les discriminations entre entreprises européennes selon leur pays d'origine.
+
+  La même réponse cite aussi les règles constitutionnelles de la commande publique. L'interdiction ne vient donc pas seulement de l'Union européenne.
+
+  Il existe des marges. Un acheteur public peut retenir des critères sur l'environnement ou sur le mode de production. Dans l'eau, l'énergie et les transports, une offre peut être rejetée si plus de la moitié de ses produits vient de pays sans accord avec l'Union.
+sources:
+  - titre: Réponse à la question écrite n° 61949, appels d'offres
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE61949.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La préférence locale dans la commande publique
+    editeur: Village de la justice
+    url: https://www.village-justice.com/articles/preference-locale-dans-commande,21815.html
+    type: presse
+    publieLe: 2016-03-30
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

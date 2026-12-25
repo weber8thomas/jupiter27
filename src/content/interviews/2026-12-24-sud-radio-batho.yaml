@@ -36,6 +36,22 @@ extraits:
       - mots: la part de produits alimentaires importés en France a doublé au cours des 20 dernières années
         texte: "Trompeur : c'est le montant des importations qui a doublé, en euros. Nous n'avons trouvé aucune source officielle qui montre un doublement de leur part. Cette part est estimée à 20 % ou à 40 % selon la méthode."
         verification: 2026-12-25/batho-aliments-importes
+  - sujet: Événements climatiques de 2026
+    passage: On a vécu l'année 2026 qui est en train de s'achever la plus chaude de tous les temps […] nous avons vécu au cours de l'année 2026 des événements climatiques extrêmes qui ont fait plus de 8 000 morts dans notre pays, qui sont à l'origine de la plus grave catastrophe agricole depuis 1945, qui ont conduit à l'évacuation de plus de 200 000 personnes.
+    page: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+    notes:
+      - mots: l'année 2026 qui est en train de s'achever la plus chaude de tous les temps
+        texte: "Plutôt vrai : c'est un record pour la France depuis 1900, avec 15,0 °C de moyenne selon Météo-France. Pour le monde, le classement de 2026 n'est pas encore connu."
+        verification: 2026-12-25/batho-annee-la-plus-chaude
+      - mots: des événements climatiques extrêmes qui ont fait plus de 8 000 morts dans notre pays
+        texte: "Plutôt vrai : les estimations provisoires donnent 7 919 décès de plus que la normale pendant les canicules, toutes causes confondues."
+        verification: 2026-12-25/batho-morts-des-canicules-2026
+      - mots: la plus grave catastrophe agricole depuis 1945
+        texte: "Invérifiable : nous n'avons pas trouvé de classement officiel depuis 1945. L'Insee prévoit une baisse de 5,7 % du volume de la production agricole en 2026."
+        verification: 2026-12-25/batho-catastrophe-agricole
+      - mots: l'évacuation de plus de 200 000 personnes
+        texte: "C'est exact : l'incendie de Gironde, en juillet 2026, a conduit à évacuer plus de 220 000 personnes, selon Météo-France."
+        verification: 2026-12-25/batho-personnes-evacuees
 statut: relu
 relecture:
   par: agents IA

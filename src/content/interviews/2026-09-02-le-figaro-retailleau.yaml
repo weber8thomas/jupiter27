@@ -1,0 +1,27 @@
+media: Le Figaro
+date: 2026-09-02
+invite: Bruno Retailleau
+candidat: retailleau
+url: https://www.lefigaro.fr/elections/presidentielles/programmes/bruno-retailleau-au-figaro-en-france-la-seule-cour-supreme-c-est-le-peuple-je-lui-donnerai-le-dernier-mot-20260902
+extraits:
+  - sujet: Référendum d'initiative partagée
+    passage: "Pour cela, je veux élargir le périmètre de l'article 11 de la Constitution et, par ailleurs, alléger les contraintes nécessaires à l'organisation d'un référendum d'initiative partagée : plutôt que 5 millions de signatures, il en faudrait moitié moins."
+    page: https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/
+    notes:
+      - mots: élargir le périmètre de l'article 11 de la Constitution
+        texte: Cet article limite aujourd'hui les sujets possibles d'un référendum. Son programme prévoit de l'ouvrir à tous les sujets de loi.
+        point: institutions/referendum
+      - mots: plutôt que 5 millions de signatures
+        texte: Il faut le soutien d'un dixième des électeurs inscrits. Ils étaient 50,2 millions en février 2026.
+        verification: 2026-12-25/retailleau-signatures-referendum
+  - sujet: Aides sociales aux étrangers
+    passage: la fin des aides sociales automatiques pour les étrangers, qui avait été votée par le Parlement mais censurée par le Conseil constitutionnel, serait appliquée aujourd'hui.
+    page: https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/
+    notes:
+      - mots: votée par le Parlement mais censurée par le Conseil constitutionnel
+        texte: La mesure demandait cinq ans de résidence ou trente mois d'activité pour quatre types d'aides. Elle a été censurée en janvier 2024 pour une raison de procédure.
+        verification: 2026-12-25/retailleau-aides-sociales-etrangers
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

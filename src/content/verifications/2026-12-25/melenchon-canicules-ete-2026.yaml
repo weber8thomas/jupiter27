@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-11-06
+  ou: Introduction de son programme, L'Avenir en commun
+sujet: Canicules de l'été 2026
+citation: Trois canicules consécutives ont enterré cet été l'espoir d'un retour à « la normale ».
+pageCitation: https://melenchon2027.fr/programme/livre/introduction
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le bilan de l'été 2026 présenté le 3 septembre avec Météo-France compte trois vagues de chaleur successives, pour un total de 53 jours. C'est l'été le plus chaud jamais enregistré en France.
+resume: "Météo-France a bien compté trois vagues de chaleur pendant l'été 2026 : en juin, en juillet, puis de fin juillet à la mi-août. Elles ont duré 53 jours au total, un record."
+chiffres:
+  - valeur: "3"
+    libelle: vagues de chaleur en France pendant l'été 2026 (Météo-France)
+  - valeur: 53 jours
+    libelle: de vague de chaleur au total, contre 33 jours à l'été 2022 (Météo-France)
+explication: |-
+  Météo-France a publié le bilan de l'été 2026. La première vague de chaleur va du 17 au 30 juin. La deuxième va du 4 au 19 juillet. La troisième va du 28 juillet au 19 août. Quelques jours les séparent.
+
+  Ces trois épisodes font 53 jours en tout. L'été 2022, deuxième du classement, en comptait 33. L'été 2026 est aussi le plus chaud mesuré en France depuis 1900, avec 24,0 °C en moyenne.
+
+  Météo-France parle ici de « vagues de chaleur ». Le mot « canicule » a un sens plus strict, car il dépend de seuils par département. La troisième vague a été la plus longue. Celle de juin a conduit à placer 72 départements en vigilance rouge canicule.
+sources:
+  - titre: Bilan climatique de l'été 2026 (juin-juillet-août)
+    editeur: Météo-France
+    url: https://meteofrance.com/presse/bilan-climatique-de-lete-2026-juin-juillet-aout
+    type: primaire
+    publieLe: 2026-09-03
+    consulteLe: 2026-12-25
+  - titre: "Canicule, sécheresse, incendies : le bilan climatique hors normes de l'été 2026"
+    editeur: Localtis, Banque des Territoires
+    url: https://www.banquedesterritoires.fr/canicule-secheresse-incendies-le-bilan-climatique-hors-normes-de-lete-2026
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

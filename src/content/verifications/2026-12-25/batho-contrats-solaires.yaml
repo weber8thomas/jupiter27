@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-12-17
+  ou: Communiqué sur son site de campagne
+sujet: Contrats solaires dans le budget 2027
+citation: Le Gouvernement a inscrit dans le budget pour 2027 la résiliation de plein droit de 220 000 contrats d'achat d'électricité photovoltaïque dits « S06 » et « S10 »
+pageCitation: https://www.delphinebatho.fr/energies-renouvelables-letat-doit-respecter-ses-engagements/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le budget 2027 prévoit bien la fin automatique, en 2027, des contrats solaires signés entre 2006 et 2010. Le Gouvernement en compte un peu plus de 222 000. Le Sénat s'y était opposé et le gouvernement a rétabli la mesure.
+resume: C'est exact. Le Gouvernement compte un peu plus de 222 000 contrats. Le budget 2027, voté le 18 décembre, met fin à ces contrats en 2027. Un nouveau contrat est prévu pour les petites installations. La loi n'était pas encore promulguée.
+chiffres:
+  - valeur: 222 000
+    libelle: contrats concernés, un peu plus (Gouvernement)
+  - valeur: 217 000
+    libelle: de ces contrats portent sur de petites installations, de moins de 100 kWc (Gouvernement)
+explication: |-
+  Ces contrats obligent à acheter l'électricité de panneaux solaires à un prix fixé en 2006 ou en 2010. Dans un amendement déposé au Sénat, le Gouvernement en compte « un peu plus de 222 000 ». Il explique que ces aides n'ont pas été déclarées à la Commission européenne et ne peuvent pas continuer ainsi.
+
+  Le Sénat avait refusé la mesure. Le Gouvernement l'a remise dans le texte, adopté définitivement le 18 décembre 2026, au lendemain de ce communiqué. Les contrats s'arrêtent en 2027, à des dates qui dépendent de la taille de l'installation.
+
+  Les installations de moins de 100 kWc peuvent demander un nouveau contrat, au prix plafonné. Une règle à part existe pour des agriculteurs. Le Conseil constitutionnel a été saisi.
+sources:
+  - titre: Amendement n° II-1168 au projet de loi de finances pour 2027
+    editeur: Sénat
+    url: https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1168.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Contrats d'achat d'électricité photovoltaïque « S06-S10 » : l'Assemblée nationale adopte définitivement la loi de finances pour 2027"
+    editeur: Gossement Avocats
+    url: https://www.gossement-avocats.com/blog/contrats-dachat-delectricite-photovoltaique-s06-s10-lassemblee-nationale-adopte-definitivement-la-loi-de-finances-pour-2027-le-point-sur-larticle-1/
+    type: presse
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+  - titre: "Contrats d'achat d'électricité photovoltaïque « S06-S10 » : le point sur le contenu des cinq saisines parlementaires du Conseil constitutionnel"
+    editeur: Gossement Avocats
+    url: https://www.gossement-avocats.com/blog/contrats-dachat-delectricite-photovoltaique-s06-s10-le-point-sur-le-contenu-des-cinq-saisines-parlementaires-du-conseil-constitutionnel-et-la-suite-de/
+    type: presse
+    publieLe: 2026-12-22
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

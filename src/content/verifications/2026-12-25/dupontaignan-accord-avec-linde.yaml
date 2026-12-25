@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-12-21-sud-radio-dupontaignan
+sujet: Accord commercial avec l'Inde
+citation: Quand je vois que Mme von der Leyen a fait un accord avec l'Inde, qui va foutre en l'air l'industrie tertiaire, c'est-à-dire tous les conseillers informaticiens, tout le secteur tertiaire, 1,5 milliard d'habitants, il y aura des permis de travail gratuits pendant un an pour faire venir des ingénieurs indiens en France, payés dix fois moins.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "L'accord UE-Inde, signé en décembre 2026, ouvre bien des séjours de travail, jusqu'à 12 mois pour certains prestataires indiens. Mais son annexe maintient les règles nationales, dont le salaire minimum et les conventions collectives : « payés dix fois moins » n'est pas prévu. Il n'est pas encore en vigueur."
+resume: L'accord prévoit bien des séjours de travail de 12 mois au plus, pour des contrats de services. Mais il maintient les règles des pays européens sur les salaires minimums. Il n'est pas encore en vigueur.
+chiffres:
+  - valeur: 12 mois
+    libelle: durée totale maximale de séjour pour les prestataires de services sous contrat (annexe 8-A de l'accord)
+  - valeur: 3 ans
+    libelle: d'expérience au moins, avec un diplôme universitaire ou équivalent, pour ces salariés
+explication: |-
+  L'Union européenne et l'Inde ont signé cet accord le 16 décembre 2026. Une annexe règle l'entrée temporaire des professionnels. Un salarié d'une entreprise indienne peut venir exécuter un contrat de services, y compris en informatique. Son séjour est limité à 12 mois en tout, ou à la durée du contrat si elle est plus courte.
+
+  La même annexe dit que les règles des États membres sur le séjour, le travail, les salaires minimums et les conventions collectives continuent de s'appliquer. Le salarié reste payé par son entreprise indienne. Mais l'accord ne supprime pas les règles sur le salaire minimum. Nous n'avons pas trouvé dans cette annexe de permis de travail gratuit.
+
+  L'accord devrait entrer en vigueur en 2027, si le Parlement européen l'approuve.
+sources:
+  - titre: Accord de libre-échange entre l'Union européenne et l'Inde, annexe 8-A (document 13088/26 ADD 7, en anglais)
+    editeur: Conseil de l'Union européenne
+    url: https://data.consilium.europa.eu/doc/document/ST-13088-2026-ADD-7/en/pdf
+    type: primaire
+    publieLe: 2026-12-03
+    consulteLe: 2026-12-25
+  - titre: L'UE et l'Inde signent un accord commercial majeur
+    editeur: Euronews
+    url: https://fr.euronews.com/2026/12/16/lue-et-linde-signent-un-accord-commercial-majeur
+    type: presse
+    publieLe: 2026-12-16
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

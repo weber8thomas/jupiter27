@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-11-26
+  ou: Message sur Telegram
+sujet: Exécution des OQTF
+citation: "Aujourd'hui, 11 % des OQTF sont exécutées : sur 137 000, même pas 20 000 renvois."
+pageCitation: https://t.me/s/EricZemmourOfficiel/8142
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "En 2025, la France a prononcé 137 550 ordres de quitter le territoire et compté 14 940 retours vers un pays tiers, soit 10,9 %, selon Eurostat. Ce taux est approximatif : un ordre peut être exécuté une autre année."
+resume: C'est exact. En 2025, la France a prononcé 137 550 obligations de quitter le territoire. 14 940 ont été suivies d'un départ, soit 11 %. Ce taux ne compte pas tous les départs.
+chiffres:
+  - valeur: 11 %
+    libelle: des OQTF exécutées en 2025 (Sénat)
+  - valeur: 137 550
+    libelle: OQTF prononcées en 2025 (Toute l'Europe)
+  - valeur: 14 940
+    libelle: retours effectifs vers un pays hors de l'Union européenne en 2025 (Toute l'Europe)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 26 novembre 2026. Une OQTF est une obligation de quitter le territoire français.
+
+  Un document du Sénat donne un taux d'exécution de 11 % en 2025, et de 11,5 % au premier semestre 2026. En 2025, la France a prononcé 137 550 OQTF. Elle a compté 14 940 retours effectifs.
+
+  Ce taux a des limites. L'ordre de départ et le départ peuvent avoir lieu deux années différentes. Une même personne peut recevoir plusieurs OQTF.
+sources:
+  - titre: Projet de loi de finances pour 2027, mission « Immigration, asile et intégration », synthèse
+    editeur: Sénat
+    url: https://www.senat.fr/rap/a26-162-2/a26-162-2-syn.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Immigration irrégulière : combien de personnes quittent réellement l'UE après un ordre de départ ?"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/?p=321499
+    type: presse
+    publieLe: 2026-10-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

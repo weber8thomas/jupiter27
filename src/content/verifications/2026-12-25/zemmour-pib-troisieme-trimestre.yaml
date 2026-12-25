@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-19
+  ou: Message sur Telegram
+sujet: PIB au troisième trimestre 2026
+citation: notre PIB a même reculé de 0,2 % au troisième trimestre
+pageCitation: https://t.me/s/EricZemmourOfficiel/8259
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'Insee a révisé le 27 novembre 2026 le recul du PIB au troisième trimestre à 0,2 %, contre 0,1 % dans sa première estimation.
+resume: C'est exact, selon l'Insee. Le PIB a reculé de 0,2 % au troisième trimestre 2026, après un très léger recul au trimestre précédent.
+chiffres:
+  - valeur: "- 0,2 %"
+    libelle: de PIB au troisième trimestre 2026 (Insee, 27 novembre)
+  - valeur: 0,0 %
+    libelle: au deuxième trimestre 2026 (Insee)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 19 décembre 2026. Le PIB mesure la richesse produite dans le pays.
+
+  L'Insee a publié ce résultat le 27 novembre 2026. Le PIB a reculé de 0,2 % au troisième trimestre, par rapport au trimestre précédent. Il avait très légèrement baissé au deuxième trimestre (0,0 % une fois arrondi).
+
+  La première estimation, publiée le 30 octobre, donnait un recul de 0,1 %. L'Insee l'a ensuite révisée.
+sources:
+  - titre: Au troisième trimestre 2026, le PIB recule (-0,2 % après 0,0 %)
+    editeur: Insee
+    url: https://insee.fr/fr/statistiques/9165918
+    type: primaire
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+  - titre: Le PIB français recule de 0,2% au troisième trimestre, après révision à la baisse
+    editeur: La DH
+    url: https://www.dhnet.be/dernieres-depeches/2026/11/27/le-pib-francais-recule-de-02-au-troisieme-trimestre-apres-revision-a-la-baisse-I6XVACW5OFDWDCXK5PBQDOWUGE/
+    type: presse
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+  - titre: "PIB : l'économie française recule de 0,1 % au troisième trimestre, pénalisée par les exportations"
+    editeur: Économie Matin
+    url: https://www.economiematin.fr/pib-france-troisieme-trimestre-2026-recul-exportations-insee-301026-263
+    type: presse
+    publieLe: 2026-10-30
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

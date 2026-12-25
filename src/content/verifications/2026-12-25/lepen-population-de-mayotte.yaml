@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-12-13
+  ou: Discours à Bouéni (Mayotte)
+sujet: Population et nationalité à Mayotte
+citation: Comment peut-on espérer qu'un territoire soit équilibré si l'État qui est supposé l'administrer ne sait même pas combien d'habitants il compte réellement et si, de ce que l'on sait, la moitié de la population est étrangère ?
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-a
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "La part des étrangers est proche de la moitié : 48 % en 2017, 46 % en 2026. Mais l'État dispose d'un chiffre récent : l'Insee a recensé tous les habitants fin 2025 et début 2026 et en a compté 323 153. Des élus locaux contestent ce résultat, que l'Insee maintient."
+resume: "La part d'étrangers est bien proche de la moitié : 46 % en 2026, selon l'Insee. Mais l'État a un chiffre récent pour la population : un recensement de tous les habitants a compté 323 153 personnes au 1er janvier 2026. Des élus locaux contestent ce résultat."
+chiffres:
+  - valeur: 323 153
+    libelle: habitants à Mayotte au 1er janvier 2026, selon le recensement (Insee)
+  - valeur: 46 %
+    libelle: des habitants étaient de nationalité étrangère en 2026, contre 48 % en 2017 (Insee)
+explication: |-
+  Il y a deux affirmations. Sur la nationalité, l'ordre de grandeur est bon. En 2026, 46 % des habitants de Mayotte sont de nationalité étrangère, selon l'Insee. Ils étaient 48 % en 2017. Un étranger sur trois est né à Mayotte.
+
+  Sur le nombre d'habitants, l'Insee a publié un résultat en juillet 2026. Les agents ont recensé tout le territoire entre novembre 2025 et janvier 2026, quelle que soit la nationalité ou la situation des personnes. Le total est de 323 153 habitants.
+
+  Des élus de Mayotte ne croient pas à ce chiffre et avancent jusqu'à 500 000 habitants. L'Insee le maintient.
+sources:
+  - titre: Migrations, natalité et solidarités familiales, Insee Première n° 1737
+    editeur: Insee
+    url: https://insee.fr/fr/statistiques/3713016
+    type: primaire
+    publieLe: 2019-02-07
+    consulteLe: 2026-12-25
+  - titre: Le recensement de la population à Mayotte
+    editeur: Insee
+    url: https://www.insee.fr/fr/information/9022279
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Mayotte : le recensement exhaustif conforte l'Insee face aux polémiques"
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/mayotte-le-recensement-exhaustif-conforte-linsee-face-aux-polemiques
+    type: presse
+    publieLe: 2026-07-07
+    consulteLe: 2026-12-25
+  - titre: Une très forte croissance de la population portée par les naissances, Insee Analyses Mayotte n° 44
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9188616
+    type: primaire
+    publieLe: 2026-12-15
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-sauvons-l-europe-glucksmann
+sujet: Le prêt de 90 milliards d'euros à l'Ukraine
+citation: les coopérations renforcées comme cela a été le cas pour le prêt de 90 milliards à l'Ukraine
+pageCitation: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le prêt de 90 milliards d'euros décidé en décembre 2025 passe bien par une coopération renforcée : 24 pays y participent, sans la Hongrie, la Slovaquie et la Tchéquie."
+resume: C'est exact. Le prêt de 90 milliards d'euros à l'Ukraine pour 2026 et 2027 a été adopté en coopération renforcée. Vingt-quatre des 27 pays de l'Union y participent.
+chiffres:
+  - valeur: 90 milliards d'euros
+    libelle: prêtés à l'Ukraine pour 2026 et 2027
+  - valeur: 24 pays
+    libelle: sur 27 participent à cette coopération renforcée
+explication: |-
+  La coopération renforcée permet à un groupe de pays de l'Union d'avancer sans les autres. Elle a été utilisée ici parce que les 27 n'étaient pas tous d'accord pour garantir l'emprunt avec le budget européen.
+
+  Vingt-quatre pays y participent. La Hongrie, la Slovaquie et la Tchéquie sont restées en dehors. Le règlement a été adopté le 24 février 2026 et le dernier texte nécessaire le 23 avril 2026.
+
+  L'argent vient d'un emprunt de l'Union européenne sur les marchés.
+sources:
+  - titre: Council finalises €90 billion support loan to Ukraine
+    editeur: Service européen pour l'action extérieure
+    url: https://www.eeas.europa.eu/delegations/ukraine/council-finalises-€90-billion-support-loan-ukraine_en
+    type: primaire
+    publieLe: 2026-04-23
+    consulteLe: 2026-12-25
+  - titre: Coopération renforcée concernant l'établissement d'un prêt en faveur de l'Ukraine, résumé
+    editeur: Parlement européen
+    url: https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1881587
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: L'UE opte pour un emprunt commun plutôt que les avoirs russes
+    editeur: VRT NWS
+    url: https://www.vrt.be/vrtnws/fr/2025/12/19/l_ue-opte-pour-un-emprunt-commun-plutot-que-les-avoirs-russes/
+    type: presse
+    publieLe: 2025-12-19
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

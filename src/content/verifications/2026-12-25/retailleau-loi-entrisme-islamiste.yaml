@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-09-12-le-jdd-retailleau
+sujet: Texte sur l'entrisme islamiste
+citation: j'ai fait voter au Sénat une proposition de loi pour doter l'État de nouvelles armes contre l'entrisme islamiste
+pageCitation: https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le Sénat a adopté en première lecture, le 5 mai 2026, la proposition de loi de Bruno Retailleau contre l'entrisme islamiste, par 208 voix contre 124. Ce vote ne suffit pas à en faire une loi : le texte a été transmis à l'Assemblée nationale."
+resume: "C'est exact. Le Sénat a adopté la proposition de loi de Bruno Retailleau le 5 mai 2026, par 208 voix contre 124. C'est une première lecture : ce vote ne suffit pas pour que la loi s'applique."
+chiffres:
+  - valeur: 208 voix
+    libelle: pour, 124 contre et 13 abstentions, au Sénat
+  - valeur: 5 mai 2026
+    libelle: date du vote en première lecture
+explication: |-
+  Bruno Retailleau a déposé ce texte en mars 2026. Il vise « à lutter contre l'entrisme islamiste en France ». Il crée notamment un nouveau délit d'atteinte aux principes fondamentaux de la République.
+
+  Le texte a été transmis à l'Assemblée nationale le 6 mai 2026. Pour devenir une loi, il doit aussi y être voté. Sur le site de l'Assemblée, nous n'avons pas trouvé de vote des députés.
+sources:
+  - titre: "Texte adopté n° 101 : proposition de loi visant à lutter contre l'entrisme islamiste en France"
+    editeur: Sénat
+    url: https://www.senat.fr/leg/tas25-101.pdf
+    type: primaire
+    publieLe: 2026-05-05
+    consulteLe: 2026-12-25
+  - titre: "Dossier législatif : proposition de loi visant à lutter contre l'entrisme islamiste en France"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53936
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La proposition de loi visant à lutter contre l'entrisme islamiste adoptée par le Sénat
+    editeur: Banque des Territoires (Localtis)
+    url: https://www.banquedesterritoires.fr/la-proposition-de-loi-visant-lutter-contre-lentrisme-islamiste-adoptee-par-le-senat
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

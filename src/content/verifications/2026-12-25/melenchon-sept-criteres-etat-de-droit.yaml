@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+interview: 2026-12-21-le-grand-continent-melenchon
+sujet: Critères de l'État de droit
+citation: Mais l'État de droit en pratique a été défini par sept critères par le Conseil de l'Europe.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "La Commission de Venise, organe du Conseil de l'Europe, a actualisé sa liste en décembre 2025. Aux cinq critères de 2016 (dont la légalité, l'égalité et l'accès à la justice), elle en a ajouté deux : l'équilibre des pouvoirs et le contrôle de constitutionnalité. Cela fait bien sept."
+resume: C'est exact. La Commission de Venise, organe du Conseil de l'Europe, a mis à jour sa liste en décembre 2025. Elle garde les cinq critères de 2016 et en ajoute deux, ce qui fait sept.
+chiffres:
+  - valeur: "5"
+    libelle: critères de l'État de droit dans la liste de 2016
+  - valeur: "2"
+    libelle: "critères ajoutés en décembre 2025 : équilibre des pouvoirs et contrôle de constitutionnalité"
+explication: |-
+  La Commission de Venise est un organe du Conseil de l'Europe. Elle a adopté une liste des critères de l'État de droit en mars 2016. L'Assemblée parlementaire du Conseil de l'Europe a décidé de l'utiliser dans ses travaux.
+
+  La première liste compte cinq critères : la légalité, la sécurité juridique, la prévention des abus de pouvoir, l'égalité et la non-discrimination, l'accès à la justice. La version de décembre 2025 en ajoute deux : l'équilibre des pouvoirs et le contrôle de constitutionnalité.
+
+  La phrase porte sur le nombre de critères. Jean-Luc Mélenchon estime ensuite que la France ne les respecte pas. Nous n'avons pas vérifié ce jugement ici.
+sources:
+  - titre: "Mise à jour de la liste des critères de l'État de droit de la Commission de Venise : une contribution de l'Assemblée"
+    editeur: Conseil de l'Europe, Assemblée parlementaire
+    url: https://rm.coe.int/commission-des-questions-juridiques-et-des-droits-de-l-homme-mise-a-jo/1680b4b606
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Keeping Up with Changing Times
+    editeur: Verfassungsblog
+    url: https://verfassungsblog.de/venice-commission-checklist-2025/
+    type: presse
+    publieLe: 2026-01-14
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

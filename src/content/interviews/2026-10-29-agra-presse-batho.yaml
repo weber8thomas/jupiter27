@@ -49,6 +49,16 @@ extraits:
             type: primaire
             publieLe: 2023-05-03
             consulteLe: 2026-12-25
+  - sujet: Budget de la PAC
+    passage: D'abord, il n'est pas question d'accepter une diminution de 20 % des budgets alloués à la France, alors que nous sommes la première nation agricole d'Europe.
+    page: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+    notes:
+      - mots: une diminution de 20 % des budgets alloués à la France
+        texte: "Plutôt vrai : la baisse est de 21,7 % dans la proposition de la Commission européenne, selon le Sénat. C'est un minimum réservé, et la négociation n'était pas terminée fin 2026."
+        verification: 2026-12-25/batho-budget-pac-pour-la-france
+      - mots: nous sommes la première nation agricole d'Europe
+        texte: "C'est exact pour la valeur de la production : 93 milliards d'euros en 2025, devant l'Allemagne, selon Eurostat."
+        verification: 2026-12-25/batho-premiere-nation-agricole
 statut: relu
 relecture:
   par: agents IA

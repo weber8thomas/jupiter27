@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-12-01
+  ou: Lettre aux électeurs du Rassemblement national
+sujet: Économies prévues par le RN
+citation: Leur principale orientation budgétaire repose sur 140 milliards d’euros d’économies
+pageCitation: https://www.fabienroussel2027.fr/document/5LP5YG4kr2A5zyd9e3JQtm/lettre-rn-fabienroussel-bat.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le contre-budget présenté par Marine Le Pen en octobre 2026 prévoit bien 140 milliards d’euros d’économies. Ce montant doit être atteint d’ici à 2032, pas en une seule année.
+resume: C'est le chiffre annoncé par le RN. Son contre-budget, présenté le 6 octobre 2026, prévoit 140 milliards d'euros d'économies nettes d'ici 2032.
+chiffres:
+  - valeur: 140 milliards
+    libelle: euros d'économies nettes prévues d'ici 2032 dans le contre-budget du RN (Public Sénat)
+  - valeur: 30 milliards
+    libelle: euros de baisses d'impôts prévues en parallèle (Euronews)
+explication: |-
+  Le Rassemblement national a présenté son contre-budget le 6 octobre 2026. Il annonce 140 milliards d'euros d'économies d'ici 2032, par rapport à 2026. Le 15 octobre, un député RN a repris ce chiffre dans l'hémicycle, avec l'année 2031.
+
+  Ce montant doit être atteint au bout de plusieurs années. Il ne s'agit pas d'une baisse de 140 milliards dès la première année. Le RN prévoit aussi des baisses d'impôts de 30 milliards d'euros.
+
+  Nous avons vérifié le montant annoncé. Fabien Roussel donne ensuite son avis sur les effets de ces économies. Cet avis n'entre pas dans notre vérification.
+sources:
+  - titre: Compte rendu de la première séance du jeudi 15 octobre 2026
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-jeudi-15-octobre-2026
+    type: primaire
+    publieLe: 2026-10-15
+    consulteLe: 2026-12-25
+  - titre: "140 milliards d'euros d'économies d'ici 2032 : « l'effort radical » proposé par Marine Le Pen"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f
+    type: presse
+    publieLe: 2026-10-06
+    consulteLe: 2026-12-25
+  - titre: Le gouvernement réagit au contre-budget de Marine Le Pen
+    editeur: Euronews
+    url: https://fr.euronews.com/2026/10/07/france-le-gouvernement-tire-a-boulets-rouges-sur-le-contre-budget-de-marine-le-pen
+    type: presse
+    publieLe: 2026-10-07
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

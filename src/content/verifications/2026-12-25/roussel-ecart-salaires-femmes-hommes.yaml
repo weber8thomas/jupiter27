@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-08-22
+  ou: Discours à l'université d'été du PCF, à Toulouse
+sujet: Écart de salaires femmes-hommes
+citation: Les femmes sont toujours avec 22 % de salaires en moins que les hommes.
+pageCitation: https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Selon l’Insee, les femmes du secteur privé ont gagné en moyenne 21,8 % de moins que les hommes en 2024. Une partie de l’écart vient du temps de travail : à temps de travail égal, il est de 14 %."
+resume: C'est exact pour le secteur privé. L'Insee mesure un écart de 21,8 % en 2024. Il compte les temps partiels et les périodes sans emploi. À temps de travail égal, l'écart est de 14,0 %.
+chiffres:
+  - valeur: 21,8 %
+    libelle: écart de revenu salarial entre femmes et hommes dans le privé en 2024 (Insee)
+  - valeur: 14,0 %
+    libelle: écart à temps de travail égal (Insee)
+  - valeur: 3,6 %
+    libelle: écart pour le même emploi dans le même établissement, à temps de travail égal (Insee)
+explication: |-
+  Le chiffre correspond à une mesure de l'Insee. En 2024, dans le secteur privé, les femmes ont touché en moyenne 21,8 % de moins que les hommes sur l'année. L'écart se réduit : il a baissé de 0,4 point en un an et d'un tiers depuis 1995.
+
+  Cette mesure compte aussi le temps de travail. Les femmes sont plus souvent à temps partiel et travaillent moins de jours dans l'année. À temps de travail égal, l'écart est de 14,0 %.
+
+  Les femmes et les hommes n'occupent pas non plus les mêmes emplois. Pour le même emploi dans le même établissement, l'écart est de 3,6 %.
+sources:
+  - titre: Écart de salaire entre femmes et hommes en 2024
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8743657
+    type: primaire
+    publieLe: 2026-02-26
+    consulteLe: 2026-12-25
+  - titre: "21,8 % : pourquoi le salaire des femmes est toujours plus faible que celui des hommes"
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/votre-argent/actualites/107744/21-8-pourquoi-le-salaire-des-femmes-est-toujours-beaucoup-plus-faible-que-celui-des-hommes
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

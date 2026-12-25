@@ -32,10 +32,13 @@ export function texteDeLaPage(html: string): string {
     .replace(/&([a-z]+);/gi, decoder);
 }
 
-/** Vrai si chaque morceau de la citation (séparés par « […] ») se trouve dans la page, dans l'ordre. */
+/** Sans espaces : une lettrine (« E ntre 2017 ») ou une ligne coupée ne change pas les mots. */
+const colle = (texte: string) => normaliser(texte).replace(/ /g, '');
+
+/** Vrai si chaque morceau de la citation (séparés par « […] » ou par un mot ajouté entre crochets) se trouve dans la page, dans l'ordre. */
 export function citationPresente(html: string, citation: string): boolean {
-  const page = normaliser(texteDeLaPage(html));
-  const morceaux = citation.split(/\[(?:…|\.\.\.)\]|\((?:…|\.\.\.)\)/).map(normaliser).filter(Boolean);
+  const page = colle(texteDeLaPage(html));
+  const morceaux = citation.split(/\[[^\]]*\]|\((?:…|\.\.\.)\)/).map(colle).filter(Boolean);
   if (!morceaux.length) return false;
   let depuis = 0;
   for (const morceau of morceaux) {

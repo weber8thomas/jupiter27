@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-11-27-le-figaro-magazine-lisnard
+sujet: Rang de la France pour l'asile
+citation: Nous sommes le pays au monde qui accueille le plus de droits d’asile.
+pageCitation: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: "Eurostat contredit ce classement : en 2025, l'Allemagne a accordé 103 360 protections, contre 72 930 en France, recours compris. La France n'est donc pas première en Europe, ni dans le monde. Elle reste parmi les trois pays de l'Union qui en accordent le plus."
+resume: La France est l'un des premiers pays, mais pas le premier. En 2025, l'Allemagne a accordé plus de protections. Les États-Unis, l'Espagne et l'Italie ont reçu plus de nouvelles demandes.
+chiffres:
+  - valeur: 72 930
+    libelle: protections accordées en France en 2025, contre 103 360 en Allemagne et 76 210 en Espagne (Eurostat)
+  - valeur: 116 400
+    libelle: premières demandes en France en 2025, contre 141 000 en Espagne et 126 600 en Italie (Eurostat)
+  - valeur: 912 000
+    libelle: nouvelles demandes aux États-Unis en 2025, premier pays au monde (HCR)
+explication: |-
+  Plusieurs mesures existent. Pour les protections accordées en 2025, Eurostat classe la France troisième de l'Union européenne, derrière l'Allemagne et l'Espagne. Dans les données du Haut Commissariat des Nations unies pour les réfugiés (HCR), elle est deuxième au monde, derrière l'Allemagne.
+
+  Pour les premières demandes, la France est aussi troisième de l'Union européenne en 2025, derrière l'Espagne et l'Italie, et devant l'Allemagne. Dans le monde, les États-Unis arrivent en tête, avec environ 912 000 nouvelles demandes selon le HCR.
+
+  Aucune de ces mesures ne place la France au premier rang mondial en 2025.
+sources:
+  - titre: Protections accordées dans l'Union européenne en 2025
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260424-1
+    type: primaire
+    publieLe: 2026-04-24
+    consulteLe: 2026-12-25
+  - titre: Premières demandes d'asile dans l'Union européenne en 2025
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-2
+    type: primaire
+    publieLe: 2026-03-25
+    consulteLe: 2026-12-25
+  - titre: Décisions d'asile par pays en 2025 (base de données)
+    editeur: HCR
+    url: https://api.unhcr.org/population/v1/asylum-decisions/?limit=1000&yearFrom=2025&yearTo=2025&coa_all=true
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Demandes d'asile par pays en 2025 (base de données)
+    editeur: HCR
+    url: https://api.unhcr.org/population/v1/asylum-applications/?limit=1000&yearFrom=2025&yearTo=2025&coa_all=true
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

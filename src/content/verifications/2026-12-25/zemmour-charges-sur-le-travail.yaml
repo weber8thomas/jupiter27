@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-11-26
+  ou: Message sur Telegram
+sujet: Charges sur le coût du travail
+citation: le coût du travail est plombé par près de 50% de charges sociales
+pageCitation: https://t.me/s/EricZemmourOfficiel/8138
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Selon Eurostat, les coûts hors salaire pèsent 32,3 % du coût du travail en France en 2025, la part la plus élevée de l'Union. Cela revient à ajouter près de 48 % au salaire brut. Le chiffre est donc juste rapporté au salaire, pas au coût total.
+resume: Pour un célibataire au salaire moyen, 47,2 % du coût du travail part en prélèvements. Mais ce total comprend l'impôt sur le revenu et la CSG. Les seules cotisations sociales pèsent 35 %.
+chiffres:
+  - valeur: 47,2 %
+    libelle: du coût du travail en cotisations, CSG et impôt sur le revenu, célibataire au salaire moyen, 2025 (OCDE)
+  - valeur: 35 %
+    libelle: en cotisations sociales seules, notre calcul (OCDE, détail par JeChange)
+  - valeur: 26,7 %
+    libelle: en cotisations payées par l'employeur, le taux le plus élevé de l'OCDE (OCDE)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 26 novembre 2026. Le coût du travail est tout ce que paie l'employeur pour un salarié.
+
+  L'OCDE publie chaque année la part de ce coût qui part en prélèvements. En 2025, elle est de 47,2 % en France pour un célibataire payé au salaire moyen. La moyenne de l'OCDE est de 35,1 %.
+
+  Ce total ne contient pas que des charges sociales. Les cotisations de l'employeur en représentent 26,7 points et celles du salarié 8,3 points, soit 35 % du coût. Le reste, 12,2 points, réunit l'impôt sur le revenu, la CSG et la CRDS. La CSG finance en grande partie la protection sociale : la compter comme une charge sociale rapproche du chiffre cité, sans l'atteindre. Le chiffre est en revanche proche si l'on compare les cotisations au salaire brut, et non au coût total : elles en représentent environ 48 %, selon notre calcul.
+sources:
+  - titre: Les impôts sur les salaires 2026
+    editeur: OCDE
+    url: https://www.oecd.org/fr/fiscalite/politiques-fiscales/les-impots-sur-les-salaires-brochure.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "100 € de coût du travail : le salarié garde 52,80 € en France, 58,60 € en Espagne, 67,60 € au Royaume-Uni"
+    editeur: JeChange
+    url: https://www.jechange.fr/banques/news/cout-travail-100-euros-salarie-france-52-80-espagne-58-60-royaume-uni-67-60
+    type: presse
+    publieLe: 2026-12-12
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

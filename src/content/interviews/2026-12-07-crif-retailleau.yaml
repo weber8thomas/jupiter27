@@ -1,0 +1,17 @@
+media: Crif
+date: 2026-12-07
+invite: Bruno Retailleau
+candidat: retailleau
+url: https://www.crif.org/articles/entretiens/2026-12-07/bruno-retailleau-lr-lurgence-est-davoir-un-debat-de-fond/
+extraits:
+  - sujet: Niveau de vie
+    passage: elle est même sociale puisque le niveau de vie des Français est désormais inférieur à la moyenne européenne.
+    page: https://www.crif.org/articles/entretiens/2026-12-07/bruno-retailleau-lr-lurgence-est-davoir-un-debat-de-fond/
+    notes:
+      - mots: le niveau de vie des Français est désormais inférieur à la moyenne européenne
+        texte: La richesse par habitant est à 96 en 2025, pour une moyenne européenne de 100. La consommation par habitant est à 101.
+        verification: 2026-12-25/retailleau-niveau-de-vie-en-europe
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-12-08
+  ou: Réponses écrites au questionnaire de l'association SINGA
+sujet: Naissances et décès en 2025
+citation: avec pour la première fois depuis 1945 un solde naturel négatif en 2025
+pageCitation: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-dominique-de-villepin-au-questionnaire-singa/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'Insee estime qu'il y a eu 645 000 naissances et 651 000 décès en 2025. C'est le premier solde naturel négatif depuis la fin de la Seconde Guerre mondiale.
+resume: C'est exact. En 2025, la France a compté 651 000 décès et 645 000 naissances. C'est la première fois depuis la fin de la Seconde Guerre mondiale que les décès sont plus nombreux.
+chiffres:
+  - valeur: "- 6 000"
+    libelle: "personnes : écart entre les naissances et les décès en 2025 (Insee)"
+  - valeur: 645 000
+    libelle: naissances en 2025
+  - valeur: 651 000
+    libelle: décès en 2025
+explication: |-
+  Le solde naturel est la différence entre les naissances et les décès. L'Insee l'estime à - 6 000 personnes pour 2025. Il n'avait pas été négatif depuis la fin de la Seconde Guerre mondiale.
+
+  La population a tout de même augmenté en 2025, car plus de personnes se sont installées en France qu'il n'en est parti. L'Insee estime cet écart à 176 000 personnes.
+sources:
+  - titre: Bilan démographique 2025 (Insee Première n° 2087)
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8719824
+    type: primaire
+    publieLe: 2026-01-13
+    consulteLe: 2026-12-25
+  - titre: En 2025, pour la première fois depuis 1945, il y a eu plus de décès que de naissances en France
+    editeur: Maire-info
+    url: https://www.maire-info.com/en-2025-pour-la-premiere-fois-depuis-1945-il-y-a-eu-plus-de-deces-que-de-naissances-en-france-article2-30371
+    type: presse
+    publieLe: 2026-01-14
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

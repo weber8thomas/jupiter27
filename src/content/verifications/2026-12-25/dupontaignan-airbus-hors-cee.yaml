@@ -1,0 +1,38 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-12-21-sud-radio-dupontaignan
+sujet: Création d'Airbus
+citation: il y a eu Airbus, d'ailleurs fait en dehors de la CEE
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Airbus est né d'un accord entre les gouvernements français et allemand, signé le 29 mai 1969, puis d'un groupement de droit français créé en décembre 1970. Ce n'était pas un programme de la Communauté économique européenne.
+resume: C'est exact. Airbus est né d'un accord entre la France et l'Allemagne en 1969, puis d'une société commune en 1970. Ce n'était pas un programme de la CEE. Une banque européenne a toutefois prêté de l'argent dès 1971.
+chiffres:
+  - valeur: 29 mai 1969
+    libelle: accord entre les gouvernements français et allemand sur l'Airbus A300
+  - valeur: 80 millions
+    libelle: de francs prêtés en 1971 par la Banque européenne d'investissement pour les premières usines
+explication: |-
+  La Communauté économique européenne, la CEE, a précédé l'Union européenne. Airbus n'a pas été créé par elle. Le projet repose sur un accord signé le 29 mai 1969 par les ministres français et allemand. La société Airbus Industrie est née le 18 décembre 1970. Le Royaume-Uni avait participé aux premières études, alors qu'il n'était pas membre de la CEE.
+
+  Une institution liée à la CEE a tout de même aidé le projet. La Banque européenne d'investissement dit avoir prêté 80 millions de francs en 1971, pour les premières installations de Toulouse et de Saint-Nazaire.
+sources:
+  - titre: "Les avions civils, volume II : les programmes Airbus"
+    editeur: IRSEM
+    url: https://irsem.fr/storage/file_manager_files/2025/03/nv-avions-civils-ii-airbus.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Une banque à bord de l'Airbus
+    editeur: Banque européenne d'investissement
+    url: https://www.eib.org/fr/stories/a-bank-aboard-the-airbus
+    type: primaire
+    publieLe: 2017-03-21
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

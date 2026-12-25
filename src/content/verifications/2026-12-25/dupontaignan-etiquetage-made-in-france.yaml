@@ -1,0 +1,37 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+prononce:
+  le: 2026-09-19
+  ou: Discours à Yerres
+sujet: Étiquetage obligatoire du fabriqué en France
+citation: Étiqueter la part du fabriqué en France de chaque produit mis en vente ? Interdit par la commission de Bruxelles.
+pageCitation: https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Un pays ne peut pas imposer seul un marquage d'origine sur tous les produits : le gouvernement français l'a reconnu, en s'appuyant sur les règles du marché unique et sur la justice européenne. Mais l'étiquetage volontaire est permis, et l'origine est obligatoire pour certains aliments."
+resume: Un État ne peut pas, en général, imposer seul d'indiquer l'origine des produits. Mais cette règle vient surtout de la Cour de justice européenne, et il y a des exceptions, par exemple dans l'alimentation.
+explication: |-
+  Dans une réponse à une députée, le gouvernement a écrit que les États membres ne peuvent pas rendre obligatoire le marquage de l'origine, sauf cas justifié. La Cour de justice y voit un frein aux échanges, car cela peut pousser à acheter des produits nationaux. La France a dû supprimer cette obligation pour les textiles.
+
+  La Commission veille au respect de cette règle. En 2009, elle a refusé une demande de l'Irlande sur l'étiquetage de viandes.
+
+  L'origine est obligatoire pour certains aliments, au titre de règles européennes. Pour les autres produits, une entreprise peut l'indiquer si elle le souhaite, en respectant les règles sur l'origine.
+sources:
+  - titre: Réponse à la question écrite n° 71982, information des consommateurs
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE71982.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Le marquage de l'origine (made in, fabriqué en)
+    editeur: Douane française
+    url: https://www.douane.gouv.fr/fiche/le-marquage-de-lorigine-made-infabrique-en
+    type: primaire
+    publieLe: 2026-05-18
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

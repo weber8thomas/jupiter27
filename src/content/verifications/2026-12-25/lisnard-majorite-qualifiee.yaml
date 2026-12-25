@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-l-express-lisnard
+sujet: Majorité qualifiée dans l'Union européenne
+citation: nous serons en mesure de fixer des objectifs raisonnables, partagés par un maximum de partenaires, au moins quinze Etats représentant au moins 65 % de la population, pour réunir les majorités qualifiées
+pageCitation: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "C'est la règle de vote du Conseil de l'Union européenne : au moins 55 % des États, soit 15 sur 27, représentant au moins 65 % de la population. Certains sujets, comme la fiscalité ou la politique étrangère, demandent en général l'unanimité."
+resume: C'est exact. Au Conseil de l'Union européenne, il faut 55 % des États, soit 15 sur 27, qui représentent au moins 65 % de la population. Le seuil monte à 72 % des États si le texte ne vient pas de la Commission.
+chiffres:
+  - valeur: 15 sur 27
+    libelle: États au minimum, soit 55 % des membres du Conseil (Toute l'Europe)
+  - valeur: 65 %
+    libelle: de la population de l'Union européenne au minimum (traité sur l'Union européenne)
+  - valeur: 72 %
+    libelle: des États quand le texte ne vient pas de la Commission ni du haut représentant (Toute l'Europe)
+explication: |-
+  Les ministres des États membres votent les lois européennes au Conseil de l'Union européenne. La règle de la majorité qualifiée figure à l'article 16 du traité sur l'Union européenne. Il faut au moins 55 % des États, soit 15 sur 27. Ces États doivent réunir au moins 65 % de la population.
+
+  Cette règle vaut pour les textes proposés par la Commission ou par le haut représentant. Dans les autres cas, il faut 72 % des États, soit 20 sur 27.
+
+  Certaines décisions se prennent à l'unanimité, par exemple en politique étrangère. La majorité qualifiée ne suffit alors pas.
+sources:
+  - titre: Article 16 du traité sur l'Union européenne
+    editeur: EUR-Lex
+    url: https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:12012M016
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Qu'est-ce que la majorité qualifiée ?
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/fonctionnement-de-l-ue/qu-est-ce-que-la-majorite-qualifiee/
+    type: presse
+    publieLe: 2022-05-11
+    consulteLe: 2026-12-25
+  - titre: Le Conseil de l'Union européenne
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/institutions/le-conseil-de-l-union-europeenne/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

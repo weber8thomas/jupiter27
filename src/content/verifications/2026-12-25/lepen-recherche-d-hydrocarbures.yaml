@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-10-25
+  ou: Discours à Orléans
+sujet: Recherche de pétrole et de gaz en France
+citation: Nous abolirons, par exemple, la stupide loi Hulot qui interdit la recherche d'hydrocarbures sur le sol français.
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "La loi du 30 décembre 2017, dite loi Hulot, met fin à la recherche d'hydrocarbures en France : l'État n'accorde plus de nouveaux permis. Elle était toujours en vigueur à la date du discours. Elle ne s'applique pas en Nouvelle-Calédonie ni en Polynésie française, qui ont leurs propres règles."
+resume: La loi du 30 décembre 2017, dite loi Hulot, interdit bien d'accorder de nouveaux permis de recherche de pétrole et de gaz. Les permis déjà accordés peuvent encore être prolongés.
+chiffres:
+  - valeur: 30 décembre 2017
+    libelle: date de la loi qui met fin aux nouveaux permis de recherche d'hydrocarbures
+  - valeur: 11 juin 2026
+    libelle: rejet par l'Assemblée d'un texte qui levait l'interdiction outre-mer
+explication: |-
+  Nous vérifions ce que la loi interdit, pas la promesse de la supprimer. Depuis la loi du 30 décembre 2017, l'État ne peut plus donner de nouveaux permis pour chercher du pétrole ou du gaz, sur terre comme en mer.
+
+  L'arrêt est progressif. Les permis de recherche en cours peuvent être prolongés. Les nouvelles concessions qui en découlent s'arrêtent en principe au 1er janvier 2040.
+
+  Un texte voulait lever l'interdiction dans les territoires d'outre-mer. Le Sénat l'a adopté en janvier 2026. L'Assemblée l'a rejeté le 11 juin 2026. Nous n'avons pas trouvé de changement de la loi depuis.
+sources:
+  - titre: Rapport n° 2868 sur l'interdiction des hydrocarbures outre-mer
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/rapports/cion-eco/l17b2868_rapport-fond.pdf
+    type: primaire
+    publieLe: 2026-06-03
+    consulteLe: 2026-12-25
+  - titre: L'Assemblée nationale rejette la proposition de loi relançant les hydrocarbures en Outre-mer
+    editeur: Connaissance des Énergies, avec AFP
+    url: https://www.connaissancedesenergies.org/afp/la-relance-de-recherche-dhydrocarbures-en-outre-mer-rejetee-a-lassemblee-260611
+    type: presse
+    publieLe: 2026-06-11
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

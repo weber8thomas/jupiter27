@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-11-30
+  ou: Article sur son site de campagne
+sujet: Bâtiments publics suivis par Actee
+citation: Le programme ACTEE a ainsi permis d'accompagner la rénovation de 14 000 bâtiments publics, dont 4 884 établissements scolaires.
+pageCitation: https://www.delphinebatho.fr/non-a-labandon-ecologique-des-communes/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Elle reprend le bilan d'Actee pour son deuxième volet, clos en 2024 : 13 824 bâtiments publics, dont 4 884 scolaires. Ces chiffres viennent du programme lui-même. Ils comptent des bâtiments accompagnés, pas forcément des travaux terminés."
+resume: "C'est le bilan donné par Actee, repris par la presse : 13 824 bâtiments, dont 4 884 scolaires, pour la deuxième phase. Nous n'avons pas trouvé de bilan indépendant. Il s'agit de bâtiments aidés, souvent par une étude : tous n'ont pas été rénovés."
+chiffres:
+  - valeur: 13 824
+    libelle: bâtiments publics aidés pendant la deuxième phase, dont 4 884 scolaires (Actee, cité par la Banque des Territoires)
+  - valeur: 11 000
+    libelle: bâtiments aidés selon une présentation du programme de juin 2025, dont près de 4 000 scolaires (Actee, document du Cerema)
+  - valeur: 35 %
+    libelle: des bâtiments étudiés avaient été rénovés, selon la même présentation
+explication: |-
+  Actee est géré par une filiale de la FNCCR, une fédération de collectivités. C'est le programme lui-même qui donne ces chiffres : 13 824 bâtiments, dont 4 884 scolaires, pour sa deuxième phase, terminée en 2024. Batiweb et la Banque des Territoires les reprennent. L'arrondi à 14 000 est correct. Le bilan de la troisième phase n'est pas encore établi.
+
+  Actee paie surtout des études, des outils et des postes de conseillers. En juin 2025, une présentation du programme indiquait que 35 % des bâtiments étudiés avaient été rénovés.
+
+  Les totaux varient selon les documents. Cette présentation de 2025 donnait 11 000 bâtiments aidés, dont près de 4 000 scolaires. Nous n'avons pas trouvé l'explication de cet écart, ni de bilan fait par un organisme indépendant.
+sources:
+  - titre: "Rénovation énergétique : le gouvernement arrête Actee"
+    editeur: Batiweb
+    url: https://www.batiweb.com/actualites/renovation-energetique/renovation-energetique-gouvernement-arret-actee-49525
+    type: presse
+    publieLe: 2026-10-29
+    consulteLe: 2026-12-25
+  - titre: ACTEE, présentation du 17 juin 2025
+    editeur: Cerema
+    url: https://www.cerema.fr/fr/system/files?file=documents%2F2026%2F02%2F02_ctt_cerema_-_1706225_-_actee.pdf
+    type: primaire
+    publieLe: 2025-06-17
+    consulteLe: 2026-12-25
+  - titre: L'État abandonne la rénovation des écoles et des bâtiments publics, estime Actee
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/letat-abandonne-la-renovation-des-ecoles-et-des-batiments-publics-estime-actee
+    type: presse
+    publieLe: 2026-10-30
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

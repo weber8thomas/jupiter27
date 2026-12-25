@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-10-23-le-point-lisnard
+sujet: Croissance de la France en 2026
+citation: Nous sommes les cancres de l’Europe, quasiment en récession, avec une croissance à 0,4 %.
+pageCitation: https://www.unenouvelleenergie.fr/quand-macron-a-parle-pas-un-casseur-na-tremble/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'Insee prévoyait bien 0,4 % pour 2026 dans sa note de septembre, environ trois fois moins que les voisins de la zone euro. En novembre, la Commission européenne plaçait la France à la troisième croissance la plus faible de l'Union, devant l'Irlande et la Roumanie. Depuis, la prévision a été abaissée à 0,2 %.
+resume: "Le chiffre était celui de l'Insee au moment de l'entretien : 0,4 % prévu pour 2026, trois fois moins que les pays voisins. L'Insee a depuis abaissé sa prévision à 0,2 %."
+chiffres:
+  - valeur: 0,4 %
+    libelle: de croissance prévue pour la France en 2026 (Insee, septembre 2026)
+  - valeur: "- 0,2 % puis 0 %"
+    libelle: évolution du PIB aux 1er et 2e trimestres 2026 (Insee, septembre 2026)
+  - valeur: 0,2 %
+    libelle: nouvelle prévision de l'Insee pour 2026, en décembre (CB News)
+explication: |-
+  L'entretien date d'octobre 2026. En septembre, l'Insee prévoyait 0,4 % de croissance pour la France en 2026. C'était trois fois moins que ses voisins de la zone euro ou le Royaume-Uni. Selon l'Insee, la France serait la seule grande économie avancée où l'activité ralentirait nettement.
+
+  Une récession correspond en général à deux trimestres de baisse de suite. Le PIB avait reculé de 0,2 % au premier trimestre et stagné au deuxième. Il a ensuite baissé de 0,2 % au troisième. Selon ces chiffres, publiés après l'entretien, la France est entrée en récession au deuxième trimestre : le PIB y avait très légèrement baissé.
+
+  En décembre, l'Insee a ramené sa prévision à 0,2 %. « Cancres de l'Europe » est une appréciation : nous ne notons que les chiffres.
+sources:
+  - titre: Note de conjoncture de septembre 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9050743
+    type: primaire
+    publieLe: 2026-09-10
+    consulteLe: 2026-12-25
+  - titre: "Croissance : la France à la traîne de ses voisins européens"
+    editeur: Euronews
+    url: https://fr.euronews.com/business/2026/09/11/croissance-la-france-a-la-traine-de-ses-voisins-europeens
+    type: presse
+    publieLe: 2026-09-11
+    consulteLe: 2026-12-25
+  - titre: L'Insee prévoit une « morosité persistante » début 2027
+    editeur: CB News
+    url: https://www.cbnews.fr/node/105233
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Prévisions économiques d'automne 2026
+    editeur: Commission européenne
+    url: https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf
+    type: primaire
+    publieLe: 2026-11-17
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

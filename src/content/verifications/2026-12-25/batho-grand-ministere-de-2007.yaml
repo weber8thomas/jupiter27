@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-12-01
+  ou: Communiqué sur son site de campagne
+sujet: Création du grand ministère de l'Écologie
+citation: "grand ministère de l'écologie créé avec Jean-Louis Borloo en 2007. […] un grand ministère rassemblant de façon intégrée les politiques publiques à mobiliser : énergie, climat, biodiversité, mais aussi transports, aménagement du territoire, mer"
+pageCitation: https://www.delphinebatho.fr/fin-du-grand-ministere-un-demantelement-de-lecologie-au-sommet-de-letat/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le décret du 31 mai 2007 confie bien à ce ministère l'environnement, l'énergie, les transports, l'aménagement du territoire et la mer, hors pêche. Mais son premier titulaire a été Alain Juppé. Jean-Louis Borloo lui a succédé quelques semaines plus tard.
+resume: L'année et les domaines sont justes. En mai 2007, un seul ministère a réuni l'écologie, les transports, l'aménagement du territoire, la mer et l'énergie. Mais son premier titulaire était Alain Juppé. Jean-Louis Borloo l'a remplacé en juin.
+chiffres:
+  - valeur: 18 mai 2007
+    libelle: décret qui crée ce ministère (Assemblée nationale)
+  - valeur: 19 juin 2007
+    libelle: décret du gouvernement suivant, avec Jean-Louis Borloo à ce poste
+explication: |-
+  Un rapport de l'Assemblée nationale de 2008 raconte cette création. Le décret du 18 mai 2007 a fusionné le ministère de l'Équipement, des Transports, de l'Aménagement du territoire, du Tourisme et de la Mer avec celui de l'Écologie. Les services de l'énergie, qui dépendaient du ministère de l'Économie, l'ont rejoint.
+
+  Alain Juppé a été le premier à diriger ce ministère. Jean-Louis Borloo l'a remplacé dès juin 2007, un mois plus tard. Il y est resté jusqu'en novembre 2010 et a mis en place la nouvelle organisation.
+sources:
+  - titre: Rapport d'information n° 991 sur la mise en place du ministère de l'Écologie
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/13/pdf/rap-info/i0991.pdf
+    type: primaire
+    publieLe: 2008-06-24
+    consulteLe: 2026-12-25
+  - titre: "Le « super ministère » de l'écologie créé en 2007 n'est plus : retour au ministère de l'environnement"
+    editeur: Gossement Avocats
+    url: https://www.gossement-avocats.com/blog/le-super-ministere-de-lecologie-cree-en-2007-pour-agir-dans-tous-les-domaines-du-developpement-durable-nest-plus-retour-au-ministere-de-lenvironnement-decret-n-2026-1105-d/
+    type: presse
+    publieLe: 2026-12-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

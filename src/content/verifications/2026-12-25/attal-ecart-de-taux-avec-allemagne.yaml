@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-10-15
+  ou: Lettre aux Français sur les finances publiques
+sujet: Écart de taux d'intérêt avec l'Allemagne
+citation: l'écart de nos taux d'intérêt avec ceux de l'Allemagne a quasiment triplé
+pageCitation: https://doc.parti.re/2026/Lettre-finances-publiques.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "L'écart à dix ans était de 0,51 point en moyenne en mai 2024, juste avant la dissolution. Il a atteint 1,47 point en moyenne en octobre 2026, d'après la Banque centrale européenne : c'est presque le triple. En moyenne sur septembre 2026, il était de 0,97 point, mais il a augmenté au cours du mois."
+resume: C'est exact. Avant la dissolution de juin 2024, la France empruntait à dix ans environ 0,5 point plus cher que l'Allemagne. En octobre 2026, l'écart était proche de 1,5 point.
+chiffres:
+  - valeur: 0,51 point
+    libelle: d'écart à dix ans en mai 2024 (notre calcul, données Banque centrale européenne)
+  - valeur: 1,47 point
+    libelle: d'écart à dix ans en octobre 2026 (notre calcul, mêmes données)
+  - valeur: 1,40 point
+    libelle: d'écart fin septembre 2026 (Sénat)
+explication: |-
+  Quand la France et l'Allemagne empruntent pour dix ans, elles ne paient pas le même taux. En mai 2024, selon la Banque centrale européenne, le taux moyen était de 3,03 % pour la France et de 2,52 % pour l'Allemagne. L'écart était de 0,51 point.
+
+  En octobre 2026, mois de la lettre, les taux moyens étaient de 4,89 % et 3,42 %. L'écart était de 1,47 point, soit 2,9 fois plus qu'en mai 2024.
+
+  La hausse ne s'est pas faite d'un coup. L'écart était de 0,70 point au 1er janvier 2026. Le Sénat cite une analyse de la Banque de France, qui utilise cet écart pour mesurer de façon approchée les causes propres à la France. Selon elle, ces causes et les causes internationales ont pesé autant dans la hausse des taux français en 2026.
+sources:
+  - titre: Taux d'intérêt à long terme de la France, série mensuelle
+    editeur: Banque centrale européenne
+    url: https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.FR.L.L40.CI.0000.EUR.N.Z
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Taux d'intérêt à long terme de l'Allemagne, série mensuelle
+    editeur: Banque centrale européenne
+    url: https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.DE.L.L40.CI.0000.EUR.N.Z
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Projet de loi de finances pour 2027, mission « Engagements financiers de l'État »
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l26-156-313/l26-156-3131.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: L'écart de taux entre la France et l'Allemagne reflue à 86 points de base
+    editeur: Idéal Investisseur
+    url: https://www.ideal-investisseur.fr/eco-politique/le-spread-obligataire-france-allemagne-reflue-a-86-points-de-base-apres-le-choc-politique-32031.html
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-11-22
+  ou: Communiqué sur son site de campagne
+sujet: Baisses de prix pendant le Black Friday
+citation: Que Choisir Ensemble avait déjà démontré par le passé que les prétendues baisses de prix spectaculaires étaient en réalité de l'ordre de 0,5 à 3 % seulement.
+pageCitation: https://www.delphinebatho.fr/interdire-le-black-friday-et-ses-arnaques/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Que Choisir a mesuré en novembre 2023 des baisses moyennes de 0,5 % pour l'électroménager à 3,7 % pour les téléviseurs, avec 1,6 % pour les smartphones. Ces moyennes portent sur toutes les offres suivies.
+resume: L'association a mesuré des baisses moyennes de 0,5 % à 3,7 % selon les produits, pendant le Black Friday de 2023. L'ordre de grandeur est juste. Ces moyennes comparent les prix à ceux du mois de novembre et portent sur quatre types de produits.
+chiffres:
+  - valeur: "- 0,5 %"
+    libelle: pour l'électroménager, la baisse moyenne la plus faible (Que Choisir)
+  - valeur: "- 3,7 %"
+    libelle: pour les téléviseurs, la baisse moyenne la plus forte (Que Choisir)
+  - valeur: "- 1,6 %"
+    libelle: pour les smartphones (Que Choisir)
+explication: |-
+  Que Choisir a publié cette étude en novembre 2024. L'association, qui s'appelait alors UFC-Que Choisir, a relevé des prix en ligne en novembre 2023. Par rapport à la moyenne du mois, les prix du Black Friday baissaient de 1,6 % pour les smartphones, 1,9 % pour les ordinateurs portables, 3,7 % pour les téléviseurs et 0,5 % pour l'électroménager.
+
+  La fourchette « 0,5 à 3 % » est celle donnée par franceinfo à l'époque. Le chiffre des téléviseurs est un peu au-dessus. Ce sont des moyennes : certains articles baissent davantage, d'autres augmentent. L'étude ne porte pas sur tous les produits vendus ces jours-là.
+sources:
+  - titre: "Black Friday : les vraies bonnes affaires sont rares"
+    editeur: Que Choisir
+    url: https://www.quechoisir.org/actualite-black-friday-les-vraies-bonnes-affaires-sont-rares-n132690/
+    type: primaire
+    publieLe: 2024-11-21
+    consulteLe: 2026-12-25
+  - titre: "Vrai ou faux. Black Friday : derrière les promesses de prix cassés, des promotions qui sont gonflées ?"
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/economie/vrai-ou-faux-black-friday-derriere-les-promesses-de-prix-casses-des-promotions-qui-sont-gonflees_6918368.html
+    type: presse
+    publieLe: 2024-11-28
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

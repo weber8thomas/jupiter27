@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-09-17
+  ou: Discours de Reims sur l'Europe
+sujet: Déficit commercial de l'Europe avec la Chine
+citation: chaque jour, l'Europe a un déficit commercial d'un milliard d'euros vis-à-vis de la Chine.
+pageCitation: https://doc.parti.re/2026/Discours_Europe.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Selon Eurostat, le déficit de l'Union européenne avec la Chine a atteint 359,8 milliards d'euros en 2025, soit environ 986 millions par jour. Ce chiffre porte sur les échanges de biens, sans les services.
+resume: C'est exact. En 2025, l'Union européenne a acheté à la Chine pour 359,8 milliards d'euros de marchandises de plus qu'elle ne lui en a vendu. Cela fait près d'un milliard d'euros par jour.
+chiffres:
+  - valeur: 359,8 milliards
+    libelle: d'euros de déficit de l'Union européenne avec la Chine en 2025 (Eurostat)
+  - valeur: 986 millions
+    libelle: d'euros par jour en moyenne (notre calcul)
+explication: |-
+  En 2025, l'Union européenne a importé pour 559,4 milliards d'euros de marchandises chinoises. Elle en a vendu pour 199,6 milliards à la Chine. L'écart est de 359,8 milliards d'euros, selon Eurostat, l'office statistique européen.
+
+  Divisé par 365 jours, cela donne 986 millions d'euros par jour, soit un milliard en arrondissant.
+
+  Ce chiffre ne compte que les marchandises, pas les services. Il concerne l'Union européenne, pas tous les pays d'Europe.
+sources:
+  - titre: Les échanges de biens avec la Chine en 2025 (en anglais)
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260410-2
+    type: primaire
+    publieLe: 2026-04-10
+    consulteLe: 2026-12-25
+  - titre: Le déficit de l'Union européenne avec la Chine bondit en 2025 (en anglais)
+    editeur: Courthouse News Service
+    url: https://www.courthousenews.com/eu-china-deficit-jumps-18-in-2025-as-us-tariffs-divert-trade-to-europe/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

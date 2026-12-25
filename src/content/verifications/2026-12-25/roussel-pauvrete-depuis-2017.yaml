@@ -5,11 +5,11 @@ interview: 2026-09-12-fete-de-l-humanite-roussel
 sujet: Nombre de personnes pauvres depuis 2017
 citation: 10 millions de nos compatriotes aujourd'hui vivent sous le seuil de pauvreté. C'est 1,2 million de plus qu'en 2017.
 pageCitation: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
-verdict: plutot_vrai
+verdict: vrai
 secondAvis:
   verdict: plutot_vrai
   remarque: "L'Insee compte 9,8 millions de personnes sous le seuil de pauvreté en 2024, contre 8,57 millions en 2017 : la hausse est bien de 1,2 million. Le chiffre de 10 millions est un arrondi, pour la France métropolitaine et les logements ordinaires."
-resume: C'est juste, en arrondissant. L'Insee compte 9,8 millions de personnes sous le seuil de pauvreté en 2024, contre 8,6 millions en 2017. La hausse est bien de 1,2 million.
+resume: C'est exact, en arrondissant. L'Insee compte 9,8 millions de personnes sous le seuil de pauvreté en 2024, contre 8,6 millions en 2017. La hausse est bien de 1,2 million.
 chiffres:
   - valeur: 9,8 millions
     libelle: de personnes sous le seuil de pauvreté en 2024, en France métropolitaine (Insee)

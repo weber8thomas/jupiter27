@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-09-02-le-figaro-retailleau
+sujet: Référendum d'initiative partagée
+citation: "alléger les contraintes nécessaires à l'organisation d'un référendum d'initiative partagée : plutôt que 5 millions de signatures, il en faudrait moitié moins."
+pageCitation: https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'article 11 de la Constitution exige le soutien d'un dixième des électeurs inscrits, soit environ 4,8 millions de personnes, ce qui s'arrondit à 5 millions. Il faut aussi le soutien d'un cinquième des parlementaires.
+resume: Le chiffre actuel est exact. Il faut le soutien d'un électeur inscrit sur dix. En février 2026, il y avait 50,2 millions d'inscrits, donc il faut environ 5 millions de signatures.
+chiffres:
+  - valeur: 5 millions
+    libelle: de signatures environ, soit un dixième des électeurs inscrits (notre calcul)
+  - valeur: 50,2 millions
+    libelle: d'électeurs inscrits au 11 février 2026 (Insee)
+explication: |-
+  L'article 11 de la Constitution prévoit ce référendum. Il faut d'abord l'initiative d'un cinquième des parlementaires, puis le soutien d'un dixième des électeurs inscrits sur les listes électorales.
+
+  Le nombre de signatures suit donc le nombre d'inscrits. Des articles plus anciens parlent de 4,5 millions, car il y avait moins d'inscrits.
+
+  Avoir les signatures ne suffit pas toujours. Le référendum a lieu seulement si le Parlement n'a pas examiné le texte dans le délai prévu.
+sources:
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Inscrits sur les listes électorales
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2389209
+    type: primaire
+    publieLe: 2026-03-11
+    consulteLe: 2026-12-25
+  - titre: Comment fonctionne le référendum d'initiative partagée ?
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/comment-fonctionne-le-referendum-d-initiative-partagee-242518
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

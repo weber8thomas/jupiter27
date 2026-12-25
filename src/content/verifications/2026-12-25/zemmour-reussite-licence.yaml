@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-11-26
+  ou: Message sur Telegram
+sujet: Réussite en licence en trois ans
+citation: les deux tiers n'obtiennent pas leur licence en trois ans
+pageCitation: https://t.me/s/EricZemmourOfficiel/8144
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Parmi les bacheliers 2021 inscrits en licence, 31,3 % ont eu leur diplôme en trois ans, selon le ministère : plus des deux tiers ne l'ont donc pas obtenu dans ce délai. En comptant une année de plus, la réussite monte à 42,4 %."
+resume: C'est exact. 31,3 % des bacheliers de 2021 entrés en licence ont eu leur diplôme en trois ans. Plus des deux tiers ne l'ont donc pas eu dans ce délai. En comptant une quatrième année, 42,4 % l'obtiennent.
+chiffres:
+  - valeur: 68,7 %
+    libelle: n'ont pas eu leur licence en trois ans, notre calcul (ministère de l'Enseignement supérieur)
+  - valeur: 31,3 %
+    libelle: l'ont eue en trois ans (ministère de l'Enseignement supérieur)
+  - valeur: 42,4 %
+    libelle: l'ont eue en trois ou quatre ans (ministère de l'Enseignement supérieur)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 26 novembre 2026. Il parle des étudiants à l'université.
+
+  Le ministère a suivi les bacheliers de 2021 entrés en première année de licence. Parmi eux, 31,3 % ont eu leur diplôme en trois ans. Donc 68,7 % ne l'ont pas eu dans ce délai, selon notre calcul. C'est un peu plus que les deux tiers.
+
+  Avec une année de plus, 42,4 % obtiennent leur licence. Les résultats changent selon le bac : 35,0 % des bacheliers généraux réussissent en trois ans. Ne pas avoir sa licence en trois ans ne veut pas toujours dire un échec, car certains étudiants changent de formation.
+sources:
+  - titre: "Parcours et réussite en licence : les résultats de la session 2025"
+    editeur: Ministère de l'Enseignement supérieur
+    url: https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-11/NF%20SIES%202026-31%20Parcours%20et%20r%C3%A9ussite%20en%20licence.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La réussite en licence augmente légèrement en 2025, mais reste inférieure à 2022
+    editeur: L'Étudiant
+    url: https://www.letudiant.fr/etudes/fac/la-reussite-en-licence-augmente-legerement-en-2025-mais-reste-inferieure-a-2022.html
+    type: presse
+    publieLe: 2026-11-26
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

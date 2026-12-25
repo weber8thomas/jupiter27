@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-12-03-france-2-roussel
+sujet: Vote du RN sur le point d'indice
+citation: Ils votent contre le dégel du point d'indice des fonctionnaires.
+pageCitation: https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Nous n’avons pas trouvé de vote public où le groupe RN s’oppose en bloc à ce dégel. En juillet 2022, sur une hausse de 10 % demandée par la gauche, 43 députés RN se sont abstenus, 6 ont voté contre et aucun pour. Les votes à main levée ne sont pas détaillés.
+resume: "Le seul vote direct que nous avons trouvé date de juillet 2022 : 43 députés RN se sont abstenus et 6 ont voté contre. En 2026, le RN a rejeté une taxe présentée comme un moyen de financer ce dégel."
+chiffres:
+  - valeur: 43 et 6
+    libelle: abstentions et votes contre des députés RN sur une hausse de 10 % du point, le 25 juillet 2022 (Assemblée nationale)
+  - valeur: 4,92 euros
+    libelle: valeur brute du point d'indice par mois, inchangée depuis juillet 2023 (NosParlementaires)
+explication: |-
+  Le point d'indice sert à calculer la paie des fonctionnaires. Sa valeur est fixée par le gouvernement, par décret. Les députés votent donc rarement sur ce sujet.
+
+  Le seul vote direct des députés que nous avons trouvé date du 25 juillet 2022. Un amendement proposait une hausse de 10 %. Au Rassemblement national, 43 députés se sont abstenus et 6 ont voté contre.
+
+  Le 16 octobre 2026, 37 députés RN ont voté contre une taxe sur les patrimoines de plus de 100 millions d'euros. Ses auteurs disaient qu'elle permettrait de relever le point de 10 %. Le vote portait sur la taxe, pas sur le point.
+sources:
+  - titre: Scrutin public n° 149 sur l'amendement n° 282 au budget rectificatif 2022
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/scrutins/149
+    type: primaire
+    publieLe: 2022-07-25
+    consulteLe: 2026-12-25
+  - titre: "Vote n° 149 : revaloriser de 10 % le point d'indice"
+    editeur: Datan
+    url: https://datan.fr/votes/legislature-16/vote_149
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Point d'indice gelé en 2027 : ce que le Parlement a voté"
+    editeur: NosParlementaires
+    url: https://nosparlementaires.fr/actualites/fonction-publique-point-indice-carence-ce-que-le-parlement-vote
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Scrutin public n° 8859 sur l'amendement n° 2566 au projet de loi de finances pour 2027
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/8859
+    type: primaire
+    publieLe: 2026-10-16
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

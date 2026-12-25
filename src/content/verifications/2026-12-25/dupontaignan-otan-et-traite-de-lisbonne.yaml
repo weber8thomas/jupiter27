@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+prononce:
+  le: 2026-09-19
+  ou: Discours à Yerres
+sujet: Commandement de l'OTAN et traité de Lisbonne
+citation: Sortir à nouveau du commandement intégré de l’OTAN ? Le traité de Lisbonne l’interdit.
+pageCitation: https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: Le traité de Lisbonne n'oblige aucun pays à rester dans le commandement intégré de l'OTAN. Son article 42 dit seulement que l'Union respecte les engagements des États membres de l'Alliance. La France a quitté ce commandement en 1966 et y est revenue en 2009, par décision nationale.
+resume: Le traité de Lisbonne ne l'interdit pas. Son article sur la défense ne parle pas du commandement intégré. Il respecte les choix de chaque État, qu'il soit ou non membre de l'OTAN.
+chiffres:
+  - valeur: Article 42
+    libelle: "du traité sur l'Union européenne : la politique de défense de chaque État garde son caractère propre"
+  - valeur: "2009"
+    libelle: année où la France est revenue dans le commandement intégré, par sa propre décision
+explication: |-
+  Le commandement intégré est l'organisation militaire commune de l'OTAN. La France l'a quitté en 1966, tout en restant dans l'Alliance. Elle y est revenue en 2009, sur décision du président Nicolas Sarkozy.
+
+  L'article 42 du traité sur l'Union européenne traite de la défense. Il dit que l'Union respecte les obligations des États membres de l'OTAN. Il dit aussi que l'OTAN reste le fondement de la défense collective pour les États qui en sont membres. Il ne demande pas d'en être membre, ni de participer à son commandement.
+
+  Le traité de Lisbonne a été signé en 2007. À cette date, la France était hors du commandement intégré. L'Irlande, un pays neutre, est elle aussi liée par ce traité.
+sources:
+  - titre: Traités consolidés après le traité de Lisbonne, rapport d'information n° 439
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/13/pdf/rap-info/i0439.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Déclaration sur le retour de la France dans le commandement intégré de l'OTAN, 11 mars 2009
+    editeur: Présidence de la République
+    url: https://www.elysee.fr/nicolas-sarkozy/2009/03/11/declaration-de-m-nicolas-sarkozy-president-de-la-republique-sur-le-retour-de-la-france-dans-le-commandement-integre-de-lotan-et-la-defense-europeenne-a-paris-le-11-mars-2009
+    type: primaire
+    publieLe: 2009-03-11
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

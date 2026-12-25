@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+prononce:
+  le: 2026-11-16
+  ou: Tribune dans Le Figaro
+sujet: Pensions et niveau de vie des retraités
+citation: leur pension nette moyenne est inférieure d’environ 1 000 euros au revenu d’activité net moyen. Et, selon les données de l’Insee publiées en juillet 2026, leur niveau de vie médian, intégrant tous les revenus du ménage, les impôts et sa composition, est inférieur d’environ 10 % à celui des personnes en emploi.
+pageCitation: https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "L'Insee donne un niveau de vie médian de 26 830 euros par an pour les retraités et 29 860 pour les personnes en emploi en 2024, soit 10 % de moins. La pension nette moyenne était de 1 692 euros par mois en 2023, soit 64,5 % du revenu net d'activité : l'écart est d'environ 930 euros, réversion comprise."
+resume: Les deux écarts sont exacts. La pension nette moyenne est inférieure d'environ 930 euros par mois au revenu d'activité moyen en 2023. Le niveau de vie médian des retraités est inférieur de 10 % à celui des personnes en emploi.
+chiffres:
+  - valeur: 1 692 €
+    libelle: pension nette moyenne par mois en 2023, réversion comprise (COR)
+  - valeur: 930 €
+    libelle: d'écart environ avec le revenu net moyen d'activité en 2023 (notre calcul, données COR)
+  - valeur: 26 830 €
+    libelle: niveau de vie médian annuel des retraités en 2024 (Insee)
+  - valeur: 29 860 €
+    libelle: niveau de vie médian annuel des personnes en emploi en 2024 (Insee)
+explication: |-
+  En 2023, la pension nette moyenne était de 1 692 euros par mois, en comptant les pensions de réversion. Elle représentait 64,5 % du revenu net moyen d'activité, selon le Conseil d'orientation des retraites (COR). L'écart est donc d'environ 930 euros. Il est plus grand si l'on ne compte pas la réversion.
+
+  Le niveau de vie tient compte de tous les revenus et de la taille du ménage. En 2024, la médiane est de 26 830 euros par an pour les retraités et de 29 860 euros pour les personnes en emploi. L'écart est de 10 %.
+
+  Le niveau de vie médian des retraités dépasse en revanche légèrement celui de l'ensemble de la population, qui comprend les enfants et les chômeurs.
+sources:
+  - titre: Rapport annuel de juin 2026, partie 3, chapitre 2
+    editeur: COR
+    url: https://www.cor-retraites.fr/sites/default/files/2026-06/RA_Part3_Chap2.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Niveau de vie et pauvreté en 2024, Insee Première n° 2117
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9019316
+    type: primaire
+    publieLe: 2026-07-09
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

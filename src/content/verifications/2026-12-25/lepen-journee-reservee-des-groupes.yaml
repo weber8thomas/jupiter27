@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+sujet: Journée réservée aux groupes à l'Assemblée
+citation: "Les niches, par exemple, sont une très bonne idée : chaque groupe dispose une fois par an d'une journée entière pour défendre ses propositions de loi."
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "À l'Assemblée, dix groupes sur onze ont une journée réservée par session. La Constitution prévoit ces journées pour les groupes d'opposition et minoritaires : le groupe Ensemble pour la République, principal soutien du gouvernement, n'en a pas."
+resume: "C'est la règle pour dix des onze groupes : une journée par session pour chaque groupe d'opposition ou minoritaire. Seul le groupe Ensemble pour la République, principal soutien du gouvernement, n'en a pas."
+chiffres:
+  - valeur: 10 sur 11
+    libelle: groupes de l'Assemblée qui ont une journée réservée (LCP)
+  - valeur: 8 octobre 2026
+    libelle: la journée réservée au groupe du Rassemblement national (Assemblée nationale)
+explication: |-
+  La Constitution réserve un jour de séance par mois aux groupes d'opposition et aux groupes minoritaires. Pendant cette journée, appelée « niche parlementaire », un groupe choisit les textes examinés.
+
+  La règle ne vise donc que ces groupes. Ils sont dix sur onze à l'Assemblée : tous, sauf Ensemble pour la République, le principal soutien du gouvernement. Depuis 2022, chacun a une journée par session, qui dure d'habitude d'octobre à juin.
+
+  Avant, le premier groupe d'opposition en avait davantage : cinq par session entre 2012 et 2017, puis trois entre 2017 et 2022.
+sources:
+  - titre: "Journée réservée du groupe RN : examen de plusieurs propositions de loi et de résolution"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/journee-reservee-du-groupe-rn-examen-de-plusieurs-propositions-de-loi-et-de-resolution2
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Niches parlementaires à l'Assemblée nationale : l'autre enjeu à venir"
+    editeur: Le Club des Juristes
+    url: https://www.leclubdesjuristes.com/politique/niches-parlementaires-a-lassemblee-nationale-lautre-enjeu-a-venir-8820/
+    type: presse
+    publieLe: 2025-01-17
+    consulteLe: 2026-12-25
+  - titre: "Présidentielle 2027 : pourquoi à la rentrée l'Assemblée va vivre chaque semaine au rythme des « niches parlementaires »"
+    editeur: LCP
+    url: https://lcp.fr/actualites/presidentielle-2027-pourquoi-a-la-rentree-l-assemblee-va-vivre-chaque-semaine-au-rythme
+    type: presse
+    publieLe: 2026-07-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

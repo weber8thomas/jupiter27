@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-10-23-le-point-lisnard
+sujet: Emprunts de l'État en 2026 et 2027
+citation: L’État empruntera 340 milliards d’euros l’année prochaine, après avoir dû emprunter 310 milliards cette année, dont une partie pour combler un déficit de plus de 150 milliards.
+pageCitation: https://www.unenouvelleenergie.fr/quand-macron-a-parle-pas-un-casseur-na-tremble/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: L'Agence France Trésor prévoit bien 340 milliards d'euros d'emprunts en 2027, après environ 310 milliards en 2026. Le déficit de plus de 150 milliards correspond au budget de l'État prévu pour 2027 (156,4 milliards). Pour 2026, il est estimé à 137,2 milliards.
+resume: "Les montants empruntés sont exacts : 310 milliards d'euros en 2026 et 340 milliards prévus en 2027. Le déficit de l'État dépasse 150 milliards dans le budget 2027, mais il est estimé à 137 milliards pour 2026."
+chiffres:
+  - valeur: 310 milliards
+    libelle: d'euros empruntés par l'État à moyen et long terme en 2026 (Agence France Trésor, citée par MoneyVox)
+  - valeur: 340 milliards
+    libelle: d'euros prévus en 2027 (Agence France Trésor, citée par MoneyVox)
+  - valeur: 137,2 milliards
+    libelle: d'euros de déficit de l'État prévu en 2026 (Assemblée nationale, octobre 2026)
+  - valeur: 156,4 milliards
+    libelle: d'euros de déficit de l'État prévu en 2027 (Assemblée nationale, octobre 2026)
+explication: |-
+  L'Agence France Trésor emprunte pour l'État. Elle prévoit 340 milliards d'euros d'emprunts à moyen et long terme en 2027, après 310 milliards en 2026. Ce sont les chiffres cités.
+
+  Le déficit ne représente qu'une partie de ces emprunts. L'autre partie sert surtout à rembourser d'anciennes dettes : 189 milliards d'euros en 2027.
+
+  Le déficit de l'État est estimé à 137,2 milliards d'euros en 2026 et à 156,4 milliards en 2027. Le seuil de 150 milliards est donc dépassé en 2027, pas en 2026. Il l'est aussi si l'on ajoute les autres administrations : le déficit public total était de 152,5 milliards en 2025.
+sources:
+  - titre: Rapport n° 3291 sur le projet de loi de finances pour 2027, tome I
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tI.pdf
+    type: primaire
+    publieLe: 2026-10-10
+    consulteLe: 2026-12-25
+  - titre: "Dette : la France devrait emprunter 340 milliards d'euros en 2027, un nouveau record"
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/votre-argent/actualites/111852/dette-la-france-devrait-emprunter-340-milliards-euros-en-2027-un-nouveau-record
+    type: presse
+    publieLe: 2026-12-22
+    consulteLe: 2026-12-25
+  - titre: Le compte des administrations publiques en 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8956575
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

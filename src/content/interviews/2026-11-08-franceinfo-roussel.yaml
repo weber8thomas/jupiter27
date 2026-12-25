@@ -22,6 +22,13 @@ extraits:
       - mots: qui a été supprimée à la fin des années 80
         texte: L'indexation automatique des salaires a pris fin en 1983. Depuis 1958, la loi interdisait déjà ces clauses, sauf pour le salaire minimum.
         verification: 2026-12-25/roussel-echelle-mobile-des-salaires
+  - sujet: Salaires et emplois
+    passage: aujourd’hui, les salaires n’augmentent pas et les destructions d’emplois se poursuivent. Des entreprises qui ferment, qui font des plans de suppression d’emploi, il y en a tous les jours.
+    page: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/revalorisation-du-smic-fabien-roussel-souhaite-l-augmentation-generalisee-des-salaires_8273774.html
+    notes:
+      - mots: les salaires n’augmentent pas et les destructions d’emplois se poursuivent
+        texte: Le privé a perdu 69 800 emplois en un an. Le salaire de base y a augmenté de 1,9 %, soit une baisse de 1,1 % une fois la hausse des prix retirée.
+        verification: 2026-12-25/roussel-salaires-et-emplois
 statut: relu
 relecture:
   par: agents IA

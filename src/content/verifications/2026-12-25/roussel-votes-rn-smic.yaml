@@ -1,0 +1,60 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-12-03-france-2-roussel
+sujet: Vote du RN sur la hausse du Smic
+citation: Ils votent contre la hausse du SMIC que nous avons proposée.
+pageCitation: https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le 20 juillet 2022, 69 députés RN ont voté contre un Smic à 1 500 euros net, et aucun pour. Fabien Roussel et les communistes avaient déposé un amendement au même contenu. En novembre 2026, 25 députés RN ont aussi voté contre un Smic à 1 700 euros net, proposé par les écologistes.
+resume: C'est exact. Le 20 juillet 2022, 69 députés RN ont voté contre un Smic à 1 500 euros net, demandé notamment par Fabien Roussel et les communistes. En novembre 2026, 25 ont voté contre un Smic à 1 700 euros net.
+chiffres:
+  - valeur: 69 contre
+    libelle: votes des députés RN sur le Smic à 1 500 euros net, le 20 juillet 2022 (Assemblée nationale)
+  - valeur: 25 contre
+    libelle: votes des députés RN sur le Smic à 1 700 euros net, le 16 novembre 2026 (Assemblée nationale)
+explication: |-
+  Le 20 juillet 2022, plusieurs groupes de gauche ont proposé le même amendement : porter le Smic à 1 923 euros brut, soit 1 500 euros net par mois. L'un de ces textes venait du groupe communiste et portait la signature de Fabien Roussel. Un seul vote a eu lieu pour tous ces amendements identiques. Ils ont été rejetés par 255 voix contre 121. Au Rassemblement national, 69 députés ont voté contre et un s'est abstenu.
+
+  Un vote plus récent va dans le même sens. Le 16 novembre 2026, un amendement proposait un Smic à 1 700 euros net par mois. Il a été rejeté par 63 voix contre 26. Les 25 députés du Rassemblement national présents au vote ont tous voté contre. Cet amendement-là venait du groupe écologiste, pas des communistes.
+sources:
+  - titre: Scrutin public n° 9901 sur l'amendement n° 15 à la proposition de loi sur l'épargne salariale
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/9901
+    type: primaire
+    publieLe: 2026-11-16
+    consulteLe: 2026-12-25
+  - titre: "Amendement n° 15 : porter le Smic à 1 700 euros net"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/amendements/3468/AN/15
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Vote n° 9901 sur l'amendement n° 15
+    editeur: Datan
+    url: https://datan.fr/votes/legislature-17/vote_9901
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Scrutin public n° 44 sur l'amendement n° 94 et les amendements identiques au projet de loi pouvoir d'achat
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/scrutins/44
+    type: primaire
+    publieLe: 2022-07-20
+    consulteLe: 2026-12-25
+  - titre: "Amendement n° 608 de M. Dharréville, cosigné par M. Roussel : porter le Smic à 1 923 euros brut"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/amendements/0144/AN/608
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Compte rendu de la première séance du mercredi 20 juillet 2022
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-extraordinaire-de-2021-2022/premiere-seance-du-mercredi-20-juillet-2022
+    type: primaire
+    publieLe: 2022-07-20
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

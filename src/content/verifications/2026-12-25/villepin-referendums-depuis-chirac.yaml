@@ -1,0 +1,37 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: Référendums depuis Jacques Chirac
+citation: depuis Jacques Chirac, il n’y a quasiment pas eu de référendum
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le dernier référendum national date du 29 mai 2005, sous Jacques Chirac, sur la Constitution européenne. Nous n'en avons trouvé aucun organisé depuis à l'échelle du pays.
+resume: C'est exact. Le dernier référendum national date du 29 mai 2005, sous Jacques Chirac. Aucun président n'en a organisé depuis. Seules des consultations locales ont eu lieu, comme en Nouvelle-Calédonie.
+chiffres:
+  - valeur: "0"
+    libelle: référendum national depuis celui du 29 mai 2005
+explication: |-
+  Le 29 mai 2005, les Français ont voté sur le traité établissant une Constitution pour l'Europe. Le non l'a emporté avec 54,67 % des voix. Jacques Chirac était alors président.
+
+  Depuis cette date, aucun président n'a organisé de référendum national. Des votes locaux ont eu lieu : trois en Nouvelle-Calédonie sur l'indépendance, et un sur l'aéroport de Notre-Dame-des-Landes.
+sources:
+  - titre: Rapport n° 3524 sur la proposition de loi constitutionnelle relative à la révision de la Constitution
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3524.raw
+    type: primaire
+    publieLe: 2026-11-25
+    consulteLe: 2026-12-25
+  - titre: 20 ans après, la plaie encore vive du référendum sur la Constitution européenne
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/20-ans-apres-la-plaie-encore-vive-du-referendum-sur-la-constitution-europeenne
+    type: presse
+    publieLe: 2025-05-29
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: Arme nucléaire et siège à l'ONU
+citation: nous sommes le seul pays doté de l’arme nucléaire au sein de l’Union européenne et le seul à disposer d’un siège de membre permanent du Conseil de sécurité
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Depuis la sortie du Royaume-Uni, la France est le seul pays de l'Union européenne à posséder l'arme nucléaire. Elle est aussi le seul de ses membres à avoir un siège permanent au Conseil de sécurité de l'ONU.
+resume: C'est exact. Depuis le départ du Royaume-Uni en 2020, la France est le seul pays de l'Union européenne qui possède l'arme nucléaire. C'est aussi le seul membre permanent du Conseil de sécurité de l'ONU.
+chiffres:
+  - valeur: 1 sur 27
+    libelle: "pays de l'Union européenne doté de l'arme nucléaire : la France"
+  - valeur: 1 sur 5
+    libelle: "membre permanent du Conseil de sécurité qui appartient à l'Union européenne : la France"
+explication: |-
+  Neuf pays possèdent l'arme nucléaire dans le monde. En Europe, ce sont la France, le Royaume-Uni et la Russie. Le Royaume-Uni a quitté l'Union européenne en 2020. La France y est donc le seul pays doté.
+
+  Le Conseil de sécurité de l'ONU compte cinq membres permanents : la Chine, les États-Unis, la France, le Royaume-Uni et la Russie. Un seul appartient à l'Union européenne, la France.
+
+  D'autres pays européens accueillent des armes nucléaires sur leur sol dans le cadre de l'Otan, mais ils ne les possèdent pas.
+sources:
+  - titre: "Onzième conférence d'examen du traité sur la non-prolifération des armes nucléaires : intervention de la France"
+    editeur: Ministère de l'Europe et des Affaires étrangères
+    url: https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/onzieme-conference-d-examen-du-traite-sur-la-non-proliferation-des-armes-nucleaires-intervention-de
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Défense : quels pays européens possèdent l'arme nucléaire ?"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/l-ue-dans-le-monde/defense-quels-pays-europeens-possedent-l-arme-nucleaire/
+    type: presse
+    publieLe: 2026-03-04
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

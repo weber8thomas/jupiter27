@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+prononce:
+  le: 2026-11-16
+  ou: Débat des Restos du cœur
+sujet: Inégalités à l'école en Europe
+citation: On a l'école la plus inégalitaire d'Europe
+pageCitation: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos
+verdict: faux
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Dans l'enquête Pisa 2025, la France est parmi les pays de l'OCDE où l'origine sociale pèse le plus : 100 points d'écart en sciences, contre 85 en moyenne. Elle n'est pas la première d'Europe : l'écart atteint 122 points en Roumanie."
+resume: L'école française est parmi les plus inégalitaires des pays riches, mais pas la première en Europe. En sciences, l'écart entre élèves favorisés et défavorisés est plus grand dans au moins six autres pays de l'Union européenne.
+chiffres:
+  - valeur: 100 points
+    libelle: écart en sciences entre élèves très favorisés et très défavorisés en France, en 2025 (enquête Pisa)
+  - valeur: 130 points
+    libelle: le même écart au Luxembourg
+  - valeur: 85 points
+    libelle: en moyenne dans les pays de l'OCDE
+explication: |-
+  L'enquête internationale Pisa teste les élèves de 15 ans. Elle compare les résultats du quart le plus favorisé et du quart le moins favorisé. En 2025, l'écart en sciences est de 100 points en France, contre 85 en moyenne dans l'OCDE, un groupe de pays surtout riches.
+
+  Le ministère de l'Éducation classe donc la France parmi les pays où cette différence est la plus marquée. Mais son graphique montre des écarts plus grands en Hongrie, aux Pays-Bas, en Slovaquie, en Allemagne et au Luxembourg. Il ne compte que les pays de l'OCDE. En Roumanie, qui n'en fait pas partie, l'écart est de 122 points.
+
+  L'écart français dépasse aussi la moyenne en maths (95 points contre 83) et en lecture (91 contre 77). Nous n'avons pas trouvé de classement récent qui place la France au premier rang des pays européens.
+sources:
+  - titre: "Pisa 2025 : en culture scientifique, Note d'information n° 26.39"
+    editeur: Ministère de l'Éducation nationale (Depp)
+    url: https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-39pisa-sciencespdf-520225.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Pisa 2025 : mathématiques et compréhension de l'écrit, Note d'information n° 26.40"
+    editeur: Ministère de l'Éducation nationale (Depp)
+    url: https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-40pisa-mathspdf-520231.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "PISA 2025 : un signal d'alarme que le Luxembourg ne peut ignorer"
+    editeur: Merkur
+    url: https://merkur.lu/the-economy/pisa-2025-un-signal-dalarme-que-le-luxembourg-ne-peut-ignorer
+    type: presse
+    publieLe: 2026-10-19
+    consulteLe: 2026-12-25
+  - titre: "Rezultate PISA 2025 : diferența dintre elevii avantajați și cei dezavantajați este de 122 de puncte în România (en roumain)"
+    editeur: Edupedu.ro
+    url: https://www.edupedu.ro/rezultate-pisa-2025-diferenta-dintre-elevii-avantajati-si-cei-dezavantajati-este-de-122-de-puncte-echivalentul-a-sase-ani-de-scoala/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

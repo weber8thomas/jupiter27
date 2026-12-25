@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-02
+  ou: Message sur Telegram
+sujet: Dépendance numérique de l'Europe
+citation: Plus de 80 % du numérique utilisé en Europe vient de pays tiers.
+pageCitation: https://t.me/s/EricZemmourOfficiel/8178
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Il reprend un chiffre de la Commission européenne, tiré du rapport Draghi : l'Union dépend de fournisseurs extérieurs pour plus de 80 % de ses produits, services, infrastructures et brevets numériques. C'est un ordre de grandeur."
+resume: L'ordre de grandeur est exact. Il vient de la Commission européenne. Selon elle, l'Union dépend de pays extérieurs pour plus de 80 % de ses produits, services et infrastructures numériques.
+chiffres:
+  - valeur: Plus de 80 %
+    libelle: des produits, services et infrastructures numériques clés dépendent de pays hors de l'Union européenne (Commission européenne)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 2 décembre 2026. Les « pays tiers » sont les pays hors de l'Union européenne.
+
+  La Commission européenne écrit que l'Union dépend de pays extérieurs pour plus de 80 % de ses produits, services, infrastructures et brevets numériques clés. L'AFP a relevé le même chiffre dans un autre document de la Commission, qui parle des produits, services et infrastructures numériques, sans le mot « clés ».
+
+  La phrase reprend donc le chiffre de la Commission. C'est un ordre de grandeur, car la page ne détaille pas le calcul.
+sources:
+  - titre: Strengthening Europe's tech sovereignty
+    editeur: Commission européenne
+    url: https://digital-strategy.ec.europa.eu/en/policies/eu-tech-sovereignty
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "IA, Cloud, composants : l'Europe veut défendre sa souveraineté technologique"
+    editeur: Le Petit Journal, avec l'AFP
+    url: https://lepetitjournal.com/expat-politique/actualites/ia-cloud-composants-leurope-veut-defendre-sa-souverainete-technologique-445019
+    type: presse
+    publieLe: 2026-06-02
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

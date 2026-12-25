@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-08-27-afp-philippe
+sujet: Politique de l'offre depuis 2014
+citation: indispensable de renouer avec une vraie politique de l'offre, mise en place par François Hollande et accélérée quand […] était Premier ministre avec Emmanuel Macron
+pageCitation: https://lcp.fr/actualites/chomage-edouard-philippe-veut-abaisser-la-duree-d-indemnisation-a-douze-mois-maximum
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Sous François Hollande, le crédit d'impôt CICE puis le pacte de responsabilité ont allégé les charges des entreprises. Le gouvernement Philippe a poursuivi : impôt sur les sociétés ramené par étapes de 33,3 à 25 %, et CICE transformé en baisse durable de cotisations en 2019."
+resume: François Hollande a bien défendu une politique de l'offre en janvier 2014, avec des baisses de charges pour les entreprises. Le gouvernement d'Édouard Philippe a ensuite prévu une baisse de l'impôt sur les sociétés à 25 %.
+chiffres:
+  - valeur: 30 milliards
+    libelle: d'euros de cotisations familiales que François Hollande voulait supprimer pour les entreprises d'ici 2017 (Élysée)
+  - valeur: 25 %
+    libelle: taux de l'impôt sur les sociétés prévu pour 2022 par le budget 2018 (CMS Francis Lefebvre)
+explication: |-
+  Une politique de l'offre cherche à aider les entreprises à produire, par exemple en baissant leurs charges. Le 14 janvier 2014, François Hollande a déclaré : « C'est donc sur l'offre qu'il faut agir. » Il citait le CICE, un crédit d'impôt pour les entreprises, et annonçait la fin des cotisations familiales pour elles d'ici 2017.
+
+  Le gouvernement d'Édouard Philippe a poursuivi dans ce sens. Son premier budget prévoyait de ramener peu à peu l'impôt sur les sociétés à 25 % en 2022. Le CICE a été remplacé en 2019 par une baisse durable de cotisations.
+
+  Notre vérification porte sur les dates et les mesures. Elle ne dit pas si cette politique a eu de bons résultats. Le mot « accélérée » est son appréciation.
+sources:
+  - titre: Déclaration de M. François Hollande sur la feuille de route du gouvernement pour 2014
+    editeur: Élysée
+    url: https://www.elysee.fr/francois-hollande/2014/01/14/declaration-de-m-francois-hollande-president-de-la-republique-en-introduction-a-sa-conference-de-presse-sur-la-feuille-de-route-du-gouvernement-pour-2014-a-paris-le-14-janvier-2014
+    type: primaire
+    publieLe: 2014-01-14
+    consulteLe: 2026-12-25
+  - titre: Conférence de presse du Président Hollande
+    editeur: La finance pour tous
+    url: https://www.lafinancepourtous.com/2014/01/15/conference-de-presse-du-president-hollande/
+    type: presse
+    publieLe: 2014-01-15
+    consulteLe: 2026-12-25
+  - titre: Diminution du taux de l'impôt sur les sociétés et transformation du CICE en allègement de charges patronales
+    editeur: CMS Francis Lefebvre
+    url: https://cms.law/fr/fra/a-la-une/diminution-du-taux-de-l-rsquo-impot-sur-les-societes-et-transformation-du-cice-en-allegement-de-charges-patronales
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

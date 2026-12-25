@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-09-12-le-jdd-retailleau
+sujet: Pouvoir du Parlement sur le budget
+citation: "sous la Ve République, il n'y a pas de contre-budget au Parlement : l'article 40 de la Constitution nous impose un cadre extrêmement contraint."
+pageCitation: https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: L'article 40 interdit bien aux parlementaires de créer une dépense ou de baisser les recettes sans compensation. Ils peuvent toutefois proposer des économies et des recettes nouvelles, et modifier largement le budget par amendements.
+resume: C'est exact. Seul le gouvernement peut présenter un budget. L'article 40 interdit aux parlementaires de proposer une nouvelle dépense publique ou une baisse des ressources publiques.
+chiffres:
+  - valeur: Article 40
+    libelle: "de la Constitution : il rend irrecevables les textes de parlementaires qui créent une charge ou réduisent les ressources publiques"
+explication: |-
+  L'article 40 vise les propositions de loi et les amendements des députés et des sénateurs. Un amendement est une modification proposée à un texte. Il est refusé s'il crée ou augmente une dépense publique, ou s'il réduit les ressources publiques.
+
+  Lors d'un débat au Sénat en 2023, le rapporteur a parlé du « monopole du Gouvernement sur l'initiative des lois de finances », c'est-à-dire des budgets. Les parlementaires peuvent les modifier et les rejeter, mais pas déposer leur propre budget.
+
+  Le cadre laisse une marge. Une baisse de ressources peut être acceptée si une autre recette la compense. C'est ce qu'on appelle un « gage ».
+sources:
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Compte rendu du 31 octobre 2023 : abroger l'article 40 de la Constitution"
+    editeur: Sénat
+    url: https://www.senat.fr/cra/s20231031/s20231031_2.html
+    type: primaire
+    publieLe: 2023-10-31
+    consulteLe: 2026-12-25
+  - titre: "Abrogation de la réforme des retraites : tout comprendre à la bataille autour de l'article 40 de la Constitution"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/institutions/abrogation-de-la-reforme-des-retraites-tout-comprendre-a-la-bataille-autour-de-larticle-40-de-la-constitution
+    type: presse
+    publieLe: 2023-06-05
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

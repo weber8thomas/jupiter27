@@ -29,7 +29,7 @@ const pluriel = b.total > 1 ? 's' : '';
       <div class="border-noir flex h-6 overflow-hidden rounded-full border-2" aria-hidden="true">
         {presents.map((v, i) => <span class:list={[FONDS[v], i > 0 && 'border-noir border-l-2']} style={`flex:${b.compte[v]}`} />)}
       </div>
-      <p class="text-base leading-snug">{presents.map((v) => `${NOMS_VERDICTS[v]} : ${b.compte[v]}`).join(', ')}</p>
+      <p class="text-base leading-snug">{presents.map((v) => `${NOMS_VERDICTS[v]}\u00a0:\u00a0${b.compte[v]}`).join(', ')}</p>
     </div>
   )
 }

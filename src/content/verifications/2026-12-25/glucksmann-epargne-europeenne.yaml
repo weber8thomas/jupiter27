@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-sauvons-l-europe-glucksmann
+sujet: Épargne européenne placée à l'étranger
+citation: les 300 milliards d'euros qui partent chaque année à l'étranger
+pageCitation: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le chiffre vient du rapport d'Enrico Letta remis au Conseil européen en 2024 : environ 300 milliards d'euros d'épargne européenne partent chaque année, surtout vers les États-Unis. La Banque de France donne un ordre de grandeur voisin : 365 milliards d'excédent extérieur de l'UE en 2025."
+resume: C'est l'estimation reprise par les rapports officiels. Environ 300 milliards d'euros d'épargne européenne sont placés chaque année hors de l'Union, surtout aux États-Unis. C'est un ordre de grandeur, pas un compte exact.
+chiffres:
+  - valeur: 300 milliards d'euros
+    libelle: d'épargne européenne placés chaque année à l'étranger (Assemblée nationale, estimation)
+  - valeur: 20 %
+    libelle: de l'épargne financière des ménages européens est placée à l'étranger (Assemblée nationale)
+explication: |-
+  Un rapport de l'Assemblée nationale de juillet 2025 donne ce chiffre. Les ménages européens placent environ 20 % de leur épargne financière à l'étranger. Cela représente près de 300 milliards d'euros par an.
+
+  Le même montant figure dans le rapport de l'Italien Enrico Letta, remis aux dirigeants européens en 2024. Un rapport du Sénat le reprend et précise que cet argent va surtout vers des entreprises américaines.
+
+  Il s'agit d'une estimation. Et cet argent n'est pas perdu pour les épargnants : ce sont des placements, qui restent leur propriété.
+sources:
+  - titre: Rapport d'information n° 1691
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/rapports/due/l17b1691_rapport-information.pdf
+    type: primaire
+    publieLe: 2025-07-09
+    consulteLe: 2026-12-25
+  - titre: "Projet de loi de finances pour 2026 : le budget de 2026 et son contexte économique et financier"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l25-139-1/l25-139-1_mono.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Enrico Letta : une opportunité historique à saisir pour l'Europe"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/economie-et-social/enrico-letta-une-opportunite-historique-a-saisir-pour-l-europe/
+    type: presse
+    publieLe: 2025-06-16
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

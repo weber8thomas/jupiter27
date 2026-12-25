@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-12-03-france-2-roussel
+sujet: Vote du RN sur la taxe des hauts patrimoines
+citation: Ils votent contre une taxe supplémentaire sur les patrimoines de plus de 100 millions d'euros.
+pageCitation: https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le 31 octobre 2025, 88 députés RN ont voté contre la « taxe Zucman » sur les patrimoines de plus de 100 millions d’euros, et aucun pour. En février 2025, ils s’étaient abstenus sur un premier texte, alors adopté par l’Assemblée.
+resume: C'est exact pour les votes d'octobre 2025 et d'octobre 2026 à l'Assemblée. En février 2025, les députés RN s'étaient abstenus sur une taxe du même type.
+chiffres:
+  - valeur: 88 contre
+    libelle: votes des députés RN sur cette taxe, le 31 octobre 2025 (Assemblée nationale)
+  - valeur: 37 contre
+    libelle: votes des députés RN sur cette taxe, le 16 octobre 2026 (Assemblée nationale)
+  - valeur: 28 abstentions
+    libelle: des députés RN sur une taxe du même type, le 20 février 2025 (Assemblée nationale)
+explication: |-
+  La mesure est souvent appelée « taxe Zucman ». Elle fixe un impôt minimum de 2 % sur les patrimoines de plus de 100 millions d'euros.
+
+  Le 31 octobre 2025, l'Assemblée l'a rejetée par 228 voix contre 172. Au Rassemblement national, 88 députés ont voté contre. Le 16 octobre 2026, elle a été rejetée par 70 voix contre 35, avec 37 voix du RN contre.
+
+  Le vote du RN n'a pas toujours été le même. Le 20 février 2025, ses 28 députés qui ont pris part au vote s'étaient abstenus sur un texte du même type. L'Assemblée l'avait alors adopté.
+sources:
+  - titre: Scrutin public n° 8859 sur l'amendement n° 2566 au projet de loi de finances pour 2027
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/8859
+    type: primaire
+    publieLe: 2026-10-16
+    consulteLe: 2026-12-25
+  - titre: Scrutin public n° 3300 sur l'amendement n° 2359 au projet de loi de finances pour 2026
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/3300
+    type: primaire
+    publieLe: 2025-10-31
+    consulteLe: 2026-12-25
+  - titre: Scrutin public n° 881 sur l'impôt plancher de 2 % sur le patrimoine des ultra riches
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/881
+    type: primaire
+    publieLe: 2025-02-20
+    consulteLe: 2026-12-25
+  - titre: "Vote n° 8859 : impôt minimum de 2 % au-dessus de 100 millions d'euros"
+    editeur: Datan
+    url: https://datan.fr/votes/legislature-17/vote_8859
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-09-20-sud-radio-dupontaignan
+sujet: Contribution au budget de l'Union européenne
+citation: La France vient de donner 5 milliards de plus à l’Union européenne.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le versement de la France au budget européen était prévu à 28,8 milliards d'euros en 2026, soit 5,7 milliards de plus qu'en 2025. L'ordre de grandeur est bon. Cette hausse tient surtout à la fin du cycle budgétaire européen, et la France reçoit aussi des fonds en retour.
+resume: C'est exact. La contribution de la France au budget de l'Union passe de 23 milliards d'euros en 2025 à 28,4 milliards en 2026. La hausse est de 5,4 milliards.
+chiffres:
+  - valeur: 28,4 milliards
+    libelle: d'euros versés au budget de l'Union prévus pour 2026
+  - valeur: + 5,4 milliards
+    libelle: d'euros entre 2025 et 2026 (notre calcul)
+  - valeur: 30,9 milliards
+    libelle: d'euros prévus pour 2027 dans le projet de budget
+explication: |-
+  Chaque année, le budget de l'État prévoit une somme pour l'Union européenne. Elle était de 23 milliards d'euros en 2025. Elle est de 28,4 milliards en 2026. Une autre source donne 28,8 milliards pour 2026, soit une hausse de 5,8 milliards.
+
+  C'est la somme versée. La France reçoit aussi de l'argent de l'Union, par exemple près de 10 milliards d'euros par an pour l'agriculture.
+sources:
+  - titre: Prélèvement sur recettes au profit de l'Union européenne, projet de loi de finances pour 2027
+    editeur: Sénat
+    url: https://www.senat.fr/fileadmin/cru-1794931274/Europe_et_international/Europe/Notes/Note_d_actualites_PSR-UEplf2027.pdf
+    type: primaire
+    publieLe: 2026-11-19
+    consulteLe: 2026-12-25
+  - titre: "Budget 2027 : la facture européenne continue de gonfler"
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/budget-2027-la-facture-europeenne-continue-de-gonfler
+    type: presse
+    publieLe: 2026-10-15
+    consulteLe: 2026-12-25
+  - titre: "Budget 2027 : qu'est-ce que la contribution française au budget de l'Union européenne ?"
+    editeur: LCP
+    url: https://lcp.fr/actualites/budget-2027-qu-est-ce-que-la-contribution-francaise-au-budget-de-l-union-europeenne-qui
+    type: presse
+    publieLe: 2026-10-13
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

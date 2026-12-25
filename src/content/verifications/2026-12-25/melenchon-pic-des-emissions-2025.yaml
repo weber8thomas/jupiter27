@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-11-06
+  ou: Introduction de son programme, L'Avenir en commun
+sujet: Émissions mondiales et objectif de 1,5 °C
+citation: "En 2017, lorsque sa première version a été proposée aux suffrages des Français, les scientifiques du monde alertaient : pour limiter le réchauffement climatique à 1,5 °C dans le siècle, et ainsi respecter l'objectif de l'accord de Paris, il fallait baisser les émissions mondiales de gaz à effet de serre à compter de 2025."
+pageCitation: https://melenchon2027.fr/programme/livre/introduction
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le Giec dit bien que les émissions mondiales devaient baisser avant 2025 au plus tard pour viser 1,5 °C. Mais cette échéance date de son rapport de 2022. En 2017, des scientifiques demandaient dans la revue Nature une baisse encore plus tôt, dès 2020.
+resume: L'échéance de 2025 vient bien des scientifiques du Giec, mais dans un rapport de 2022. En 2017, un appel soutenu par des scientifiques demandait une baisse encore plus tôt, à partir de 2020.
+chiffres:
+  - valeur: Avant 2025
+    libelle: date limite du pic des émissions mondiales pour rester vers 1,5 °C, selon le Giec en 2022
+  - valeur: Avant 2020
+    libelle: date limite demandée en 2017 par un appel signé par 61 personnes, dont des climatologues
+explication: |-
+  Le Giec est le groupe d'experts du climat des Nations unies. Dans son rapport d'avril 2022, il écrit que les émissions mondiales doivent atteindre leur maximum avant 2025 au plus tard pour limiter le réchauffement à environ 1,5 °C. Elles doivent ensuite baisser de 43 % d'ici à 2030.
+
+  En 2017, une autre date circulait. Un appel publié dans la revue Nature demandait que les émissions atteignent leur maximum avant 2020. L'objectif était de limiter le réchauffement entre 1,5 °C et 2 °C. L'appel avait 61 signataires, dont des climatologues.
+
+  L'alerte existait donc bien en 2017. Mais la date de 2025 correspond au message du Giec de 2022.
+sources:
+  - titre: 'IPCC: "Now or Never" on 1.5°C warming limit'
+    editeur: Organisation météorologique mondiale
+    url: https://wmo.int/media/news/ipcc-now-or-never-15degc-warming-limit
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Mission 2020: A new global strategy to 'rapidly' reduce carbon emissions"
+    editeur: Carbon Brief
+    url: https://www.carbonbrief.org/mission-2020-new-global-strategy-rapidly-reduce-carbon-emissions
+    type: presse
+    publieLe: 2017-06-28
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

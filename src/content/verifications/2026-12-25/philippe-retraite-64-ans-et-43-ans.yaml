@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+prononce:
+  le: 2026-09-29
+  ou: "vidéo « Retraites : ma réforme pour sauver le système », YouTube"
+sujet: Âge et durée de cotisation aujourd'hui
+citation: On va reprendre la réforme de 2023 […] qui plaçait l'âge légal de départ et la retraite à 64 ans au lieu des 62 et 9 mois aujourd'hui et qui plaçait la durée de cotisation à quarante-trois ans au lieu de quarante-deux et demi aujourd'hui.
+pageCitation: https://www.franceinfo.fr/elections/presidentielle/age-de-depart-a-65-ans-45-annuites-de-cotisation-edouard-philippe-candidat-horizons-a-la-presidentielle-devoile-son-projet-de-reforme-des-retraites_8214737.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: La réforme de 2023 menait à 64 ans et 43 ans de cotisation. Depuis sa suspension, votée fin 2025, la génération 1964 peut partir à 62 ans et 9 mois, avec 170 trimestres, soit 42 ans et demi. La montée vers 64 ans est décalée, pas supprimée.
+resume: Les chiffres sont exacts. Une personne née en 1964 peut partir à 62 ans et 9 mois, avec 42 ans et demi de cotisation pour le taux plein. La loi prévoit toujours 64 ans, mais pour les personnes nées à partir de 1969.
+chiffres:
+  - valeur: 62 ans et 9 mois
+    libelle: âge de départ pour les personnes nées entre janvier 1963 et mars 1965 (Service Public)
+  - valeur: 170 trimestres
+    libelle: soit 42 ans et 6 mois, pour la retraite à taux plein de ces mêmes générations (Service Public)
+  - valeur: 64 ans
+    libelle: âge de départ pour les personnes nées à partir de 1969 (Service Public)
+explication: |-
+  La réforme de 2023 relevait peu à peu l'âge de départ jusqu'à 64 ans et la durée de cotisation jusqu'à 43 ans. La loi de financement de la Sécurité sociale pour 2026 a suspendu cette hausse jusqu'en janvier 2028.
+
+  Pour les personnes nées entre janvier 1963 et mars 1965, l'âge de départ est de 62 ans et 9 mois. Il faut 170 trimestres, soit 42 ans et demi, pour une retraite à taux plein.
+
+  La suspension décale la réforme, elle ne supprime pas l'âge de 64 ans. Sans nouvelle loi, il s'appliquera aux personnes nées à partir de 1969.
+sources:
+  - titre: À partir de quel âge un salarié peut-il partir en retraite ?
+    editeur: Service Public
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F14043
+    type: primaire
+    publieLe: 2026-08-14
+    consulteLe: 2026-12-25
+  - titre: Combien de trimestres un salarié doit-il avoir pour bénéficier d'une retraite à taux plein ?
+    editeur: Service Public
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F35063
+    type: primaire
+    publieLe: 2026-01-01
+    consulteLe: 2026-12-25
+  - titre: "Retraites : voici le nouveau calendrier de l'âge légal de départ avec la suspension adoptée"
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/retraite/actualites/106564/retraites-voici-le-nouveau-calendrier-de-age-legal-de-depart-avec-la-suspension-adoptee
+    type: presse
+    publieLe: 2025-12-16
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

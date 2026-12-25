@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-sauvons-l-europe-glucksmann
+sujet: Lits de psychiatrie des jeunes et l'Allemagne
+citation: la France a trois fois moins de lits pour adolescents et jeunes adultes que l'Allemagne.
+pageCitation: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: La France avait 22 lits de psychiatrie pour 100 000 enfants et adolescents en 2019 (Drees). Une étude européenne en compte 64 en Allemagne, soit près de trois fois plus. Les années et les âges diffèrent, et ces chiffres portent sur les mineurs, pas sur les jeunes adultes.
+resume: L'ordre de grandeur est bon. La France a 22 lits de psychiatrie pour 100 000 enfants et adolescents, selon la Drees, ou 16 selon une étude de 2017. Cette étude en compte 64 en Allemagne. Mais ces chiffres ne portent pas sur les jeunes adultes.
+chiffres:
+  - valeur: 22 lits
+    libelle: de psychiatrie pour 100 000 enfants et adolescents en France fin 2019 (Drees)
+  - valeur: 16,4 lits
+    libelle: pour 100 000 mineurs en France (étude de 2017 citée par la Cour des comptes)
+  - valeur: 64 lits
+    libelle: pour 100 000 mineurs en Allemagne (même étude de 2017)
+explication: |-
+  Dans un rapport de mars 2023, la Cour des comptes publie un tableau sur l'Europe. Il vient d'une étude scientifique parue en 2017. La France y compte 16,4 lits d'hôpital pour 100 000 mineurs, et l'Allemagne 64. C'est près de quatre fois moins (notre calcul).
+
+  La Drees, le service statistique du ministère de la Santé, donne un chiffre plus élevé pour la France : 22 lits pour 100 000 enfants et adolescents fin 2019. Comparé aux 64 lits allemands, c'est près de trois fois moins. Les années et les âges ne sont pas tout à fait les mêmes.
+
+  Ces chiffres concernent les enfants et les adolescents. Ils ne comptent pas les jeunes adultes, que cite Raphaël Glucksmann.
+
+  Les deux pays ont suivi des chemins différents. En France, le nombre de lits a baissé de 58 % entre 1986 et 2013, au profit de soins sans hospitalisation. En Allemagne, il a augmenté de plus de 900 entre 2012 et 2022, pour atteindre près de 6 800. La Cour note que l'offre française, hôpital et consultations réunis, est dans la moyenne européenne.
+sources:
+  - titre: "La pédopsychiatrie : un accès et une offre de soins à réorganiser"
+    editeur: Cour des comptes
+    url: https://www.vie-publique.fr/files/rapport/pdf/288712.pdf
+    type: primaire
+    publieLe: 2023-03-21
+    consulteLe: 2026-12-25
+  - titre: Von 2012 bis 2022 gut 1 100 Krankenhausbetten für Kinder abgebaut
+    editeur: Destatis
+    url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2023/10/PD23_N056_231.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "L'offre de soins hospitaliers en psychiatrie : évolutions de 2008 à 2019 et disparités territoriales"
+    editeur: Drees
+    url: https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2023-09/DD112.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

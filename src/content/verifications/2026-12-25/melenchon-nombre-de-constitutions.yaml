@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+interview: 2026-12-21-le-grand-continent-melenchon
+sujet: Nombre de Constitutions en France
+citation: Nous avons changé cinq fois de Constitution. Nous n'avons pas la même tradition que les États-Unis qui ont réformé leur Constitution mais ne l'ont jamais changée.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: Le site officiel Vie publique compte 15 constitutions en France depuis 1791 ; le total varie un peu selon la façon de compter. Cinq est le nombre de Républiques, pas de changements de Constitution. Les États-Unis gardent bien la même depuis 1789, mais elle a remplacé un premier texte.
+resume: "La France a changé bien plus de cinq fois de Constitution : une quinzaine de textes se sont succédé depuis 1791. Le chiffre de cinq correspond au nombre de Républiques. Les États-Unis, eux, ont gardé la même Constitution en y ajoutant des amendements."
+chiffres:
+  - valeur: 15e
+    libelle: rang de la Constitution de 1958 parmi les Constitutions françaises (Organisation mondiale de la propriété intellectuelle)
+  - valeur: "27"
+    libelle: amendements ajoutés à la Constitution des États-Unis (Archives nationales américaines)
+explication: |-
+  L'Élysée publie la liste des textes fondateurs de la France. On y trouve les Constitutions de 1791, 1793, 1795, 1799, 1848, 1852, 1946 et 1958. S'y ajoutent les chartes de 1814 et 1830, l'acte de 1815, les lois de 1875 et deux textes de Napoléon Bonaparte.
+
+  L'Organisation mondiale de la propriété intellectuelle présente la Constitution de 1958 comme la quinzième. Le total change un peu selon les textes que l'on compte. Il reste toujours bien au-dessus de cinq.
+
+  Le chiffre de cinq peut faire penser aux cinq Républiques. Mais la Première République a elle-même connu plusieurs Constitutions. La comparaison avec les États-Unis est juste : leur Constitution a été complétée par 27 amendements, sans être remplacée.
+sources:
+  - titre: Les textes fondateurs
+    editeur: Présidence de la République
+    url: https://www.elysee.fr/la-presidence/les-textes-fondateurs
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Constitution du 4 octobre 1958, notice sur la France
+    editeur: Organisation mondiale de la propriété intellectuelle
+    url: https://www.wipo.int/wipolex/fr/legislation/details/5560
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: The Constitution of the United States
+    editeur: Archives nationales des États-Unis
+    url: https://www.archives.gov/founding-docs/constitution
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+interview: 2026-12-21-le-grand-continent-melenchon
+sujet: Du référendum de 2005 au traité de Lisbonne
+citation: les gens votent majoritairement « non » au traité constitutionnel européen et finalement on le leur impose en 2008 sous un autre nom.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le « non » l'a emporté en 2005 avec près de 55 % des voix. En février 2008, le Parlement a autorisé le traité de Lisbonne sans nouveau référendum. Un rapport de l'Assemblée montre qu'il reprend à l'identique des dispositions du texte rejeté, avec des changements ailleurs : ce n'est pas exactement le même texte."
+resume: Le « non » a obtenu 54,67 % en 2005. En 2008, le Parlement a autorisé la ratification du traité de Lisbonne, sans référendum. Ce traité reprend de nombreuses dispositions du texte rejeté, mais ce n'est pas exactement le même.
+chiffres:
+  - valeur: 54,67 %
+    libelle: des suffrages exprimés pour le « non », le 29 mai 2005 (Conseil constitutionnel)
+  - valeur: 560 voix contre 181
+    libelle: vote du Congrès, le 4 février 2008, pour modifier la Constitution avant la ratification
+explication: |-
+  Le 29 mai 2005, les électeurs ont rejeté le traité établissant une Constitution pour l'Europe. Le « non » a obtenu 54,67 % des suffrages exprimés.
+
+  Un nouveau traité a été signé à Lisbonne en décembre 2007. Le Parlement en a autorisé la ratification en février 2008. Les députés et les sénateurs ont rejeté deux motions qui demandaient un référendum. Le gouvernement a répondu que le président élu en 2007 avait annoncé ce choix pendant sa campagne.
+
+  Le traité de Lisbonne n'est pas une simple copie. Un rapport de l'Assemblée nationale montre que des articles sont repris à l'identique. Il montre aussi que d'autres sont modifiés. Selon des spécialistes cités par Public Sénat, les deux traités ne sont pas le même texte.
+sources:
+  - titre: "Référendum du 29 mai 2005 : résultats définitifs nationaux"
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/referendum-traite-constitution-pour-l-europe/resultats-definitifs-nationaux
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Réponse à la question écrite n° 10413
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE10413.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport n° 563 sur la révision du titre XV de la Constitution
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/13/pdf/rapports/r0563.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: 20 ans après, la plaie encore vive du référendum sur la Constitution européenne
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/20-ans-apres-la-plaie-encore-vive-du-referendum-sur-la-constitution-europeenne
+    type: presse
+    publieLe: 2025-05-29
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

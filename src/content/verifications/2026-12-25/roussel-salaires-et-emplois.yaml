@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-11-08-franceinfo-roussel
+sujet: Salaires et emplois en 2026
+citation: aujourd’hui, les salaires n’augmentent pas et les destructions d’emplois se poursuivent.
+pageCitation: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/revalorisation-du-smic-fabien-roussel-souhaite-l-augmentation-generalisee-des-salaires_8273774.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "L’Insee compte environ 25 800 emplois privés en moins au troisième trimestre 2026. Les salaires de base du privé ont augmenté de 1,9 % en un an, mais moins vite que les prix : leur pouvoir d’achat a donc baissé de 1,1 %."
+resume: "Le secteur privé a perdu 69 800 emplois en un an. Les salaires de base y ont augmenté de 1,9 %, mais moins que les prix : leur pouvoir d'achat a baissé de 1,1 %."
+chiffres:
+  - valeur: 69 800
+    libelle: emplois salariés en moins dans le privé entre septembre 2025 et septembre 2026 (Insee)
+  - valeur: +1,9 %
+    libelle: hausse du salaire mensuel de base dans le privé, sur un an, fin septembre 2026 (Dares)
+  - valeur: -1,1 %
+    libelle: évolution de ce salaire une fois la hausse des prix retirée (Dares)
+explication: |-
+  Pour l'emploi, c'est exact dans le secteur privé. L'Insee compte 25 800 emplois salariés de moins au troisième trimestre 2026, après 24 300 de moins au trimestre précédent. Sur un an, la baisse est de 69 800 emplois, soit 0,3 %.
+
+  Pour les salaires, il faut distinguer deux mesures. Le salaire mensuel de base du privé a augmenté de 1,9 % en un an, selon la Dares, le service statistique du ministère du Travail. Mais les prix hors tabac ont augmenté de 3,1 %. En tenant compte des prix, ce salaire a donc baissé de 1,1 %.
+
+  Les salaires augmentent donc sur la fiche de paie, mais pas en pouvoir d'achat.
+sources:
+  - titre: Estimation flash de l'emploi salarié, troisième trimestre 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9109624
+    type: primaire
+    publieLe: 2026-10-30
+    consulteLe: 2026-12-25
+  - titre: "Salaires du privé : le pouvoir d'achat du salaire de base recule de 1,1 % sur un an"
+    editeur: Économie Matin
+    url: https://www.economiematin.fr/salaires-base-prive-pouvoir-achat-baisse-t3-2026-dares-061126
+    type: presse
+    publieLe: 2026-11-06
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

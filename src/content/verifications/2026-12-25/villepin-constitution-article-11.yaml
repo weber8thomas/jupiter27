@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: LFI, RN et article 11 de la Constitution
+citation: les deux grandes radicalités, LFI et le Rassemblement national, veulent toutes deux faire de la révision constitutionnelle le point de départ de leur programme. Elles veulent toutes deux changer la Constitution par l’article 11
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Marine Le Pen veut réviser la Constitution par un référendum de l'article 11. Jean-Luc Mélenchon veut utiliser le même article, mais d'abord pour lancer une Assemblée constituante, qui écrirait ensuite un nouveau texte.
+resume: C'est exact. Marine Le Pen veut réviser la Constitution par un référendum de l'article 11. Le programme de Jean-Luc Mélenchon prévoit le même article pour lancer une Assemblée constituante.
+chiffres:
+  - valeur: 2 sur 2
+    libelle: "mouvements cités veulent utiliser l'article 11 : le RN pour réviser la Constitution, LFI pour lancer une Constituante"
+explication: |-
+  L'article 11 de la Constitution permet au président de soumettre un projet de loi à référendum sans vote du Parlement. L'article 89, lui, est celui de la révision de la Constitution. Il demande d'abord un vote de l'Assemblée et du Sénat.
+
+  Marine Le Pen a annoncé qu'elle passerait par l'article 11 pour ses mesures sur l'immigration. Le programme de La France insoumise prévoit de « convoquer un référendum (article 11) pour engager le processus constituant ». La nouvelle Constitution serait ensuite soumise à un second référendum. Les deux projets utilisent donc le même article, mais pas de la même façon.
+
+  En novembre 2026, 110 universitaires ont écrit qu'une révision par l'article 11 serait irrégulière. Marine Le Pen s'appuie sur le référendum organisé par le général de Gaulle en 1962.
+sources:
+  - titre: "L'Avenir en commun, chapitre 1 : le pouvoir au peuple"
+    editeur: Mélenchon 2027
+    url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Constitution : comment le député Pouria Amirshahi veut provoquer le débat contre les référendums promis par Marine Le Pen"
+    editeur: LCP
+    url: https://lcp.fr/actualites/constitution-comment-le-depute-pouria-amirshahi-veut-provoquer-le-debat-contre-les
+    type: presse
+    publieLe: 2026-11-24
+    consulteLe: 2026-12-25
+  - titre: "Révision de la Constitution : 110 constitutionnalistes rappellent à Marine Le Pen et Jean-Luc Mélenchon qu’ils ne pourront pas avoir recours au référendum via l’article 11"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11
+    type: presse
+    publieLe: 2026-11-12
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

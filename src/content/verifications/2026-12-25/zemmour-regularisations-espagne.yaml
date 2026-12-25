@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-09
+  ou: Message sur Telegram
+sujet: Régularisations en Espagne
+citation: le gouvernement socialiste espagnol a régularisé à tour de bras des centaines de milliers d'étrangers
+pageCitation: https://t.me/s/EricZemmourOfficiel/8214
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'Espagne a reçu 1 174 978 demandes de régularisation entre avril et juin 2026. Au 2 juillet, 609 737 dossiers étaient traités selon le gouvernement. Environ 608 000 demandes admises à l'examen donnaient un permis provisoire, selon la presse. L'expression « à tour de bras » est une opinion.
+resume: C'est exact. L'Espagne a reçu 1 174 978 demandes en 2026. Mi-décembre, 70 % étaient traitées et 98 % de ces réponses étaient favorables, selon une association qui cite le gouvernement. Cela fait environ 800 000 accords.
+chiffres:
+  - valeur: 1 174 978
+    libelle: demandes reçues au total (gouvernement espagnol)
+  - valeur: 70 %
+    libelle: des demandes traitées mi-décembre 2026, dont 98 % acceptées (CEAR, citée par InfoMigrante)
+  - valeur: 800 000
+    libelle: accords environ, notre calcul à partir de ces chiffres
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 9 décembre 2026. Il parle de la régularisation extraordinaire lancée en Espagne en 2026.
+
+  Les étrangers pouvaient déposer leur demande du 16 avril au 30 juin. Le gouvernement espagnol en a reçu 1 174 978. Au 2 juillet, il en avait traité 609 737. Environ 608 000 étaient admises à l'examen. Cette étape donne tout de suite un permis provisoire de séjour et de travail.
+
+  Un permis provisoire n'est pas un accord définitif. Début juillet, environ 11 000 personnes avaient reçu cet accord. Le 18 décembre, un responsable de la CEAR, une association d'aide aux réfugiés, a rapporté un bilan présenté par le gouvernement : 70 % des demandes étaient traitées, et 98 % de ces réponses étaient favorables. Cela fait environ 800 000 accords, selon notre calcul. Nous n'avons pas trouvé ce bilan sur un site officiel. L'expression « à tour de bras » est une opinion.
+sources:
+  - titre: El plazo de presentación para la regularización extraordinaria concluye con 1.174.978 solicitudes recibidas
+    editeur: La Moncloa, gouvernement espagnol
+    url: https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx
+    type: primaire
+    publieLe: 2026-07-02
+    consulteLe: 2026-12-25
+  - titre: Elma Saiz cierra la regularización extraordinaria con 608.000 admitidos a trámite
+    editeur: Moncloa.com
+    url: https://www.moncloa.com/2026/07/02/regularizacion-extraordinaria-migrantes-admitidos-3393610
+    type: presse
+    publieLe: 2026-07-02
+    consulteLe: 2026-12-25
+  - titre: "Primicia: el 70% de las solicitudes de la Regularización ya está resuelto y el 98% de las resoluciones son favorables"
+    editeur: InfoMigrante
+    url: https://infomigrante.es/2026/12/18/regularizacion-extraordinaria-balance-diciembre-2026-cear/
+    type: presse
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

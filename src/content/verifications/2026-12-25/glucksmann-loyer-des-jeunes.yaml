@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-sauvons-l-europe-glucksmann
+sujet: Part du logement dans le revenu des jeunes
+citation: On a demandé aux jeunes de payer la dette, la facture climatique et un loyer qui avale la moitié de leur salaire
+pageCitation: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "L'Insee trouve ce niveau à Paris : chez les locataires du privé de moins de 30 ans, la moitié des ménages consacrent plus de 51 % de leurs revenus au loyer, avant aides. Mais dans toute la France, le logement prend en moyenne 25,7 % des revenus des moins de 30 ans, aides déduites."
+resume: Ce n'est pas le cas général. Les ménages de moins de 30 ans consacrent en moyenne 25,7 % de leur revenu au logement, selon l'Insee. Mais à Paris, la moitié des locataires du privé de cet âge dépensent plus de 51 % de leurs revenus pour le loyer, avant aides.
+chiffres:
+  - valeur: 25,7 %
+    libelle: du revenu des ménages de moins de 30 ans va au logement en 2024, aides déduites, hors étudiants (Insee)
+  - valeur: 51 %
+    libelle: part du revenu que le loyer dépasse pour la moitié des locataires du privé de moins de 30 ans à Paris, avant aides (Insee, 2022)
+  - valeur: moins de 13 %
+    libelle: pour les ménages de 65 ans et plus en 2024 (Insee)
+explication: |-
+  L'Insee mesure la part du revenu consacrée au logement : loyer ou crédit, charges et énergie, moins les aides. En 2024, elle est de 25,7 % pour les ménages de moins de 30 ans. C'est environ un quart, et non la moitié. Pour les seuls locataires de moins de 30 ans, elle était de 27,3 % en 2020, selon le ministère de la Transition écologique.
+
+  La différence entre générations existe : cette part descend à moins de 13 % après 65 ans.
+
+  À Paris, la situation est très différente. Dans le parc privé non meublé, la moitié des locataires de moins de 30 ans consacrent plus de 51 % de leurs revenus au loyer. Ce chiffre de l'Insee porte sur 2022 et ne déduit pas les aides. Il compte aussi des étudiants, dont les parents peuvent payer une partie du loyer.
+
+  Ces chiffres portent sur tous les revenus, et pas seulement sur le salaire. La phrase décrit donc une situation réelle à Paris, mais pas celle des jeunes dans l'ensemble du pays.
+sources:
+  - titre: Le logement pèse moins sur le budget des ménages en 2024 qu'il y a dix ans, Insee Première n° 2128
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9053584
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Le poids des dépenses de logement dans le revenu des locataires en 2020
+    editeur: Service statistique du ministère de la Transition écologique
+    url: https://www.statistiques.developpement-durable.gouv.fr/le-poids-des-depenses-de-logement-dans-le-revenu-des-locataires-en-2020?list-actu=true
+    type: primaire
+    publieLe: 2026-03-25
+    consulteLe: 2026-12-25
+  - titre: À Paris, la moitié des locataires du parc privé consacrent plus de 34 % de leurs revenus à leur loyer, Insee Analyses Île-de-France n° 220
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8985288
+    type: primaire
+    publieLe: 2026-05-07
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25
