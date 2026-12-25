@@ -19,7 +19,7 @@ const candidats = await lireCandidats();
     <p class="text-lg md:text-xl">{verifications.length} phrases vérifiées. Le rangement va de gauche à droite : ce n’est pas un classement.</p>
     <VuesVerifications ici="bilan" />
   </section>
-  <p class="bulle max-w-3xl !p-4 leading-snug">Ces chiffres décrivent les phrases que nous avons choisies, pas tout ce que dit une personne. Avec si peu de phrases, un verdict de plus change beaucoup le pourcentage. Il n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
+  <p class="bulle max-w-3xl !p-4 leading-snug">Ces chiffres décrivent les phrases que nous avons choisies, pas tout ce que dit une personne. Quelques verdicts de plus peuvent changer un pourcentage. Il n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
   <ul class="grid items-start gap-x-8 gap-y-4 lg:grid-cols-2">
     {
       candidats.map((c) => {

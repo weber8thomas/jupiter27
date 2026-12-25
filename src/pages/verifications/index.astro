@@ -8,9 +8,11 @@ import { VERDICTS } from '../../lib/schemas';
 import { dateLongue, typo } from '../../lib/texte';
 import { NOMS_VERDICTS, SENS_VERDICTS } from '../../lib/verdicts';
 
-const verifications = await lireVerifications();
+/** De la phrase dite le plus récemment à la plus ancienne. */
+const verifications = (await lireVerifications()).sort((a, b) => b.dit.localeCompare(a.dit) || a.id.localeCompare(b.id));
 const candidats = await lireCandidats();
-const jours = [...new Set(verifications.map((v) => v.date))];
+/** Phrases montrées à la fois. */
+const PAS = 20;
 const CHAMP = 'champ';
 ---
 
@@ -46,36 +48,31 @@ const CHAMP = 'champ';
       )
     }
     <p data-vide hidden={verifications.length > 0}>Aucune vérification ne correspond.</p>
-    {
-      jours.map((jour) => (
-        <section data-groupe class="rubrique !gap-1">
-          <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">{dateLongue(jour)}</h2>
-          <ul>
-            {verifications
-              .filter((v) => v.date === jour)
-              .map((v) => {
-                const c = candidats.find((x) => x.id === v.candidat);
-                return (
-                  <li data-ligne data-verdict={v.verdict} data-candidat={v.candidat} class="arrive border-filet border-b-2 max-md:bg-carte max-md:mt-3 max-md:rounded-2xl max-md:border-2 max-md:px-4">
-                    <a href={`/verifications/${v.id}`} class="group text-encre flex items-start gap-5 py-4 no-underline max-md:relative md:py-5">
-                      {c && <Portrait candidat={c} class="w-[min(4.6rem,19vw)] flex-none max-md:absolute max-md:top-3 max-md:right-0 md:w-28" />}
-                      <span class="flex min-w-0 flex-col items-start gap-2.5 wrap-anywhere max-md:w-full">
-                        <span class="text-2xl">
-                          <Verdict verdict={v.verdict} />
-                        </span>
-                        <span class="font-titre text-base leading-tight font-bold max-md:flex max-md:min-h-9 max-md:items-end max-md:pr-[min(5.4rem,22vw)]">{typo(v.sujet)}</span>
-                        <span class="text-[clamp(1.3rem,3vw,1.7rem)] leading-tight font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                        <span class="text-encre-douce text-base">{v.auteur}, {dateLongue(v.dit)}</span>
-                        <span class="leading-snug max-md:hidden">{typo(v.resume)}</span>
-                      </span>
-                    </a>
-                  </li>
-                );
-              })}
-          </ul>
-        </section>
-      ))
-    }
+    <section class="rubrique !gap-1" hidden={!verifications.length}>
+      <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight" data-compte aria-live="polite">{verifications.length} phrases</h2>
+      <ul>
+        {verifications.map((v) => {
+          const c = candidats.find((x) => x.id === v.candidat);
+          return (
+            <li data-ligne data-verdict={v.verdict} data-candidat={v.candidat} class="arrive border-filet border-b-2 max-md:bg-carte max-md:mt-3 max-md:rounded-2xl max-md:border-2 max-md:px-4">
+              <a href={`/verifications/${v.id}`} class="group text-encre flex items-start gap-5 py-4 no-underline max-md:relative md:py-5">
+                {c && <Portrait candidat={c} class="w-[min(4.6rem,19vw)] flex-none max-md:absolute max-md:top-3 max-md:right-0 md:w-28" />}
+                <span class="flex min-w-0 flex-col items-start gap-2.5 wrap-anywhere max-md:w-full">
+                  <span class="text-2xl">
+                    <Verdict verdict={v.verdict} />
+                  </span>
+                  <span class="font-titre text-base leading-tight font-bold max-md:flex max-md:min-h-9 max-md:items-end max-md:pr-[min(5.4rem,22vw)]">{typo(v.sujet)}</span>
+                  <span class="text-[clamp(1.3rem,3vw,1.7rem)] leading-tight font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
+                  <span class="text-encre-douce text-base">{v.auteur}, {dateLongue(v.dit)}</span>
+                  <span class="leading-snug max-md:hidden">{typo(v.resume)}</span>
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+      <button type="button" data-suite={PAS} hidden class="bouton appui mt-5 self-start">Voir la suite</button>
+    </section>
     <section class="rubrique">
       <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">Cinq verdicts possibles</h2>
       <p>Toujours à l’encre noire, pour ne pas les confondre avec le rouge et le bleu de l’échiquier.</p>

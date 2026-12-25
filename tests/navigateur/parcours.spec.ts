@@ -194,6 +194,21 @@ test('chercher une question et filtrer les vérifications', async ({ page }) => 
   await expect(page.locator('[data-ligne]:visible')).toHaveCount(1);
 });
 
+test('une longue liste s’affiche par vingt', async ({ page }) => {
+  await page.goto('/verifications');
+  const lignes = page.locator('[data-ligne]:visible');
+  await expect(lignes).toHaveCount(20);
+  await expect(page.getByRole('heading', { name: '30 phrases' })).toBeVisible();
+  await page.getByRole('button', { name: 'Voir 10 phrases de plus' }).click();
+  await expect(lignes).toHaveCount(30);
+  await expect(lignes.nth(20).getByRole('link')).toBeFocused();
+  await page.getByLabel('Verdict').selectOption('trompeur');
+  await expect(page.getByRole('heading', { name: '1 phrase', exact: true })).toBeVisible();
+  await page.goto('/candidats/esquisse#verifications');
+  await page.getByText('Les 20 autres phrases').click();
+  await expect(page.getByText('La ville plante 124 arbres.')).toBeVisible();
+});
+
 test('écran étroit ou texte doublé : rien ne déborde', async ({ page }, { project }) => {
   test.skip(project.name !== 'mobile');
   for (const [largeur, taille] of [[320, 100], [390, 200]] as const) {

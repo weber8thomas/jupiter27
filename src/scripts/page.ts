@@ -168,6 +168,12 @@ for (const liste of document.querySelectorAll<HTMLElement>('[data-filtrable]')) 
     groupe: simple(el.closest<HTMLElement>('[data-mots]')?.dataset['mots'] ?? ''),
   }));
   const vide = liste.querySelector<HTMLElement>('[data-vide]');
+  /** Longue liste : un pas à la fois, dans l'ordre de la page. */
+  const suite = liste.querySelector<HTMLButtonElement>('[data-suite]');
+  const compte = liste.querySelector<HTMLElement>('[data-compte]');
+  const pas = Number(suite?.dataset['suite'] ?? Infinity);
+  const combien = (n: number) => `${n} ${suite?.dataset['nom'] ?? 'phrase'}${n > 1 ? 's' : ''}`;
+  let limite = pas;
   const filtrer = () => {
     const cherches = champs.filter((c) => c.dataset['filtre'] === 'texte').flatMap((c) => mots(c.value));
     const choix = champs.filter((c) => c.dataset['filtre'] !== 'texte' && c.value);
@@ -177,11 +183,29 @@ for (const liste of document.querySelectorAll<HTMLElement>('[data-filtrable]')) 
     const nets = permis.filter((l) => dans(l.texte) || dans(l.groupe));
     const vus = new Set((nets.length ? nets : permis.filter((l) => dans(`${l.texte} ${l.groupe}`))).map((l) => l.el));
     liste.querySelector('[data-replis]')?.toggleAttribute('data-cherche', cherches.length > 0);
-    for (const { el } of lignes) el.hidden = !vus.has(el);
+    const montres = new Set([...vus].slice(0, limite));
+    for (const { el } of lignes) el.hidden = !montres.has(el);
+    if (suite) {
+      const reste = vus.size - montres.size;
+      suite.hidden = reste <= 0;
+      suite.textContent = `Voir ${combien(Math.min(pas, reste))} de plus`;
+    }
+    if (compte) compte.textContent = combien(vus.size);
     for (const g of liste.querySelectorAll<HTMLElement>('[data-groupe]')) g.hidden = !g.querySelector('[data-ligne]:not([hidden])');
     if (vide) vide.hidden = vus.size > 0;
   };
-  for (const c of champs) c.addEventListener('input', filtrer);
+  for (const c of champs)
+    c.addEventListener('input', () => {
+      limite = pas;
+      filtrer();
+    });
+  suite?.addEventListener('click', () => {
+    const avant = limite;
+    limite += pas;
+    filtrer();
+    // Le clavier et le lecteur d'écran reprennent à la première phrase ajoutée.
+    lignes.filter(({ el }) => !el.hidden)[avant]?.el.querySelector('a')?.focus({ preventScroll: true });
+  });
   addEventListener('pageshow', filtrer);
   filtrer();
 }

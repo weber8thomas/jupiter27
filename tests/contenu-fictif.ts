@@ -69,3 +69,10 @@ VERDICTS.forEach((verdict, i) => {
     verification({ verdict, secondAvis: { verdict: i === 2 ? 'faux' : verdict }, candidat: ids[i]!, auteur: `Camille ${PERSONNES[i]}`, interview, minutage: 760, citation: `La ville compte ${i + 12} ponts.`, chiffres: [{ valeur: '12 ponts', libelle: 'ouverts en 2026, selon le tableau annuel' }], explication: 'Premier paragraphe.\n\nSecond paragraphe.', ...relu }),
   );
 });
+
+/** Une personne très vérifiée : la liste s'affiche par vingt, sa fiche en montre cinq. */
+for (let i = 0; i < 25; i++)
+  ecrire(
+    `verifications/2027-01-05/liste-${String(i).padStart(2, '0')}`,
+    verification({ candidat: ids[11]!, auteur: `Camille ${PERSONNES[11]}`, citation: `La ville plante ${i + 100} arbres.`, prononce: { le: '2026-12-20', ou: 'Réunion publique' }, ...relu }),
+  );

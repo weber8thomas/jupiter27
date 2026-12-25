@@ -25,7 +25,7 @@ const { candidat: c } = Astro.props;
 const nom = `${c.prenom} ${c.nom}`;
 const themes = await lireThemes();
 const positions = await lirePositions();
-const verifications = (await lireVerifications()).filter((v) => v.candidat === c.id);
+const verifications = (await lireVerifications()).filter((v) => v.candidat === c.id).sort((a, b) => b.dit.localeCompare(a.dit));
 const programme = themes.map((theme) => ({
   theme,
   points: theme.points.map((point) => {
@@ -297,19 +297,27 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
         <h2 class={H2}>Propos vérifiés</h2>
         <p>{verifications.length ? `${verifications.length > 1 ? `${verifications.length} propos vérifiés` : 'Un propos vérifié'}. Un verdict porte sur une phrase, jamais sur une personne.` : 'Aucun propos vérifié pour l’instant.'}</p>
         <Bilan bilan={bilan(verifications.map((v) => v.verdict))} />
-        <ul>
-          {
-            verifications.map((v) => (
-              <li class="border-filet border-b-2 py-4">
-                <a href={`/verifications/${v.id}`} class="group text-encre flex flex-col items-start gap-2 no-underline">
-                  <span class="flex flex-wrap items-center gap-x-3 gap-y-1"><Verdict verdict={v.verdict} /><span class="text-encre-douce text-base">{dateLongue(v.dit)}{v.media && `, ${v.media}`}</span></span>
-                  <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
-                  <span class="text-xl leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                </a>
-              </li>
-            ))
-          }
-        </ul>
+        {[verifications.slice(0, 5), verifications.slice(5)].map((lot, i) => {
+          const liste = (
+            <ul>
+              {lot.map((v) => (
+                <li class="border-filet border-b-2 py-4">
+                  <a href={`/verifications/${v.id}`} class="group text-encre flex flex-col items-start gap-2 no-underline">
+                    <span class="flex flex-wrap items-center gap-x-3 gap-y-1"><Verdict verdict={v.verdict} /><span class="text-encre-douce text-base">{dateLongue(v.dit)}{v.media && `, ${v.media}`}</span></span>
+                    <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
+                    <span class="text-xl leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          );
+          return i === 0 ? liste : lot.length > 0 && (
+            <details>
+              <summary class="font-titre min-h-11 content-center text-lg font-bold">{lot.length > 1 ? `Les ${lot.length} autres phrases` : 'L’autre phrase'}</summary>
+              {liste}
+            </details>
+          );
+        })}
       </section>
     </div>
   </div>
