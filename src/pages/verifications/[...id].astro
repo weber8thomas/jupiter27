@@ -25,11 +25,11 @@ const H2 = 'font-titre text-[clamp(min(1.9rem,8vw),4vw,2.6rem)] leading-none fon
 <Page titre={`${v.sujet}, ${v.auteur} : ${NOMS_VERDICTS[v.verdict].toLowerCase()}`} description={v.resume}>
   <section class="flex flex-wrap items-start gap-x-14 gap-y-7">
     <div class="flex min-w-0 flex-[999_1_32rem] flex-col items-start gap-5">
-      <p class="text-[min(2.9rem,11.5vw)]"><Verdict verdict={v.verdict} /></p>
+      <p class="text-[min(2.2rem,9vw)] md:text-[2.9rem]"><Verdict verdict={v.verdict} /></p>
       <p class="font-titre text-xl leading-tight font-bold">{typo(v.sujet)}</p>
-      <h1 class="text-[clamp(min(1.9rem,8vw),4vw,3.1rem)] leading-[1.14] font-semibold text-balance">{typo(`« ${v.citation} »`)}</h1>
+      <h1 class="text-[clamp(min(1.55rem,6.6vw),4vw,3.1rem)] leading-[1.2] font-semibold text-balance">{typo(`« ${v.citation} »`)}</h1>
       <p class="text-encre-douce">{typo(contexte)}. <a href={v.pageCitation}>Où la phrase est citée</a></p>
-      <p class="max-w-[62ch] text-[1.35rem] leading-normal">{typo(v.resume)}</p>
+      <p class="max-w-[62ch] text-[1.2rem] md:text-[1.35rem] leading-normal">{typo(v.resume)}</p>
       {candidat && <p><a href={`/candidats/${candidat.id}`}>Fiche {de(candidat.prenom)} {candidat.nom}</a></p>}
       <Partager texte="Partager" />
     </div>

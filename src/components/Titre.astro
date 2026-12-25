@@ -1,4 +1,7 @@
 ---
+import { FLECHE } from '../lib/icones';
+import Icone from './Icone.astro';
+
 /** Titre de rubrique, avec un lien facultatif vers la suite. */
 interface Props {
   suite?: { href: string; texte: string };
@@ -6,7 +9,7 @@ interface Props {
 const { suite } = Astro.props;
 ---
 
-<div class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1">
+<div class="flex items-center justify-between gap-x-4">
   <h2 class="font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none font-extrabold tracking-tight"><slot /></h2>
-  {suite && <a href={suite.href} class="font-titre py-2 font-bold">{suite.texte}</a>}
+  {suite && <a href={suite.href} class="font-titre appui flex flex-none items-center gap-1 py-2 font-bold no-underline hover:underline"><span class="max-md:sr-only">{suite.texte}</span><span class="max-md:bg-bleu max-md:text-carte flex items-center justify-center rounded-full max-md:size-9"><Icone trace={FLECHE} class="size-5" /></span></a>}
 </div>

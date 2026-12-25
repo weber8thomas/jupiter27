@@ -1,5 +1,6 @@
 ---
 import BoutonCarnet from '../../components/BoutonCarnet.astro';
+import Nom from '../../components/Nom.astro';
 import Portrait from '../../components/Portrait.astro';
 import Page from '../../layouts/Page.astro';
 import { lireCandidats } from '../../lib/contenu';
@@ -12,25 +13,27 @@ const zones = BLOCS.map((bloc) => ({ bloc, qui: candidats.filter((c) => c.echiqu
 
 <Page titre="Candidats" description="Les candidats à la présidentielle 2027, de gauche à droite : parcours, programme, votes et sources.">
   <section class="flex max-w-3xl flex-col gap-4">
-    <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Les candidats, de gauche à droite</h1>
-    <p class="text-xl">Le rangement suit les blocs du ministère de l’Intérieur, puis l’ordre alphabétique. Quand ce classement est contesté, la fiche dit par qui.</p>
+    <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Les candidats</h1>
+    <p class="text-lg md:text-xl">De gauche à droite, selon les blocs du ministère de l’Intérieur.</p>
   </section>
 
   {candidats.length === 0 && <p>Aucune fiche n’est encore ouverte.</p>}
   {
     zones.map(({ bloc, qui }) => (
       <section class="rubrique">
-        <h2 class="font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none font-extrabold tracking-tight">{NOMS_BLOCS[bloc]}</h2>
-        <ul class="grid gap-x-8 gap-y-7 md:grid-cols-2">
+        <h2 class="font-titre text-[clamp(min(1.4rem,6vw),4vw,2.5rem)] leading-none font-extrabold tracking-tight">{NOMS_BLOCS[bloc]}</h2>
+        <ul class="grid gap-x-8 gap-y-2.5 md:grid-cols-2 md:gap-y-7">
           {qui.map((c) => (
-            <li class="flex min-w-0 items-end gap-5">
-              <Portrait candidat={c} class="w-[clamp(min(6rem,24vw),24vw,9rem)] flex-none" />
-              <div class="flex min-w-0 flex-col items-start gap-2 pb-1 wrap-anywhere">
-                <h3 class="font-titre text-[1.7rem] leading-none font-extrabold tracking-tight">
-                  <a href={`/candidats/${c.id}`}>{c.prenom} {c.nom}</a>
-                </h3>
-                <p class="leading-snug">{typo(c.parti)}</p>
-                <BoutonCarnet id={c.id} nom={c.nom} />
+            <li class="arrive max-md:bg-carte max-md:border-filet relative flex min-w-0 items-end gap-3.5 max-md:rounded-2xl max-md:border-2 max-md:pr-3 max-md:pl-2 md:gap-5">
+              <Portrait candidat={c} class="w-[min(5rem,20vw)] flex-none md:w-36" />
+              <div class="flex min-w-0 flex-1 items-center gap-2 self-center md:flex-col md:items-start md:self-end md:pb-1">
+                <div class="flex min-w-0 flex-1 flex-col gap-1 self-stretch max-md:justify-center">
+                  <h3 class="font-titre text-[1.3rem] leading-tight font-extrabold tracking-tight md:text-[1.7rem]">
+                    <a href={`/candidats/${c.id}`} class="max-md:text-encre max-md:no-underline max-md:before:absolute max-md:before:inset-0 max-md:before:content-['']"><Nom texte={`${c.prenom} ${c.nom}`} place={21} /></a>
+                  </h3>
+                  <p class="text-encre-douce text-base leading-snug"><Nom texte={typo(c.parti.split(',')[0]!)} /></p>
+                </div>
+                <span class="relative"><BoutonCarnet id={c.id} nom={c.nom} court /></span>
               </div>
             </li>
           ))}

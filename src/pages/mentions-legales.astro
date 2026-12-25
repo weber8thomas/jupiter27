@@ -12,11 +12,11 @@ const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none f
     <div class="flex max-w-[68ch] flex-col gap-4">
       {!EDITION.ouvert && <p>Le site n’est pas encore ouvert au public. L’adresse de contact sera ajoutée ici avant l’ouverture.</p>}
       <p>Ce site est tenu par un particulier, sans but professionnel. Comme la loi le permet dans ce cas (loi du 21 juin 2004 pour la confiance dans l’économie numérique), son nom n’est pas affiché : l’hébergeur le connaît.</p>
-      <p>Hébergeur : Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis. <a href="https://www.cloudflare.com/fr-fr/">cloudflare.com</a></p>
+      <p>Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. <a href="https://github.com/contact">github.com</a></p>
       {
         EDITION.contact && (
           <p>
-            Signaler une erreur ou demander un droit de réponse : <a href={EDITION.contact}>nous écrire</a>.
+            Signaler une erreur ou demander un droit de réponse : <a href={EDITION.contact}>nous écrire sur GitHub</a>. Un compte gratuit est nécessaire, et le message est public.
           </p>
         )
       }
@@ -24,7 +24,7 @@ const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none f
   </section>
   <section class="rubrique">
     <h2 class={H2}>Données personnelles</h2>
-    <p class="max-w-[68ch]">Le site ne crée pas de compte, ne dépose pas de cookie et ne mesure pas l’audience. Votre sélection de candidats est gardée par votre navigateur seulement. Lancer une vidéo ouvre le lecteur de YouTube, qui applique ses propres règles.</p>
+    <p class="max-w-[68ch]">Le site ne crée pas de compte, ne dépose pas de cookie et ne mesure pas l’audience. Comme tout hébergeur, GitHub voit l’adresse IP des visiteurs. Votre sélection de candidats est gardée par votre navigateur seulement. Lancer une vidéo ouvre le lecteur de YouTube, qui applique ses propres règles.</p>
   </section>
   <section class="rubrique">
     <h2 class={H2}>Indépendance</h2>

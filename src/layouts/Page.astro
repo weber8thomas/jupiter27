@@ -65,7 +65,7 @@ const PIED = [
           Préversion privée, à ne pas diffuser. Textes écrits et contrôlés par des IA.
         </aside>
       ) : (
-        <aside aria-label="Avertissement" class="border-filet font-titre border-b-2 px-4 py-1.5 text-center text-[0.85rem] leading-snug font-medium md:text-base">
+        <aside aria-label="Avertissement" class="border-filet font-titre border-b px-4 py-1.5 text-center text-[0.85rem] leading-snug font-medium md:text-base">
           Textes écrits et contrôlés par des IA. <a href="/methode">Notre méthode</a>
         </aside>
       )
@@ -73,38 +73,38 @@ const PIED = [
     <noscript>
       <p class="bg-noir text-carte font-titre px-4 py-2 text-center text-base">Sans JavaScript, les boutons et les filtres ne marchent pas. Tout reste lisible <a href="/themes" class="text-carte">par thème</a> et <a href="/candidats" class="text-carte">par candidat</a>.</p>
     </noscript>
-    <div class="mx-auto flex max-w-[1200px] flex-col gap-8 px-5 pt-4 pb-28 sm:px-10 md:gap-10 md:pt-5">
+    <div class="mx-auto flex max-w-[1200px] flex-col gap-6 px-5 pt-3 pb-28 sm:px-10 md:gap-10 md:pt-5">
       <header class="flex flex-col gap-2">
         <!-- Au-dessus du grand titre : ses lettres débordent de leur ligne et capteraient les clics. -->
-        <div class="relative z-1 flex flex-wrap items-end justify-between gap-x-7 gap-y-1">
+        <div class="relative z-10 flex flex-wrap items-end justify-between gap-x-7 gap-y-1">
           <Logo une={une} />
           <!-- Sur téléphone : une barre au pouce, toujours visible. Plus large : une ligne de liens dans l’en-tête. -->
-          <nav aria-label="Rubriques" class="font-titre max-md:border-bleu max-md:bg-carte flex text-base md:gap-x-5 font-bold max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:border-t-3 max-md:pb-[env(safe-area-inset-bottom)]">
+          <nav aria-label="Rubriques" class="font-titre max-md:border-filet max-md:bg-carte/92 max-md:backdrop-blur-md max-md:z-10 max-md:px-1 max-md:pt-1 flex text-base md:gap-x-5 font-bold max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:border-t max-md:pb-[env(safe-area-inset-bottom)]">
             {
               RUBRIQUES.map(([href, nom, dessin]) => (
                 <a
                   href={href}
                   data-comparer={href === '/comparer' ? '' : undefined}
                   aria-current={chemin === href ? 'page' : chemin.startsWith(`${href}/`) ? 'true' : undefined}
-                  class="md:courant:text-encre max-md:courant:bg-bleu max-md:courant:text-carte max-md:text-encre relative py-2.5 courant:decoration-4 max-md:flex max-md:min-w-0 max-md:flex-1 max-md:flex-col max-md:items-center max-md:gap-1 max-md:pt-2 max-md:pb-2 max-md:text-[min(3.1vw,0.85rem)] max-md:leading-none max-md:whitespace-nowrap max-md:no-underline"
+                  class="md:courant:text-encre group appui max-md:courant:text-bleu max-md:text-encre-douce relative py-2.5 courant:decoration-4 max-md:flex max-md:min-w-0 max-md:flex-1 max-md:flex-col max-md:items-center max-md:gap-1 max-md:pt-1 max-md:pb-2 max-md:text-[min(2.95vw,0.8rem)] max-md:leading-none max-md:whitespace-nowrap max-md:no-underline"
                 >
-                  <svg viewBox="0 0 24 24" class="size-6 fill-none stroke-current md:hidden" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="group-courant:bg-bleu group-courant:text-carte h-8 w-13 rounded-full fill-none stroke-current py-1.5 transition-colors md:hidden" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d={dessin} />
                   </svg>
                   {nom}
-                  {href === '/comparer' && <span data-badge hidden class="bg-rouge text-carte absolute top-1 left-[calc(50%+0.5rem)] flex size-5 items-center justify-center text-[0.8rem] leading-none md:hidden" />}
+                  {href === '/comparer' && <span data-badge hidden class="bg-rouge text-carte absolute top-0.5 left-[calc(50%+0.55rem)] flex size-5 items-center justify-center rounded-full text-[0.8rem] leading-none md:hidden" />}
                 </a>
               ))
             }
           </nav>
           <slot name="date" />
         </div>
-        <div aria-hidden="true" class="bg-bleu border-rouge mt-1 h-[9px] border-b-3"></div>
+        <div aria-hidden="true" class="bg-bleu border-rouge mt-1 h-[7px] border-b-2"></div>
       </header>
       <main id="contenu" class="flex flex-col gap-10">
         <slot />
       </main>
-      <footer class="border-filet font-titre flex flex-wrap gap-x-6 border-t-2 pt-3 text-base">
+      <footer class="border-filet font-titre flex flex-wrap justify-between gap-x-3 border-t pt-3 text-[min(0.9rem,3.7vw)] md:justify-start md:gap-x-6 md:text-base">
         {PIED.map(([href, nom]) => <a href={href} class="py-2.5">{nom}</a>)}
       </footer>
     </div>
@@ -117,7 +117,7 @@ const PIED = [
         </span>
       </div>
     </aside>
-    <p id="annonce" role="status" class="bg-noir text-carte font-titre fixed inset-x-4 bottom-20 z-20 mx-auto max-w-md px-4 py-3 text-center text-lg leading-snug font-bold empty:p-0"></p>
+    <p id="annonce" role="status" class="bg-noir text-carte font-titre fixed inset-x-4 bottom-20 z-20 mx-auto max-w-md rounded-2xl px-4 py-3 text-center text-lg leading-snug font-bold empty:p-0"></p>
     <script>
       import '../scripts/page';
     </script>

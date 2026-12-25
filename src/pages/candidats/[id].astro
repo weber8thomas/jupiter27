@@ -1,11 +1,14 @@
 ---
 import BoutonCarnet from '../../components/BoutonCarnet.astro';
 import Echiquier from '../../components/Echiquier.astro';
+import Icone from '../../components/Icone.astro';
+import Nom from '../../components/Nom.astro';
 import Portrait from '../../components/Portrait.astro';
 import Source from '../../components/Source.astro';
 import Verdict from '../../components/Verdict.astro';
 import Page from '../../layouts/Page.astro';
 import { casePubliee, type FicheCandidat, lireCandidats, lirePositions, lireThemes, lireVerifications } from '../../lib/contenu';
+import { FLECHE, ICONES_THEMES } from '../../lib/icones';
 import { NOMS_CHAMBRES, NOMS_STATUTS, NOMS_VOTES } from '../../lib/libelles';
 import type { LISTES_FICHE } from '../../lib/schemas';
 import { dateLongue, typo } from '../../lib/texte';
@@ -63,13 +66,15 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
 ---
 
 <Page titre={nom} description={`${nom} (${c.parti}) : programme, parcours, votes, résultats et sources pour la présidentielle 2027.`}>
-  <section class="flex flex-wrap items-end gap-x-11 gap-y-5">
-    <Portrait candidat={c} taille="grand" class="w-[clamp(min(10rem,42vw),42vw,16.5rem)] flex-none" />
-    <div class="flex min-w-0 flex-[1_1_24rem] flex-col gap-4">
-      <h1 class="font-titre text-[clamp(min(2.9rem,12.3vw),7.4vw,5.8rem)] leading-[0.92] font-extrabold tracking-tight">{nom}</h1>
-      <p class="font-titre text-xl font-bold">{typo(c.parti)}</p>
-      {c.resume && <p class="max-w-[56ch] text-xl leading-normal">{typo(c.resume)}</p>}
-      <div class="flex flex-wrap items-center gap-3">
+  <section class="flex flex-col gap-x-11 gap-y-4 md:flex-row md:items-end">
+    <div class="trame-ciel max-md:border-bleu flex flex-none justify-center max-md:-mx-5 max-md:-mt-6 max-md:border-b-2 max-md:pt-4 md:bg-none">
+      <Portrait candidat={c} taille="grand" class="w-[min(11rem,44vw)] md:w-[clamp(10rem,24vw,16.5rem)]" />
+    </div>
+    <div class="flex min-w-0 flex-1 flex-col gap-3 md:gap-4">
+      <h1 class="font-titre text-[2.9rem] leading-none font-extrabold tracking-tight lg:text-[4.6rem]"><Nom texte={nom} /></h1>
+      <p class="font-titre text-lg leading-tight font-bold md:text-xl">{typo(c.parti)}</p>
+      {c.resume && <p class="max-w-[56ch] leading-normal md:text-xl">{typo(c.resume)}</p>}
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
         <BoutonCarnet id={c.id} nom={c.nom} />
         {c.programme && <a href={c.programme} class="px-2 py-2.5">Son programme complet</a>}
         {c.site && <a href={c.site} class="px-2 py-2.5">Son site</a>}
@@ -81,7 +86,7 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
     <h2 id="place" class="sr-only">Place sur l’échiquier</h2>
     <Echiquier ici={c.echiquier.bloc} />
     <details class="group">
-      <summary class="font-titre py-2 font-bold">Pourquoi cette place{c.echiquier.autresLectures.length > 0 && ', et qui la conteste'}</summary>
+      <summary class="font-titre py-2 font-bold">Pourquoi cette place ?</summary>
       <div class="flex max-w-[70ch] flex-col gap-3 pt-2">
         <p>{typo(c.echiquier.regle)}</p>
         {
@@ -108,14 +113,14 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
     <nav data-onglets aria-label="Rubriques de la fiche" class="ruban ruban-fixe font-titre min-w-0 max-md:flex-[0_0_calc(100%+2.5rem)] md:grid md:flex-[1_1_13rem] md:gap-1.5">
       {
         RUBRIQUES.map(([id, titre]) => (
-          <a href={`#${id}`} class="border-bleu bg-carte courant:bg-bleu courant:text-carte flex min-h-12 items-center border-2 px-3.5 py-1.5 text-base leading-tight font-semibold no-underline">
+          <a href={`#${id}`} class="border-bleu bg-carte courant:bg-bleu courant:text-carte appui flex min-h-11 items-center rounded-full border-2 px-4 py-1.5 text-base leading-tight font-semibold no-underline">
             {titre}
           </a>
         ))
       }
     </nav>
 
-    <div class="cadre flex md:min-h-[35rem] min-w-0 flex-[999_1_36rem] flex-col gap-12">
+    <div class="cadre plat flex md:min-h-[35rem] min-w-0 flex-[999_1_36rem] flex-col gap-12">
       <section id="programme" class="flex flex-col gap-6">
         <h2 class={H2}>Programme</h2>
         <p>
@@ -127,11 +132,11 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
               const n = points.filter((p) => p.reponse).length;
               return (
                 <details class="border-filet group border-b-2" open={theme.ordre === 1}>
-                  <summary class="font-titre flex flex-wrap items-baseline justify-between gap-x-4 py-3.5 text-xl leading-tight font-bold [&::-webkit-details-marker]:hidden">
-                    <span class="group-open:underline group-open:underline-offset-4">{theme.nom}</span>
+                  <summary class="font-titre flex items-center justify-between gap-x-4 py-3.5 text-xl leading-tight font-bold [&::-webkit-details-marker]:hidden">
+                    <span class="flex min-w-0 items-center gap-3"><Icone trace={ICONES_THEMES[theme.id] ?? FLECHE} class="text-bleu size-6" />{theme.nom}</span>
                     <span class="text-encre-douce flex flex-none items-center gap-3 text-base font-medium">
                       {n} sur 6
-                      <svg viewBox="0 0 20 20" class="stroke-bleu size-4 fill-none transition-transform group-open:rotate-180" stroke-width="3" aria-hidden="true"><path d="M3 7l7 7 7-7" /></svg>
+                      <svg viewBox="0 0 20 20" class="stroke-bleu size-4 fill-none transition-transform group-open:rotate-180" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7l7 7 7-7" /></svg>
                     </span>
                   </summary>
                   <dl class="flex flex-col gap-5 pt-1 pb-7">

@@ -1,6 +1,8 @@
 ---
+import Icone from '../../components/Icone.astro';
 import Page from '../../layouts/Page.astro';
 import { casePubliee, lireCandidats, lirePositions, lireThemes } from '../../lib/contenu';
+import { FLECHE, ICONES_THEMES } from '../../lib/icones';
 import { typo } from '../../lib/texte';
 
 const themes = await lireThemes();
@@ -28,22 +30,22 @@ const combien = (cle: string) => candidats.filter((c) => casePubliee(positions, 
 ---
 
 <Page titre="Thèmes" description="Les questions de la présidentielle 2027, thème par thème, avec la réponse de chaque candidat.">
-  <div data-filtrable class="flex flex-col gap-10">
+  <div data-filtrable class="flex flex-col gap-6 md:gap-10">
     <section class="flex max-w-3xl flex-col gap-5">
-      <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">{themes.length ? `${themes.length} thèmes, ${themes.length * 6} questions` : 'Les thèmes'}</h1>
-      <p class="text-xl">Les mêmes questions pour tout le monde. Une case vide dit si nous n’avons rien trouvé, ou si la réponse reste à vérifier.</p>
+      <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">{themes.length ? `Les ${themes.length} thèmes` : 'Les thèmes'}</h1>
+      <p class="text-lg md:text-xl">{themes.length * 6} questions, les mêmes pour tous.</p>
       <label class="flex flex-col gap-1.5">
-        <span class="font-titre font-bold">Chercher une question</span>
-        <input type="search" data-filtre="texte" placeholder="Smic, nucléaire, loyers…" class="border-bleu bg-carte h-13 w-full border-3 px-4 text-xl" />
+        <span class="font-titre font-bold max-md:sr-only">Chercher une question</span>
+        <input type="search" data-filtre="texte" placeholder="Smic, nucléaire, loyers…" class="champ" />
       </label>
       <p data-vide hidden>Aucune question ne contient ces mots.</p>
     </section>
-    <div class="columns-1 gap-10 md:columns-2 xl:columns-3">
+    <div data-replis class="replis columns-1 gap-10 md:columns-2 xl:columns-3">
       {
         themes.map((t) => (
-          <section data-groupe data-mots={`${t.nom} ${AUTRES_MOTS[t.id] ?? ''}`} class="rubrique mb-9 break-inside-avoid !gap-3">
+          <section data-groupe data-mots={`${t.nom} ${AUTRES_MOTS[t.id] ?? ''}`} class="rubrique tuile-theme mb-9 break-inside-avoid !gap-3">
             <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">
-              <a href={`/themes/${t.id}`}>{t.nom}</a>
+              <a href={`/themes/${t.id}`} class="appui flex items-center gap-3"><Icone trace={ICONES_THEMES[t.id] ?? FLECHE} class="size-7" />{t.nom}<Icone trace={FLECHE} class="ml-auto size-5 md:hidden" /></a>
             </h2>
             <ul>
               {t.points.map((p) => (
@@ -59,6 +61,6 @@ const combien = (cle: string) => candidats.filter((c) => casePubliee(positions, 
         ))
       }
     </div>
-    <p class="text-encre-douce text-base">Le chiffre à droite indique combien de candidats ont une réponse publiée.</p>
+    <p class="text-encre-douce text-base max-md:hidden">Le chiffre à droite indique combien de candidats ont une réponse publiée.</p>
   </div>
 </Page>

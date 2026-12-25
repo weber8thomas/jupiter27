@@ -1,8 +1,11 @@
 ---
+import Icone from '../../components/Icone.astro';
+import Nom from '../../components/Nom.astro';
 import Portrait from '../../components/Portrait.astro';
 import Source from '../../components/Source.astro';
 import Page from '../../layouts/Page.astro';
 import { casePubliee, type FicheTheme, groupes, lireCandidats, lirePositions, lireThemes } from '../../lib/contenu';
+import { FLECHE } from '../../lib/icones';
 import { typo } from '../../lib/texte';
 
 export async function getStaticPaths() {
@@ -22,8 +25,8 @@ const positions = await lirePositions();
   <section class="flex flex-col gap-5">
     <h1 class="font-titre text-[clamp(min(2.8rem,11.8vw),7.4vw,5.6rem)] leading-[0.92] font-extrabold tracking-tight">{theme.nom}</h1>
   </section>
-  <nav aria-label="Questions du thème" class="ruban ruban-fixe font-titre -mt-5 text-base md:flex md:flex-wrap md:gap-2 font-semibold">
-    {theme.points.map((p) => <a href={`#${p.id}`} class="border-bleu bg-carte flex min-h-11 items-center border-2 px-3.5 leading-tight no-underline">{typo(p.titre)}</a>)}
+  <nav data-suivi aria-label="Questions du thème" class="ruban ruban-fixe font-titre -mt-5 text-base md:flex md:flex-wrap md:gap-2 font-semibold">
+    {theme.points.map((p) => <a href={`#${p.id}`} class="border-bleu bg-carte appui courant:bg-bleu courant:text-carte courant:border-bleu flex min-h-11 items-center rounded-full border-2 px-4 leading-tight no-underline">{typo(p.titre)}</a>)}
   </nav>
 
   {
@@ -34,25 +37,25 @@ const positions = await lirePositions();
         <section id={p.id} class="rubrique scroll-mt-14 !gap-7 md:scroll-mt-0">
           <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
             <div class="flex min-w-0 flex-col gap-2">
-              <h2 class="font-titre text-[clamp(min(2rem,8.5vw),5vw,3rem)] leading-none font-extrabold tracking-tight">{typo(p.titre)}</h2>
+              <h2 class="font-titre text-[clamp(min(1.7rem,7.2vw),5vw,3rem)] leading-none font-extrabold tracking-tight">{typo(p.titre)}</h2>
               <p class="text-xl">{typo(p.question)}</p>
             </div>
-            <a href={`/comparer#${theme.id}--point--${p.id}`} class="bouton">Vue d’ensemble</a>
+            <a href={`/comparer#${theme.id}--point--${p.id}`} class="bouton max-md:min-h-11">Vue d’ensemble</a>
           </div>
           {reponses.map(({ titre, qui }) => (
             <div class="grid gap-x-8 gap-y-3 lg:grid-cols-[13rem_1fr]">
               <h3 class="font-titre text-[1.35rem] leading-tight font-bold">{typo(titre)}</h3>
-              <ul class="cadre grid min-w-0 gap-x-9 gap-y-6 !p-5 md:grid-cols-2">
+              <ul class="cadre grid min-w-0 gap-x-9 gap-y-5 !p-4 md:grid-cols-2 md:!p-5">
                 {qui.map((c) => {
                   const r = casePubliee(positions, cle, c.id)!;
                   return (
-                    <li class="flex min-w-0 items-start gap-4">
-                      <Portrait candidat={c} class="w-[min(4rem,16vw)] flex-none" />
-                      <div class="flex min-w-0 flex-col gap-0.5 wrap-anywhere">
-                        <a href={`/candidats/${c.id}`} class="text-encre font-titre self-start text-lg leading-tight font-bold no-underline hover:underline">{c.prenom} {c.nom}</a>
+                    <li class="flex min-w-0 items-start gap-3.5">
+                      <Portrait candidat={c} class="w-[min(3.4rem,14vw)] flex-none md:w-16" />
+                      <div class="flex min-w-0 flex-1 flex-col gap-0.5 wrap-anywhere">
+                        <a href={`/candidats/${c.id}`} class="text-encre font-titre text-lg leading-tight font-bold no-underline hover:underline"><Nom texte={`${c.prenom} ${c.nom}`} /></a>
                         <p class="leading-snug">{typo(r.resume)}</p>
                         <details class="text-base">
-                          <summary class="py-1.5">Le texte d’origine et sa source</summary>
+                          <summary class="py-1.5">Citation et source</summary>
                           <div class="flex flex-col gap-2 pt-1 pb-2">
                             <blockquote class="border-filet border-l-4 pl-3 italic">{typo(`« ${r.citation} »`)}</blockquote>
                             {r.detail && <p>{typo(r.detail)}</p>}
@@ -68,12 +71,12 @@ const positions = await lirePositions();
           ))}
           {([['Rien trouvé à ce stade', vides], ['À vérifier', attente]] as const).map(([titre, qui]) => qui.length > 0 && (
             <p class="text-encre-douce lg:pl-[15rem]">
-              {titre} : {qui.map((c) => `${c.prenom} ${c.nom}`).join(', ')}.
+              {titre} : {qui.map((c, i) => <><span class="inline-block">{c.prenom} {c.nom}{i < qui.length - 1 ? ',' : '.'}</span>{' '}</>)}
             </p>
           ))}
         </section>
       );
     })
   }
-  <a href={`/themes/${suivant.id}`} class="bouton bouton-plein self-start">Thème suivant : {suivant.nom}</a>
+  <a href={`/themes/${suivant.id}`} aria-label={`Thème suivant : ${suivant.nom}`} class="bouton bouton-plein self-start max-md:self-stretch">{suivant.nom}<Icone trace={FLECHE} class="size-5" /></a>
 </Page>

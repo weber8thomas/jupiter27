@@ -16,6 +16,7 @@
     "valider": "tsx scripts/valider-brouillons.ts",
     "citations": "tsx scripts/controler-citations.ts",
     "e2e": "playwright test",
+    "pages": "tsx scripts/pages.ts",
     "apercu": "PREVERSION=oui astro build && tsx scripts/exporter.ts"
   },
   "dependencies": {

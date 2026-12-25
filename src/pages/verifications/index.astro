@@ -10,33 +10,33 @@ import { NOMS_VERDICTS, SENS_VERDICTS } from '../../lib/verdicts';
 const verifications = await lireVerifications();
 const candidats = await lireCandidats();
 const jours = [...new Set(verifications.map((v) => v.date))];
-const CHAMP = 'border-bleu bg-carte h-12 w-full border-3 px-3 text-lg';
+const CHAMP = 'champ';
 ---
 
 <Page titre="Vérifications" description="Les propos des candidats à la présidentielle 2027, vérifiés avec des sources publiques.">
-  <div data-filtrable class="flex flex-col gap-9">
+  <div data-filtrable class="flex flex-col gap-6 md:gap-9">
     <section class="flex max-w-3xl flex-col gap-5">
       <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Vrai ou faux ?</h1>
-      <p class="text-xl">Des phrases dites en interview, comparées aux sources officielles. Un verdict porte sur une phrase, jamais sur une personne.</p>
+      <p class="text-lg md:text-xl">Le verdict porte sur une phrase, jamais sur une personne.</p>
     </section>
     {
       verifications.length > 0 && (
-        <div class="grid gap-4 sm:grid-cols-3">
-          <label class="font-titre flex flex-col gap-1.5 font-bold">
-            Chercher
-            <input type="search" data-filtre="texte" class={CHAMP} />
+        <div class="grid grid-cols-2 gap-2.5 max-md:text-base md:grid-cols-3 md:gap-4">
+          <label class="font-titre flex flex-col gap-1.5 font-bold max-md:col-span-2">
+            <span class="max-md:sr-only">Chercher</span>
+            <input type="search" placeholder="Chercher un mot" data-filtre="texte" class={CHAMP} />
           </label>
           <label class="font-titre flex flex-col gap-1.5 font-bold">
-            Verdict
+            <span class="max-md:sr-only">Verdict</span>
             <select data-filtre="verdict" class={CHAMP}>
-              <option value="">Tous</option>
+              <option value="">Verdicts</option>
               {VERDICTS.map((v) => <option value={v}>{NOMS_VERDICTS[v]}</option>)}
             </select>
           </label>
           <label class="font-titre flex flex-col gap-1.5 font-bold">
-            Candidat
+            <span class="max-md:sr-only">Candidat</span>
             <select data-filtre="candidat" class={CHAMP}>
-              <option value="">Tous</option>
+              <option value="">Candidats</option>
               {candidats.map((c) => <option value={c.id}>{c.nom}</option>)}
             </select>
           </label>
@@ -54,17 +54,17 @@ const CHAMP = 'border-bleu bg-carte h-12 w-full border-3 px-3 text-lg';
               .map((v) => {
                 const c = candidats.find((x) => x.id === v.candidat);
                 return (
-                  <li data-ligne data-verdict={v.verdict} data-candidat={v.candidat} class="border-filet border-b-2">
-                    <a href={`/verifications/${v.id}`} class="group text-encre flex items-start gap-5 py-5 no-underline">
-                      {c && <Portrait candidat={c} class="w-[min(5rem,20vw)] flex-none sm:w-28" />}
-                      <span class="flex min-w-0 flex-col items-start gap-2.5 wrap-anywhere">
+                  <li data-ligne data-verdict={v.verdict} data-candidat={v.candidat} class="arrive border-filet border-b-2 max-md:bg-carte max-md:mt-3 max-md:rounded-2xl max-md:border-2 max-md:px-4">
+                    <a href={`/verifications/${v.id}`} class="group text-encre flex items-start gap-5 py-4 no-underline max-md:relative md:py-5">
+                      {c && <Portrait candidat={c} class="w-[min(4.6rem,19vw)] flex-none max-md:absolute max-md:top-3 max-md:right-0 md:w-28" />}
+                      <span class="flex min-w-0 flex-col items-start gap-2.5 wrap-anywhere max-md:w-full">
                         <span class="text-2xl">
                           <Verdict verdict={v.verdict} />
                         </span>
-                        <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
+                        <span class="font-titre text-base leading-tight font-bold max-md:flex max-md:min-h-9 max-md:items-end max-md:pr-[min(5.4rem,22vw)]">{typo(v.sujet)}</span>
                         <span class="text-[clamp(1.3rem,3vw,1.7rem)] leading-tight font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
                         <span class="text-encre-douce text-base">{v.auteur}</span>
-                        <span class="leading-snug">{typo(v.resume)}</span>
+                        <span class="leading-snug max-md:hidden">{typo(v.resume)}</span>
                       </span>
                     </a>
                   </li>

@@ -2,6 +2,7 @@
 import type { FicheCandidat, lireInterviews } from '../lib/contenu';
 import { versSite } from '../lib/liens';
 import { dateLongue, typo } from '../lib/texte';
+import Nom from './Nom.astro';
 import Portrait from './Portrait.astro';
 
 /** Toute la carte est le lien. Une vidéo intégrable se lit sur place, après le clic. */
@@ -11,17 +12,18 @@ interface Props {
   titre?: 'h2' | 'h3';
 }
 const { interview: i, candidat, titre: Balise = 'h2' } = Astro.props;
+const action = versSite(i.url, i.media);
 const lit = i.video?.integrable;
 const adresse = i.video ? `https://www.youtube.com/watch?v=${i.video.id}` : i.url;
 ---
 
-<a href={adresse} data-video={lit ? i.video!.id : undefined} data-titre={`${i.invite}, ${i.media}`} class="border-bleu bg-carte text-encre hover:text-encre group flex items-stretch border-2 no-underline">
-  <span class="trame-ciel flex w-[min(6rem,25vw)] flex-none items-end overflow-hidden px-1 pt-2 sm:w-28">{candidat && <Portrait candidat={candidat} class="w-full" />}</span>
-  <span class="flex min-w-0 flex-1 flex-col justify-center gap-1 px-3.5 py-3 wrap-anywhere">
-    <Balise class="font-titre text-[1.35rem] leading-tight font-extrabold tracking-tight group-hover:underline">{i.invite}</Balise>
-    <span class="leading-snug">{i.emission && `${typo(i.emission)}, `}{i.media}</span>
+<a href={adresse} data-video={lit ? i.video!.id : undefined} data-titre={`${i.invite}, ${i.media}`} class="border-filet bg-carte text-encre hover:text-encre appui group flex items-center overflow-hidden rounded-2xl border-2 pr-3 no-underline">
+  <span class="trame-ciel flex w-[min(5.4rem,22vw)] flex-none items-end self-stretch overflow-hidden px-1 pt-2 sm:w-28">{candidat && <Portrait candidat={candidat} class="w-full" />}</span>
+  <span class="flex min-w-0 flex-1 flex-col justify-center gap-0.5 px-3.5 py-3">
+    <Balise class="font-titre text-[1.35rem] leading-tight font-extrabold tracking-tight group-hover:underline"><Nom texte={i.invite} place={21} /></Balise>
+    <span class="leading-snug">{i.media}<span class="max-md:sr-only">{i.emission && `, ${typo(i.emission)}`}</span></span>
     <span class="text-encre-douce text-base leading-snug">{dateLongue(i.date)}</span>
-    <span class="font-titre text-bleu pt-1 text-base leading-tight font-bold">{lit ? 'Regarder ici' : i.video ? 'Regarder sur YouTube' : versSite(i.url, i.media)}</span>
+    <span class="font-titre text-bleu pt-1 text-base leading-tight font-bold">{lit ? 'Regarder ici' : i.video ? 'Regarder sur YouTube' : <>{action.replace(/ sur .*/, '')}<span class:list={[action.startsWith('Ouvrir') && 'max-md:sr-only']}>{action.match(/ sur .*/)?.[0]}</span></>}</span>
   </span>
-  <svg viewBox="0 0 64 64" class="bg-bleu group-hover:bg-encre fill-carte w-[min(3.5rem,14vw)] flex-none self-stretch" aria-hidden="true"><path d={i.video ? 'M22 16 48 32 22 48Z' : 'M16 18h32v5H16zM16 29.5h32v5H16zM16 41h19v5H16z'} /></svg>
+  <svg viewBox="0 0 64 64" class="bg-bleu group-hover:bg-encre fill-carte size-11 flex-none rounded-full" aria-hidden="true"><path d={i.video ? 'M22 16 48 32 22 48Z' : 'M16 18h32v5H16zM16 29.5h32v5H16zM16 41h19v5H16z'} /></svg>
 </a>

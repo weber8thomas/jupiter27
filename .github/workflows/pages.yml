@@ -1,0 +1,60 @@
+name: Mise en ligne
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: pages
+
+env:
+  ASTRO_TELEMETRY_DISABLED: '1'
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      active: ${{ steps.reglage.outputs.active }}
+    steps:
+      # Tant que GitHub Pages n'est pas activé dans les réglages du dépôt, rien n'est mis en ligne.
+      - id: reglage
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)" = true ]; then
+            echo "active=oui" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::GitHub Pages n'est pas activé : Settings, Pages, Source : GitHub Actions."
+          fi
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - run: corepack enable && pnpm install --frozen-lockfile
+      - run: pnpm build && pnpm pages
+      - if: steps.reglage.outputs.active == 'oui'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist-pages
+
+  publier:
+    needs: construire
+    if: needs.construire.outputs.active == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - id: publication
+        uses: actions/deploy-pages@v4

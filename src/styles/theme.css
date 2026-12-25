@@ -25,6 +25,7 @@
 
 /** La page ou l'onglet en cours, quelle que soit la valeur de `aria-current`. */
 @custom-variant courant (&[aria-current]);
+@custom-variant group-courant (:where(.group)[aria-current] &);
 
 @utility trame-claire {
   background: radial-gradient(var(--color-noir) 1.2px, transparent 1.5px) 0 0 / 6px 6px;
@@ -64,6 +65,17 @@
   summary {
     cursor: pointer;
   }
+  /* Le même chevron partout, plutôt que celui de chaque téléphone. */
+  select {
+    appearance: none;
+    padding-right: 2.4rem !important;
+    background-image: linear-gradient(45deg, transparent 46%, currentColor 46% 60%, transparent 60%), linear-gradient(-45deg, transparent 46%, currentColor 46% 60%, transparent 60%);
+    background-position:
+      right 1.45rem center,
+      right 1rem center;
+    background-size: 0.5rem 0.5rem;
+    background-repeat: no-repeat;
+  }
   @media (prefers-reduced-motion: no-preference) {
     html {
       scroll-behavior: smooth;
@@ -73,7 +85,7 @@
 
 @layer components {
   .bouton {
-    @apply font-titre border-bleu bg-carte text-bleu inline-flex min-h-12 cursor-pointer items-center justify-center border-3 px-5 text-[1.05rem] leading-tight font-bold no-underline;
+    @apply font-titre border-bleu bg-carte text-bleu inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-5 text-[1.05rem] leading-tight font-bold no-underline;
   }
   .bouton:hover {
     @apply bg-bleu/12 text-bleu;
@@ -89,10 +101,18 @@
     @apply bg-bleu text-carte;
   }
   .cadre {
-    @apply bg-carte border-bleu border-2 p-[clamp(1.1rem,2.8vw,2.2rem)];
+    @apply bg-carte border-filet rounded-2xl border-2 p-[clamp(1.1rem,2.8vw,2.2rem)];
+  }
+  /* Sur téléphone, pas de cadre autour d'un long texte : il prend toute la largeur. */
+  @media (width < 48rem) {
+    .cadre.plat {
+      border: 0;
+      padding: 0;
+      background: none;
+    }
   }
   .rubrique {
-    @apply border-bleu flex flex-col gap-5 border-t-4 pt-5;
+    @apply border-bleu flex flex-col gap-5 border-t-2 pt-5;
   }
 }
 
@@ -132,7 +152,8 @@
   }
   .bulle {
     position: relative;
-    border: 3px solid var(--color-bleu);
+    border: 2px solid var(--color-bleu);
+    border-radius: 1rem;
     background: var(--color-carte);
     padding: 0.9rem 1.1rem;
     margin-top: 0.9rem;
@@ -140,12 +161,12 @@
   .bulle::before {
     content: '';
     position: absolute;
-    top: -12px;
+    top: -10px;
     left: clamp(6px, calc(var(--x, 50%) - 10px), calc(100% - 28px));
     width: 18px;
     height: 18px;
     border: solid var(--color-bleu);
-    border-width: 3px 0 0 3px;
+    border-width: 2px 0 0 2px;
     background: linear-gradient(135deg, var(--color-carte) 50%, transparent 50%);
     rotate: 45deg;
   }
@@ -197,8 +218,154 @@
       position: sticky;
       top: 0;
       z-index: 5;
-      background: var(--color-papier);
-      border-bottom: 2px solid var(--color-filet);
+      background: color-mix(in srgb, var(--color-papier) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--color-filet);
     }
+  }
+}
+
+@layer components {
+  /* Un nom tient toujours sur une ligne : sa taille suit la place, sans dépasser celle du texte autour. */
+  .nom-ligne {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    container-type: inline-size;
+  }
+  .nom-ligne > span {
+    display: block;
+    font-size: min(1em, calc(100cqi / (var(--lettres) * 0.55)));
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+  /* Une personne à toucher : son portrait et son nom sur une ligne. */
+  .pastille {
+    @apply font-titre border-filet bg-carte text-encre flex min-h-13 min-w-0 cursor-pointer items-center gap-1.5 overflow-hidden rounded-full border-2 pr-4 pl-1.5 text-[0.98rem] leading-none font-bold whitespace-nowrap no-underline;
+  }
+  .pastille img,
+  .pastille svg {
+    width: 2.6rem;
+    flex: none;
+    align-self: end;
+  }
+  .pastille[aria-pressed='true'],
+  .pastille[aria-expanded='true'] {
+    @apply border-bleu bg-bleu text-carte;
+  }
+  .pastille[aria-pressed='true'] img,
+  .pastille[aria-expanded='true'] img,
+  .visage[aria-expanded='true'] img {
+    background: var(--color-papier);
+    border-radius: 999px 999px 0 0;
+  }
+  /* Accueil : une pastille sur téléphone, un portrait avec le nom dessous quand il y a la place. */
+  .visage {
+    @apply font-titre cursor-pointer font-bold;
+  }
+  @media (width < 48rem) {
+    .visage {
+      @apply border-filet bg-carte text-encre aria-expanded:border-bleu aria-expanded:bg-bleu aria-expanded:text-carte flex min-h-13 max-w-full items-center gap-2 overflow-hidden rounded-full border-2 pr-4 pl-2 text-[0.98rem] leading-none whitespace-nowrap transition-[scale,background-color] active:scale-96;
+    }
+    .visage-image {
+      width: 2.6rem;
+      flex: none;
+      align-self: end;
+    }
+  }
+  @media (width >= 48rem) {
+    .visage {
+      @apply flex w-full flex-col items-stretch text-center text-[0.78rem] leading-[1.1] tracking-tight;
+    }
+    .visage-nom {
+      @apply group-aria-expanded:bg-bleu group-aria-expanded:text-carte flex min-h-9 items-center justify-center whitespace-nowrap rounded-full group-hover:underline;
+    }
+  }
+  .rond {
+    @apply border-bleu bg-carte text-bleu flex size-12 flex-none cursor-pointer items-center justify-center rounded-full border-2;
+  }
+  .rond[aria-pressed='true'] {
+    @apply bg-bleu text-carte;
+  }
+  .champ {
+    @apply border-filet bg-carte focus:border-bleu h-13 w-full min-w-0 rounded-2xl border-2 px-4 text-lg;
+  }
+}
+
+/* Sur téléphone, la liste des thèmes se replie. Une recherche montre les questions trouvées. */
+@media (scripting: enabled) and (width < 48rem) {
+  .replis:not([data-cherche]) {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .replis:not([data-cherche]) ul {
+    display: none;
+  }
+  .replis:not([data-cherche]) .tuile-theme {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .replis:not([data-cherche]) a {
+    @apply border-filet bg-carte text-encre min-h-13 rounded-2xl border-2 px-3.5 text-[1.1rem] leading-tight font-bold tracking-normal no-underline;
+  }
+  .replis:not([data-cherche]) a > svg {
+    color: var(--color-bleu);
+  }
+}
+
+@view-transition {
+  navigation: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}
+
+/* Le mouvement ne change jamais l'opacité : un texte reste lisible à tout instant. */
+@media (prefers-reduced-motion: no-preference) {
+  .bouton,
+  .pastille,
+  .rond,
+  .appui {
+    transition:
+      scale 0.15s,
+      background-color 0.15s,
+      border-color 0.15s;
+  }
+  .bouton:active,
+  .pastille:active,
+  .rond:active,
+  .appui:active {
+    scale: 0.96;
+  }
+  .bulle:not([hidden]),
+  [data-question]:not([hidden]) [data-groupe-reponse] {
+    animation: monte 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+  [data-question]:not([hidden]) [data-groupe-reponse]:nth-child(n + 2) {
+    animation-delay: 0.05s;
+  }
+  @supports (animation-timeline: view()) {
+    @media (width < 48rem) {
+      .arrive {
+        animation: arrive linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 70%;
+      }
+    }
+  }
+}
+@keyframes monte {
+  from {
+    translate: 0 14px;
+  }
+}
+@keyframes arrive {
+  from {
+    translate: 0 26px;
+    scale: 0.97;
   }
 }

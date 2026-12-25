@@ -22,5 +22,8 @@ export const dateCourte = format({ day: 'numeric', month: 'long' });
 /** « d’Édouard », « de Marine ». */
 export const de = (nom: string) => (/^[aeiouyéèêëàâîïôûœ]/i.test(nom) ? `d’${nom}` : `de ${nom}`);
 
+/** Donne à `.nom-ligne` la longueur du texte, pour calculer la taille qui tient sur une ligne. `place` : la longueur du plus long de la liste, pour que tous aient la même taille. */
+export const tientSur = (texte: string, place = 0) => `--lettres:${Math.max(texte.length, place)}`;
+
 export const nombre = (n: number) => n.toLocaleString('fr-FR');
 export const pluriel = (n: number, mot: string) => `${nombre(n)} ${mot}${n > 1 ? 's' : ''}`;

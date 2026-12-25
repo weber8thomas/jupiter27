@@ -1,0 +1,10 @@
+---
+/** Icône au trait fin. Toujours décorative : le texte est à côté. */
+interface Props {
+  trace: string;
+  class?: string;
+}
+const { trace, class: classe = 'size-6' } = Astro.props;
+---
+
+<svg viewBox="0 0 24 24" class:list={['flex-none fill-none stroke-current', classe]} stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={trace} /></svg>

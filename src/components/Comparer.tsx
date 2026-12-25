@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Reponse, Tableau } from '../lib/comparer';
 import { accord, type Etat, ecrireEtat, lireEtat } from '../lib/etat-comparer';
-import { typo } from '../lib/texte';
+import { tientSur, typo } from '../lib/texte';
 import { basculer, ecrireCarnet, lien as lienClient, lireCarnet } from '../scripts/carnet';
 
 interface Personne {
@@ -34,6 +34,13 @@ function Tete({ qui, racine, className }: { qui: Personne; racine: string; class
 
 const VIDE = 'Rien trouvé à ce stade';
 const ATTENTE = 'À vérifier';
+
+/** Toujours sur une ligne : le nom rétrécit plutôt que de se couper. */
+const Nom = ({ texte, place }: { texte: string; place?: number }) => (
+  <span className="nom-ligne">
+    <span style={Object.fromEntries([tientSur(texte, place).split(':')]) as React.CSSProperties}>{texte}</span>
+  </span>
+);
 
 function Texte({ r }: { r: Reponse | null | undefined }) {
   if (!r) return <p className="text-encre-douce leading-snug">{r === null ? VIDE : ATTENTE}</p>;
@@ -134,14 +141,14 @@ export default function Comparer({ candidats, themes, depart }: Props) {
     <div className="flex flex-col gap-8">
       {/* Avant que le script soit prêt, un geste serait perdu : les commandes attendent. */}
       <fieldset ref={choixPersonnes} disabled={!pret} className="flex flex-col gap-3">
-        <legend className="mb-3 text-xl">Choisissez de deux à quatre candidats, ou regardez tout le monde sur un point.</legend>
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(4.7rem,1fr))] gap-1.5 md:grid-cols-6 xl:grid-cols-12">
+        <legend className="mb-3 text-lg md:text-xl">Choisissez de deux à quatre candidats.</legend>
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(min(9.2rem,100%),1fr))] gap-2 md:grid-cols-4 xl:grid-cols-6">
           {candidats.map((c) => {
             const pris = etat.choix.includes(c.id);
             return (
-              <button key={c.id} type="button" aria-pressed={pris} onClick={() => choisir(c.id)} className={`font-titre flex cursor-pointer flex-col items-center gap-1.5 border-3 pt-2 text-center text-[clamp(0.78rem,2.9vw,0.95rem)] leading-tight font-bold ${pris ? 'border-bleu bg-carte' : 'hover:border-filet border-transparent'}`}>
-                <Tete qui={c} racine={racine} className="w-full max-w-20 px-1" />
-                <span className={`flex min-h-9 w-full items-center justify-center px-0.5 ${pris ? 'bg-bleu text-carte' : ''}`}>{c.nom}</span>
+              <button key={c.id} type="button" aria-pressed={pris} onClick={() => choisir(c.id)} className="pastille !pr-2.5 text-left">
+                <Tete qui={c} racine={racine} className="" />
+                <Nom texte={c.nom} place={13} />
               </button>
             );
           })}
@@ -157,9 +164,9 @@ export default function Comparer({ candidats, themes, depart }: Props) {
             </button>
           </p>
         )}
-        <label className="font-titre flex w-full flex-col gap-1.5 font-bold lg:hidden">
-          Thème
-          <select disabled={!pret} value={theme.id} onChange={(e) => changer({ theme: e.target.value })} className="border-bleu bg-carte h-13 w-full border-3 px-3 text-lg">
+        <label className="font-titre flex w-full flex-col font-bold lg:hidden">
+          <span className="sr-only">Thème</span>
+          <select disabled={!pret} value={theme.id} onChange={(e) => changer({ theme: e.target.value })} className="champ">
             {themes.map((t) => (
               <option key={t.id} value={t.id}>
                 {t.nom}
@@ -169,20 +176,20 @@ export default function Comparer({ candidats, themes, depart }: Props) {
         </label>
         <nav aria-label="Thèmes" className="font-titre hidden w-60 flex-none flex-col gap-1 lg:flex">
           {themes.map((t) => (
-            <button key={t.id} type="button" disabled={!pret} aria-pressed={t.id === theme.id} onClick={() => changer({ theme: t.id })} className={`border-bleu min-h-11 cursor-pointer border-2 px-3.5 py-1.5 text-left text-base leading-tight font-semibold ${t.id === theme.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
+            <button key={t.id} type="button" disabled={!pret} aria-pressed={t.id === theme.id} onClick={() => changer({ theme: t.id })} className={`border-bleu appui min-h-11 cursor-pointer rounded-full border-2 px-4 py-1.5 text-left text-base leading-tight font-semibold ${t.id === theme.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
               {t.nom}
             </button>
           ))}
         </nav>
 
-        <div className="cadre flex min-w-0 flex-[1_1_20rem] flex-col gap-6">
+        <div className="cadre plat flex min-w-0 flex-[1_1_20rem] flex-col gap-6">
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
             <h2 className="font-titre text-[clamp(min(2.2rem,9.3vw),5vw,3.6rem)] leading-none font-extrabold tracking-tight">{theme.nom}</h2>
-            <div className="flex">
-              <button type="button" disabled={!pret} aria-pressed={etat.vue === 'cote'} onClick={() => changer({ vue: 'cote' })} className="bouton !px-3.5 text-base">
+            <div className="border-bleu bg-carte flex rounded-full border-2 p-0.5 max-md:w-full">
+              <button type="button" disabled={!pret} aria-pressed={etat.vue === 'cote'} onClick={() => changer({ vue: 'cote' })} className="bouton flex-1 !min-h-11 !border-0 !px-2 !text-[min(1.05rem,4.3vw)] whitespace-nowrap">
                 Côte à côte
               </button>
-              <button type="button" disabled={!pret} aria-pressed={etat.vue === 'tous'} onClick={() => changer({ vue: 'tous' })} className="bouton -ml-[3px] !px-3.5 text-base">
+              <button type="button" disabled={!pret} aria-pressed={etat.vue === 'tous'} onClick={() => changer({ vue: 'tous' })} className="bouton flex-1 !min-h-11 !border-0 !px-2 !text-[min(1.05rem,4.3vw)] whitespace-nowrap">
                 Tous sur un point
               </button>
             </div>
@@ -197,7 +204,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
             <>
               <label className="flex min-h-11 cursor-pointer items-center gap-3 self-start font-semibold">
                 <input type="checkbox" checked={etat.ecarts} onChange={(e) => changer({ ecarts: e.target.checked })} className="accent-bleu size-6" />
-                Seulement les réponses différentes ({nombre('differentes')} sur {lignes.length})
+                Seulement les réponses différentes ({nombre('differentes')})
               </label>
               {visibles.length === 0 && (
                 <p>
@@ -209,7 +216,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
               <div className="flex flex-col gap-9">
                 {visibles.map(({ p, reponses, accord: a }) => (
                   <section key={p.id} className="flex flex-col gap-3">
-                    <div className="border-bleu flex flex-wrap items-baseline justify-between gap-x-5 gap-y-1 border-b-3 pb-2">
+                    <div className="border-bleu flex flex-wrap items-baseline justify-between gap-x-5 gap-y-1 border-b-2 pb-2">
                       <h3 className="text-[1.35rem] leading-tight font-semibold">{typo(p.titre)}</h3>
                       <span className={`font-titre font-bold ${a === 'incomplet' ? 'text-encre-douce' : 'text-noir'}`}>
                         {a !== 'incomplet' && <span aria-hidden="true">{a === 'differentes' ? '≠ ' : '≈ '}</span>}
@@ -221,9 +228,9 @@ export default function Comparer({ candidats, themes, depart }: Props) {
                       {choisis.map((c, i) => (
                         <div key={c.id} className="flex min-w-0 items-start gap-3.5 md:flex-col md:gap-2">
                           <Tete qui={c} racine={racine} className="w-[min(3.5rem,15vw)] flex-none md:w-16" />
-                          <div className="flex min-w-0 flex-col gap-0.5">
-                            <a href={lien(`candidats/${c.id}`)} className="text-encre font-titre self-start text-lg leading-tight font-bold no-underline hover:underline">
-                              {c.nom}
+                          <div className="flex min-w-0 flex-1 flex-col gap-0.5 md:w-full">
+                            <a href={lien(`candidats/${c.id}`)} className="text-encre font-titre text-lg leading-tight font-bold no-underline hover:underline">
+                              <Nom texte={c.nom} />
                             </a>
                             <Texte r={reponses[i]} />
                           </div>
@@ -240,21 +247,21 @@ export default function Comparer({ candidats, themes, depart }: Props) {
             <>
               <div className="ruban font-titre md:flex md:flex-wrap md:gap-2">
                 {theme.points.map((p) => (
-                  <button key={p.id} type="button" disabled={!pret} aria-pressed={p.id === point.id} onClick={() => changer({ point: p.id })} className={`border-bleu min-h-11 cursor-pointer border-2 px-3.5 text-base leading-tight font-semibold ${p.id === point.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
+                  <button key={p.id} type="button" disabled={!pret} aria-pressed={p.id === point.id} onClick={() => changer({ point: p.id })} className={`appui border-bleu min-h-11 cursor-pointer rounded-full border-2 px-4 text-base leading-tight font-semibold ${p.id === point.id ? 'bg-bleu text-carte' : 'bg-carte text-bleu hover:bg-bleu/12'}`}>
                     {typo(p.titre)}
                   </button>
                 ))}
               </div>
-              <p className="text-2xl leading-snug font-semibold">{typo(point.question)}</p>
+              <p className="text-xl leading-snug font-semibold md:text-2xl">{typo(point.question)}</p>
               <div className="flex flex-col">
                 {[...groupes, [VIDE, vides] as const, [ATTENTE, attente] as const].filter(([, qui]) => qui.length).map(([titre, qui]) => (
                   <section key={titre} className="border-filet flex flex-wrap items-center gap-x-7 gap-y-3 border-t-2 py-5">
                     <h3 className={`font-titre min-w-0 flex-[1_1_12rem] text-[1.35rem] leading-tight font-bold ${qui === vides || qui === attente ? 'text-encre-douce' : ''}`}>{typo(titre)}</h3>
-                    <ul className="flex flex-[3_1_18rem] flex-wrap gap-x-3 gap-y-4">
+                    <ul className="flex flex-[3_1_18rem] flex-wrap gap-2">
                       {qui.map((c) => (
-                        <li key={c.id} className="w-[4.9rem]">
-                          <a href={lien(`candidats/${c.id}`)} className="text-encre font-titre flex flex-col items-center gap-1 text-center text-[0.9rem] leading-tight font-bold no-underline hover:underline">
-                            <Tete qui={c} racine={racine} className="w-16" />
+                        <li key={c.id} className="max-w-full min-w-0">
+                          <a href={lien(`candidats/${c.id}`)} className="pastille hover:border-bleu">
+                            <Tete qui={c} racine={racine} className="" />
                             {c.nom}
                           </a>
                         </li>

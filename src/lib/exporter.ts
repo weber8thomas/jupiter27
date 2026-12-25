@@ -26,3 +26,19 @@ export function relativiser(html: string, fichier: string): string {
 
 /** Les feuilles de style et leurs polices sont dans le même dossier. */
 export const relativiserCss = (css: string) => css.replace(/url\((["']?)\/fichiers\//g, 'url($1./');
+
+/**
+ * Pour GitHub Pages : le site vit sous `/<dépôt>/`, et chaque adresse nomme son fichier. Sans cela,
+ * `/candidats` hésiterait entre la page et le dossier du même nom.
+ */
+export function prefixer(texte: string, adresse: string): string {
+  const racine = new URL(adresse).pathname.replace(/\/$/, '');
+  const complete = (a: string) => {
+    const [chemin = '', ancre] = a.split('#');
+    return (chemin === '/' || extname(chemin) ? chemin : `${chemin}.html`) + (ancre === undefined ? '' : `#${ancre}`);
+  };
+  return texte
+    .replace(/\b(href|src|component-url|renderer-url)="(\/(?!\/)[^"]*)"/g, (_, attribut: string, a: string) => `${attribut}="${racine}${complete(a)}"`)
+    .replace(/(?<=(?:href|content)="|<loc>)(https:[^"<]*)(?=["<])/g, (a) => (a.startsWith(`${adresse}/`) ? adresse + complete(a.slice(adresse.length)) : a))
+    .replace('data-racine="/" data-ext=""', `data-racine="${racine}/" data-ext=".html"`);
+}
