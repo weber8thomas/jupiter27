@@ -126,6 +126,9 @@ describe('citations', () => {
   it('lit les lettres accentuées écrites en code HTML', () => {
     expect(citationPresente('<p>Un imp&ocirc;t sur le co&ucirc;t du c&oelig;ur, &Agrave; No&euml;l&hellip;</p>', 'Un impôt sur le coût du cœur, à Noël…')).toBe(true);
   });
+  it('lit une phrase qui commence par une lettrine', () => {
+    expect(citationPresente('E\n\nntre 2017 et 2027, la ville a grandi.', 'Entre 2017 et 2027, la ville a grandi.')).toBe(true);
+  });
   it('refuse un mot changé, un ordre inversé, un texte de script ou une citation vide', () => {
     expect(citationPresente(page, 'La ville compte treize ponts')).toBe(false);
     expect(citationPresente(page, 'On en construira […] La ville')).toBe(false);

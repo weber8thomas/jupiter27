@@ -25,11 +25,12 @@ Une erreur ou une phrase orientée sur une personne réelle est le pire défaut 
 
 ## 2. Vérifier
 
-- La citation est copiée mot pour mot d'une page écrite que tu as ouverte (`pageCitation`).
+- La citation est copiée mot pour mot d'une page écrite que tu as ouverte (`pageCitation`). Prends la phrase entière : coupée, elle peut dire l'inverse. Vérifie que la page l'attribue à cette personne, et non à un proche ou à l'intervieweur.
 - Il faut au moins deux sources d'éditeurs différents, dont une primaire : Insee, Eurostat, Cour des comptes, Légifrance, ministère. Note l'année et le périmètre exacts de chaque chiffre.
+- Cherche le chiffre le plus récent, puis la mesure officielle la plus favorable à la phrase. Deux articles qui reprennent le même communiqué comptent pour une seule source : dis-le.
 - Verdicts :
-  - `vrai` : exact.
-  - `plutot_vrai` : juste à un détail près.
+  - `vrai` : exact, ou arrondi au plus proche (34,5 dit « 35 »).
+  - `plutot_vrai` : juste à un détail, un périmètre ou un arrondi large près (57,5 dit « près de 60 »).
   - `trompeur` : le chiffre existe, mais la conclusion ou le contexte induit en erreur.
   - `faux` : contredit par la source primaire.
   - `inverifiable` : aucune donnée publique ne tranche.
