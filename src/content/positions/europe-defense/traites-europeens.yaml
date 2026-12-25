@@ -169,25 +169,31 @@ cases:
       le: 2026-12-24
   - etat: publiee
     candidat: dupontaignan
-    resume: Organiser un référendum sur l'appartenance de la France à l'Union européenne.
-    detail: Le projet veut remplacer l'Union par une coopération entre États volontaires. Sa page sur l'économie compte sur une sortie pour économiser 15 milliards d'euros.
-    citation: Organiser un référendum sur l’appartenance de la France à l’Union européenne.
-    groupe: Voter sur la sortie de l'Union
+    resume: Sortir de l'Union européenne, si les Français l'acceptent par référendum.
+    detail: Son projet veut la remplacer par une coopération entre États volontaires. La France cesserait d'appliquer le droit européen pendant les négociations, et le référendum aurait lieu au bout d'un an.
+    citation: La France, si le peuple l’accepte par référendum, quittera l’Union européenne.
+    groupe: Sortir de l'Union européenne
     sources:
       - titre: "Notre projet : affaires européennes"
         editeur: Debout la France
         url: https://www.debout-la-france.fr/projet/affaires-europeennes/
         type: candidat
         consulteLe: 2026-12-24
-      - titre: "Notre projet : économie et finances"
+      - titre: "Notre projet : refonder et moraliser notre démocratie"
         editeur: Debout la France
-        url: https://www.debout-la-france.fr/projet/economie-travail/
+        url: https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/
         type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Nicolas Dupont-Aignan : « La position du RN est incompréhensible »"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+        type: presse
+        publieLe: 2026-09-20
         consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lepen
     resume: Écarter les règles européennes qui sont contraires à la Constitution française.

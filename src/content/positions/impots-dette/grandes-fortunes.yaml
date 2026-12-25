@@ -67,13 +67,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: attal
-    chercheLe: 2026-12-24
+    resume: Négocier une taxation minimale des grandes fortunes au niveau international, sans taxer la valeur des entreprises.
+    citation: "Mais il s'oppose à une taxe qui traite la valeur d'une entreprise comme un patrimoine personnel. […] Son objectif : une taxation minimale des grandes fortunes au niveau international, sur le modèle de celle obtenue pour les multinationales à l'OCDE."
+    groupe: Négocier un impôt minimal international
+    sources:
+      - titre: "Gabriel Attal sur Aktionnaire : dette, retraites, IA"
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique
+        type: candidat
+        publieLe: 2026-12-11
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: philippe
     resume: Supprimer l'impôt sur la fortune immobilière pour les logements loués pour une longue durée.
@@ -122,13 +131,35 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: retailleau
-    chercheLe: 2026-12-24
+    resume: Refuser la taxe Zucman, un impôt minimal de 2 % sur les patrimoines de plus de 100 millions d'euros.
+    detail: Position prise en septembre et octobre 2025.
+    citation: "La popularité de cette taxe plancher à 2% portant sur les patrimoines de plus de 100 millions d'euros ne le convainc pas davantage […] Dire aux Français que c'est en taxant les plus riches, 1800 familles, qu'on va y arriver : c'est faux, c'est un mensonge"
+    groupe: Refuser un nouvel impôt sur les hauts patrimoines
+    sources:
+      - titre: La taxe Zucman ? Son inventeur « ne pouvait être que Français », raille Bruno Retailleau
+        editeur: Politico
+        url: https://www.politico.eu/article/la-taxe-zucman-son-inventeur-ne-pouvait-etre-que-francais-raille-bruno-retailleau/
+        type: presse
+        publieLe: 2025-10-09
+        consulteLe: 2026-12-24
+      - titre: "50 nuances de taxe Zucman : quelles autres options sont sur la table pour taxer les ultra-riches ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/economie/50-nuances-de-taxe-zucman-quelles-autres-options-sont-sur-la-table-pour-taxer-les-ultra-riches
+        type: presse
+        publieLe: 2025-09-24
+        consulteLe: 2026-12-24
+      - titre: Taxe Zucman, « assistanat »… LR prévient Sébastien Lecornu
+        editeur: 20 Minutes
+        url: https://www.20minutes.fr/politique/4172990-20250914-devrions-faire-trahir-bruno-retailleau-pose-limites-participer-gouvernement
+        type: presse
+        publieLe: 2025-09-14
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: dupontaignan
     resume: Exclure la résidence principale de l'impôt sur la fortune immobilière.
@@ -147,7 +178,7 @@ cases:
   - etat: publiee
     candidat: lepen
     resume: Remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune financière, sans les biens immobiliers.
-    detail: Le contre-budget 2026 de son groupe à l'Assemblée nationale en attend 4 milliards d'euros.
+    detail: Le contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026) en attend 5 milliards d'euros.
     citation: Marine Le Pen veut remplacer l'impôt sur la fortune immobilière (IFI) par un impôt sur la fortune financière, dont tout le patrimoine immobilier serait exclu.
     groupe: Remplacer l'impôt sur la fortune immobilière
     sources:
@@ -157,22 +188,26 @@ cases:
         type: presse
         publieLe: 2026-12-21
         consulteLe: 2026-12-24
-      - titre: Contre-budget 2026 du groupe Rassemblement national à l'Assemblée nationale
-        editeur: Rassemblement national
-        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
         type: candidat
-        publieLe: 2025-10-23
         consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
-    resume: Supprimer l'impôt sur la fortune.
-    citation: la fin des droits de succession et de l'impôt sur la fortune.
+    resume: Supprimer l'impôt sur la fortune immobilière.
+    citation: Fin de l’impôt sur la fortune immobilière.
     groupe: Supprimer l'impôt sur la fortune immobilière
     sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
       - titre: Nos priorités pour les Français
         editeur: Éric Zemmour 2027
         url: https://www.ericzemmour.fr/priorites
@@ -187,4 +222,4 @@ cases:
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

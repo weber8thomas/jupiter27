@@ -69,13 +69,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: philippe
-    chercheLe: 2026-12-24
+    resume: Refuser la gestation pour autrui.
+    citation: Je suis contre la GPA, parce que je pense qu'elle mène à une forme de marchandisation à laquelle je suis opposé
+    groupe: Garder l'interdiction
+    sources:
+      - titre: Immigration, allocations familiales, Parcoursup… Ce qu'il faut retenir de l'interview d'Édouard Philippe dans l'émission « L'Heure de vérité » sur France 2
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html
+        type: presse
+        publieLe: 2026-10-08
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: villepin
     chercheLe: 2026-12-24
@@ -83,13 +92,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Garder l'interdiction de toute forme de GPA.
+    detail: Les droits des enfants nés d'une GPA à l'étranger seraient garantis.
+    citation: Je suis strictement opposé à toute forme de GPA. […] Si je suis président, les droits des enfants dont on sait qu'ils sont nés d'une GPA à l'étranger seront évidemment garantis, mais aucune GPA ne sera autorisée.
+    groupe: Garder l'interdiction
+    sources:
+      - titre: Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+        type: candidat
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Refuser la légalisation de la GPA.

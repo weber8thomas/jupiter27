@@ -43,13 +43,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: batho
-    chercheLe: 2026-12-24
+    resume: Abroger la loi d'août 2025, dite loi Duplomb, notamment son article qui assouplit les règles pour agrandir les élevages.
+    detail: Proposition de loi déposée le 16 septembre 2025, dont elle est la première signataire. Le texte parle d'« élevages industriels ».
+    citation: Par son article 3, elle facilite l’intensification des installations d’élevages industriels. Ceux-ci sont pourtant facteurs de graves risques sanitaires pour les animaux comme pour les humains […] la loi no 2025-794 du 11 août 2025, dite « loi Duplomb », doit être abrogée.
+    groupe: Revenir sur la loi de 2025 qui facilite les grands élevages
+    sources:
+      - titre: Proposition de loi n° 1842 visant à abroger la loi n° 2025-794 du 11 août 2025
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b1842_proposition-loi.pdf
+        type: primaire
+        publieLe: 2025-09-16
+        consulteLe: 2026-12-24
+      - titre: "Loi Duplomb promulguée : ce qui concerne les collectivités"
+        editeur: Banque des Territoires (Localtis)
+        url: https://www.banquedesterritoires.fr/loi-duplomb-promulguee-ce-qui-concerne-les-collectivites
+        type: presse
+        publieLe: 2025-09-02
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: glucksmann
     resume: Faire disparaître par étapes l'élevage en cage au niveau européen.
@@ -112,13 +128,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Suspendre les règles de bien-être animal propres à la France si l'Europe ne les adopte pas d'ici deux ans.
+    citation: Porter l'harmonisation obligatoire au niveau européen. À défaut dans deux ans, suspendre l'obligation française. Appliquer ce principe à toutes les normes bien-être animal franco-françaises sans réciprocité aux frontières.
+    groupe: Suspendre les règles propres à la France
+    sources:
+      - titre: "Le livre noir : en finir avec la bureaucratie"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Cela vise les règles qui ne s'appliquent pas aux produits importés. Mesure du « Livre noir » de son parti, Nouvelle Énergie, dont il signe l'introduction.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Revoir les seuils à partir desquels un élevage est soumis aux règles des installations classées (ICPE).

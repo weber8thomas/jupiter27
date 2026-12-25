@@ -162,13 +162,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Supprimer les agences régionales de santé (ARS) et donner plus de responsabilités aux préfets.
+    detail: Elle s'exprime après une visite de l'hôpital de Mayotte, en décembre 2026, et accuse l'ARS locale de bloquer des projets. Pour Mayotte, elle demande aussi davantage de lits et un hôpital pour les enfants, avec un service d'urgences.
+    citation: Il y a toute une série de projets qui sont dans les cartons depuis des années et qui ne voient pas le jour […] J'en conclus que la proposition que nous faisons de suppression des ARS et de responsabiliser les préfets est la bonne, car manifestement l'ARS bloque.
+    groupe: Changer la gestion de l'hôpital
+    sources:
+      - titre: Le centre hospitalier de Mayotte, un exemple pour Marine Le Pen de sa volonté de supprimer les Agences Régionales de Santé
+        editeur: Outre-mer La 1ère
+        url: https://la1ere.franceinfo.fr/mayotte/le-centre-hospitalier-de-mayotte-un-exemple-pour-marine-le-pen-de-sa-volonte-de-supprimer-les-agences-regionales-de-sante-1766984.html
+        type: presse
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     resume: Donner le pouvoir aux soignants à l'hôpital.

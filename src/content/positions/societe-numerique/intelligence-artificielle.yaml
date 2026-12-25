@@ -17,13 +17,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Fixer des garde-fous et un contrôle sur l'intelligence artificielle, pour éviter des contenus qui poussent à la violence, au terrorisme ou au racisme.
+    detail: Propos tenus en réunion publique à Échirolles (Isère), en décembre 2026. La citation vient de la transcription publiée par le site On vérifie.
+    citation: Et donc c'est important là aussi de pouvoir mettre des garde-fous et donc d'avoir un contrôle sur cette intelligence artificielle et ne pas la laisser nourrir les têtes de choses qui sont, qui pourraient concourir à de la violence, à des actions terroristes, racisme, à la xénophobie, au masculinisme, parce qu'il y a tout ça dans l'IA.
+    groupe: Encadrer par une autorité ou des règles
+    sources:
+      - titre: Fabien Roussel, réunion publique à Échirolles
+        editeur: onverifie.fr
+        url: https://onverifie.fr/debats/2026-12-17-roussel-pcf
+        type: verification
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: batho
     resume: Réguler l'IA et appliquer les règles européennes pour protéger les œuvres.

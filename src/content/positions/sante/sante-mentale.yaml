@@ -22,13 +22,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Garantir dans chaque lycée une équipe de santé et d'accompagnement, qui écoute et soigne les élèves en cas de mal-être ou de harcèlement.
+    detail: Son Plan Jeunesse prévoit un médecin scolaire pour 3 000 élèves du secondaire, contre un pour 13 000 élèves aujourd'hui selon lui.
+    citation: "Garantir une équipe de santé et d'accompagnement dans chaque lycée […] Les élèves trouveront sur place une écoute, un soin et une aide face aux difficultés de la vie : mal-être, précarité, harcèlement, problèmes de santé, prévention."
+    groupe: Dépister et suivre les jeunes
+    sources:
+      - titre: Plan Jeunesse 2027-2032
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: batho
     chercheLe: 2026-12-24
@@ -137,13 +146,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Placer dans chaque établissement scolaire une infirmière formée aux difficultés psychologiques et au repérage des violences sexuelles.
+    detail: Proposition faite dans une émission consacrée aux jeunes. L'objectif cité est que les élèves nouent une relation de confiance avec l'infirmière.
+    citation: Sur la santé mentale, elle propose une infirmière dans chaque établissement, formée aux difficultés psychologiques et au repérage des violences sexuelles.
+    groupe: Dépister et suivre les jeunes
+    sources:
+      - titre: 'Permis gratuit, APL, climatisation des écoles: Marine Le Pen passe son "Brevet présidentiel"'
+        editeur: LCP - Assemblée nationale
+        url: https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel
+        type: presse
+        publieLe: 2026-11-15
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: zemmour
     chercheLe: 2026-12-24

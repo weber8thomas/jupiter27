@@ -159,7 +159,7 @@ cases:
   - etat: publiee
     candidat: lepen
     resume: Supprimer des impôts de production.
-    detail: La phrase citée est de Jordan Bardella, sur le site de campagne de Marine Le Pen. Le contre-budget 2026 de son groupe parlementaire supprimait la CFE, la CVAE et la C3S, pour 16,2 milliards d'euros.
+    detail: La phrase citée est de Jordan Bardella, sur le site de campagne de Marine Le Pen. Le contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026) supprime la CFE (8,1 milliards d'euros), la CVAE (3,7 milliards) et la C3S (5,3 milliards), soit 17,1 milliards d'euros selon notre calcul. Il prévoit aussi une taxe sur les rachats d'actions, chiffrée à 11,35 milliards d'euros.
     citation: Nous supprimerons les impôts de production injustes qui frappent nos entreprises et les rendent vulnérables à la concurrence déloyale.
     groupe: Baisser ou supprimer des impôts de production
     sources:
@@ -169,30 +169,40 @@ cases:
         type: candidat
         publieLe: 2026-10-25
         consulteLe: 2026-12-24
-      - titre: Contre-budget 2026 du groupe Rassemblement national à l'Assemblée nationale
-        editeur: Rassemblement national
-        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
         type: candidat
-        publieLe: 2025-10-23
         consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     statut: relu
     resume: Supprimer les impôts de production.
-    detail: Il chiffre le coût de la mesure à 16 milliards d'euros.
-    citation: le président de Reconquête affirme qu'il supprimerait « les impôts de production pour les entreprises », ce qui coûte 16 milliards d'euros
+    detail: Il chiffre le coût de la mesure à 16 milliards d'euros. Son carnet de campagne de décembre 2026 prévoit aussi de ramener l'impôt sur les sociétés de 25 % à 22 %.
+    citation: Je supprimerai aussi les impôts de production
     groupe: Baisser ou supprimer des impôts de production
     sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 13 décembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/8225
+        type: candidat
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
       - titre: En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission « Objectif Élysée 2027 » avec Éric Zemmour
         editeur: Europe 1
         url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
         type: presse
         publieLe: 2026-11-26
         consulteLe: 2026-12-24
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

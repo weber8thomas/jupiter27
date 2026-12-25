@@ -226,23 +226,28 @@ cases:
   - etat: publiee
     candidat: zemmour
     resume: Faire 280 milliards d'euros d'économies, dont la moitié pour supprimer le déficit.
-    detail: L'autre moitié servirait à baisser les impôts. Selon LCP, ce montant annuel serait atteint à terme.
-    citation: 280 milliards d'économies avec « 140 milliards de baisse d'impôts et 140 milliards pour réduire à rien le déficit budgétaire »
+    detail: L'autre moitié servirait à baisser les impôts. Selon LCP, ce montant annuel serait atteint à terme. Son carnet de campagne de décembre 2026 vise un excédent du budget en 2032.
+    citation: Eric Zemmour veut progressivement atteindre 280 milliards d’euros d’économies par an. Une moitié servirait à combler le déficit budgétaire, l’autre à compenser des baisses d’impôts.
     groupe: Réduire la dette par des économies
     sources:
-      - titre: En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission « Objectif Élysée 2027 » avec Éric Zemmour
-        editeur: Europe 1
-        url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
-        type: presse
-        publieLe: 2026-11-26
-        consulteLe: 2026-12-24
       - titre: Faut-il baisser d'urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle
         editeur: LCP
         url: https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle
         type: presse
         publieLe: 2026-12-24
         consulteLe: 2026-12-24
+      - titre: En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission « Objectif Élysée 2027 » avec Éric Zemmour
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

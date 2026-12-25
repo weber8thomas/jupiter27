@@ -163,7 +163,7 @@ cases:
   - etat: publiee
     candidat: lepen
     resume: Expulser les étrangers en situation irrégulière et les délinquants étrangers, dans son projet pour les outre-mer.
-    detail: Phrase rapportée par Outremers 360, lors de la présentation de ce projet par Marine Le Pen et Jordan Bardella en novembre 2026. Un tract de sa campagne prévoit aussi l'expulsion systématique des criminels et délinquants étrangers.
+    detail: Phrase rapportée par Outremers 360, lors de la présentation de ce projet par Marine Le Pen et Jordan Bardella en novembre 2026. Un tract de sa campagne prévoit aussi l'expulsion systématique des criminels et délinquants étrangers. Le contre-budget 2027 de son groupe à l'Assemblée nationale prévoit le départ des étrangers qui ne peuvent subvenir à leurs besoins et qui sont sans emploi depuis trois mois par année de résidence.
     citation: nous procéderons à l'expulsion des clandestins et des délinquants étrangers, et bien sûr à la suppression de l'aide au développement versée aux Comores, tant qu'elles ne reprendront pas leurs ressortissants.
     groupe: Expulser aussi d'autres catégories d'étrangers
     sources:
@@ -178,14 +178,19 @@ cases:
         url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger
         type: candidat
         consulteLe: 2026-12-24
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     resume: Renvoyer les étrangers en situation irrégulière, les délinquants étrangers et les étrangers au chômage de longue durée.
-    detail: Selon l'AFP, il fixe à un an la durée de chômage après laquelle un étranger devrait partir, même en situation régulière.
+    detail: Selon l'AFP, il fixe à un an la durée de chômage après laquelle un étranger devrait partir, même en situation régulière. Son carnet de campagne de décembre 2026 vise deux millions d'étrangers en moins en cinq ans.
     citation: Remigrer les étrangers en situation irrégulière, délinquants et chômeurs de longue durée.
     groupe: Expulser aussi d'autres catégories d'étrangers
     sources:
@@ -200,7 +205,12 @@ cases:
         type: presse
         publieLe: 2026-09-18
         consulteLe: 2026-12-24
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

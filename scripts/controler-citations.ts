@@ -44,8 +44,9 @@ const lire = (adresse: string) => {
 async function controler({ texte, pages }: Citation): Promise<string | null> {
   const lues = await Promise.allSettled(pages.map(lire));
   if (lues.some((l) => l.status === 'fulfilled' && citationPresente(l.value, texte))) return null;
-  const refus = lues.find((l) => l.status === 'rejected');
-  return refus && !lues.some((l) => l.status === 'fulfilled') ? String((refus as PromiseRejectedResult).reason) : 'citation introuvable dans ses pages';
+  // Une page refusée n'est pas une citation fausse : le dire, pour qu'elle soit lue autrement.
+  const refus = lues.flatMap((l, i) => (l.status === 'rejected' ? [`${pages[i]} (${(l.reason as Error).message})`] : []));
+  return ['citation introuvable dans les pages lues', ...(refus.length ? [`à ouvrir autrement : ${refus.join(', ')}`] : [])].join(' ; ');
 }
 
 // Quatre à la fois, pour rester discret avec les sites consultés.

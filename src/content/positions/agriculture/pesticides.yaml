@@ -77,20 +77,40 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: attal
-    chercheLe: 2026-12-24
+    resume: Permettre de réautoriser l'acétamipride, un insecticide, par dérogation et après avis de l'Anses.
+    detail: Sa réponse porte sur ce seul produit. C'est son entourage qui précise la condition d'un avis de l'Anses, l'agence sanitaire qui évalue les pesticides.
+    citation: J'ai assumé de voter les mesures de réintroduction de l'acétamipride parce que ce n'est pas cohérent, juste et logique d'interdire sans solution à nos agriculteurs en France des produits qui sont homologués et autorisés dans d'autres pays de l'Union européenne […] "Il est pour la réintroduction dérogatoire après avis de l'Anses", précise son entourage à franceinfo.
+    groupe: Garder les dérogations pour l'acétamipride
+    sources:
+      - titre: Autoriser ou interdire l'acétamipride ? On a demandé aux principaux candidats à la présidentielle leur avis sur son utilisation
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/environnement/loi-duplomb/autoriser-ou-interdire-l-acetamipride-on-a-demande-aux-principaux-candidats-a-la-presidentielle-leur-avis-sur-son-utilisation_8170565.html
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: philippe
-    chercheLe: 2026-12-24
+    resume: Garder la loi qui permet de réautoriser l'acétamipride, un insecticide, par dérogation.
+    detail: Réponse de son entourage à franceinfo, en septembre 2026. Elle porte sur le seul acétamipride.
+    citation: le maire du Havre a fait évoluer sa position et prône désormais un statu quo en faveur de la réintroduction dérogatoire. "On maintient l'état du droit", affirme l'entourage du président d'Horizons
+    groupe: Garder les dérogations pour l'acétamipride
+    sources:
+      - titre: Autoriser ou interdire l'acétamipride ? On a demandé aux principaux candidats à la présidentielle leur avis sur son utilisation
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/environnement/loi-duplomb/autoriser-ou-interdire-l-acetamipride-on-a-demande-aux-principaux-candidats-a-la-presidentielle-leur-avis-sur-son-utilisation_8170565.html
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: villepin
     resume: Réduire de moitié l'usage des pesticides d'ici 2030.

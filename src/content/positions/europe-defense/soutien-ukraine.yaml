@@ -209,10 +209,32 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Aider à une négociation entre la Russie et l'Ukraine pour arrêter la guerre.
+    detail: "Il se dit prêt à servir d'intermédiaire entre les deux pays. Sur l'aide elle-même, les médias ne disent pas la même chose : selon Public Sénat, en novembre 2026, il veut arrêter toute forme de soutien ; selon LCP, en décembre 2026, il souhaite maintenir les livraisons d'armes françaises."
+    citation: Il faut en finir. Le président Trump a eu raison d'essayer d'arrêter cette guerre. Il faut continuer les efforts pour aider à la négociation entre les Russes et les Ukrainiens
+    groupe: Donner la priorité à la négociation
+    sources:
+      - titre: En direct - Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-24
+      - titre: "Aide à l’Ukraine : que proposent les candidats à la présidentielle ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+      - titre: La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle
+        editeur: LCP - Assemblée nationale
+        url: https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la
+        type: presse
+        publieLe: 2026-12-23
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

@@ -96,13 +96,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: philippe
-    chercheLe: 2026-12-24
+    resume: Exiger des partenaires commerciaux de l'Europe les mêmes règles environnementales que celles imposées aux producteurs français.
+    citation: nous devons nous battre au niveau européen, pour exiger de nos partenaires commerciaux à l'extérieur de l'Europe, les mêmes exigences environnementales que celles qui pèsent sur nos producteurs
+    groupe: Imposer les mêmes normes aux importations
+    sources:
+      - titre: Grand meeting d'Édouard Philippe à l'Adidas Arena
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena
+        type: candidat
+        publieLe: 2026-07-05
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: villepin
     resume: Rétablir l'équilibre avec les produits importés par des contrôles et des clauses miroirs.
@@ -194,10 +203,26 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Sortir des accords de libre-échange, sans quitter le marché commun européen.
+    detail: Déclaration faite au Sommet de l'élevage. Il souhaite « une exception agricole française ».
+    citation: Eric Zemmour veut "la sortie des accords de libre-échange mais pas du marché commun européen".
+    groupe: Refuser ou rompre des accords
+    sources:
+      - titre: "Sommet de l'élevage. Selfies, serrage de mains : Le Pen, Zemmour, Ruffin et Dupont-Aignan en campagne"
+        editeur: France 3 Auvergne-Rhône-Alpes
+        url: https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/sommet-de-l-elevage-selfies-serrage-de-mains-le-pen-zemmour-ruffin-et-dupont-aignan-en-campagne-3429441.html
+        type: presse
+        publieLe: 2026-10-07
+        consulteLe: 2026-12-24
+      - titre: Message d'Éric Zemmour sur Telegram, 7 octobre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7821
+        type: candidat
+        publieLe: 2026-10-07
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

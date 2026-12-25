@@ -122,10 +122,18 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Instaurer la blouse à l'école primaire et l'uniforme au collège et au lycée.
+    citation: Blouse au primaire, uniforme au collège et au lycée, exclusion réelle des élèves perturbateurs.
+    groupe: Rendre l'uniforme obligatoire
+    sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

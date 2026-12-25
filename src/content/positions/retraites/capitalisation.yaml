@@ -39,13 +39,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: glucksmann
-    chercheLe: 2026-12-24
+    resume: Refuser la retraite par capitalisation.
+    citation: Raphaël Glucksmann (Place publique) a fermé la porte à l'idée d'un fonds public de capitalisation. "Il n'y aura pas de capitalisation", a-t-il tranché.
+    groupe: Ne pas développer la capitalisation
+    sources:
+      - titre: "Présidentielle 2027 - Retraites : quels candidats veulent une dose de capitalisation pour vos pensions, et qui s'y oppose ?"
+        editeur: La Dépêche du Midi
+        url: https://www.ladepeche.fr/2026/11/13/presidentielle-2027-retraites-quels-candidats-veulent-une-dose-de-capitalisation-pour-vos-pensions-et-qui-sy-oppose-13649368.php
+        type: presse
+        publieLe: 2026-11-13
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : qui propose et qui s'oppose à l'introduction d'une retraite par capitalisation ?"
+        editeur: TF1 Info
+        url: https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-qui-propose-et-qui-s-oppose-a-l-introduction-d-une-retraite-par-capitalisation-2476357.html
+        type: presse
+        publieLe: 2026-11-17
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Propos tenus lors d'un débat de la primaire de la gauche, sur BFMTV.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: attal
     resume: Ajouter une part de capitalisation pour tous, à côté de la répartition.

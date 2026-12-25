@@ -109,13 +109,28 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Laisser à la France seule la décision d'employer l'arme nucléaire, tout en discutant d'une protection étendue à l'Europe.
+    citation: "la dissuasion nucléaire française ne se partage pas, ne se négocie pas, ne se dilue pas. […] Cela posé, le dialogue avec nos partenaires européens sur l'extension de la couverture de notre dissuasion peut aller dans le bon sens, à condition qu'il ne laisse nulle place au doute : la France reste la seule et unique décisionnaire."
+    groupe: L'ouvrir à la protection de l'Europe
+    sources:
+      - titre: "Dissuasion nucléaire : ce que le discours du président de la République dit et ce qu'il ne dit pas"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/dissuasion-nucleaire-ce-que-le-discours-du-president-de-la-republique-dit-et-ce-quil-ne-dit-pas/
+        type: candidat
+        publieLe: 2026-03-06
+        consulteLe: 2026-12-24
+      - titre: Dans L'Express, David Lisnard dévoile sa vision de la politique étrangère
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
+        type: candidat
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Ne pas partager ni élargir la dissuasion nucléaire française.

@@ -111,13 +111,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: retailleau
-    chercheLe: 2026-12-24
+    resume: Construire 40 000 places de prison supplémentaires.
+    citation: Bruno Retailleau veut également construire 40 000 places de prison supplémentaires.
+    groupe: Construire des places de prison
+    sources:
+      - titre: "Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'intelligence artificielle"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html
+        type: presse
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: dupontaignan
     resume: Créer 40 000 places de prison.
@@ -144,7 +153,7 @@ cases:
     candidat: lepen
     statut: relu
     resume: Créer des places de prison.
-    detail: L'annonce a été faite par Jordan Bardella, président du Rassemblement national, dans un discours publié sur le site de campagne de Marine Le Pen. Le nombre de places n'est pas précisé.
+    detail: L'annonce a été faite par Jordan Bardella, président du Rassemblement national, dans un discours publié sur le site de campagne de Marine Le Pen. Il ne donne pas de nombre. Le contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026) prévoit 30 000 places, pour un milliard d'euros.
     citation: des places de prison seront créées et des centres de détention spécifiques aux mineurs permettront des peines immédiates
     groupe: Construire des places de prison
     sources:
@@ -154,9 +163,14 @@ cases:
         type: candidat
         publieLe: 2026-10-25
         consulteLe: 2026-12-24
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     resume: Construire 100 000 places de prison en 24 mois.

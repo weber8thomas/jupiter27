@@ -36,20 +36,49 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: glucksmann
-    chercheLe: 2026-12-24
+    resume: Défendre le droit du sol.
+    citation: Nous défendrons le droit du sol, principe fondateur de la nation française, contre toutes les attaques qui le visent.
+    groupe: Le garder
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Raphaël Glucksmann au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-raphael-glucksmann-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: attal
-    chercheLe: 2026-12-24
+    resume: Ne pas changer les conditions d'accès à la nationalité française.
+    detail: Sa réponse porte sur l'accès à la nationalité en général, sans citer le droit du sol.
+    citation: En matière d'accès à la nationalité française quelle sera votre politique ? […] Nous ne changerons pas les conditions d'accès à la nationalité française.
+    groupe: Le garder
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Gabriel Attal au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-gabriel-attal-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Gabriel-Attal-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation-.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: philippe
     resume: Garder le droit du sol, sans acquisition automatique de la nationalité, et le suspendre à Mayotte.
@@ -65,13 +94,27 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: villepin
-    chercheLe: 2026-12-24
+    resume: Garder le droit du sol.
+    citation: Nous sommes profondément attachés au droit du sol, qui est un élément structurant de notre histoire politique et de notre pacte républicain. Nous nous opposons à toute remise en cause.
+    groupe: Le garder
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Dominique de Villepin au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-dominique-de-villepin-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Dominique-de-Villepin-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lisnard
     resume: Mettre fin au caractère automatique du droit du sol.

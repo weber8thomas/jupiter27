@@ -124,13 +124,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Mettre un terme aux abus de la location de courte durée, notamment en Corse et sur les bords de mer.
+    detail: Le discours ne précise pas les règles envisagées.
+    citation: Par ailleurs, nous mettrons un terme aux abus liés à la location de courte durée qui transforme certaines villes en cités-hôtels au détriment de ceux qui y vivent et des professionnels de l’accueil touristique. Cela permettra de libérer certaines zones touristiques comme la Corse ou les bords de mer de la pression de la spéculation qui chasse les habitants.
+    groupe: Limiter davantage ces locations
+    sources:
+      - titre: Discours de Marine Le Pen à Hénin-Beaumont
+        editeur: Marine Le Pen (site de campagne)
+        url: https://www.marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont
+        type: candidat
+        publieLe: 2026-09-13
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: zemmour
     chercheLe: 2026-12-24

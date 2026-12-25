@@ -189,16 +189,22 @@ cases:
       le: 2026-12-24
   - etat: publiee
     candidat: zemmour
-    resume: Baisser les taxes sur les carburants de 40 centimes.
-    citation: 40 centimes de baisse de taxes sur les carburants
+    resume: Baisser le prix des carburants de 40 centimes par litre, en réduisant une taxe et en supprimant les certificats d'économie d'énergie.
+    citation: "Carburant : −40 centimes par litre […] Baisse d’un tiers de l’accise et fin des certificats d’économie d’énergie. Un montant fixe, pour toujours, quels que soient les cours du pétrole, pour les ménages comme les entreprises."
     groupe: Baisser les taxes ou les prix
     sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
       - titre: "Priorités : baisse des taxes sur les carburants"
         editeur: Éric Zemmour (ericzemmour.fr)
         url: https://www.ericzemmour.fr/priorites
         type: candidat
         consulteLe: 2026-12-24
     statut: relu
+    detail: Cette taxe, l'accise, serait réduite d'un tiers. La baisse serait fixe, quel que soit le cours du pétrole.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

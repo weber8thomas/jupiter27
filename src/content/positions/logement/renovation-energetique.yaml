@@ -117,13 +117,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: villepin
-    chercheLe: 2026-12-24
+    resume: Lancer un plan massif de rénovation thermique, en commençant par les logements énergivores des ménages modestes.
+    citation: Il faudra mener, sans attendre, un plan historique, ciblé et massif de rénovation thermique, priorisant les logements à la fois énergivores et occupés par des ménages modestes, afin d'en finir avec les passoires énergétiques
+    groupe: Investir pour accélérer la rénovation
+    sources:
+      - titre: "Santé et environnement : pour une exception sanitaire française"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/sante-et-environnement.html
+        type: candidat
+        publieLe: 2025-08-27
+        consulteLe: 2026-12-24
+      - titre: Questions fréquentes
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/questions-frequentes.html
+        type: candidat
+        publieLe: 2026-11-23
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Position d'août 2025. Son projet en attend jusqu'à 40 à 60 % de consommation de chauffage en moins dans les logements rénovés.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lisnard
     resume: Supprimer le diagnostic de performance énergétique (DPE).
@@ -208,10 +224,18 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Supprimer l'aide MaPrimeRénov', citée parmi les économies de son programme.
+    citation: Les économies, c’est pour avoir de meilleurs services publics en retirant la bureaucratie. Qui va regretter France Travail, l’Ademe, la politique de la ville, les subventions aux éoliennes, MaPrimeRénov’, l’aide au développement, l’audiovisuel public, etc. ?
+    groupe: Supprimer MaPrimeRénov'
+    sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

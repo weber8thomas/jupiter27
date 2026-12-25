@@ -16,13 +16,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Créer un ministère des Seniors, chargé de lutter contre l'isolement et de garantir à chacun une aide matérielle et humaine adaptée à ses besoins.
+    detail: Annoncé dans sa lettre aux retraités, avec un « Pacte pour les seniors ». La lettre ne donne pas de mesure sur les Ehpad ou l'aide à domicile.
+    citation: Avec votre aide et votre soutien, je veux créer un ministère des Seniors pour donner à cette solidarité active toute sa place dans notre vie commune. Il aura également pour mission de lutter concrètement contre l’isolement et de garantir à chacun un soutien matériel et humain adapté à ses besoins, aussi longtemps que nécessaire.
+    groupe: Créer un ministère des Seniors
+    sources:
+      - titre: Lettre de Fabien Roussel aux retraités
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/document/3tqZPUco6OtULaE6SkOfFl/2026-lettre-retraite.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: batho
     chercheLe: 2026-12-24
@@ -53,13 +62,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: attal
-    chercheLe: 2026-12-24
+    resume: Laisser le choix entre le domicile et l'Ehpad, et mieux encadrer les établissements.
+    citation: sur le grand âge, il plaide pour le libre choix entre domicile et EHPAD et un meilleur encadrement des établissements.
+    groupe: Laisser le choix entre domicile et établissement
+    sources:
+      - titre: "« À l'EHPAD ! » : Gabriel Attal face aux questions sans filtre de nos aînés"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/a-lehpad-gabriel-attal-face-aux-questions-sans-filtre-de-nos-aines
+        type: presse
+        publieLe: 2026-10-02
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: philippe
     resume: Donner à chaque personne âgée une équipe de soins coordonnée par son médecin traitant, pour rester chez elle le plus longtemps possible.
@@ -128,10 +146,26 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Automatiser des tâches physiques et administratives dans les Ehpad, pour laisser au personnel plus de temps avec les résidents.
+    detail: Message publié dans la nuit qui a suivi son passage sur BFMTV, le 17 septembre 2026, où il proposait « des robots à la place des immigrés » pour réduire l'immigration de travail. Il y écrit qu'aucune machine ne pourra « tenir une main, parler, rassurer ». Il ne donne ni calendrier ni budget.
+    citation: Des robots qui aident dans les Ehpad ? […] Ce qu'une machine peut faire, c'est soulever un résident de 80 kilos, le transporter au bout d'un couloir de 200 mètres, porter les repas, remplir les formulaires. […] Chaque tâche qu'on automatise, c'est du temps humain rendu au résident.
+    groupe: Automatiser des tâches dans les Ehpad
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 18 septembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7792
+        type: candidat
+        publieLe: 2026-09-18
+        consulteLe: 2026-12-24
+      - titre: "«Des robots à la place des immigrés» : la proposition choc d'Éric Zemmour pour réduire l'immigration"
+        editeur: CNews
+        url: https://www.cnews.fr/france/2026-09-18/des-robots-la-place-des-immigres-la-proposition-choc-deric-zemmour-pour-reduire
+        type: presse
+        publieLe: 2026-09-18
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

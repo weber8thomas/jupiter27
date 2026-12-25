@@ -47,13 +47,28 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: attal
-    chercheLe: 2026-12-24
+    resume: Appliquer plus vite le pacte européen sur l'asile, avec des demandes examinées en 12 semaines aux frontières.
+    detail: Il refuse les centres de renvoi installés hors de l'Union européenne.
+    citation: Nous y sommes favorables et nous voulons en accélérer la mise en œuvre, la France accuse du retard sur plusieurs composantes. […] déployer les procédures accélérées aux frontières (instruction des demandes d'asile en 12 semaines aux points d'entrée, avec Cour nationale du droit d'asile CNDA délocalisée)
+    groupe: Appliquer plus vite le pacte européen
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Gabriel Attal au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-gabriel-attal-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Gabriel-Attal-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation-.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: philippe
     resume: Faire voter chaque année la liste des pays sûrs par le Parlement et mettre fin à l'asile à vie.
@@ -154,10 +169,19 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Réserver l'asile à ceux que son carnet de campagne appelle les « combattants de la liberté », et ramener les entrées d'étrangers à 25 000 par an.
+    detail: Le chiffre de 25 000 couvre toutes les entrées, pas seulement l'asile. Le document ne définit pas les « combattants de la liberté ».
+    citation: "Flux entrant ramené de 500 000 à 25 000 par an : quelques milliers de visas familiaux et étudiants, l’asile rendu aux combattants de la liberté, et des contrôles aux frontières."
+    groupe: Restreindre les conditions
+    sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

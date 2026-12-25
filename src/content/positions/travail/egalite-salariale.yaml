@@ -119,13 +119,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: dupontaignan
-    chercheLe: 2026-12-24
+    resume: Baisser les cotisations des entreprises qui respectent l'égalité salariale, grâce à un label.
+    detail: Un score d'égalité salariale à poste égal remplacerait l'index actuel.
+    citation: Créer un label « F-H », permettant un allégement de cotisations pour les entreprises respectant l'égalité salariale et remplacer l'index de l'égalité professionnelle par un score d'égalité salariale à poste égal
+    groupe: Récompenser les entreprises qui respectent l'égalité
+    sources:
+      - titre: "Projet : combat pour les femmes"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/combat-pour-les-femmes/
+        type: candidat
+        publieLe: 2026-12-15
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: lepen
     chercheLe: 2026-12-24

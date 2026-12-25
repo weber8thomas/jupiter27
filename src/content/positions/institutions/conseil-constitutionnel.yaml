@@ -125,13 +125,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: dupontaignan
-    chercheLe: 2026-12-24
+    resume: Faire primer le référendum sur le Conseil constitutionnel, en utilisant l'article 11 de la Constitution pour réformer les institutions.
+    citation: l'article 11 sera utilisé comme par le général de Gaulle en son temps. Le Conseil constitutionnel sera remis à sa place selon le principe suivant lequel « la seule cour suprême, c'est le peuple ».
+    groupe: Faire primer le référendum sur le Conseil
+    sources:
+      - titre: Je suis candidat pour rendre le pouvoir aux Français et rendre sa liberté à la France !
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/
+        type: candidat
+        publieLe: 2025-09-25
+        consulteLe: 2026-12-24
+      - titre: Libérons la France ! Discours de rentrée de Nicolas Dupont-Aignan
+        editeur: Site de Nicolas Dupont-Aignan
+        url: https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/
+        type: candidat
+        publieLe: 2026-09-19
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Discours de mars 2025. En septembre 2026, il propose ce référendum « dans tous les domaines », pour contourner ce qu'il appelle « l'extravagant gouvernement des juges ».
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lepen
     resume: Permettre aux citoyens de trancher par référendum le sens d'une loi jugée contraire à la Constitution.
@@ -149,10 +165,26 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Permettre d'adopter une loi « essentielle » censurée par le Conseil constitutionnel, par référendum ou par un vote des deux tiers du Parlement.
+    detail: "Il a précisé en octobre 2026 : « Je ne supprimerai pas le Conseil constitutionnel, mais je l'encadrerai strictement. »"
+    citation: Quand le Conseil constitutionnel censurera une loi essentielle, je la soumettrai au référendum ou au Parlement, qui pourra l’adopter aux deux tiers.
+    groupe: Permettre de passer outre une censure
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 3 décembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/8188
+        type: candidat
+        publieLe: 2026-12-03
+        consulteLe: 2026-12-24
+      - titre: Message d'Éric Zemmour sur Telegram, 27 octobre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7934
+        type: candidat
+        publieLe: 2026-10-27
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

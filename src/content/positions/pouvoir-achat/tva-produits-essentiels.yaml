@@ -31,20 +31,58 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: glucksmann
-    chercheLe: 2026-12-24
+    resume: Verser des aides ciblées plutôt que baisser la TVA pour tous.
+    detail: Propos tenus au débat du 16 novembre 2026, à propos de la baisse de la TVA proposée par Marine Le Pen. Le 7 novembre, le site non officiel WikiGlucksmann n'avait relevé aucune position de sa part sur une baisse limitée aux produits de première nécessité.
+    citation: Raphaël Glucksmann prend la parole et donne «raison» à Gabriel Attal sur la baisse indiscriminée de la TVA, «très inégalitaire». […] Les aides doivent être ciblées pour ceux qui en ont besoin.
+    groupe: Pas de baisse de la TVA
+    sources:
+      - titre: "Présidentielle 2027 : revivez les temps forts du débat entre Le Pen, Mélenchon, Attal, Glucksmann et Retailleau"
+        editeur: Le Figaro
+        url: https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-edouard-philippe-emmanuel-macron-ukraine-teddy-riner-20261116
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+      - titre: "Baisser la TVA : la position de Raphaël Glucksmann"
+        editeur: WikiGlucksmann
+        url: https://www.wikiglucksmann.fr/questions/quel-candidat-veut-baisser-la-tva-sur-les-produits-de-premiere-necessite.html
+        type: verification
+        publieLe: 2026-11-07
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: attal
-    chercheLe: 2026-12-24
+    resume: Écarter une baisse de la TVA, qui selon lui ne se retrouve pas dans les prix.
+    citation: Quant à Gabriel Attal, le candidat de Renaissance a attaqué la proposition de Marine Le Pen de diminuer la TVA sur les carburants, qui, «quand bien même elle serait répercutée à 100%, ne ferait qu'un gain d'une quinzaine d'euros». De surcroît, l'ancien Premier ministre ne trouve pas «d'exemple historique où une baisse de la TVA se soit vraiment répercutée sur les prix».
+    groupe: Pas de baisse de la TVA
+    sources:
+      - titre: "Présidentielle 2027 : revivez les temps forts du débat entre Le Pen, Mélenchon, Attal, Glucksmann et Retailleau"
+        editeur: Le Figaro
+        url: https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-edouard-philippe-emmanuel-macron-ukraine-teddy-riner-20261116
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
+      - titre: Des aides directes ciblées plutôt que des baisses de taxes
+        editeur: Site de campagne de Gabriel Attal
+        url: https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes
+        type: candidat
+        publieLe: 2026-06-15
+        consulteLe: 2026-12-24
+      - titre: "Le grand débat aux Restos du cœur : cinq candidats face à la pauvreté (TF1 et LCI)"
+        editeur: Au crible
+        url: https://aucrible2027.com/debat/grand-debat-restos-2026/
+        type: verification
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Propos tenus au débat du 16 novembre 2026, à propos de la baisse de la TVA proposée par Marine Le Pen. Son site de campagne défend des aides directes aux travailleurs concernés plutôt que des baisses de taxes générales.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: philippe
     chercheLe: 2026-12-24
@@ -68,13 +106,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Refuser une baisse immédiate de la TVA sur les carburants, qui serait selon lui payée par la dette.
+    detail: Il veut baisser les impôts, en réduisant en même temps la dépense publique.
+    citation: Baisser la fiscalité, c'est nécessaire, mais tous ceux qui vous disent tout de suite “baisser la TVA sur le carburant” vous mentent, parce qu'ils font payer, dans ce cas-là, de la dette dans l'immédiat.
+    groupe: Pas de baisse de la TVA
+    sources:
+      - titre: "David Lisnard sur LCI : « On ne rafistole pas le Titanic, c'est le système qu'il faut revoir »"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/il-faut-rtablir-les-conditions-de-la-rentabilit-de-la-pche-franaise/
+        type: candidat
+        publieLe: 2026-09-18
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: "Ne pas baisser la TVA à 5,5 % : il critique cette proposition de Marine Le Pen, qu'il chiffre à 15 milliards d'euros par an."
@@ -111,8 +159,8 @@ cases:
   - etat: publiee
     candidat: lepen
     resume: Supprimer la TVA sur cent produits de première nécessité et la baisser à 5,5 % sur l'énergie.
-    detail: Son groupe à l'Assemblée nationale chiffre la suppression à 3,5 milliards d'euros et la baisse sur l'énergie à près de 11 milliards d'euros.
-    citation: Nous vous rendrons du pouvoir d'achat, en supprimant la TVA sur un panier de cent produits de première nécessité.
+    detail: Les phrases citées sont de Jordan Bardella, sur le site de campagne de Marine Le Pen. Le contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026) chiffre la suppression à 3,5 milliards d'euros et la baisse sur l'énergie à 12,2 milliards d'euros.
+    citation: nous ramènerons la TVA sur les carburants, le gaz, l’électricité et le fioul de 20 % à 5,5 %. Nous vous rendrons du pouvoir d’achat, en supprimant la TVA sur un panier de cent produits de première nécessité.
     groupe: Baisser ou supprimer la TVA
     sources:
       - titre: Discours de Jordan Bardella à Orléans, site de campagne de Marine Le Pen
@@ -121,20 +169,34 @@ cases:
         type: candidat
         publieLe: 2026-10-25
         consulteLe: 2026-12-24
-      - titre: Contre-budget 2026 du groupe Rassemblement national
-        editeur: Rassemblement national
-        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
         type: candidat
-        publieLe: 2025-10-23
         consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Baisser l'accise sur les carburants plutôt que la TVA.
+    detail: Message d'avril 2026, qui porte sur les carburants. Il ne parle pas de la TVA sur les autres produits essentiels, comme l'alimentation. En décembre 2026, son carnet de campagne annonce 40 centimes de moins par litre, avec la fin des certificats d'économie d'énergie, et la suppression de l'accise sur l'électricité.
+    citation: "Le RN baisse la TVA : ça n'aide pas les entreprises. Nous, on baisse l'accise sur les carburants : -27cts/litre."
+    groupe: Baisser l'accise plutôt que la TVA
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 5 avril 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7506
+        type: candidat
+        publieLe: 2026-04-05
+        consulteLe: 2026-12-24
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

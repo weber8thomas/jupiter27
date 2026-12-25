@@ -39,13 +39,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: batho
-    chercheLe: 2026-12-24
+    resume: Atteindre la neutralité carbone en organisant la baisse de la consommation d'énergie.
+    detail: Elle écrit que tout scénario de neutralité carbone commence par diviser par deux la consommation d'énergie. Ce texte ne donne pas de date.
+    citation: "[…] elles visent à réduire nos vulnérabilités et la facture, en organisant la décroissance de la consommation d’énergie qui est le seul chemin réaliste pour atteindre la neutralité carbone."
+    groupe: Viser la neutralité carbone, sans date précisée
+    sources:
+      - titre: Quelle politique énergétique pour la France ?
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/quelle-politique-energetique-pour-la-france/
+        type: candidat
+        publieLe: 2026-06-22
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: glucksmann
     resume: Atteindre la neutralité carbone en 2050.
@@ -107,13 +117,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Viser la neutralité carbone en 2050, dans le cadre d'une stratégie internationale.
+    citation: Il défend également l'objectif de neutralité carbone à l'horizon 2050, à condition de l'inscrire dans une véritable stratégie internationale, afin que les efforts français ne conduisent pas à délocaliser nos productions et nos émissions.
+    groupe: Viser la neutralité carbone en 2050
+    sources:
+      - titre: « L'énergie doit réconcilier l'industrie et l'écologie »
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/lenergie-doit-reconcilier-lindustrie-et-lecologie/
+        type: candidat
+        publieLe: 2026-10-27
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: retailleau
     chercheLe: 2026-12-24

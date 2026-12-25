@@ -16,13 +16,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Développer massivement les centres de santé, l'hôpital public et une médecine de proximité dans tout le pays.
+    detail: Extrait d'un communiqué sur les franchises médicales, signé par lui comme secrétaire national du PCF. Il ne donne ni nombre de centres ni calendrier.
+    citation: Cela suppose également de mettre fin aux dépassements d’honoraires, de développer massivement les centres de santé, l’hôpital public et une médecine de proximité accessible partout sur le territoire.
+    groupe: Développer les centres et maisons de santé
+    sources:
+      - titre: "Franchises médicales : le gouvernement choisit de faire payer les malades (Fabien Roussel)"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/franchises_le_gouvernement_fait_payer_les_malades
+        type: candidat
+        publieLe: 2026-07-23
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: batho
     resume: Réguler par une loi l'installation des médecins et créer des centres de santé.

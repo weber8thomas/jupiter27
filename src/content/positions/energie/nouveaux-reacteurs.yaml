@@ -156,36 +156,41 @@ cases:
       le: 2026-12-24
   - etat: publiee
     candidat: lepen
-    resume: Construire 14 réacteurs EPR2 et étudier la construction de 6 autres.
-    detail: Un amendement qu'elle a cosigné en janvier 2026 demande d'orienter l'argent public en priorité vers la relance du nucléaire.
-    citation: "Relancer le programme nucléaire : -> Construire 14 EPR2 ; -> Etudier la construction de 6 réacteurs supplémentaires ; -> Développer les filières de petits réacteurs modulaires (SMR) et de réacteurs à neutrons rapides (RNR)."
-    groupe: En construire 14 ou plus
+    resume: Relancer le nucléaire en y mettant l'argent public en priorité.
+    detail: Phrase tirée d'un amendement de janvier 2026 qu'elle a cosigné et qui proposait de réduire les crédits de l'éolien en mer. Le nombre de réacteurs change selon les textes. Un livret du groupe Rassemblement national, « Projet de Marine Le Pen », dont le fichier date de septembre 2024 et qui se présente comme son programme de 2022 mis à jour, prévoit 20 réacteurs EPR2 d'ici 2045. La Fondation iFRAP lui attribue la construction de 14 EPR2 et l'étude de 6 autres, sans indiquer le texte d'origine. Nous n'avons pas trouvé de nombre sur son site de campagne.
+    citation: L’argent public doit être prioritairement orienté vers la relance du nucléaire, l’entretien du parc historique, la recherche sur les réacteurs de nouvelle génération et le développement de l’hydrogène vert et de l’hydroélectricité, piliers du plan “Messmer II – Marie Curie” proposé par Marine Le Pen.
+    groupe: Relancer ou accélérer la construction
     sources:
-      - titre: Comparateur de programmes, présidentielle 2027
-        editeur: Fondation iFRAP
-        url: https://www.ifrap.org/comparateurs/presidentielle-2027
-        type: presse
-        consulteLe: 2026-12-24
       - titre: Projet de loi de finances pour 2026, amendement n° 1822
         editeur: Assemblée nationale
         url: https://www.assemblee-nationale.fr/dyn/17/amendements/2247/AN/1822.pdf
         type: primaire
         publieLe: 2026-01-09
         consulteLe: 2026-12-24
+      - titre: La France entreprend, projet de Marine Le Pen
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Comparateur de programmes, présidentielle 2027
+        editeur: Fondation iFRAP
+        url: https://www.ifrap.org/comparateurs/presidentielle-2027
+        type: presse
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
-    resume: Relancer massivement le nucléaire.
-    detail: Le comparateur de programmes de la Fondation iFRAP lui attribue un objectif de 14 nouveaux réacteurs d'ici 2045.
-    citation: "Il annonce quatre priorités : réserver le surplus nucléaire français aux infrastructures d'IA, relancer massivement le nucléaire, renforcer la formation à l'intelligence artificielle"
-    groupe: Relancer ou accélérer la construction
+    resume: Construire six réacteurs EPR d'ici 2035 et quatorze d'ici 2045.
+    detail: Annonce faite dans son discours de rentrée, le 13 septembre 2026, selon Europe 1. La Fondation iFRAP lui attribue aussi un objectif de 14 nouveaux réacteurs d'ici 2045.
+    citation: la relance du nucléaire avec la création de six EPR d'ici à 2035 et quatorze d'ici à 2045
+    groupe: En construire 14 ou plus
     sources:
-      - titre: "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027"
-        editeur: Boulevard Voltaire
-        url: https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/
+      - titre: "Présidentielle 2027 : Éric Zemmour appelle à un «vote du sursaut» lors de son discours de rentrée"
+        editeur: Europe 1
+        url: https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-appelle-a-un-vote-du-sursaut-lors-de-son-discours-de-rentree-1075178
         type: presse
         publieLe: 2026-09-13
         consulteLe: 2026-12-24
@@ -197,4 +202,4 @@ cases:
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

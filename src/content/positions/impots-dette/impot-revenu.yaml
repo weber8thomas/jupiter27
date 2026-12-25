@@ -152,20 +152,29 @@ cases:
         type: presse
         publieLe: 2026-10-25
         consulteLe: 2026-12-24
-      - titre: Contre-budget 2026 du groupe Rassemblement national à l'Assemblée nationale
-        editeur: Rassemblement national
-        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
         type: candidat
-        publieLe: 2025-10-23
+        consulteLe: 2026-12-24
+    statut: relu
+    detail: Le contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026) chiffre la mesure à 3,5 milliards d'euros. Il prévoit aussi d'exonérer d'impôt sur le revenu les actifs jusqu'à 30 ans, dans la limite de quatre Smic.
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - etat: publiee
+    candidat: zemmour
+    resume: Baisser l'impôt sur le revenu de quatre points par tranche, en supprimant des niches fiscales.
+    detail: Le document ne dit pas quelles niches fiscales seraient supprimées.
+    citation: impôt sur le revenu baissé de 4 points par tranche (11 % devient 7 %, 30 % devient 26 %…), financés par la suppression des niches fiscales.
+    groupe: Baisser les taux du barème
+    sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
         consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
-    candidat: zemmour
-    chercheLe: 2026-12-24
-    statut: relu
-    relecture:
-      par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

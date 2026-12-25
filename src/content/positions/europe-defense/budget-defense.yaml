@@ -128,13 +128,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: retailleau
-    chercheLe: 2026-12-24
+    resume: Porter le budget de la défense à 100 milliards d'euros à la fin du quinquennat.
+    citation: une loi de programmation militaire comportant cette fois une trajectoire budgétaire sincère et sanctuarisée, pour atteindre 100 milliards d'euros à la fin du quinquennat.
+    groupe: L'augmenter
+    sources:
+      - titre: L'unité nationale, première de nos armes (texte signé Bruno Retailleau)
+        editeur: Les Républicains
+        url: https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/
+        type: candidat
+        publieLe: 2026-07-14
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: dupontaignan
     resume: Porter le budget de la défense à 2,5 % du PIB.

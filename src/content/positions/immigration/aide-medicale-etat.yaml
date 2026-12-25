@@ -31,34 +31,90 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: glucksmann
-    chercheLe: 2026-12-24
+    resume: Garder l'AME, pour soigner les malades avant que leur état s'aggrave.
+    citation: Je défendrai l'AME. Soigner tôt évite des pathologies aggravées, des contagions et des prises en charge plus coûteuses à l'hôpital.
+    groupe: La garder
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Raphaël Glucksmann au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-raphael-glucksmann-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: attal
-    chercheLe: 2026-12-24
+    resume: Garder l'AME en la réformant selon les conclusions du rapport Evin-Stefanini.
+    citation: Comme indiqué, l'AME doit être maintenue en étant réformée sur la base des conclusions du rapport Evin-Stéfanini.
+    groupe: La garder et la réformer
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Gabriel Attal au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-gabriel-attal-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Gabriel-Attal-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation-.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: philippe
-    chercheLe: 2026-12-24
+    resume: Garder l'AME en réduisant la liste des soins qu'elle couvre.
+    citation: "Je crois qu'il faut transformer l'AME en réduisant son panier de soins ; je l'ai fait lorsque j'étais Premier ministre, je ne suis pas opposé à ce qu'on le fasse de nouveau. Je suis cependant opposé à sa suppression : la supprimer ferait peser la charge financière des soins sur les hôpitaux et aurait des répercussions majeures de santé publique pour les Français."
+    groupe: La garder et la réformer
+    sources:
+      - titre: "Présidentielle 2027 : les réponses d'Édouard Philippe au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-dedouard-philippe-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Edouard-Philippe-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation-.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: villepin
-    chercheLe: 2026-12-24
+    resume: Garder l'AME, sans exclure des ajustements ponctuels des soins couverts.
+    citation: Nous souhaitons le maintien structurel de l'AME, sans préjuger d'éventuels aménagements ponctuels concernant les paniers de soins.
+    groupe: La garder
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Dominique de Villepin au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-dominique-de-villepin-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Dominique-de-Villepin-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lisnard
     resume: Supprimer l'AME et la remplacer par une aide d'urgence.
@@ -103,33 +159,39 @@ cases:
         url: https://www.debout-la-france.fr/projet/immigration-et-assimilation/
         type: candidat
         consulteLe: 2026-12-24
+      - titre: "Notre projet : santé"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/sante/
+        type: candidat
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Sa page sur la santé parle plutôt de réexaminer cette aide, pour la recentrer sur les urgences, les maladies contagieuses et les soins indispensables.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lepen
-    resume: Transformer l'AME en aide médicale d'urgence.
-    detail: Mesure du contre-budget 2026 du groupe Rassemblement national, qu'elle présidait alors à l'Assemblée nationale. Il en attend 1,3 milliard d'euros.
-    citation: La transformation de l’Aide médicale d’Etat (AME) en Aide médicale d’urgence (AMU) doit rapporter 1,3 milliard.
+    resume: Remplacer l'aide médicale de l'État (AME) par une aide médicale d'urgence (AMU).
+    detail: Mesure du contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026), qui en attend 1,1 milliard d'euros. Le groupe la proposait déjà en octobre 2025, pour 1,3 milliard d'euros.
+    citation: Remplacement de l'AME par l'AMU
     groupe: La remplacer par une aide d'urgence
     sources:
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
+        type: candidat
+        consulteLe: 2026-12-24
       - titre: "Contre-budget du RN : « Des propositions qui manquent de crédibilité économique, mais trahissent une véritable cohérence doctrinale »"
         editeur: Public Sénat
         url: https://www.publicsenat.fr/actualites/economie/contre-budget-du-rn-des-propositions-qui-manquent-de-credibilite-economique-mais-trahissent-une-veritable-coherence-doctrinale
         type: presse
         publieLe: 2025-10-24
         consulteLe: 2026-12-24
-      - titre: Contre-budget 2026 du groupe Rassemblement national
-        editeur: Rassemblement national
-        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
-        type: candidat
-        publieLe: 2025-10-23
-        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     resume: Supprimer l'AME.

@@ -43,13 +43,28 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: batho
-    chercheLe: 2026-12-24
+    resume: Abroger la loi d'août 2025, dite loi Duplomb, notamment son article qui facilite le stockage de l'eau pour l'irrigation.
+    detail: Proposition de loi déposée le 16 septembre 2025, dont elle est la première signataire. Son site propose par ailleurs de « retenir l’eau par tous les moyens par le génie rural et l’hydrologie régénérative ».
+    citation: Par son article 5, nonobstant les réserves d’interprétation du Conseil constitutionnel, cette loi ouvre la voie à la généralisation du stockage de l’eau pour l’irrigation. […] la loi no 2025-794 du 11 août 2025, dite « loi Duplomb », doit être abrogée.
+    groupe: Revenir sur la loi de 2025 qui facilite les retenues
+    sources:
+      - titre: Proposition de loi n° 1842 visant à abroger la loi n° 2025-794 du 11 août 2025
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b1842_proposition-loi.pdf
+        type: primaire
+        publieLe: 2025-09-16
+        consulteLe: 2026-12-24
+      - titre: "Priorités : la pleine santé"
+        editeur: Delphine Batho 2027 (delphinebatho.fr)
+        url: https://www.delphinebatho.fr/priorites/la-pleine-sante/
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: glucksmann
     resume: Refuser les mégabassines et préférer des solutions locales décidées avec les agriculteurs.
@@ -149,13 +164,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Lancer un grand plan national de stockage de l'eau, piloté par l'État.
+    detail: Position présentée par Gilles Pennelle, député européen, qui représentait la candidate au débat agricole du 2 décembre 2026.
+    citation: Marine Le Pen souhaite miser sur le stockage avec un « grand plan national de stockage de l’eau piloté par l’Etat », explique Gilles Pennelle.
+    groupe: En construire davantage ou plus vite
+    sources:
+      - titre: "Présidentielle 2027 : que proposent les partis sur les questions de l'eau ?"
+        editeur: Réussir
+        url: https://www.reussir.fr/articles/presidentielles-que-proposent-les-partis-sur-les-questions-de-leau
+        type: presse
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
+      - titre: "Foncier, eau, Pac : les positions de neuf partis en lice pour la présidentielle"
+        editeur: Terre-net
+        url: https://www.terre-net.fr/election-presidentielle/article/906951/foncier-eau-pac-les-positions-de-neuf-partis-en-lice-pour-la-presidentielle
+        type: presse
+        publieLe: 2026-12-03
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     resume: Augmenter les capacités de stockage en eau.

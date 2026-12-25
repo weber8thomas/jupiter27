@@ -23,20 +23,40 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Verser les allocations familiales dès le premier enfant, comme le prévoit une proposition de loi du député communiste Édouard Bénard.
+    detail: Il a cité ce texte et appelé à le faire connaître dans son discours pour les 80 ans de la Sécurité sociale, publié le 2 octobre 2025. L'Assemblée nationale l'avait adopté en première lecture.
+    citation: C’est Edouard Bénard, député communiste de Seine-Maritime, qui a fait adopter en première lecture une proposition de loi pour que les allocations familiales soient versées dès le premier enfant, proposition qu’il nous faut faire connaître.
+    groupe: Verser une allocation dès le premier enfant
+    sources:
+      - titre: "80 ans de la Sécurité sociale : introduction de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/posts/2TNrbmx3qeU8AbhS2h2HpC/80-ans-de-la-securite-sociale-introduction-de-fabien-roussel
+        type: candidat
+        publieLe: 2025-10-02
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: batho
-    chercheLe: 2026-12-24
+    resume: "Verser les allocations familiales dès le premier enfant : elle a voté pour cette proposition de loi le 5 juin 2025."
+    detail: Position tirée de son vote de députée, en première lecture.
+    citation: "Scrutin public n°2272 sur l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture). […] Écologiste et Social (38 membres) Pour : 19 Mme Delphine Batho"
+    groupe: Verser une allocation dès le premier enfant
+    sources:
+      - titre: Analyse du scrutin n° 2272
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/scrutins/2272
+        type: primaire
+        publieLe: 2025-06-05
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: glucksmann
     chercheLe: 2026-12-24
@@ -83,13 +103,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Verser 150 euros par mois dès la naissance du premier enfant, sans condition de ressources.
+    detail: Proposition de juin 2025, dans une tribune cosignée avec le député Renaissance Charles Rodwell. La prime de naissance serait portée à 2 500 euros. Pour les étrangers, la tribune demandait cinq ans de séjour et une démarche de naturalisation. En décembre 2026, David Lisnard a demandé dix ans de résidence régulière pour les prestations sociales versées sans avoir cotisé.
+    citation: en concentrant nos efforts sur le premier enfant via la restauration d'une allocation universelle fixée à 150 euros par mois dès la naissance et sans condition de ressources.
+    groupe: Verser une allocation dès le premier enfant
+    sources:
+      - titre: "Redresser la natalité : un enjeu national"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/redresser-la-natalite-un-enjeu-national/
+        type: candidat
+        publieLe: 2025-06-11
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Remplacer les allocations familiales et le quotient familial par un revenu familial de 240 euros par mois et par enfant, dès le premier.
@@ -139,10 +175,16 @@ cases:
         url: https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger
         type: candidat
         consulteLe: 2026-12-24
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
+    detail: La phrase citée est de Jordan Bardella, sur le site de campagne de Marine Le Pen. Un tract de la campagne parle de « suppression » de ces allocations pour les familles des récidivistes. Le contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026) réserve aussi les allocations familiales aux foyers dont un parent est français.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     resume: Réserver les allocations familiales aux Français.

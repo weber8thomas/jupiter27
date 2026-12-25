@@ -21,13 +21,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Remplacer le RSA par un emploi ou une formation.
+    detail: "Phrase dite sur France Inter le 23 avril 2025. Une chronique de RMC du 17 décembre 2026 présente encore cette mesure : toute personne sans emploi se verrait proposer un emploi ou une formation, avec un salaire au niveau du Smic."
+    citation: Je suis pour remplacer le RSA par un salaire et proposer à chaque Français un emploi ou une formation et un salaire à temps plein en échange
+    groupe: Remplacer le RSA par un emploi ou une formation
+    sources:
+      - titre: Fabien Roussel veut « remplacer le RSA par un salaire », en échange « d'un emploi ou d'une formation » proposés « à chaque Français »
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/emploi/fabien-roussel-veut-remplacer-le-rsa-par-un-salaire-en-echange-d-un-emploi-ou-d-une-formation-proposes-a-chaque-francais_7205565.html
+        type: presse
+        publieLe: 2025-04-23
+        consulteLe: 2026-12-24
+      - titre: "Une proposition pour la France : Fabien Roussel veut remplacer le RSA par un emploi ou une formation"
+        editeur: RMC
+        url: https://www.dailymotion.com/video/xc61nt2
+        type: presse
+        publieLe: 2026-12-17
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: batho
     chercheLe: 2026-12-24
@@ -106,26 +122,32 @@ cases:
   - etat: publiee
     candidat: lisnard
     resume: Regrouper les aides sociales en une allocation unique, plafonnée à un pourcentage du Smic.
-    detail: Il ne précise pas le niveau du plafond. Il veut aussi exiger cinq ans de résidence en France pour toucher une allocation sans avoir cotisé.
+    detail: Il ne précise pas le niveau du plafond. En décembre 2026, il a aussi demandé que les étrangers aient dix ans de résidence régulière en France avant de toucher une aide sociale sans avoir cotisé. Fin août, il parlait de cinq ans, durée que le site de son parti, Nouvelle Énergie, indiquait encore en novembre.
     citation: David Lisnard propose de regrouper l'ensemble des aides en une allocation unique plafonnée à un pourcentage du SMIC, pour que le travail rapporte toujours plus que l'assistance.
     groupe: Fusionner les aides et les plafonner
     sources:
-      - titre: Quel candidat veut regrouper les aides sociales en une allocation unique ?
+      - titre: Quel candidat à la présidentielle 2027 veut regrouper les aides sociales en une allocation unique ?
         editeur: Nouvelle Énergie
         url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-regrouper-les-aides-sociales-en-une-allocation-unique/
         type: candidat
         publieLe: 2026-11-27
         consulteLe: 2026-12-24
-      - titre: Le programme de David Lisnard est-il chiffré ?
+      - titre: Le programme de Nouvelle Énergie est-il chiffré ?
         editeur: Nouvelle Énergie
         url: https://www.unenouvelleenergie.fr/questions/le-programme-de-david-lisnard-est-il-chiffre/
         type: candidat
         publieLe: 2026-11-27
         consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Remplacer le RSA, la prime d'activité et l'allocation de solidarité spécifique par un seul revenu, et plafonner les aides à 70 % du Smic net.
@@ -166,20 +188,19 @@ cases:
   - etat: publiee
     candidat: lepen
     resume: Exiger des étrangers cinq ans de travail à temps plein avant de leur verser les prestations de solidarité.
-    detail: La mesure figure au chapitre « Immigration » du contre-budget présenté en octobre 2025 par le groupe Rassemblement national, qu'elle présidait alors à l'Assemblée nationale.
-    citation: Réserver le bénéfice des prestations de solidarités aux étrangers ayant au moins 5 ans ETP travaillés en France
+    detail: La mesure figure au chapitre « Immigration » du contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026), qui en attend 7,5 milliards d'euros. « ETP » veut dire équivalent temps plein.
+    citation: Réserver les prestations de solidarité aux étrangers ayant au moins 5 ans ETP travaillés en France
     groupe: Limiter l'accès des étrangers
     sources:
-      - titre: Contre-budget 2026 du groupe Rassemblement national
-        editeur: Rassemblement national
-        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
         type: candidat
-        publieLe: 2025-10-23
         consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     resume: Réserver aux Français les aides sociales qui ne dépendent pas de cotisations.

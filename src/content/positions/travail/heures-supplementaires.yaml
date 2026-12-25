@@ -71,13 +71,28 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: villepin
-    chercheLe: 2026-12-24
+    resume: Laisser aux branches plus de liberté pour négocier le temps de travail, dont les heures supplémentaires.
+    detail: Idée posée sous forme de question dans une chronique de décembre 2025. Son programme prévoit de « laisser davantage de latitude sur la négociation du temps de travail », sans citer les heures supplémentaires.
+    citation: Sur le temps de travail, et notamment les 35 heures ou les heures supplémentaires, […] n'est-il pas possible de sortir de la cote unique et de tenir compte des exigences particulières de certains métiers – travail posté, travail de nuit, charges lourdes - et de confier davantage encore qu'aujourd'hui de responsabilités et de liberté de négociation aux branches ?
+    groupe: Laisser les branches négocier davantage
+    sources:
+      - titre: Un nouveau monde du travail
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/un-nouveau-monde-du-travail.html
+        type: candidat
+        publieLe: 2025-12-08
+        consulteLe: 2026-12-24
+      - titre: "Justice sociale : 20 propositions de Dominique de Villepin"
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/programme/justice-sociale.html
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lisnard
     resume: Payer les heures supplémentaires 10 % de plus, sauf accord différent, sans cotisation patronale en plus.
@@ -126,13 +141,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Maintenir la défiscalisation des heures supplémentaires.
+    detail: Réponse donnée sur LCI, dans une émission face à des chefs d'entreprise, le 25 novembre 2026.
+    citation: Interrogée à propos des heures supplémentaires, elle a déclaré vouloir maintenir leur défiscalisation.
+    groupe: Garder la défiscalisation actuelle
+    sources:
+      - titre: Marine Le Pen sur LCI propose un gel des cotisations liées aux hausses de salaire
+        editeur: PolitiqueMatin
+        url: https://www.politiquematin.fr/marine-le-pen-lci-salaires-cotisations-petits-patrons-25-novembre-2026
+        type: presse
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: zemmour
     chercheLe: 2026-12-24

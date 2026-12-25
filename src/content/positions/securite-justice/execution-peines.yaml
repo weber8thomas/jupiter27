@@ -1,13 +1,23 @@
 theme: securite-justice
 point: execution-peines
 cases:
-  - etat: non_publiee
+  - etat: publiee
     candidat: melenchon
-    chercheLe: 2026-12-24
+    resume: Refuser de limiter les aménagements de peine et les alternatives à la prison.
+    detail: Réponse de l'équipe de La France insoumise à une affirmation à approuver ou à rejeter, envoyée par le site Swipe Your President et reçue le 11 octobre 2026. Elle ne parle pas du juge de l'application des peines.
+    citation: Il faut limiter les aménagements de peine et les alternatives à la prison, pour que les peines prononcées soient réellement exécutées en détention. => Contre
+    groupe: Garder les aménagements de peine
+    sources:
+      - titre: Les réponses des équipes de campagne
+        editeur: Swipe Your President
+        url: https://swipeyourpresident.com/reponses-des-equipes
+        type: verification
+        publieLe: 2026-10-11
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: roussel
     chercheLe: 2026-12-24
@@ -158,10 +168,15 @@ cases:
       le: 2026-12-24
   - etat: publiee
     candidat: zemmour
-    resume: Supprimer les aménagements de peine.
-    citation: Fin des aménagements de peine et de l’excuse de minorité.
-    groupe: Supprimer ou réduire les aménagements
+    resume: Supprimer les aménagements de peine et le juge de l'application des peines.
+    citation: Cumul des peines, fin des aménagements de peine, suppression du juge d’application des peines.
+    groupe: Supprimer le juge de l'application des peines
     sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
       - titre: Nos priorités pour les Français
         editeur: Site de campagne d'Éric Zemmour
         url: https://www.ericzemmour.fr/priorites
@@ -170,4 +185,4 @@ cases:
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
