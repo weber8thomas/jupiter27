@@ -5,25 +5,27 @@ import Portrait from '../../components/Portrait.astro';
 import Verdict from '../../components/Verdict.astro';
 import VuesVerifications from '../../components/VuesVerifications.astro';
 import Page from '../../layouts/Page.astro';
-import { bilan, SEUIL } from '../../lib/bilan';
+import { bilan, separer, SEUIL } from '../../lib/bilan';
 import { lireCandidats, lireVerifications } from '../../lib/contenu';
 import { dateLongue, typo } from '../../lib/texte';
 
 const verifications = await lireVerifications();
 const candidats = await lireCandidats();
+/** Phrases montrées ici ; la fiche du candidat les donne toutes. */
+const DERNIERES = 10;
 ---
 
-<Page titre="Vrai ou faux par candidat" description="Les phrases vérifiées de chaque candidat à la présidentielle 2027, avec leur verdict et leur date.">
+<Page titre="Vrai ou faux par candidat" description="Les phrases vérifiées de chaque candidat et des figures de son parti à la présidentielle 2027, avec leur verdict et leur date.">
   <section class="flex max-w-3xl flex-col gap-5">
     <h1 class="font-titre text-[clamp(min(2.4rem,10vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Par candidat</h1>
     <p class="text-lg md:text-xl">{verifications.length} phrases vérifiées. Le rangement va de gauche à droite : ce n’est pas un classement.</p>
     <VuesVerifications ici="bilan" />
   </section>
-  <p class="bulle max-w-3xl !p-4 leading-snug">Ces chiffres décrivent les phrases que nous avons choisies, pas tout ce que dit une personne. Quelques verdicts de plus peuvent changer un pourcentage. Il n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
+  <p class="bulle max-w-3xl !p-4 leading-snug">Ces chiffres décrivent les phrases que nous avons choisies, pas tout ce que dit une personne. Un pourcentage ne compte que les phrases du candidat, pas celles de son parti. Quelques verdicts de plus peuvent changer un pourcentage. Il n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
   <ul class="grid items-start gap-x-8 gap-y-4 lg:grid-cols-2">
     {
       candidats.map((c) => {
-        const siennes = verifications.filter((v) => v.candidat === c.id).sort((a, b) => b.dit.localeCompare(a.dit));
+        const { siennes, camp } = separer(verifications.filter((v) => v.candidat === c.id).sort((a, b) => b.dit.localeCompare(a.dit)));
         return (
           <li data-bilan={c.id} class="arrive bg-carte border-filet flex min-w-0 flex-col gap-3 rounded-2xl border-2 p-4 pt-3">
             <div class="flex items-end gap-3">
@@ -37,7 +39,7 @@ const candidats = await lireCandidats();
               <details>
                 <summary class="font-titre min-h-11 content-center font-bold">Phrases et dates</summary>
                 <ul>
-                  {siennes.map((v) => (
+                  {siennes.slice(0, DERNIERES).map((v) => (
                     <li class="border-filet border-t py-3">
                       <a href={`/verifications/${v.id}`} class="group text-encre flex flex-col items-start gap-1.5 no-underline">
                         <span class="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -49,10 +51,12 @@ const candidats = await lireCandidats();
                     </li>
                   ))}
                 </ul>
+                {siennes.length > DERNIERES && <p class="pt-1"><a href={`/candidats/${c.id}#verifications`} class="inline-block py-2 font-semibold">Ses {siennes.length} phrases</a></p>}
               </details>
             ) : (
               <p>Aucune phrase vérifiée pour l’instant.</p>
             )}
+            {camp.length > 0 && <p class="border-filet border-t pt-3">À part, son parti : <a href={`/candidats/${c.id}#verifications`}>{camp.length} phrase{camp.length > 1 && 's'} vérifiée{camp.length > 1 && 's'}</a></p>}
           </li>
         );
       })

@@ -47,6 +47,7 @@ Un fichier YAML par élément, dans `src/content/` :
 | `positions/<theme>/<point>.yaml` | la réponse de chaque candidat à une question |
 | `interviews/<id>.yaml` | média, date, lien, vidéo, extraits annotés |
 | `verifications/<date>/<id>.yaml` | un propos vérifié |
+| `suivis.yaml` | les figures de chaque parti dont on vérifie aussi les propos |
 | `portraits/<id>.svg` et `.webp` | portrait en deux encres, crédité dans la fiche |
 
 Les règles sont dans `src/lib/schemas.ts`. Les principales :

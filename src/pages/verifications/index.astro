@@ -1,5 +1,5 @@
 ---
-import Portrait from '../../components/Portrait.astro';
+import Visage from '../../components/Visage.astro';
 import Verdict from '../../components/Verdict.astro';
 import VuesVerifications from '../../components/VuesVerifications.astro';
 import Page from '../../layouts/Page.astro';
@@ -9,14 +9,17 @@ import { dateLongue, typo } from '../../lib/texte';
 import { NOMS_VERDICTS, SENS_VERDICTS } from '../../lib/verdicts';
 
 /** De la phrase dite le plus récemment à la plus ancienne. */
-const verifications = (await lireVerifications()).sort((a, b) => b.dit.localeCompare(a.dit) || a.id.localeCompare(b.id));
+const toutes = (await lireVerifications()).sort((a, b) => b.dit.localeCompare(a.dit) || a.id.localeCompare(b.id));
+/** Au-delà, la page serait trop lourde : les plus anciennes restent sur la fiche de chaque candidat. */
+const MAX = 300;
+const verifications = toutes.slice(0, MAX);
 const candidats = await lireCandidats();
 /** Phrases montrées à la fois. */
 const PAS = 20;
 const CHAMP = 'champ';
 ---
 
-<Page titre="Vérifications" description="Les propos des candidats à la présidentielle 2027, vérifiés avec des sources publiques.">
+<Page titre="Vérifications" description="Les propos des candidats à la présidentielle 2027 et des figures de leur parti, vérifiés avec des sources publiques.">
   <div data-filtrable class="flex flex-col gap-6 md:gap-9">
     <section class="flex max-w-3xl flex-col gap-5">
       <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Vrai ou faux ?</h1>
@@ -56,14 +59,14 @@ const CHAMP = 'champ';
           return (
             <li data-ligne data-verdict={v.verdict} data-candidat={v.candidat} class="arrive border-filet border-b-2 max-md:bg-carte max-md:mt-3 max-md:rounded-2xl max-md:border-2 max-md:px-4">
               <a href={`/verifications/${v.id}`} class="group text-encre flex items-start gap-5 py-4 no-underline max-md:relative md:py-5">
-                {c && <Portrait candidat={c} class="w-[min(4.6rem,19vw)] flex-none max-md:absolute max-md:top-3 max-md:right-0 md:w-28" />}
+                {c && <Visage candidat={c} fonction={v.fonction} class="w-[min(4.6rem,19vw)] flex-none max-md:absolute max-md:top-3 max-md:right-0 md:w-28" />}
                 <span class="flex min-w-0 flex-col items-start gap-2.5 wrap-anywhere max-md:w-full">
                   <span class="text-2xl">
                     <Verdict verdict={v.verdict} />
                   </span>
                   <span class="font-titre text-base leading-tight font-bold max-md:flex max-md:min-h-9 max-md:items-end max-md:pr-[min(5.4rem,22vw)]">{typo(v.sujet)}</span>
                   <span class="text-[clamp(1.3rem,3vw,1.7rem)] leading-tight font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                  <span class="text-encre-douce text-base">{v.auteur}, {dateLongue(v.dit)}</span>
+                  <span class="text-encre-douce text-base">{typo(v.qui)}, {dateLongue(v.dit)}</span>
                   <span class="leading-snug max-md:hidden">{typo(v.resume)}</span>
                 </span>
               </a>
@@ -72,6 +75,7 @@ const CHAMP = 'champ';
         })}
       </ul>
       <button type="button" data-suite={PAS} hidden class="bouton appui mt-5 self-start">Voir la suite</button>
+      {toutes.length > MAX && <p class="pt-4">Cette liste montre les {MAX} phrases les plus récentes, sur {toutes.length}. <a href="/verifications/bilan">Les autres sont rangées par candidat</a>.</p>}
     </section>
     <section class="rubrique">
       <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">Cinq verdicts possibles</h2>

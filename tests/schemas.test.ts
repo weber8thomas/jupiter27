@@ -89,6 +89,16 @@ describe('liens entre fichiers', () => {
     { collection: 'verifications', id: '2027-01-05/ponts', donnees: verification() },
   ];
   it('accepte un ensemble cohérent', () => expect(controler(base)).toEqual([]));
+  it('ne confond jamais le candidat et une autre figure de son camp', () => {
+    const suivis = { 'camille-exemple': [{ nom: 'Dominique Témoin', fonction: 'porte-parole', source: 'https://parti.example', controleLe: '2027-01-01', fin: '2027-01-04' }] };
+    const dit = (ajout: Parameters<typeof verification>[0]) => controler([...base, { collection: 'verifications', id: '2027-01-05/autre', donnees: verification(ajout) }], suivis).map((p) => p.message);
+    expect(dit({ auteur: 'Dominique Témoin', fonction: 'porte-parole' })).toEqual([]);
+    expect(dit({ auteur: 'Dominique Témoin' })[0]).toMatch(/n'est pas le candidat/);
+    expect(dit({ fonction: 'porte-parole' })[0]).toMatch(/pas de `fonction`/);
+    expect(dit({ auteur: 'Sacha Inconnu', fonction: 'porte-parole' })[0]).toMatch(/suivis.yaml/);
+    // Après son départ, plus rien de nouveau.
+    expect(dit({ auteur: 'Dominique Témoin', fonction: 'porte-parole', prononce: { le: '2027-01-05', ou: 'Réunion inventée' } })[0]).toMatch(/suivis.yaml/);
+  });
   it('signale un candidat, un point ou un dossier inattendu', () => {
     const messages = controler([
       ...base,

@@ -2,6 +2,7 @@ import { type CollectionKey, getCollection } from 'astro:content';
 import { BLOCS } from './echiquier';
 import { ordreVerifications } from './equite';
 import { entreesPubliees, montrerBrouillons } from './publication';
+import { signature } from './suivis';
 import { typo } from './texte';
 
 export const PREVERSION = process.env['PREVERSION'] === 'oui';
@@ -35,7 +36,7 @@ export async function lireVerifications() {
     .map(({ id, data }) => {
       const interview = data.interview ? interviews.get(data.interview) : undefined;
       /** Où et quand la phrase a été dite. */
-      return { id, ...data, dit: interview?.date ?? data.prononce?.le ?? data.date, media: interview?.media ?? data.prononce?.ou, extrait: interview?.extraits.find((e) => e.notes.some((n) => n.verification === id)) };
+      return { id, ...data, qui: signature(data.auteur, data.fonction), dit: interview?.date ?? data.prononce?.le ?? data.date, media: interview?.media ?? data.prononce?.ou, extrait: interview?.extraits.find((e) => e.notes.some((n) => n.verification === id)) };
     })
     .sort(ordreVerifications);
 }

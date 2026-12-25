@@ -198,9 +198,9 @@ test('une longue liste s’affiche par vingt', async ({ page }) => {
   await page.goto('/verifications');
   const lignes = page.locator('[data-ligne]:visible');
   await expect(lignes).toHaveCount(20);
-  await expect(page.getByRole('heading', { name: '30 phrases' })).toBeVisible();
-  await page.getByRole('button', { name: 'Voir 10 phrases de plus' }).click();
-  await expect(lignes).toHaveCount(30);
+  await expect(page.getByRole('heading', { name: '31 phrases' })).toBeVisible();
+  await page.getByRole('button', { name: 'Voir 11 phrases de plus' }).click();
+  await expect(lignes).toHaveCount(31);
   await expect(lignes.nth(20).getByRole('link')).toBeFocused();
   await page.getByLabel('Verdict').selectOption('trompeur');
   await expect(page.getByRole('heading', { name: '1 phrase', exact: true })).toBeVisible();
@@ -250,6 +250,21 @@ test('de l’interview annotée à la vérification, puis au bilan', async ({ pa
   await expect(fiche).not.toContainText('%');
   await fiche.getByText('Phrases et dates').click();
   await expect(fiche.getByText('4 janvier 2027')).toBeVisible();
+});
+
+test('une phrase du parti ne compte pas pour le candidat', async ({ page }) => {
+  await page.goto('/verifications/bilan');
+  const fiche = page.locator('[data-bilan="modele"]');
+  await expect(fiche).toContainText('1 phrase vérifiée');
+  await expect(fiche).toContainText('À part, son parti : 1 phrase');
+  await page.goto('/candidats/modele#verifications');
+  await expect(page.getByText('Dominique Relais, porte-parole du Parti Témoin')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Dans son parti' })).toBeVisible();
+  await page.goto('/verifications');
+  const ligne = page.locator('[data-ligne]', { hasText: 'trente gares' });
+  await expect(ligne).toContainText('Dominique Relais, porte-parole');
+  // Jamais le portrait du candidat à côté des mots d'un autre.
+  await expect(ligne.locator('img')).toHaveCount(0);
 });
 
 test('au retour en arrière, les menus et la page disent la même chose', async ({ page }) => {

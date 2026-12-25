@@ -1,11 +1,13 @@
 ---
 name: verifier-du-jour
-description: Écrit les cinq propos vérifiés du jour, les fait contrôler par d'autres agents, puis les met en ligne. Le lundi, revoit aussi les affaires judiciaires. À lancer chaque jour après les matinales, par la routine ou à la main.
+description: Écrit les propos vérifiés du jour, cinq au plus par parti, les fait contrôler par d'autres agents, puis les met en ligne. Le lundi, revoit aussi les affaires judiciaires. À lancer chaque jour après les matinales, par la routine ou à la main.
 ---
 
-# Vérifier cinq propos du jour
+# Vérifier les propos du jour
 
 Une erreur ou une phrase orientée sur une personne réelle est le pire défaut possible. Mieux vaut trois propos solides que cinq douteux.
+
+Cinq phrases au plus par parti et par jour, selon les interviews du jour. C'est un plafond, pas un objectif : un parti qui n'a rien dit n'a rien.
 
 ## Avant de commencer
 
@@ -18,10 +20,13 @@ Une erreur ou une phrase orientée sur une personne réelle est le pire défaut 
 
 ## 1. Choisir
 
-1. Relève les interviews et discours des dernières 24 heures des candidats du dossier `candidats`, ou des proches listés dans leur `equipe`.
-2. Compte les vérifications des 14 derniers jours par candidat et par bloc. Commence par les moins couverts.
-3. Garde cinq affirmations vérifiables : un chiffre, une comparaison, un fait daté. Ni opinion, ni promesse, ni prédiction. Cinq personnes différentes.
-4. Choisis-les **avant** de savoir si elles sont exactes, pour ne pas chercher la faute.
+1. Pour chacun des douze camps, cherche les interviews et discours des dernières 24 heures : le candidat d'abord, puis les personnes de `src/content/suivis.yaml` (sans `fin`). Personne d'autre. Fais la même recherche pour tous, et note les camps où elle n'a rien donné.
+2. Garde les affirmations vérifiables : un chiffre, une comparaison, un fait daté. Ni opinion, ni promesse, ni prédiction.
+3. Au plus cinq par camp, candidat et parti compris. S'il y en a plus, prends celles qui touchent le plus de gens, dans des interviews et sur des sujets différents, et d'abord celles du candidat. N'ajoute jamais une phrase faible pour arriver à cinq.
+4. Choisis-les toutes **avant** de savoir si elles sont exactes, pour ne pas chercher la faute. Écris la liste, puis n'y ajoute plus rien.
+5. Compte les vérifications des 14 derniers jours par camp. Un écart dû aux médias est normal ; un écart dû à ta recherche se corrige, en cherchant mieux pour le camp oublié.
+
+Organise le travail par lots, huit agents au plus à la fois : un agent rédige deux ou trois camps, un autre donne le second avis d'une dizaine de phrases, un autre encore contrôle une dizaine de phrases. Un agent ne juge jamais un texte qu'il a écrit. Quand un lot est accepté, garde-le : s'il manque du temps ou du quota, publie les lots finis, à condition que chaque camp ait été cherché.
 
 ## 2. Vérifier
 
@@ -44,17 +49,18 @@ Lance un agent neuf qui reçoit seulement la citation, l'auteur, la date et la p
 
 - Un fichier `verifications/<date>/<identifiant>.yaml` par propos, un fichier `interviews/<date>-<media>-<candidat>.yaml` par interview. Les champs sont décrits dans `src/lib/schemas.ts`.
 - `sujet` dit de quoi parle la phrase en trois ou quatre mots neutres (« Article 49.3 », « Colonies de vacances »). Il ne laisse pas deviner le verdict.
+- `candidat` est le camp. Pour une personne de `suivis.yaml`, `auteur` porte son nom et `fonction` sa fonction, dans la vérification et dans l'interview (`invite`, `fonction`). Ces phrases ne comptent pas dans le pourcentage du candidat. Le candidat, lui, n'a jamais de `fonction`.
 - Une phrase dite ailleurs que dans une interview du site n'a pas de champ `interview` : elle porte `prononce`, avec le jour (`le`) et l'endroit (`ou`, « Discours à Lyon »).
 - `chiffres` va dans le même sens que la phrase : si elle parle de ceux qui partent, pas la part de ceux qui restent. Le chiffre qui tranche vient en premier. Un calcul de ta part le dit dans son libellé.
 - `resume` répond en une ou deux phrases. `explication` tient en trois à cinq courts paragraphes : ce qui est dit, ce que montrent les données, ce qui manque.
 - Chaque interview lue à l'écrit reçoit des `extraits` : 1 à 4 passages de 80 à 600 caractères, moins de 1 500 au total. C'est une citation, pas une copie : l'interview entière reste chez le média.
   - `passage` : les mots exacts de la personne, coupures marquées ` […] `. La phrase vérifiée y figure.
   - `notes` : `mots` est le morceau à surligner ; `texte` éclaire un fait en une ou deux phrases neutres. Chaque note renvoie à la vérification (`verification`), à une réponse du site (`point`) ou à une page ouverte (`sources`).
-- Le bilan par candidat se calcule tout seul. Ne choisis jamais une phrase pour améliorer ou abaisser un pourcentage ; vise le même nombre de phrases pour chacun.
+- Le bilan par candidat se calcule tout seul. Ne choisis jamais une phrase pour améliorer ou abaisser un pourcentage ; la même règle de choix vaut pour tous.
 - Phrases courtes, aucun adjectif de jugement, mêmes tournures pour tous les bords.
 - Une vidéo n'est ajoutée que si elle vient de la chaîne du média, ou à défaut de celle de la personne interviewée, et que `https://www.youtube.com/oembed` répond.
 
-## 5. Le lundi : revoir les affaires judiciaires
+## 5. Le lundi : revoir les affaires judiciaires et les figures suivies
 
 Une affaire qui a changé et que le site ne met pas à jour est une faute grave.
 
@@ -62,7 +68,8 @@ Une affaire qui a changé et que le site ne met pas à jour est une faute grave.
 2. Rien de neuf : change seulement `controleLe`. Du neuf : réécris le texte et le statut avec leurs sources, une officielle ou deux médias.
 3. Donne tous ces textes à deux agents neufs, qui rendent chacun leur avis. Une date changée compte comme un texte modifié.
 4. Au moindre doute, l'avis est `retirer`. Relance alors `pnpm valider` avec `--retirer` : toutes les fiches rappellent déjà que cette liste peut être incomplète, sans viser personne.
-5. Tout part dans la même pull request que les propos du jour, qui dit seulement combien d'affaires ont été revues.
+5. Relis aussi `suivis.yaml` : fonction toujours exacte, même règle pour tous (écrite dans `src/pages/methode.astro`), six personnes au plus par camp. Quelqu'un qui part reçoit une date de `fin`, il n'est jamais effacé. Quelqu'un qui arrive doit être confirmé par une page ouverte et par un second agent. Modifie directement `src/content/suivis.yaml` : `pnpm valider` ne le copie pas.
+6. Tout part dans la même pull request que les propos du jour, qui dit seulement combien d'affaires et de fonctions ont été revues.
 
 ## 6. Faire contrôler
 
@@ -70,10 +77,11 @@ Une affaire qui a changé et que le site ne met pas à jour est une faute grave.
 pnpm contenu <brouillons> && pnpm citations <brouillons>
 ```
 
-Lance ensuite un troisième agent, neuf lui aussi. Donne-lui les textes, sans ton avis. Il rouvre chaque source, contrôle chaque chiffre, chaque date et chaque périmètre, puis écrit `<avis>/controle.json` au format du README. `pnpm valider <brouillons> <dossier vide>` donne la clé de chaque texte à contrôler.
+Lance ensuite un troisième agent, neuf lui aussi, pour chaque lot. Donne-lui les textes, sans ton avis. Il vérifie d'abord qui parle, puis rouvre chaque source, contrôle chaque chiffre, chaque date et chaque périmètre, puis écrit `<avis>/controle.json` au format du README. `pnpm valider <brouillons> <dossier vide>` donne la clé de chaque texte à contrôler.
 
 - `corriger` : corrige le brouillon, puis redemande un avis sur le nouveau texte.
 - `retirer`, ou deux verdicts opposés que la source primaire ne départage pas : abandonne ce propos. Trois propos solides valent mieux que cinq douteux.
+- Quand tout est accepté, compare une fois les verdicts entre camps : la même erreur doit recevoir le même verdict. Un verdict changé repasse au contrôle.
 
 ## 7. Publier
 
@@ -93,4 +101,4 @@ Sinon, laisse-la ouverte et dis ce qui bloque. Ne saute aucun test et ne force j
 
 ## Pour finir
 
-Écris trois lignes en français : ce qui est en ligne, ce qui a bloqué, ce qui demande une décision. S'il n'y a rien à signaler, une ligne suffit.
+Écris trois lignes en français : ce qui est en ligne, ce qui a bloqué, ce qui demande une décision. Donne aussi le nombre de phrases par camp et le nombre d'agents lancés. S'il n'y a rien à signaler, une ligne suffit.

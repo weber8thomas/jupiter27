@@ -1,0 +1,15 @@
+---
+import type { FicheCandidat } from '../lib/contenu';
+import Portrait from './Portrait.astro';
+import Silhouette from './Silhouette.astro';
+
+/** Le portrait du candidat, ou un buste sans visage quand la phrase est d'une autre personne de son camp. */
+interface Props {
+  candidat: FicheCandidat;
+  fonction?: string | undefined;
+  class?: string;
+}
+const { candidat, fonction, class: classe } = Astro.props;
+---
+
+{fonction ? <Silhouette id={`p-${candidat.id}-${Math.random().toString(36).slice(2, 7)}`} bloc={candidat.echiquier.bloc} alt="" class={`aspect-12/13 ${classe ?? ''}`} /> : <Portrait candidat={candidat} class={classe} />}

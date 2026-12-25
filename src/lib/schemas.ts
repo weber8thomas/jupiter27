@@ -259,6 +259,8 @@ export const schemaInterview = z
     date: jour,
     invite: texte(120),
     candidat: slug,
+    /** Fonction de l'invité, s'il n'est pas le candidat mais une figure suivie de son camp (`suivis.yaml`). */
+    fonction: texte(80).optional(),
     url: adresse,
     video: z.strictObject({ plateforme: z.literal('youtube'), id: z.string().regex(/^[\w-]{11}$/), integrable: z.boolean() }).optional(),
     /** Peu d'extraits, et courts : c'est une citation, pas une copie de l'interview. */
@@ -276,6 +278,8 @@ export const schemaVerification = z
     date: jour,
     candidat: slug,
     auteur: texte(120),
+    /** Fonction de l'auteur, s'il n'est pas le candidat. Sa phrase ne compte alors jamais dans le bilan du candidat. */
+    fonction: texte(80).optional(),
     interview: slug.optional(),
     /** Pour une phrase dite ailleurs que dans une interview du site : la date et l'endroit, « Discours à Lyon ». */
     prononce: z.strictObject({ le: jour, ou: texte(80) }).optional(),

@@ -12,14 +12,15 @@ import { dirname, join } from 'node:path';
 import { stringify } from 'yaml';
 import { jourAParis } from '../src/lib/calendrier';
 import { controler, type Fichier, lireDossier } from '../src/lib/lire-dossier';
+import { lireSuivis } from '../src/lib/suivis';
 import { appliquer, decouper, lireAvis, nonRelus } from '../src/lib/relecture';
 
 const [brouillons, dossierAvis, sortie = 'src/content'] = process.argv.slice(2).filter((a) => a !== '--retirer');
 if (!brouillons || !dossierAvis) throw new Error('usage : pnpm valider <brouillons> <avis> [sortie] [--retirer]');
 
 const lire = (racine: string): Fichier[] => {
-  const { fichiers, problemes } = lireDossier(racine);
-  const erreurs = [...problemes, ...controler(fichiers)];
+  const { fichiers, problemes, suivis } = lireDossier(racine);
+  const erreurs = [...problemes, ...controler(fichiers, suivis)];
   if (erreurs.length) throw new Error(erreurs.map((p) => `${p.fichier} : ${p.message}`).join('\n'));
   return fichiers;
 };
@@ -31,7 +32,7 @@ const enLigne = existsSync(sortie) ? decouper(lireDossier(sortie).fichiers) : []
 const { fichiers, retenus } = appliquer(avant, decisions, jourAParis(new Date()), new Set(enLigne.map((u) => u.cle)));
 
 // Tout est contrôlé avant d'écrire quoi que ce soit.
-const problemes = [...controler(fichiers).map((p) => `${p.fichier} : ${p.message}`), ...nonRelus(fichiers).map((f) => `${f} : pas contrôlé`)];
+const problemes = [...controler(fichiers, lireSuivis(brouillons)).map((p) => `${p.fichier} : ${p.message}`), ...nonRelus(fichiers).map((f) => `${f} : pas contrôlé`)];
 if (problemes.length) throw new Error(problemes.join('\n'));
 
 const unites = decouper(avant);
