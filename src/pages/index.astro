@@ -1,6 +1,8 @@
 ---
 import Echiquier from '../components/Echiquier.astro';
+import Icone from '../components/Icone.astro';
 import Interview from '../components/Interview.astro';
+import Nom from '../components/Nom.astro';
 import Portrait from '../components/Portrait.astro';
 import Silhouette from '../components/Silhouette.astro';
 import Source from '../components/Source.astro';
@@ -10,7 +12,8 @@ import Page from '../layouts/Page.astro';
 import { faceAFace, questions, rang } from '../lib/accueil';
 import { compteARebours, ECHEANCES } from '../lib/calendrier';
 import { casePubliee, groupes, lireCandidats, lireInterviews, lirePositions, lireThemes, lireVerifications } from '../lib/contenu';
-import { BLOCS } from '../lib/echiquier';
+import { BLOCS, NOMS_BLOCS, parts, position } from '../lib/echiquier';
+import { FLECHE, ICONES_THEMES } from '../lib/icones';
 import { NOM } from '../lib/site';
 import { dateCourte, soude, typo } from '../lib/texte';
 
@@ -38,13 +41,13 @@ const interviews = (await lireInterviews()).slice(0, 4);
 
   {
     liste.length > 0 ? (
-      <section data-questions data-jour={jour} class="-mt-8 flex flex-col md:-mt-10">
+      <section data-questions data-jour={jour} class="-mt-6 flex flex-col md:-mt-10">
         <div class="pleine-largeur text-carte flex flex-wrap items-center justify-between gap-x-8 gap-y-3 pt-5 [--aplat:var(--color-bleu)] md:pt-8">
           <h1 class="font-titre text-xl leading-tight font-bold md:text-2xl">Qui propose quoi ?</h1>
-          <div class="font-titre flex min-w-0 flex-[1_1_18rem] flex-wrap gap-2 md:max-w-md">
+          <div class="font-titre flex min-w-0 flex-[1_1_18rem] gap-2 md:max-w-md">
             <label class="min-w-0 flex-[1_1_9rem]">
               <span class="sr-only">Choisir un thème</span>
-              <select data-choisir class="border-carte text-carte bg-bleu h-12 w-full border-2 px-3 text-lg font-bold">
+              <select data-choisir class="border-carte text-carte bg-bleu h-12 w-full rounded-full border-2 px-4 text-lg font-bold">
                 {liste.map(({ theme }, i) => (
                   <option value={theme.id} selected={i === enTete}>
                     {theme.nom}
@@ -52,8 +55,8 @@ const interviews = (await lireInterviews()).slice(0, 4);
                 ))}
               </select>
             </label>
-            <button type="button" data-suivante class="bg-carte text-bleu hover:bg-papier min-h-12 flex-none cursor-pointer px-4 text-lg font-bold">
-              Thème suivant
+            <button type="button" data-suivante class="appui bg-carte text-bleu hover:bg-papier flex min-h-12 min-w-12 flex-none cursor-pointer items-center justify-center rounded-full text-lg font-bold md:px-5">
+              <span class="max-md:sr-only">Thème suivant</span><Icone trace={FLECHE} />
             </button>
           </div>
         </div>
@@ -65,17 +68,17 @@ const interviews = (await lireInterviews()).slice(0, 4);
             <article data-question={theme.id} hidden={i !== enTete} class="flex flex-col">
               <h2 class="pleine-largeur text-carte font-titre -mt-px pt-4 pb-6 text-[clamp(min(2rem,8.5vw),5.4vw,4rem)] leading-[1.02] font-extrabold tracking-tight text-balance [--aplat:var(--color-bleu)] md:pt-7 md:pb-8">{soude(typo(point.question))}</h2>
               <div class="bord-trame -mt-px [--aplat:var(--color-bleu)]" aria-hidden="true" />
-              <p class="text-encre-douce pt-1 pb-3">Touchez un visage pour lire sa réponse.</p>
+              <p class="text-encre-douce pt-1 pb-3">Touchez un nom pour lire sa réponse.</p>
               <div class="flex flex-col gap-x-5 gap-y-5 md:flex-row md:flex-wrap">
                 {rangs.map(({ titre, qui, muet }) => (
-                  <section data-groupe-reponse class="border-bleu flex min-w-0 flex-col gap-3 border-t-3 pt-2.5 md:min-w-28 md:[flex:var(--n)_1_calc(var(--n)*4.9rem)]" style={`--n:${qui.length}`}>
-                    <h3 class:list={['font-titre text-[1.3rem] leading-tight font-bold md:min-h-[4.6em] md:text-[1.15rem]', muet && 'text-encre-douce']}>{typo(titre)}</h3>
-                    <ul class="grid grid-cols-[repeat(auto-fill,minmax(4.7rem,1fr))] gap-x-2 gap-y-3 md:flex md:flex-wrap md:gap-x-0.5">
+                  <section data-groupe-reponse class="border-filet md:border-bleu flex min-w-0 flex-col gap-2.5 border-t-2 pt-2.5 md:min-w-28 md:[flex:var(--n)_1_calc(var(--n)*5.6rem)]" style={`--n:${qui.length}`}>
+                    <h3 class:list={['font-titre text-[1.2rem] leading-tight font-bold md:min-h-[4.6em] md:text-[1.15rem]', muet && 'text-encre-douce']}>{typo(titre)}</h3>
+                    <ul class="flex flex-wrap gap-2 md:gap-x-0.5 md:gap-y-3">
                       {qui.map((c) => (
-                        <li class="min-w-0 md:w-[4.75rem]">
-                          <button type="button" data-visage aria-expanded="false" aria-controls={`r-${theme.id}-${c.id}`} class="group flex w-full cursor-pointer flex-col items-stretch text-center">
-                            <Portrait candidat={c} class="mx-auto w-full max-w-24" />
-                            <span class="font-titre group-aria-expanded:bg-bleu group-aria-expanded:text-carte flex min-h-9 items-center justify-center text-[clamp(0.76rem,3.2vw,0.9rem)] md:text-[0.82rem] leading-[1.1] font-bold group-hover:underline">{c.nom}</span>
+                        <li class="max-w-full min-w-0 md:w-[5.5rem]">
+                          <button type="button" data-visage aria-expanded="false" aria-controls={`r-${theme.id}-${c.id}`} class="visage group">
+                            <Portrait candidat={c} class="visage-image" />
+                            <span class="visage-nom">{c.nom}</span>
                           </button>
                         </li>
                       ))}
@@ -84,12 +87,12 @@ const interviews = (await lireInterviews()).slice(0, 4);
                       const r = casePubliee(positions, cle, c.id);
                       return (
                         <div id={`r-${theme.id}-${c.id}`} data-bulle hidden class="bulle scroll-mb-24 flex flex-col gap-1">
-                          <a href={`/candidats/${c.id}`} class="text-encre font-titre self-start text-xl leading-tight font-extrabold no-underline hover:underline">
-                            {c.prenom} {c.nom}
+                          <a href={`/candidats/${c.id}`} class="text-encre font-titre text-xl leading-tight font-extrabold no-underline hover:underline">
+                            <Nom texte={`${c.prenom} ${c.nom}`} />
                           </a>
                           {r ? (
                             <>
-                              <p class="text-xl leading-snug">{typo(r.resume)}</p>
+                              <p class="leading-snug md:text-xl">{typo(r.resume)}</p>
                               <Source source={r.sources[0]!} bref />
                             </>
                           ) : (
@@ -102,7 +105,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
                 ))}
               </div>
               <div data-bulles />
-              <a href={`/themes/${theme.id}#${point.id}`} class="font-titre mt-5 self-start py-1 font-bold">
+              <a href={`/themes/${theme.id}#${point.id}`} class="bouton mt-5 self-start max-md:self-stretch">
                 {typo(`Les 6 questions « ${theme.nom} »`)}
               </a>
             </article>
@@ -123,7 +126,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
         <Titre>Face à face</Titre>
         <div class="grid grid-cols-2">
           {duel.map((choisi, i) => (
-            <div data-cote class:list={['border-bleu flex min-w-0 flex-col border-3', i === 1 && '-ml-[3px]']}>
+            <div data-cote class:list={['border-bleu flex min-w-0 flex-col overflow-hidden border-2', i ? '-ml-[2px] rounded-r-2xl' : 'rounded-l-2xl']}>
               <div class="trame-ciel flex flex-1 items-end justify-center overflow-hidden px-3 pt-4">
                 {candidats.map((c) => (
                   <div data-portrait={c.id} hidden={c !== choisi} class="w-full max-w-60">
@@ -131,9 +134,9 @@ const interviews = (await lireInterviews()).slice(0, 4);
                   </div>
                 ))}
               </div>
-              <label class="font-titre border-bleu border-t-3">
+              <label class="font-titre border-bleu border-t-2">
                 <span class="sr-only">{i ? 'Second candidat' : 'Premier candidat'}</span>
-                <select class="bg-carte text-encre h-14 w-full px-2 text-[clamp(1rem,4.4vw,1.5rem)] font-extrabold tracking-tight sm:px-4">
+                <select class="bg-carte text-encre h-14 w-full px-3 text-[clamp(1rem,4.4vw,1.5rem)] font-extrabold tracking-tight sm:px-4">
                   {candidats.map((c) => (
                     <option value={c.id} selected={c === choisi}>
                       {c.nom}
@@ -154,6 +157,19 @@ const interviews = (await lireInterviews()).slice(0, 4);
     {
       candidats.length ? (
         <div>
+          <ul class="flex flex-col gap-4 md:hidden">
+            {BLOCS.map((bloc) => {
+              const { rouge } = parts(position(bloc));
+              const qui = candidats.filter((c) => c.echiquier.bloc === bloc);
+              return qui.length > 0 && (
+                <li class="arrive flex flex-col gap-2">
+                  <span class="font-titre flex items-center gap-2.5 font-bold"><span aria-hidden="true" class="h-1.5 w-8 rounded-full" style={`background:color-mix(in srgb, var(--color-rouge) ${rouge * 100}%, var(--color-bleu))`} />{NOMS_BLOCS[bloc]}</span>
+                  <span class="flex flex-wrap gap-2">{qui.map((c) => <a href={`/candidats/${c.id}`} class="pastille max-w-full"><Portrait candidat={c} />{c.nom}</a>)}</span>
+                </li>
+              );
+            })}
+          </ul>
+          <div class="hidden md:block">
           <div class="grid grid-cols-5 items-end">
             {BLOCS.map((bloc) => (
               <ul class="flex min-w-0 flex-col items-center justify-end gap-x-1 gap-y-2 px-0.5 md:flex-row md:flex-wrap-reverse md:justify-center">
@@ -171,6 +187,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
             ))}
           </div>
           <Echiquier />
+          </div>
           <p class="text-encre-douce pt-3 text-base">
             Blocs du ministère de l’Intérieur, parfois contestés. <a href="/methode">Comment nous classons</a>
           </p>
@@ -194,15 +211,15 @@ const interviews = (await lireInterviews()).slice(0, 4);
             const c = candidats.find((x) => x.id === v.candidat);
             return (
               <li>
-                <a href={`/verifications/${v.id}`} class="border-bleu bg-carte text-encre hover:text-encre group flex h-full flex-col gap-3 border-2 p-4 pb-0 no-underline">
+                <a href={`/verifications/${v.id}`} class="border-bleu bg-carte text-encre hover:text-encre appui group flex h-full flex-col gap-3 rounded-2xl border-2 p-4 pb-0 no-underline">
                   <span class="text-[1.35rem]">
                     <Verdict verdict={v.verdict} />
                   </span>
                   <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
                   <span class="text-[1.2rem] leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
                   <span class="mt-auto flex items-end justify-between gap-3">
-                    <span class="font-titre pb-4 text-base leading-tight">
-                      <strong class="block">{v.auteur}</strong>
+                    <span class="font-titre min-w-0 flex-1 pb-4 text-base leading-tight">
+                      <strong class="block"><Nom texte={v.auteur} /></strong>
                       {[v.media, dateCourte(v.dit)].filter(Boolean).join(', ')}
                     </span>
                     {c && <Portrait candidat={c} class="w-20 flex-none" />}
@@ -212,7 +229,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
             );
           })}
           <li>
-            <a href="/methode" class="bg-bleu text-carte hover:text-carte hover:bg-encre font-titre flex h-full flex-col justify-between gap-6 p-5 no-underline">
+            <a href="/methode" class="bg-bleu text-carte hover:text-carte hover:bg-encre font-titre flex h-full flex-col justify-between gap-6 rounded-2xl p-5 no-underline">
               <span class="text-[1.7rem] leading-[1.05] font-extrabold tracking-tight">Deux sources au moins, deux analyses séparées</span>
               <span class="font-bold underline underline-offset-4">Comment nous vérifions</span>
             </a>
@@ -241,11 +258,11 @@ const interviews = (await lireInterviews()).slice(0, 4);
     themes.length > 0 && (
       <section class="rubrique">
         <Titre suite={{ href: '/themes', texte: 'Chercher une question' }}>Par thème</Titre>
-        <ul class="font-titre grid grid-cols-[repeat(auto-fit,minmax(min(9.5rem,100%),1fr))] gap-2 md:grid-cols-3 lg:grid-cols-5">
+        <ul class="font-titre flex flex-wrap gap-2 md:grid md:grid-cols-3 lg:grid-cols-5">
           {themes.map((t) => (
             <li>
-              <a href={`/themes/${t.id}`} class="border-bleu bg-carte hover:bg-bleu hover:text-carte flex h-full min-h-14 items-center border-2 px-3 py-2 text-[1.05rem] leading-tight font-bold no-underline">
-                {t.nom}
+              <a href={`/themes/${t.id}`} class="border-bleu bg-carte hover:bg-bleu hover:text-carte appui flex h-full min-h-12 items-center gap-2 rounded-full border-2 px-3.5 py-1.5 max-md:whitespace-nowrap md:min-h-14 md:rounded-2xl md:px-3 text-[1.05rem] leading-tight font-bold no-underline">
+                <Icone trace={ICONES_THEMES[t.id] ?? FLECHE} />{t.nom}
               </a>
             </li>
           ))}
@@ -259,7 +276,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
     <ol class="grid grid-cols-[repeat(auto-fit,minmax(9rem,1fr))] gap-x-4 gap-y-5">
       {
         ECHEANCES.map((e) => (
-          <li class:list={['flex flex-col gap-0.5 border-t-6 pt-2', e.calcule ? 'border-bleu' : 'border-rouge']}>
+          <li class:list={['flex flex-col gap-0.5 border-t-4 pt-2', e.calcule ? 'border-bleu' : 'border-rouge']}>
             <strong class="font-titre text-[1.6rem] leading-tight font-extrabold tracking-tight">{dateCourte(e.date)}</strong>
             <span class="leading-tight">{e.titre}</span>
           </li>

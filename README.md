@@ -14,6 +14,7 @@ pnpm dev        # site en local
 pnpm check      # types
 pnpm test       # tests
 pnpm build      # contrôle du contenu, puis construction dans dist/
+pnpm pages      # prépare `dist-pages/` pour GitHub Pages, après `pnpm build`
 pnpm e2e        # parcours dans un navigateur et accessibilité, avec des personnes inventées
 pnpm apercu     # préversion privée dans preversion/, avec un bandeau sur chaque page
 ```

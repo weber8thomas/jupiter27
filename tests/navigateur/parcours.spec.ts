@@ -28,7 +28,7 @@ for (const chemin of PAGES)
   });
 
 test('le menu de l’accueil mène à chaque rubrique', async ({ page }) => {
-  for (const [nom, titre] of [['Candidats', 'Les candidats, de gauche à droite'], ['Comparer', 'Comparer'], ['Thèmes', '15 thèmes, 90 questions'], ['Vrai ou faux', 'Vrai ou faux ?'], ['Interviews', 'Les interviews']] as const) {
+  for (const [nom, titre] of [['Candidats', 'Les candidats'], ['Comparer', 'Comparer'], ['Thèmes', 'Les 15 thèmes'], ['Vrai ou faux', 'Vrai ou faux ?'], ['Interviews', 'Les interviews']] as const) {
     await page.goto('/');
     await page.getByRole('navigation', { name: 'Rubriques' }).getByRole('link', { name: nom }).click();
     await expect(page.getByRole('heading', { level: 1, name: titre })).toBeVisible();
@@ -202,6 +202,19 @@ test('écran étroit ou texte doublé : rien ne déborde', async ({ page }, { pr
       await page.goto(chemin);
       await page.addStyleTag({ content: `html { font-size: ${taille}% }` });
       expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), `${chemin} à ${largeur} px, texte à ${taille} %`).toBeLessThanOrEqual(0);
+    }
+  }
+});
+
+test('les noms tiennent sur une ligne et rien n’est coupé', async ({ page }, { project }) => {
+  test.skip(project.name !== 'mobile');
+  for (const largeur of [320, 360, 390, 430]) {
+    await page.setViewportSize({ width: largeur, height: 800 });
+    for (const chemin of ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes/theme-1', '/interviews']) {
+      await page.goto(chemin);
+      await page.evaluate(() => document.fonts.ready);
+      const coupes = await page.locator('.nom-ligne > span:visible, .pastille:visible').evaluateAll((l) => l.filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.textContent));
+      expect(coupes, `${chemin} à ${largeur} px`).toEqual([]);
     }
   }
 });

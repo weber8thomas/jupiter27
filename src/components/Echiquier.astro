@@ -7,6 +7,7 @@ interface Props {
 }
 const { ici } = Astro.props;
 const MAILLE = 8;
+const BORDS: Bloc[] = ['extreme_gauche', 'extreme_droite'];
 const base = `e${Math.random().toString(36).slice(2, 7)}`;
 ---
 
@@ -25,7 +26,7 @@ const base = `e${Math.random().toString(36).slice(2, 7)}`;
               )}
             </span>
           )}
-          <svg class="isolate h-11 w-full" aria-hidden="true">
+          <svg class="isolate h-7 w-full md:h-11" aria-hidden="true">
             {[
               ['rouge', rouge, 20, 'fill-rouge'],
               ['bleu', bleu, 65, 'fill-bleu'],
@@ -38,7 +39,7 @@ const base = `e${Math.random().toString(36).slice(2, 7)}`;
               </>
             ))}
           </svg>
-          <span class:list={['font-titre px-1 pt-2 text-center text-[clamp(0.72rem,2.6vw,1.05rem)] leading-tight', bloc === ici ? 'font-extrabold' : 'font-medium', ici && bloc !== ici && 'text-encre-douce']}>{NOMS_BLOCS[bloc]}</span>
+          <span class:list={['font-titre px-1 pt-2 text-center text-[clamp(0.72rem,2.6vw,1.05rem)] leading-tight', bloc === ici ? 'font-extrabold max-md:text-base max-md:whitespace-nowrap' : 'font-medium', ici && bloc !== ici && 'text-encre-douce max-md:hidden', ici === 'extreme_gauche' && 'max-md:!text-left max-md:!px-0', ici === 'extreme_droite' && 'max-md:self-end max-md:!px-0', !BORDS.includes(bloc) && 'max-md:self-center']}>{NOMS_BLOCS[bloc]}</span>
         </div>
       );
     })

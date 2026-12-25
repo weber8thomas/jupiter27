@@ -1,12 +1,19 @@
 ---
+import { COCHE, PLUS } from '../lib/icones';
+import Icone from './Icone.astro';
+
 interface Props {
   id: string;
   nom: string;
+  /** Sur téléphone, juste une icône. Le texte reste dit par les lecteurs d’écran. */
+  court?: boolean;
 }
-const { id, nom } = Astro.props;
+const { id, nom, court = false } = Astro.props;
 ---
 
-<button type="button" data-carnet={id} data-nom={nom} aria-pressed="false" class="bouton group">
-  <span class="group-aria-pressed:hidden">Ajouter à ma sélection</span>
-  <span class="hidden group-aria-pressed:inline">Retirer de ma sélection</span>
+<button type="button" data-carnet={id} data-nom={nom} aria-pressed="false" class:list={['bouton group', court && 'max-md:size-12 max-md:!px-0 flex-none']}>
+  <Icone trace={PLUS} class="size-5 group-aria-pressed:hidden" />
+  <Icone trace={COCHE} class="hidden size-5 group-aria-pressed:block" />
+  <span class:list={['group-aria-pressed:hidden', court && 'max-md:sr-only']}>Ajouter à ma sélection</span>
+  <span class:list={['hidden group-aria-pressed:inline', court && 'max-md:sr-only']}>Retirer de ma sélection</span>
 </button>

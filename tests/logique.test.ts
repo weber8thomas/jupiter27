@@ -4,7 +4,7 @@ import { compteARebours, ECHEANCES, enReserve, joursAvantVote } from '../src/lib
 import { citationPresente } from '../src/lib/citations';
 import { BLOCS, parts, position, rayonPoint } from '../src/lib/echiquier';
 import { accord, ecrireEtat, lireEtat } from '../src/lib/etat-comparer';
-import { relativiser, relativiserCss } from '../src/lib/exporter';
+import { prefixer, relativiser, relativiserCss } from '../src/lib/exporter';
 import { versSite } from '../src/lib/liens';
 import { de, typo } from '../src/lib/texte';
 import { equilibre, ordreVerifications } from '../src/lib/equite';
@@ -208,6 +208,15 @@ describe('préversion', () => {
     expect(relativiser(page, 'comparer.html')).toContain('data-racine="" data-ext=".html"');
     expect(relativiser(page, 'comparer.html')).toContain('component-url="./fichiers/c.js"');
   });
+  it('prépare un site servi dans un sous-dossier, chaque adresse nommant son fichier', () => {
+    const p = (t: string) => prefixer(t, 'https://a.example/site');
+    expect(p('<html data-racine="/" data-ext="">')).toBe('<html data-racine="/site/" data-ext=".html">');
+    expect(p('<a href="/">')).toBe('<a href="/site/">');
+    expect(p('<a href="/themes/sante#a">')).toBe('<a href="/site/themes/sante.html#a">');
+    expect(p('<img src="/portraits/un.webp">')).toBe('<img src="/site/portraits/un.webp">');
+    expect(p('<link href="https://a.example/site/candidats"><a href="https://b.example/c">')).toBe('<link href="https://a.example/site/candidats.html"><a href="https://b.example/c">');
+    expect(p('<loc>https://a.example/site/</loc><loc>https://a.example/site/themes</loc>')).toBe('<loc>https://a.example/site/</loc><loc>https://a.example/site/themes.html</loc>');
+  });
   it('trouve les polices à côté de la feuille de style', () => {
     expect(relativiserCss('src:url(/fichiers/a.woff2)')).toBe('src:url(./a.woff2)');
   });
@@ -243,6 +252,7 @@ describe('ouverture du site', () => {
     expect(manques({ ouvert: true })).toHaveLength(2);
     expect(manques({ ouvert: true, adresse: 'https://exemple.fr/', contact: 'mailto:a@exemple.fr' })).toHaveLength(1);
     expect(manques({ ouvert: true, adresse: 'https://exemple.fr', contact: 'mailto:a@exemple.fr' })).toEqual([]);
+    expect(manques({ ouvert: true, adresse: 'https://exemple.fr/site', contact: 'mailto:a@exemple.fr' })).toEqual([]);
     expect(manques(EDITION)).toEqual([]);
   });
 });

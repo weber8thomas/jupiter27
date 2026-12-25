@@ -1,0 +1,13 @@
+---
+import { tientSur } from '../lib/texte';
+
+/** Un nom de personne, toujours sur une seule ligne : il rétrécit plutôt que de se couper. */
+interface Props {
+  texte: string;
+  /** Longueur du nom le plus long de la liste : tous les noms ont alors la même taille. */
+  place?: number;
+}
+const { texte, place } = Astro.props;
+---
+
+<span class="nom-ligne"><span style={tientSur(texte, place)}>{texte}</span></span>

@@ -176,6 +176,7 @@ for (const liste of document.querySelectorAll<HTMLElement>('[data-filtrable]')) 
     // Les mots sont dans la ligne, ou dans le nom du thème. À défaut seulement, à cheval sur les deux.
     const nets = permis.filter((l) => dans(l.texte) || dans(l.groupe));
     const vus = new Set((nets.length ? nets : permis.filter((l) => dans(`${l.texte} ${l.groupe}`))).map((l) => l.el));
+    liste.querySelector('[data-replis]')?.toggleAttribute('data-cherche', cherches.length > 0);
     for (const { el } of lignes) el.hidden = !vus.has(el);
     for (const g of liste.querySelectorAll<HTMLElement>('[data-groupe]')) g.hidden = !g.querySelector('[data-ligne]:not([hidden])');
     if (vide) vide.hidden = vus.size > 0;
@@ -183,4 +184,25 @@ for (const liste of document.querySelectorAll<HTMLElement>('[data-filtrable]')) 
   for (const c of champs) c.addEventListener('input', filtrer);
   addEventListener('pageshow', filtrer);
   filtrer();
+}
+
+/* Page d'un thème : la barre dit quelle question est à l'écran. */
+const suivi = document.querySelector<HTMLElement>('[data-suivi]');
+if (suivi) {
+  const vers = new Map([...suivi.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')].map((l) => [l.hash.slice(1), l]));
+  const vue = new IntersectionObserver(
+    (entrees) => {
+      const ici = entrees.find((e) => e.isIntersecting);
+      if (!ici) return;
+      for (const [id, l] of vers) {
+        if (id !== ici.target.id) l.removeAttribute('aria-current');
+        else {
+          l.setAttribute('aria-current', 'location');
+          suivi.scrollTo({ left: l.offsetLeft - suivi.clientWidth / 2 + l.clientWidth / 2 });
+        }
+      }
+    },
+    { rootMargin: '-25% 0px -74% 0px' },
+  );
+  for (const id of vers.keys()) vue.observe(document.getElementById(id)!);
 }
