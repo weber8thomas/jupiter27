@@ -19,3 +19,4 @@ export const ICONES_THEMES: Record<string, string> = {
 export const FLECHE = 'M9 5l7 7-7 7';
 export const PLUS = 'M12 5v14M5 12h14';
 export const COCHE = 'M5 12.5 10 17.5 19 7';
+export const LOUPE = 'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13M15.5 15.5 20.5 20.5';

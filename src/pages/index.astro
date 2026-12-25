@@ -1,4 +1,5 @@
 ---
+import ChampRecherche from '../components/ChampRecherche.astro';
 import Echiquier from '../components/Echiquier.astro';
 import Icone from '../components/Icone.astro';
 import Interview from '../components/Interview.astro';
@@ -120,6 +121,11 @@ const interviews = (await lireInterviews()).slice(0, 4);
       </section>
     )
   }
+
+  <section class="rubrique">
+    <Titre>Vérifier une information</Titre>
+    <ChampRecherche id="question" />
+  </section>
 
   {
     duel && (

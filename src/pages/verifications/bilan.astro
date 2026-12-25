@@ -21,7 +21,7 @@ const DERNIERES = 10;
     <p class="text-lg md:text-xl">{verifications.length} phrases vérifiées. Le rangement va de gauche à droite : ce n’est pas un classement.</p>
     <VuesVerifications ici="bilan" />
   </section>
-  <p class="bulle max-w-3xl !p-4 leading-snug">Ces chiffres décrivent les phrases que nous avons choisies, pas tout ce que dit une personne. Un pourcentage ne compte que les phrases du candidat, pas celles de son parti. Quelques verdicts de plus peuvent changer un pourcentage. Il n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
+  <p class="bulle max-w-3xl !p-4 leading-snug">Ces chiffres décrivent les phrases que nous avons choisies, pas tout ce que dit une personne. Un pourcentage ne compte que les phrases du candidat, pas celles de son camp. Quelques verdicts de plus peuvent changer un pourcentage. Il n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
   <ul class="grid items-start gap-x-8 gap-y-4 lg:grid-cols-2">
     {
       candidats.map((c) => {
@@ -56,7 +56,7 @@ const DERNIERES = 10;
             ) : (
               <p>Aucune phrase vérifiée pour l’instant.</p>
             )}
-            {camp.length > 0 && <p class="border-filet border-t pt-3">À part, son parti : <a href={`/candidats/${c.id}#verifications`}>{camp.length} phrase{camp.length > 1 && 's'} vérifiée{camp.length > 1 && 's'}</a></p>}
+            {camp.length > 0 && <p class="border-filet border-t pt-3">À part, son camp : <a href={`/candidats/${c.id}#verifications`}>{camp.length} phrase{camp.length > 1 && 's'} vérifiée{camp.length > 1 && 's'}</a></p>}
           </li>
         );
       })

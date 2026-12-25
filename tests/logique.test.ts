@@ -11,11 +11,32 @@ import { versSite } from '../src/lib/liens';
 import { de, typo } from '../src/lib/texte';
 import { equilibre, ordreVerifications } from '../src/lib/equite';
 import { entreesPubliees, montrerBrouillons, publiable } from '../src/lib/publication';
+import { chercher, type Fiche, preparer } from '../src/lib/recherche';
 import { faceAFace } from '../src/lib/accueil';
 import type { Fichier } from '../src/lib/lire-dossier';
 import { appliquer, type Avis, decouper, lireAvis, nonRelus, SIGNATURE } from '../src/lib/relecture';
 import { LISTES_FICHE } from '../src/lib/schemas';
 import { EDITION, manques } from '../src/lib/site';
+
+describe('recherche', () => {
+  const f = (titre: string, texte: string, plus = ''): Fiche => ({ type: 'phrase', href: '/x', qui: 'Camille Exemple', titre, texte, plus });
+  const prets = preparer([f('Ponts', 'La ville compte 1\u00a0200 ponts.'), f('Retraités', 'Les retraités sont plus nombreux.', 'pension'), f('Arbres', 'La ville plante des arbres.')]);
+  const titres = (q: string) => chercher(q, prets).map((x) => x.titre);
+  it('ignore les accents, les pluriels et les mots de question', () => {
+    expect(titres('Est-ce vrai que la retraite augmente ?')).toEqual(['Retraités']);
+    expect(titres('ARBRE')).toEqual(['Arbres']);
+  });
+  it('lit un nombre écrit avec une espace et ne le confond pas avec un autre', () => {
+    expect(titres('1200 ponts')).toEqual(['Ponts']);
+    expect(titres('120')).toEqual([]);
+  });
+  it('préfère ne rien montrer plutôt qu’un hors-sujet', () => {
+    expect(titres('zeppelin')).toEqual([]);
+    // « nombre » est dans une fiche, mais ce n'est pas le sujet.
+    expect(titres('nombre de zeppelins')).toEqual([]);
+    expect(titres('est-ce que')).toEqual([]);
+  });
+});
 
 describe('bilan et extraits', () => {
   it('ne donne un pourcentage qu’à partir de cinq phrases tranchées', () => {

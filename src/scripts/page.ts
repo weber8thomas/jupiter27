@@ -1,5 +1,6 @@
 import { faceAFace, rang } from '../lib/accueil';
 import { compteARebours } from '../lib/calendrier';
+import { simple } from '../lib/recherche';
 import { annoncer } from './annonce';
 import { basculer, ecrireCarnet, lien, lireCarnet, suivreCarnet } from './carnet';
 
@@ -156,8 +157,17 @@ if (document.documentElement.dataset['video'] !== 'lien')
     });
   }
 
+/* Recherche : la question reste dans l'ancre, donc dans le navigateur. */
+for (const f of document.querySelectorAll<HTMLFormElement>('[data-recherche]'))
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const champ = f.querySelector('input')!;
+    const question = champ.value.trim();
+    if (question) location.href = lien(`recherche#q=${encodeURIComponent(question)}`);
+    champ.blur();
+  });
+
 /* Listes filtrables : recherche dans le texte, et choix par attribut. */
-const simple = (t: string) => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 /** Les mots cherchés, sans pluriel ni petits mots : « les impôts » trouve « impôt ». */
 const mots = (t: string) => simple(t).split(/[^a-z0-9]+/).filter((m) => m && !/^(?:de|du|des|le|la|les|et|d|l|a|au|aux|sur|en)$/.test(m)).map((m) => (m.length > 3 ? m.replace(/[sx]$/, '') : m));
 for (const liste of document.querySelectorAll<HTMLElement>('[data-filtrable]')) {
