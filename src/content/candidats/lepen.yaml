@@ -249,6 +249,42 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Projet de loi d'habilitation à prendre par ordonnances les mesures pour le renforcement du dialogue social, réforme du Code du travail (texte de la commission mixte paritaire)
+    date: 2017-08-01
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/106
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi renforçant la sécurité intérieure et la lutte contre le terrorisme (première lecture)
+    date: 2017-10-03
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/138
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi pour un nouveau pacte ferroviaire, réforme de la SNCF (texte de la commission mixte paritaire)
+    date: 2018-06-13
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/942
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi portant mesures d'urgence économiques et sociales, examiné pendant le mouvement des gilets jaunes (première lecture)
+    date: 2018-12-20
+    chambre: assemblee
+    vote: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/1613
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi relatif à la bioéthique, qui ouvre la procréation médicalement assistée aux couples de femmes et aux femmes seules (lecture définitive)
     date: 2021-06-29
     chambre: assemblee
@@ -258,6 +294,25 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Projet de loi relatif à la gestion de la crise sanitaire, qui étend le passe sanitaire (texte de la commission mixte paritaire)
+    date: 2021-07-25
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3949
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat (texte de la commission mixte paritaire)
+    date: 2022-08-03
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/186
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Motion de censure déposée par Bertrand Pancher lors de la réforme des retraites
     date: 2023-03-20
     chambre: assemblee
@@ -268,6 +323,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Projet de loi de programmation militaire pour les années 2024 à 2030 (texte de la commission mixte paritaire)
+    date: 2023-07-12
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/2256
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi « contrôler l'immigration, améliorer l'intégration » (texte de la commission mixte paritaire)
     date: 2023-12-19
     chambre: assemblee
@@ -298,6 +363,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Motion de censure contre le Gouvernement Barnier, déposée par des députés de gauche au titre de l'article 49, alinéa 3 (adoptée)
+    date: 2024-12-04
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/519
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Proposition de loi relative au droit à l'aide à mourir (première lecture)
     date: 2025-05-27
     chambre: assemblee
@@ -308,6 +383,26 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur, dite loi Duplomb (texte de la commission mixte paritaire)
+    date: 2025-07-08
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/2957
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi de financement de la sécurité sociale pour 2026 (lecture définitive)
+    date: 2025-12-16
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/4758
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
 changements:
   - sujet: Appartenance à l'Union européenne et à l'euro
     avant:
@@ -331,6 +426,32 @@ changements:
         publieLe: 2022-04-14
         consulteLe: 2026-12-24
     explication: Après l'élection de 2017, elle a dit que la sortie de l'euro, « perçue comme brutale », avait suscité « une véritable crainte ». Elle a proposé de retrouver les souverainetés « les unes après les autres ».
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-24
+  - sujet: Interruption volontaire de grossesse (IVG)
+    avant:
+      annee: 2012
+      position: En 2011, elle défendait le déremboursement de l'IVG. En 2012, elle visait les « avortements de confort », à dérembourser en cas de problèmes budgétaires.
+      source:
+        titre: "IVG : Marion Maréchal-Le Pen, pas « déloyale », veut « convaincre »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/ivg-marion-marechal-le-pen-pas-deloyale-veut-convaincre-51705
+        type: presse
+        publieLe: 2016-12-15
+        consulteLe: 2026-12-24
+    apres:
+      annee: 2024
+      position: Elle vote pour l'inscription dans la Constitution de la liberté de recourir à l'IVG, le 30 janvier 2024.
+      source:
+        titre: Le Rassemblement national et l'IVG, un revirement et des divisions
+        editeur: Europe 1
+        url: https://www.europe1.fr/node/14875
+        type: presse
+        publieLe: 2024-06-21
+        consulteLe: 2026-12-24
+    explication: En 2016, elle disait défendre la « non-remise en cause de l'IVG de quelque manière que ce soit ». En 2024, elle a voté le texte tout en estimant qu'il ne servait « à rien ».
     statut: relu
     relecture:
       par: agents IA
@@ -365,32 +486,6 @@ changements:
       type: presse
       publieLe: 2022-02-17
       consulteLe: 2026-12-24
-    relecture:
-      par: agents IA
-      le: 2026-12-24
-  - sujet: Interruption volontaire de grossesse (IVG)
-    avant:
-      annee: 2012
-      position: En 2011, elle défendait le déremboursement de l'IVG. En 2012, elle visait les « avortements de confort », à dérembourser en cas de problèmes budgétaires.
-      source:
-        titre: "IVG : Marion Maréchal-Le Pen, pas « déloyale », veut « convaincre »"
-        editeur: Public Sénat
-        url: https://www.publicsenat.fr/actualites/non-classe/ivg-marion-marechal-le-pen-pas-deloyale-veut-convaincre-51705
-        type: presse
-        publieLe: 2016-12-15
-        consulteLe: 2026-12-24
-    apres:
-      annee: 2024
-      position: Elle vote pour l'inscription dans la Constitution de la liberté de recourir à l'IVG, le 30 janvier 2024.
-      source:
-        titre: Le Rassemblement national et l'IVG, un revirement et des divisions
-        editeur: Europe 1
-        url: https://www.europe1.fr/node/14875
-        type: presse
-        publieLe: 2024-06-21
-        consulteLe: 2026-12-24
-    explication: En 2016, elle disait défendre la « non-remise en cause de l'IVG de quelque manière que ce soit ». En 2024, elle a voté le texte tout en estimant qu'il ne servait « à rien ».
-    statut: relu
     relecture:
       par: agents IA
       le: 2026-12-24
@@ -815,5 +910,336 @@ relecture:
   par: agents IA
   le: 2026-12-25
 decisions: []
-conflits: []
-polemiques: []
+conflits:
+  - titre: Succession à la tête du Front national face à Bruno Gollnisch
+    date: 2010-2011
+    avec: Bruno Gollnisch
+    resume: Marine Le Pen et Bruno Gollnisch, tous deux vice-présidents du Front national, briguent la succession de Jean-Marie Le Pen. Celui-ci soutient sa fille. Selon Le Grand Continent, Bruno Gollnisch défendait la ligne historique et un retour aux fondamentaux du mouvement, tandis que Marine Le Pen se présentait comme celle du renouvellement et de la dédiabolisation. Bruno Gollnisch met alors en avant sa « constance » et promet de ne pas céder à ce qu'il appelle la « police de la pensée ».
+    suite: Marine Le Pen est élue présidente du Front national au congrès de Tours, en janvier 2011.
+    sources:
+      - titre: Le FN a officialisé mercredi les candidatures de Marine Le Pen et Bruno Gollnisch à la succession du président du parti
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/le-fn-a-officialise-mercredi-les-candidatures-de-marine-le-pen-et-bruno-gollnisch-a-la-succession-du-president-du-parti_231411.html
+        type: presse
+        publieLe: 2010-07-01
+        consulteLe: 2026-12-25
+      - titre: "Jean-Marie Le Pen (1928-2025) : l'ombre de la République"
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2025/01/07/jean-marie-le-pen-1928-2025-lombre-de-la-republique/
+        type: presse
+        publieLe: 2025-01-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Exclusion de Jean-Marie Le Pen du Front national
+    date: "2015"
+    avec: Jean-Marie Le Pen
+    resume: En avril 2015, Jean-Marie Le Pen répète que les chambres à gaz sont un « point de détail » de l'histoire et dit n'avoir jamais considéré Pétain comme un « traître ». Marine Le Pen parle d'un « suicide politique ». Il est suspendu en mai, puis exclu le 20 août par le bureau exécutif. Elle estime qu'il a « multiplié les fautes » et que le bureau a voulu défendre l'intérêt supérieur du mouvement. Il se dit « victime d'un véritable guet-apens » et annonce un recours en justice.
+    suite: "En novembre 2016, le tribunal de Nanterre valide l'exclusion et lui laisse la présidence d'honneur. En janvier 2025, après sa mort, elle dit : « Je ne me pardonnerai jamais cette décision, parce que je sais que cela lui a causé une immense douleur »."
+    sources:
+      - titre: "Marine et Jean-Marie Le Pen : quand rien ne va plus"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/marine-et-jean-marie-le-pen-quand-rien-ne-va-plus-82567
+        type: presse
+        consulteLe: 2026-12-25
+      - titre: "Jean-Marie Le Pen exclu : une « issue logique » pour Marine Le Pen"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/jean-marie-le-pen-exclu-une-issue-logique-pour-marine-le-pen_1704707.html
+        type: presse
+        publieLe: 2015-08-20
+        consulteLe: 2026-12-25
+      - titre: "Jean-Marie Le Pen : « J'ai été victime d'un véritable guet-apens »"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/front-national/derapage-de-jean-marie-le-pen/jean-marie-le-pen-j-ai-ete-victime-d-un-veritable-guet-apens_1050419.html
+        type: presse
+        publieLe: 2015-08-21
+        consulteLe: 2026-12-25
+      - titre: "Mort de Jean-Marie Le Pen : Marine Le Pen dit qu'elle ne se « pardonnera jamais » l'exclusion de son père du Front national"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/jean-marie-le-pen/mort-de-jean-marie-le-pen-marine-le-pen-dit-qu-elle-ne-se-pardonnera-jamais-l-exclusion-de-son-pere-du-front-national_7010078.html
+        type: presse
+        publieLe: 2025-01-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Départ de Florian Philippot du Front national
+    date: septembre 2017
+    avec: Florian Philippot
+    resume: "Après la présidentielle de 2017, Florian Philippot, vice-président du parti, lance l'association Les Patriotes. Marine Le Pen invoque un conflit d'intérêts et lui retire la stratégie et la communication le 20 septembre. Il quitte le parti le lendemain : « On m'a dit que j'étais vice-président à rien. Je n'ai pas le goût du ridicule ». Il juge que le débat de refondation marque un « retour en arrière terrible ». Elle « conteste l'habillage et les accusations qu'il porte » et parle d'une stratégie de victimisation."
+    suite: En octobre 2017, Florian Philippot dénonce un « revirement extraordinaire » du Front national sur l'Europe.
+    sources:
+      - titre: "Démission de Florian Philippot : Marine Le Pen « prend acte » mais « conteste les accusations »"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/front-national/demission-de-florian-philippot-marine-le-pen-prend-acte-mais-conteste-les-accusations_2382416.html
+        type: presse
+        publieLe: 2017-09-21
+        consulteLe: 2026-12-25
+      - titre: Philippot quitte le FN et Le Pen
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/philippot-quitte-le-fn-et-le-pen-77621
+        type: presse
+        publieLe: 2017-09-21
+        consulteLe: 2026-12-25
+      - titre: Philippot dénonce l'« euro-réformisme » du FN, un « revirement extraordinaire »
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/philippot-denonce-l-euro-reformisme-du-fn-un-revirement-extraordinaire-78546
+        type: presse
+        publieLe: 2017-10-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Ralliement de Marion Maréchal à Éric Zemmour
+    date: "2022"
+    avec: Marion Maréchal et Éric Zemmour
+    resume: "En pleine campagne présidentielle, plusieurs élus du Rassemblement national rejoignent Éric Zemmour. En janvier 2022, Marion Maréchal, ancienne députée du parti et nièce de Marine Le Pen, dit envisager de le soutenir. Elle plaidait pour l'union derrière le candidat le mieux placé et estimait qu'Éric Zemmour avait une marge de progression plus grande. Marine Le Pen juge ce choix « brutal » et « violent », et y voit une « incompréhension politique » : elle se dit beaucoup mieux placée que lui."
+    suite: Marion Maréchal était attendue le 6 mars 2022 au meeting d'Éric Zemmour à Toulon pour officialiser son soutien.
+    sources:
+      - titre: "Présidentielle 2022 : Marion Maréchal songe à rejoindre Eric Zemmour"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/presidentielle-2022-marion-marechal-songe-a-rejoindre-eric-zemmour_4932399.html
+        type: presse
+        publieLe: 2022-01-28
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle 2022 : Marion Maréchal s'apprête à soutenir officiellement Eric Zemmour"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/presidentielle-2022-marion-marechal-s-apprete-a-soutenir-officiellement-eric-zemmour_4989848.html
+        type: presse
+        publieLe: 2022-03-02
+        consulteLe: 2026-12-25
+      - titre: Journal de campagne du 4 mars 2022
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/journal-de-campagne-du-4-mars-2022-197066
+        type: presse
+        publieLe: 2022-03-04
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rupture avec le parti allemand AfD au Parlement européen
+    date: mai 2024
+    avec: Alternative pour l'Allemagne (AfD) et Maximilian Krah
+    resume: "Le RN et l'AfD siégeaient dans le même groupe. En mai 2024, la tête de liste de l'AfD, Maximilian Krah, déclare qu'un SS n'était pas automatiquement un criminel. Le 21 mai, Jordan Bardella annonce que le RN ne siégera plus avec l'AfD. Le 22 mai, Marine Le Pen dit : « L'AFD va de provocation en provocation. Maintenant, il n'est plus temps de prendre nos distances. Il est temps d'acter la rupture ». Maximilian Krah déplore que des propos qu'il juge objectifs et nuancés aient servi de « prétexte » pour nuire à son parti."
+    suite: L'AfD a interdit de meetings sa tête de liste. Depuis les élections de 2024, le RN et l'AfD siègent dans des groupes différents.
+    sources:
+      - titre: Pourquoi le RN a « acté la rupture » avec l'AfD
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/front-national/pourquoi-le-rn-a-t-il-acte-la-rupture-avec-l-afd_8182667.html
+        type: presse
+        publieLe: 2026-09-08
+        consulteLe: 2026-12-25
+      - titre: "Elections européennes : le parti allemand d'extrême droite AfD bannit sa tête de liste de tout meeting électoral"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/elections-europeennes-le-parti-allemand-d-extreme-droite-afd-bannit-de-tout-meeting-electoral-sa-tete-de-liste_6559784.html
+        type: presse
+        publieLe: 2024-05-22
+        consulteLe: 2026-12-25
+      - titre: "Victoire de l'extrême droite en Saxe-Anhalt : qui sont les alliés européens de l'AfD ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/international/victoire-de-lextreme-droite-en-saxe-anhalt-qui-sont-les-allies-europeens-de-lafd
+        type: presse
+        publieLe: 2026-09-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Censure du gouvernement de Michel Barnier
+    date: décembre 2024
+    avec: Michel Barnier
+    resume: Sur le budget de la Sécurité sociale, Michel Barnier recule sur la taxe sur l'électricité et le déremboursement de médicaments, mais pas sur la désindexation des retraites. Le 4 décembre 2024, le groupe de Marine Le Pen vote la motion de censure de la gauche, adoptée par 331 voix. Elle lui reproche d'avoir refusé de retenir « une partie raisonnable mais essentielle » des mesures du RN. Il dénonce une « surenchère » et prévient que cette censure « rendra tout plus grave et difficile ».
+    suite: Le gouvernement Barnier est renversé.
+    sources:
+      - titre: Le gouvernement de Michel Barnier renversé après l'adoption de la motion de censure du NFP
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/parlementaire/le-gouvernement-de-michel-barnier-renverse-apres-ladoption-de-la-motion-de-censure-du-nfp
+        type: presse
+        publieLe: 2024-12-04
+        consulteLe: 2026-12-25
+      - titre: "Chute du gouvernement Barnier : comment comprendre la stratégie de Marine Le Pen ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/chute-du-gouvernement-barnier-comment-comprendre-la-strategie-de-marine-le-pen
+        type: presse
+        publieLe: 2024-12-05
+        consulteLe: 2026-12-25
+      - titre: Le gouvernement de Michel Barnier censuré au terme d'une journée historique à l'Assemblée nationale
+        editeur: LCP
+        url: https://lcp.fr/actualites/le-gouvernement-de-michel-barnier-censure-au-terme-d-une-journee-historique-a-l
+        type: presse
+        publieLe: 2024-12-04
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Propos sur la torture
+    date: 10 décembre 2014
+    faits: "Interrogée sur BFMTV et RMC à propos du rapport du Sénat américain sur la CIA, elle déclare : « Moi, je ne condamne pas. » Elle estime que, lorsqu'une bombe doit exploser, « il est utile de faire parler la personne ». Le journaliste lui demande : « Même sous la torture ? » Elle répond : « Avec les moyens qu'on peut »."
+    critiques: Bruno Le Roux, chef des députés socialistes, y voit le retour de « la gégène de papa ». Le député radical de gauche Alain Tourret parle d'un « scandale absolu ».
+    reponse: "Le même jour, elle dénonce une interprétation malveillante : « Les moyens qu'on peut » désignait selon elle « les moyens de la loi, évidemment pas la torture ». Elle dit n'avoir rien à regretter."
+    sources:
+      - titre: Rétropédalage de Marine Le Pen sur l'usage de la torture
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/retropedalage-de-marine-le-pen-sur-l-usage-de-la-torture_1709137.html
+        type: presse
+        publieLe: 2014-12-10
+        consulteLe: 2026-12-25
+      - titre: "Torture : « La gégène, c'est dans les gênes des Le Pen » (Le Roux)"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/torture-la-gegene-cest-dans-les-genes-des-le-pen-le-roux_1709151.html
+        type: presse
+        publieLe: 2014-12-10
+        consulteLe: 2026-12-25
+      - titre: Le Pen ne condamne pas la torture
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/politique/le-pen-ne-condamne-pas-la-torture
+        type: presse
+        publieLe: 2014-12-10
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur la rafle du Vel d'Hiv
+    date: 9 avril 2017
+    faits: "Au « Grand Jury » RTL-LCI-Le Figaro, elle déclare : « Je pense que la France n'est pas responsable du Vel d'Hiv ». Elle ajoute que, s'il y a des responsables, « c'est ceux qui étaient au pouvoir à l'époque ». En 1995, Jacques Chirac avait reconnu la responsabilité de la France dans cette rafle de 1942."
+    critiques: Le Crif dénonce des « propos révisionnistes ». Emmanuel Macron parle d'une « faute grave ». Le ministère israélien des Affaires étrangères juge la déclaration contraire à la vérité historique.
+    reponse: Elle dénonce une « instrumentalisation politique indigne » et soutient que « la France et la République étaient à Londres » et que Vichy n'était pas la France. Elle condamne « sans réserve » ce régime. En juillet 2024, elle écrit que la rafle a été ordonnée par « les autorités françaises ».
+    sources:
+      - titre: Pour Marine Le Pen, la France « n'est pas responsable du Vel d'Hiv »
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/pour-marine-le-pen-la-france-n-est-pas-responsable-du-vel-d-hiv-58421
+        type: presse
+        publieLe: 2017-04-09
+        consulteLe: 2026-12-25
+      - titre: Marine Le Pen vivement critiquée pour ses propos sur le Vel d'Hiv
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/marine-le-pen-vivement-critiquee-pour-ses-propos-sur-le-vel-d-hiv-58533
+        type: presse
+        publieLe: 2017-04-10
+        consulteLe: 2026-12-25
+      - titre: Tollé après les propos de Marine Le Pen sur le Vél' d'Hiv
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/tolle-apres-les-propos-de-marine-le-pen-sur-le-vel-d-hiv-58542
+        type: presse
+        publieLe: 2017-04-10
+        consulteLe: 2026-12-25
+      - titre: "Vel d'Hiv: Marine Le Pen se dit l'objet d'une « instrumentalisation politique »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/vel-d-hiv-marine-le-pen-se-dit-l-objet-d-une-instrumentalisation-politique-58538
+        type: presse
+        publieLe: 2017-04-10
+        consulteLe: 2026-12-25
+      - titre: "Vel d'Hiv : le Crif dénonce les « propos révisionnistes » de Marine Le Pen"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/vel-d-hiv-le-crif-denonce-les-propos-revisionnistes-de-marine-lepen_2137859.html
+        type: presse
+        publieLe: 2017-04-09
+        consulteLe: 2026-12-25
+      - titre: Marine Le Pen estime pour la première fois que la rafle du Vel d'Hiv a été ordonnée par « les autorités françaises »
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/seconde-guerre-mondiale/marine-le-pen-estime-pour-la-premiere-fois-que-la-rafle-du-vel-d-hiv-a-ete-ordonnee-par-les-autorites-francaises_6670035.html
+        type: presse
+        publieLe: 2024-07-16
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Soutien à la tribune de militaires dans Valeurs actuelles
+    date: avril 2021
+    faits: "Des généraux à la retraite et d'autres militaires publient le 21 avril une tribune sur le « délitement » du pays, qui évoque une possible intervention de militaires d'active. Deux jours plus tard, elle leur répond dans le même hebdomadaire : « Je souscris à vos analyses et partage votre affliction ». Elle les invite à « vous joindre à notre action pour prendre part à la bataille qui s'ouvre, qui est une bataille certes politique et pacifique, mais qui est avant tout la bataille de la France »."
+    critiques: Le Premier ministre Jean Castex dénonce « une récupération politique tout à fait inacceptable » d'un texte contraire selon lui aux principes républicains. À gauche, Benoît Hamon dénonce la menace d'un « coup d'Etat militaire » et le manque de réaction du gouvernement.
+    reponse: "Elle maintient son soutien et précise : « Je partage leur affliction, leur constat, je pense que ces problèmes se règlent par un projet politique validé par les Français dans un cadre démocratique »."
+    sources:
+      - titre: La gauche s'insurge contre une tribune de militaires dans « Valeurs actuelles » et la réaction de Marine Le Pen
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/benoit-hamon/la-gauche-s-insurge-contre-une-tribune-de-militaires-dans-valeurs-actuelles-et-l-appel-de-marine-le-pen-de-la-rejoindre_4385837.html
+        type: presse
+        publieLe: 2021-04-25
+        consulteLe: 2026-12-25
+      - titre: "Tribune de Valeurs Actuelles : toute la classe politique condamne, sauf Marine Le Pen"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/emploi/metiers/armee-et-securite/tribune-de-valeurs-actuelles-toute-la-classe-politique-condamne-sauf-marine-le-pen_4602067.html
+        type: presse
+        publieLe: 2021-04-27
+        consulteLe: 2026-12-25
+      - titre: "VIDEO. Tribune de militaires dans « Valeurs actuelles » : Jean Castex condamne « une récupération politique inacceptable » par Marine Le Pen"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/marine-le-pen/video-tribune-de-militaires-dans-valeurs-actuelles-jean-castex-condamne-une-recuperation-politique-inacceptable-par-marine-le-pen_4603003.html
+        type: presse
+        publieLe: 2021-04-28
+        consulteLe: 2026-12-25
+      - titre: "Tribune des généraux : « Il fait de la politique, le général Lecointre ? » s'interroge Nicolas Bay"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/tribune-des-generaux-il-fait-de-la-politique-le-general-lecointre-s-interroge
+        type: presse
+        publieLe: 2021-04-29
+        consulteLe: 2026-12-25
+      - titre: "Lettre ouverte de généraux : « Cela pose un problème, surtout pour l’image que cela renvoie des militaires », juge Jean-Marc Todeschini"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/lettre-ouverte-de-generaux-cela-pose-un-probleme-surtout-pour-l-image-que-cela
+        type: presse
+        publieLe: 2021-04-26
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Prêt russe de 2014 et accusations de proximité avec Moscou
+    date: "2023"
+    faits: En 2014, le Front national, qu'elle dirigeait, a emprunté environ 9 millions d'euros à une banque tchéco-russe. En juin 2023, le rapport d'une commission d'enquête de l'Assemblée sur les ingérences étrangères, demandée par le RN, qualifie le parti de « courroie de transmission » du discours russe.
+    critiques: La rapporteure, Constance Le Grip (Renaissance), met en cause des prises de position favorables à la Russie, notamment sur l'annexion de la Crimée.
+    reponse: Entendue le 24 mai 2023, elle nie toute contrepartie, dit qu'aucune banque française n'acceptait de prêter et dénonce une « campagne de diffamation ». Elle juge ensuite le rapport « malhonnête et tout à fait politisé » et parle d'un « procès politique ».
+    sources:
+      - titre: "Prêt bancaire russe au RN : Marine Le Pen dément toute contrepartie et dénonce une « campagne de diffamation »"
+        editeur: LCP
+        url: https://lcp.fr/actualites/pret-bancaire-russe-au-rn-marine-le-pen-dement-toute-contrepartie-et-denonce-une
+        type: presse
+        publieLe: 2023-05-24
+        consulteLe: 2026-12-25
+      - titre: Un rapport d'enquête parlementaire accuse le RN d'être une « courroie de transmission » du pouvoir russe, Marine Le Pen dénonce « un procès politique »
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/front-national/un-rapport-parlementaire-accuse-le-rn-d-etre-une-courroie-de-transmission-du-pouvoir-russe-marine-le-pen-denonce-un-proces-politique_5861228.html
+        type: presse
+        publieLe: 2023-06-01
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Participation à la marche contre l'antisémitisme
+    date: 12 novembre 2023
+    faits: Elle annonce qu'elle participera, avec des élus du RN, à la marche contre l'antisémitisme organisée à Paris à l'appel des présidents du Sénat et de l'Assemblée nationale. Elle défile en queue de cortège.
+    critiques: Le porte-parole du gouvernement, Olivier Véran, estime que le RN « n'a pas sa place dans cette manifestation ». Yaël Braun-Pivet annonce qu'elle et Gérard Larcher ne défileront pas à côté du RN. Des militants du collectif juif de gauche Golem tentent de bloquer son arrivée.
+    reponse: "Sur place, elle déclare : « Nous sommes exactement là où nous devons être »."
+    sources:
+      - titre: "Marche contre l'antisémitisme : la présence de Marine Le Pen fait polémique"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/antisemitisme/marche-contre-l-antisemitisme-la-presence-de-marine-le-pen-fait-polemique_6173601.html
+        type: presse
+        publieLe: 2023-11-09
+        consulteLe: 2026-12-25
+      - titre: "Marche contre l'antisémitisme : la classe politique au rendez-vous"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/antisemitisme/marche-contre-l-antisemitisme-la-classe-politique-au-rendez-vous_6181167.html
+        type: presse
+        publieLe: 2023-11-13
+        consulteLe: 2026-12-25
+      - titre: "« Aujourd'hui nous avons montré la plus belle image de la France » : revivez les temps forts de la « marche civique » contre l'antisémitisme"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/societe/direct-suivez-la-marche-civique-contre-lantisemitisme
+        type: presse
+        publieLe: 2023-11-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

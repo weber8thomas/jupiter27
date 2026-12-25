@@ -248,6 +248,39 @@ parcours:
       le: 2026-12-24
 votes: []
 changements:
+  - sujet: Bouclier fiscal
+    avant:
+      annee: 2006
+      position: Premier ministre, il est à l'origine du « bouclier fiscal », un plafonnement des impôts d'un contribuable à 60 % de ses revenus.
+      source:
+        titre: "\"Ne touchez pas au bouclier fiscal\", aurait affirmé Nicolas Sarkozy aux députés UMP, lors d'une réunion à l'Elysée"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/france/ne-touchez-pas-au-bouclier-fiscal-aurait-affirme-nicolas-sarkozy-aux-deputes-ump-lors-d-une-reunion-a-l-elysee_239131.html
+        type: presse
+        publieLe: 2010-04-01
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2010
+      position: Il demande la « suppression du bouclier fiscal », avec une nouvelle tranche d'impôt en contrepartie de la suppression de l'impôt sur la fortune.
+      source:
+        titre: Après avoir lancé samedi son mouvement "République Solidaire", Dominique de Villepin était sur France 2 dimanche
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/apres-avoir-lance-samedi-son-mouvement-republique-solidaire-dominique-de-villepin-etait-sur-france-2-dimanche_230399.html
+        type: presse
+        publieLe: 2010-06-21
+        consulteLe: 2026-12-25
+    explication: Au Sénat, le 20 mai 2010, le sénateur Thierry Foucaud le cite parmi les responsables qui demandent la suppression de cette mesure « en invoquant le contexte de crise que nous connaissons ».
+    sourceExplication:
+      titre: Séance du 20 mai 2010 (compte rendu intégral des débats)
+      editeur: Sénat
+      url: https://www.senat.fr/seances/s201005/s20100520/s20100520001.html
+      type: primaire
+      publieLe: 2010-05-20
+      consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - sujet: Contrat première embauche (CPE)
     avant:
       annee: 2006
@@ -488,6 +521,313 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
-decisions: []
-conflits: []
-polemiques: []
+decisions:
+  - titre: Opposition à une intervention armée en Irak
+    date: Février 2003
+    fonction: Ministre des Affaires étrangères
+    detail: "Il porte la position de la France au Conseil de sécurité de l'ONU, notamment le 14 février 2003 à New York. Au Sénat, le 26 février, il la défend en disant : « notre objectif peut être atteint par les inspections ». L'objectif visé est le désarmement de l'Irak."
+    sources:
+      - titre: "Séance du 26 février 2003 : débat sur l'Irak"
+        editeur: Sénat
+        url: https://www.senat.fr/seances/s200302/s20030226/s20030226001.html
+        type: primaire
+        publieLe: 2003-02-26
+        consulteLe: 2026-12-25
+      - titre: "Compte rendu intégral des séances du mercredi 26 février 2003 : déclaration du Gouvernement sur l'Irak"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/pdf/cri/2002-2003/20030149.pdf
+        type: primaire
+        publieLe: 2003-02-27
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Formation des imams exerçant en France
+    date: 8 décembre 2004
+    fonction: Ministre de l'Intérieur, de la Sécurité intérieure et des Libertés locales
+    detail: "Il annonce deux chantiers : une formation initiale des imams, avec un volet universitaire sur le droit, les institutions et la langue française, et une formation continue. Il dit avoir demandé aux préfets des stages dès le premier trimestre 2005."
+    sources:
+      - titre: "Deuxième séance du mercredi 8 décembre 2004 : question sur la formation des imams"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/cri/2004-2005/20050094.asp
+        type: primaire
+        publieLe: 2004-12-08
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Création du contrat « nouvelles embauches »
+    date: 2 août 2005
+    fonction: Premier ministre
+    detail: Son gouvernement demande à légiférer par ordonnance et crée par l'ordonnance du 2 août 2005 un contrat à durée indéterminée pour les petites entreprises. Pendant une période, l'employeur ou le salarié peut le rompre selon une procédure simplifiée. En avril 2006, le sénateur Roland Muzeau et plusieurs collègues proposent son abrogation, en jugeant qu'il précarise les salariés.
+    sources:
+      - titre: Projet de loi n° 2403 habilitant le Gouvernement à prendre, par ordonnance, des mesures d'urgence pour l'emploi
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/projets/pl2403.asp
+        type: primaire
+        consulteLe: 2026-12-25
+      - titre: Proposition de loi n° 288 (2005-2006) visant à abroger le contrat « nouvelles embauches »
+        editeur: Sénat
+        url: https://www.senat.fr/leg/ppl05-288.html
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: État d'urgence face aux violences urbaines
+    date: 8 novembre 2005
+    fonction: Premier ministre
+    detail: Après douze jours de violences, le Conseil des ministres adopte un décret sur la base de la loi de 1955. Il permet aux préfets d'instaurer des couvre-feux. Une loi du 18 novembre prolonge ensuite l'état d'urgence pour trois mois à compter du 21 novembre.
+    sources:
+      - titre: "Deuxième séance du mardi 8 novembre 2005 : déclaration du Gouvernement sur les violences urbaines"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/cri/2005-2006/20060053.asp
+        type: primaire
+        publieLe: 2005-11-08
+        consulteLe: 2026-12-25
+      - titre: "Dossier législatif : prorogation de l'application de la loi n° 55-385 du 3 avril 1955"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/dossiers/prorogation_loi_55385.asp
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Projet de fusion entre Gaz de France et Suez
+    date: 25 février 2006
+    fonction: Premier ministre
+    detail: Il annonce que le gouvernement a décidé un projet de fusion des deux entreprises. Devant les députés, le 28 février, il dit que les entreprises l'ont proposé et que le gouvernement a donné son accord, pour créer un champion international de l'énergie. Le député Jean-Pierre Balligand et d'autres députés relèvent que le Parlement n'avait pas été informé avant l'annonce.
+    sources:
+      - titre: "Deuxième séance du mardi 28 février 2006 : questions au Gouvernement"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/cri/2005-2006/20060152.asp
+        type: primaire
+        publieLe: 2006-02-28
+        consulteLe: 2026-12-25
+      - titre: Proposition de résolution n° 3017 sur le projet de fusion entre Gaz de France et Suez
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/propositions/pion3017.asp
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+conflits:
+  - titre: Désaccord avec les États-Unis sur la guerre en Irak
+    date: Janvier à mars 2003
+    avec: Le gouvernement des États-Unis
+    resume: Le 22 janvier 2003, le secrétaire à la Défense Donald Rumsfeld s'en prend à « la vieille Europe », irrité par les positions françaises et allemandes. Le 14 février, Villepin, ministre des Affaires étrangères, affirme au Conseil de sécurité de l'ONU que « l'usage de la force ne se justifie pas aujourd'hui ». Les États-Unis, eux, défendent une intervention à court terme. La menace d'un veto français sur une résolution favorable à la guerre met les autorités américaines en colère.
+    sources:
+      - titre: France - Etats-Unis, renouer le dialogue
+        editeur: Sénat
+        url: https://www.senat.fr/ga/ga51/ga51.html
+        type: primaire
+        consulteLe: 2026-12-25
+      - titre: "Les États-Unis et nous : 2003, les frites en travers de la gorge"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/les-etats-unis-et-nous-2003-les-frites-en-travers-de-la-gorge_7356783.html
+        type: presse
+        publieLe: 2025-08-30
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rivalité avec Nicolas Sarkozy au sein de la majorité
+    date: 2005 à 2007
+    avec: Nicolas Sarkozy
+    resume: "En 2005, Villepin devient Premier ministre et Sarkozy, président de l'UMP, son ministre de l'Intérieur. Selon franceinfo, le contrat première embauche est un terrain d'affrontement entre eux : en mars 2006, Sarkozy propose de ne pas l'appliquer tout de suite. Sarkozy dénonce aussi l'absence de mandat électif de son rival. De leur côté, les fidèles de Jacques Chirac, Villepin en tête, lui décochent des critiques, selon Public Sénat."
+    sources:
+      - titre: Dominique de Villepin et Nicolas Sarkozy, les éternels rivaux
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/dominique-de-villepin-et-nicolas-sarkozy-les-eternels-rivaux_259437.html
+        type: presse
+        publieLe: 2011-08-12
+        consulteLe: 2026-12-25
+      - titre: Chirac-Sarkozy, deux ambitieux aux relations tumultueuses
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/chirac-sarkozy-deux-ambitieux-aux-relations-tumultueuses-145870
+        type: presse
+        publieLe: 2015-12-10
+        consulteLe: 2026-12-25
+      - titre: Ces Premiers ministres nommés à Matignon sans être passés par la case élection
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/ces-premiers-ministres-nommes-a-matignon-sans-etre-passes-par-la-case-election
+        type: presse
+        publieLe: 2022-05-20
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Opposition à la politique de sécurité de 2010 et aux expulsions de Roms
+    date: 23 août 2010
+    avec: Nicolas Sarkozy et son gouvernement
+    resume: Dans une tribune au Monde, Villepin, encore membre de l'UMP, écrit qu'il y a « une tache de honte » sur le drapeau. Il vise la politique annoncée par Nicolas Sarkozy à Grenoble, dont l'expulsion de Roms, et parle d'une « faute morale ». Le ministre de l'Intérieur, Brice Hortefeux, estime qu'il agit en pleine conformité avec la loi. Au Sénat, le 8 septembre, le sénateur socialiste Jean-Claude Peyronnet, opposé à cette politique, le cite parmi trois anciens Premiers ministres qui se sont élevés contre l'action du gouvernement.
+    sources:
+      - titre: Villepin accuse Sarkozy d'avoir fait une "tache de honte sur notre drapeau"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/villepin-accuse-sarkozy-d-avoir-fait-une-tache-de-honte-sur-notre-drapeau_1631417.html
+        type: presse
+        consulteLe: 2026-12-25
+      - titre: "Roms : front élargi contre la politique sécuritaire de Sarkozy"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/roms-front-elargi-contre-la-politique-securitaire-de-sarkozy_1602189.html
+        type: presse
+        consulteLe: 2026-12-25
+      - titre: Séance du 8 septembre 2010
+        editeur: Sénat
+        url: https://www.senat.fr/seances/s201009/s20100908/s20100908_mono.html
+        type: primaire
+        publieLe: 2010-09-08
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccord avec Bruno Retailleau sur l'Algérie
+    date: Février à avril 2025
+    avec: Bruno Retailleau, alors ministre de l'Intérieur
+    resume: Retailleau veut engager « un rapport de force » avec l'Algérie pour qu'elle reprenne ses ressortissants visés par une obligation de quitter le territoire. Villepin dénonce « la surenchère » et « l'amateurisme » du ministre. Selon lui, ce rapport de force conduit à une impasse. Devant les députés, le 9 avril 2025, il parle d'un « show » et demande une approche qui traite ensemble la sécurité, la diplomatie, la mémoire et l'économie.
+    sources:
+      - titre: "OQTF : « Le rapport de force » que veut engager Bruno Retailleau avec l’Algérie peut-il porter ses fruits ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/oqtf-le-rapport-de-force-que-veut-engager-bruno-retailleau-avec-lalgerie-peut-il-porter-ses-fruits
+        type: presse
+        publieLe: 2025-02-24
+        consulteLe: 2026-12-25
+      - titre: "Dominique de Villepin auditionné à l'Assemblée : 'une diplomatie qui ne marque pas des points est une diplomatie qui s'épuise'"
+        editeur: LCP
+        url: https://lcp.fr/actualites/dominique-de-villepin-auditionne-a-l-assemblee-une-diplomatie-qui-ne-marque-pas-des
+        type: presse
+        publieLe: 2025-04-10
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Affrontement avec Édouard Philippe sur les propos liés à l'immigration
+    date: 5 novembre 2026
+    avec: Édouard Philippe
+    resume: Après les violences du 17 octobre 2026, Édouard Philippe parle de « Français issus de l'immigration » pour désigner certains pilleurs. Sur France 2, Villepin juge que ces propos sont une incitation au racisme et l'accuse de courir après le Rassemblement national. Philippe répond que les juger racistes relève de « la police de la pensée ».
+    sources:
+      - titre: "\"Les propos qu'il tient sont une incitation au racisme\", assure Dominique de Villepin après les paroles d'Édouard Philippe sur les \"Français issus de l'immigration\""
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/les-propos-qu-il-tient-sont-une-incitation-au-racisme-assure-dominique-de-villepin-apres-les-paroles-d-edouard-philippe-sur-les-francais-issus-de-l-immigration_8268926.html
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-sur-le-point-d-officialiser-sa-candidature-a-l
+        type: presse
+        publieLe: 2026-11-20
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Échange avec David Lisnard sur le rôle de l'État
+    date: Décembre 2026
+    avec: David Lisnard
+    resume: Villepin classe David Lisnard, candidat à la présidentielle, parmi les « trois figures populistes » avec les candidats de LFI et du RN. Le 5 décembre, il l'accuse de vouloir « démanteler l'Etat » et de négliger la justice sociale. Lisnard réplique que Villepin, jamais élu, n'a écouté ni la jeunesse dans la rue ni les Français, et lui reproche de s'être assis sur le résultat du référendum sur la Constitution européenne.
+    sources:
+      - titre: "Présidentielle 2027: pour Dominique de Villepin, David Lisnard n’a 'aucune chance d'arriver au pouvoir'"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver
+        type: presse
+        publieLe: 2026-12-01
+        consulteLe: 2026-12-25
+      - titre: Dominique de Villepin accuse David Lisnard de vouloir "démanteler l'Etat" et d'être à la tête d'un "mouvement ultralibéral"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html
+        type: presse
+        publieLe: 2026-12-05
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Le mot « lâcheté » adressé à François Hollande à l'Assemblée
+    date: 20 juin 2006
+    faits: "Pendant les questions au gouvernement, interrogé par François Hollande sur EADS, le Premier ministre répond : « Je dénonce, monsieur Hollande, la facilité, et je dirais même, en vous regardant, la lâcheté ». Il répète le mot et ajoute : « de votre attitude ». Puis, devant les protestations : « Je le redis : la lâcheté ! » Des députés socialistes descendent vers le banc du Gouvernement."
+    critiques: Le lendemain, Jean-Marc Ayrault, président du groupe socialiste, juge qu'accuser le chef de l'opposition de lâcheté, « c’était commettre la plus grave injure à l’encontre d’un homme public », et insulter toute l'opposition.
+    reponse: "Le 21 juin, à l'Assemblée : « J’ai dénoncé hier une attitude. En aucun cas, je n’ai voulu me livrer à des attaques personnelles, que je condamne. » Puis : « Si certains mots vous ont personnellement blessé, je le regrette et je les retire. »"
+    sources:
+      - titre: Compte rendu intégral, 2e séance du mardi 20 juin 2006
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/pdf/cri/2005-2006/20060247.pdf
+        type: primaire
+        publieLe: 2006-06-21
+        consulteLe: 2026-12-25
+      - titre: Compte rendu intégral, 1re séance du mercredi 21 juin 2006
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/12/pdf/cri/2005-2006/20060249.pdf
+        type: primaire
+        publieLe: 2006-06-22
+        consulteLe: 2026-12-25
+      - titre: Le top 10 des incidents les plus récents à l'Assemblée
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/france/le-top-10-des-incidents-les-plus-recents-a-l-assemblee_24589.html
+        type: presse
+        publieLe: 2011-11-08
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Questions sur ses liens avec le Qatar
+    date: 9 avril 2025
+    faits: Lors d'une audition à l'Assemblée, la députée Caroline Yadan l'interroge. Elle cite une enquête du Point de 2012 selon laquelle il avait pour client un fonds de l'épouse de l'émir du Qatar. En décembre 2025, après cette audition, la cellule investigation de Radio France rapporte qu'après Matignon, la fille de l'émir lui a confié un poste à l'Autorité des musées.
+    critiques: "Caroline Yadan lui demande : « Votre proximité avec le Qatar influence-t-elle votre positionnement politique ? »"
+    reponse: "Le 9 avril 2025, il répond que la question du Qatar se pose pour le Premier ministre israélien et son entourage, puis : « En ce qui me concerne, je n’ai aucun lien avec un quelconque fonds qatari et je n’en ai jamais eu. » Selon lui, ceux qui lancent ces rumeurs ont intérêt à discréditer sa parole."
+    sources:
+      - titre: "Commission des affaires étrangères, compte rendu n° 51 : audition de M. Dominique de Villepin (9 avril 2025)"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_afetr/l17cion_afetr2425051_compte-rendu.pdf
+        type: primaire
+        consulteLe: 2026-12-25
+      - titre: ENQUÊTE. Chine, Arabie saoudite, Russie… Les secrets bien gardés de Dominique de Villepin sur ses activités à l’étranger
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/enquetes-franceinfo/enquete-chine-arabie-saoudite-ou-russie-les-secrets-bien-gardes-de-dominique-de-villepin-sur-ses-activites-a-l-etranger_7656232.html
+        type: presse
+        publieLe: 2025-12-04
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Activités rémunérées en Chine après Matignon
+    date: Décembre 2025
+    faits: "La cellule investigation de Radio France publie une enquête sur ses activités en Chine depuis 2008 : conférences, dont certaines financées par les autorités chinoises, présidence d'associations et conseil auprès de fonds d'investissement. Il indique que la Chine représente 8 à 10 % de son chiffre d'affaires."
+    critiques: François Goulard, son ancien lieutenant, trésorier d'Horizons, le parti d'Édouard Philippe, juge qu'un candidat à la présidence ne doit pas avoir de liens, même passés, avec des gouvernements étrangers ou des entreprises proches du pouvoir dans un pays comme la Chine.
+    reponse: "Il dit n'avoir « rien caché » et, le 8 décembre 2025 sur franceinfo : « Quand je me déplace à travers le monde, je ne parle pas aux opinions publiques intérieures françaises, je défends les intérêts de la France ». Il affirme avoir refusé les conseils d'administration pour éviter tout conflit d'intérêts."
+    sources:
+      - titre: 'ENQUÊTE. "Il voulait se rendre indispensable auprès du gouvernement" : révélations sur les affaires chinoises de Dominique de Villepin'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/enquetes-franceinfo/enquete-il-voulait-se-rendre-indispensable-aupres-du-gouvernement-revelations-sur-les-affaires-chinoises-de-dominique-de-villepin_7656172.html
+        type: presse
+        publieLe: 2025-12-04
+        consulteLe: 2026-12-25
+      - titre: 'Conférences en Chine payées par Pékin : Dominique de Villepin assure défendre "les intérêts de la France"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/monde/chine/conferences-en-chine-payees-par-pekin-dominique-de-villepin-assure-defendre-les-interets-de-la-france_7665631.html
+        type: presse
+        publieLe: 2025-12-08
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-sur-le-point-d-officialiser-sa-candidature-a-l
+        type: presse
+        publieLe: 2026-11-20
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
