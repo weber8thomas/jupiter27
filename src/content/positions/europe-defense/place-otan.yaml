@@ -67,20 +67,50 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: attal
-    chercheLe: 2026-12-24
+    resume: Rester dans l'Otan, augmenter le budget de la défense et créer un bouclier antimissile européen.
+    citation: Gabriel Attal reste dans l'Alliance, porte le budget de la défense à 3 % du PIB en 2032, puis à 3,5 % en 2035, et crée un dôme de fer européen contre les missiles et les drones.
+    groupe: Y rester et renforcer la part des Européens
+    sources:
+      - titre: "Défense et Europe : Gabriel Attal face aux autres candidats"
+        editeur: Comparattal (site édité par Renaissance)
+        url: https://comparattal.fr/defense-et-europe
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Défense et OTAN : Attal face à Mélenchon"
+        editeur: Comparattal (site édité par Renaissance)
+        url: https://comparattal.fr/rearmer-la-france-melenchon
+        type: candidat
+        publieLe: 2026-12-20
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Position publiée sur Comparattal, un comparateur de programmes édité par Renaissance, son parti.
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: philippe
-    chercheLe: 2026-12-24
+    resume: Prendre toute sa place dans l'Otan et y créer un pilier européen.
+    citation: Nous avons besoin de prendre toute notre place dans l'Otan et de contribuer à la création d'un pilier européen de l'Otan
+    groupe: Y rester et renforcer la part des Européens
+    sources:
+      - titre: "Défense : Édouard Philippe juge « bonne » la hausse des moyens depuis 2017 et plaide pour un pilier européen de l'Otan"
+        editeur: Artisanat de France
+        url: https://www.artisanat2france.fr/defense-edouard-philippe-juge-hausse-moyens-2017-plaide-pilier-europeen-otan/
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-24
+      - titre: Édouard Philippe ne veut pas que l'effort de défense soit « relâché » et plaide pour « un pilier européen de l'Otan »
+        editeur: BFMTV
+        url: https://www.bfmtv.com/economie/entreprises/defense/la-decision-des-gouvernements-successifs-depuis-2017-d-augmenter-les-moyens-etait-bonne-edouard-philippe-ne-veut-pas-que-l-effort-de-defense-soit-relache-et-plaide-pour-un-pilier-europeen-de-l-otan_AD-202611050491.html
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: villepin
     resume: Réformer l'Otan pour y créer un pilier européen de défense, avec un état-major européen.
@@ -113,13 +143,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: retailleau
-    chercheLe: 2026-12-24
+    resume: Rester dans l'Otan, y donner plus de poids aux Européens et signer des alliances de défense entre pays européens.
+    citation: Pas en sortant de l'OTAN comme le proposent certains – ce serait un cadeau inespéré fait à nos adversaires stratégiques […] européanisant l'OTAN, et surtout en constituant un solide réseau d'alliances bilatérales de défense entre partenaires européens
+    groupe: Y rester et renforcer la part des Européens
+    sources:
+      - titre: L'unité nationale, première de nos armes (texte signé Bruno Retailleau)
+        editeur: Les Républicains
+        url: https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/
+        type: candidat
+        publieLe: 2026-07-14
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: dupontaignan
     resume: Quitter le commandement intégré de l'Otan.

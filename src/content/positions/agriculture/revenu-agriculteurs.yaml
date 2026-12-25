@@ -34,13 +34,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: batho
-    chercheLe: 2026-12-24
+    resume: Réorienter les aides publiques, à budget égal, pour garantir la sécurité économique des agriculteurs qui passent à l'agriculture biologique.
+    detail: Les aides actuelles seraient maintenues dans l'immédiat, puis soumises, dans cinq ans, à la condition de pratiquer l'agriculture biologique et l'agroécologie.
+    citation: La nouvelle alliance entre la République et son agriculture que je propose garantit la sécurité économique des agricultrices et agriculteurs. En contrepartie, elles et ils seront accompagnés pour passer à l’agriculture biologique. […] Le budget serait le même qu’aujourd’hui.
+    groupe: Réorienter les aides vers l'agriculture biologique
+    sources:
+      - titre: "Delphine Batho : « Conditionner les aides Pac à la bio d'ici cinq ans »"
+        editeur: Agra Presse
+        url: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+        type: presse
+        publieLe: 2026-10-29
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: glucksmann
     resume: Fixer des prix planchers et mettre fin aux contournements de la loi Egalim.
@@ -163,17 +173,54 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Réduire les normes par ordonnances et adapter la fiscalité au caractère aléatoire de l'activité agricole.
+    detail: Promesses faites au Sommet de l'élevage, le 7 octobre 2026, avec des facilités pour transmettre les exploitations familiales. Son site de campagne ajoute la baisse des impôts de production. Le 2 décembre, son représentant à un débat agricole, Gilles Pennelle, a proposé d'agir sur les charges et d'interdire la vente à perte.
+    citation: Dans les bagages de la candidate, la promesse d'ordonnances pour mettre fin à la « folie normative », une « fiscalité adaptée au caractère très aléatoire » de leur activité, des facilités pour la « transmission des exploitations familiales ».
+    groupe: Baisser les impôts et les normes
+    sources:
+      - titre: En terrain conquis chez les éleveurs, Marine Le Pen revient à sa campagne
+        editeur: Web-agri (avec AFP)
+        url: https://www.web-agri.fr/politique-et-economie/article/904523/visite-marine-le-pen-sommet-de-l-elevage
+        type: presse
+        publieLe: 2026-10-08
+        consulteLe: 2026-12-24
+      - titre: "Déplacements : Sommet de l'élevage, 7 octobre 2026"
+        editeur: Marine Le Pen (site de campagne)
+        url: https://www.marinelepen.com/deplacements
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : quelles propositions des candidats sur l'installation et la viabilité des exploitations agricoles ?"
+        editeur: Réussir
+        url: https://www.reussir.fr/articles/presidentielle-2027-quelles-propositions-des-candidats-sur-linstallation-et-la-viabilite
+        type: presse
+        publieLe: 2026-12-02
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Supprimer les normes françaises plus strictes que les règles européennes, les impôts de production et la CSG sur les revenus d'activité.
+    detail: Selon lui, la fin de la CSG augmenterait de 10 % le revenu mensuel de chaque agriculteur, comme celui des autres actifs.
+    citation: Nos agriculteurs sont soumis à la concurrence déloyale, parce que la France applique les normes européennes avant tous les autres. En une seule loi, je supprimerai toutes les surtranspositions françaises. Je supprimerai aussi les impôts de production et la CSG sur les revenus d’activité.
+    groupe: Baisser les impôts et les normes
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 13 décembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/8225
+        type: candidat
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
+      - titre: Message d'Éric Zemmour sur Telegram, 22 novembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/8092
+        type: candidat
+        publieLe: 2026-11-22
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

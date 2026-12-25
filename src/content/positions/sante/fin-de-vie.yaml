@@ -23,13 +23,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: batho
-    chercheLe: 2026-12-24
+    resume: "Autoriser l'aide à mourir : elle a voté pour la loi à l'Assemblée nationale le 15 juillet 2026."
+    detail: Position tirée de son vote de députée lors de la lecture définitive.
+    citation: "Scrutin public n°8280 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive). […] Écologiste et Social (38 membres) Pour : 33 […] Mme Delphine Batho"
+    groupe: Maintenir l'aide à mourir
+    sources:
+      - titre: Analyse du scrutin n° 8280
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/scrutins/8280
+        type: primaire
+        publieLe: 2026-07-15
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: glucksmann
     chercheLe: 2026-12-24
@@ -83,13 +93,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: retailleau
-    chercheLe: 2026-12-24
+    resume: Faire un bilan de la loi après un an, puis envisager de demander aux Français de trancher.
+    citation: "Il maintient cette position s'il accédait à l'Elysée : \"Je ferai un bilan au bout d'un an et, en fonction, je verrai si je ne demande pas aux Français de trancher par eux-mêmes\""
+    groupe: Envisager un référendum sur la loi
+    sources:
+      - titre: "Présidentielle 2027 : les candidats hostiles à la loi sur la fin de vie vont-ils promettre de l'abroger ?"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html
+        type: presse
+        publieLe: 2026-07-17
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: dupontaignan
     resume: Abolir la loi qui crée l'aide à mourir, par un vote du Parlement ou des Français.
@@ -106,17 +125,49 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Considérer que la loi sur la fin de vie doit être tranchée par les Français, par référendum.
+    detail: On lui demandait quelles lois de ces dernières années elle aurait soumises à référendum. Elle n'annonce pas de vote dans cette réponse. En juillet 2026, selon franceinfo, son parti réfléchissait à un référendum pour abroger la loi. Quelques jours plus tôt, son porte-parole Laurent Jacobelli avait dit que le parti ne reviendrait pas dessus.
+    citation: La loi sur la fin de vie, par exemple, est typiquement le genre de sujet qui doit être tranché par la société, par référendum.
+    groupe: Envisager un référendum sur la loi
+    sources:
+      - titre: Comment Marine Le Pen veut présider la France. Entretien exclusif
+        editeur: Le Grand Continent
+        url: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-24
+      - titre: "Aide à mourir : le Rassemblement national saisit le Conseil constitutionnel"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/euthanasie/aide-a-mourir-le-rassemblement-national-saisit-le-conseil-constitutionnel_8115284.html
+        type: presse
+        publieLe: 2026-07-20
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Abroger la loi sur l'aide à mourir, rétablir la loi Leonetti et augmenter les moyens des soins palliatifs.
+    detail: Il l'avait déjà promis à franceinfo en juillet 2026.
+    citation: C'est pourquoi, Président, je l'abolirai, je rétablirai la loi Leonetti, qui était une très bonne loi, et je donnerai enfin aux soins palliatifs les moyens qu'on ne leur a jamais donnés.
+    groupe: Supprimer l'aide à mourir
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 12 novembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7996
+        type: candidat
+        publieLe: 2026-11-12
+        consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : les candidats hostiles à la loi sur la fin de vie vont-ils promettre de l'abroger ?"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html
+        type: presse
+        publieLe: 2026-07-17
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

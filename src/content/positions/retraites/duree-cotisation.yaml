@@ -92,13 +92,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Demander 43 ans et demi de cotisation, avec un âge légal de départ à 65 ans.
+    citation: La seconde vise à assurer l'équilibre du système actuel, avec un âge légal de départ fixé à 65 ans et une durée de cotisation de 43,5 années, ainsi qu'une augmentation du taux d'emploi des seniors.
+    groupe: Demander 43 ans et demi de cotisation
+    sources:
+      - titre: « Je suis pour un État fort là où il est nécessaire »
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/je-suis-pour-un-etat-fort-la-ou-il-est-necessaire/
+        type: candidat
+        publieLe: 2026-11-27
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Cette durée concerne le système actuel. Il veut aussi créer peu à peu un nouveau système, qui ajoute une part de capitalisation à la répartition.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Garantir le taux plein à 65 ans quelle que soit la durée de cotisation, qui continuerait de fixer le montant de la pension.

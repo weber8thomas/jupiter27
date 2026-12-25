@@ -89,13 +89,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: philippe
-    chercheLe: 2026-12-24
+    resume: Doubler les aides aux ménages les plus touchés par la hausse des carburants.
+    detail: "Demande faite au gouvernement en septembre 2026, pendant la flambée des prix des carburants. Coût supplémentaire estimé par le candidat : environ 450 millions d'euros. À plus long terme, il veut accélérer l'électrification du pays."
+    citation: Il se dit favorable à un doublement des aides destinées aux personnes les plus exposées, dont il évalue le coût supplémentaire à environ 450 millions d'euros. Il défend ainsi une aide ciblée sur les ménages les plus exposés à la hausse des carburants.
+    groupe: Verser des aides ciblées
+    sources:
+      - titre: RTL – Édouard Philippe défend une aide aux carburants financée par des économies
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/actualites/sur-rtl-edouard-philippe-defend-une-aide-aux-carburants-financee-par-des
+        type: candidat
+        publieLe: 2026-09-24
+        consulteLe: 2026-12-24
+      - titre: "Carburants : Edouard Philippe demande un « doublement » des aides ciblées"
+        editeur: MoneyVox avec AFP
+        url: https://www.moneyvox.fr/votre-argent/actualites/110404/carburants-edouard-philippe-demande-un-doublement-des-aides-ciblees
+        type: presse
+        publieLe: 2026-09-16
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: villepin
     resume: Plafonner le prix du carburant à 2,50 euros le litre et l'empêcher de descendre sous 1,75 euro, en faisant varier la taxe.
@@ -191,16 +207,22 @@ cases:
       le: 2026-12-24
   - etat: publiee
     candidat: zemmour
-    resume: Baisser de 40 centimes les taxes sur les carburants.
-    citation: 40 centimes de baisse de taxes sur les carburants
+    resume: Baisser le prix des carburants de 40 centimes par litre et la facture d'électricité de 25 %, surtout par des baisses de taxes.
+    citation: "Carburant : −40 centimes par litre […] Baisse d’un tiers de l’accise et fin des certificats d’économie d’énergie. […] Électricité : −25 % sur la facture […] Suppression de l’accise sur l’électricité : le kilowattheure passe d’environ 20 à 15 centimes."
     groupe: Baisser les taxes ou le coût des certificats d'énergie
     sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
       - titre: Nos priorités pour les Français
         editeur: Éric Zemmour 2027
         url: https://www.ericzemmour.fr/priorites
         type: candidat
         consulteLe: 2026-12-24
     statut: relu
+    detail: Il veut réduire d'un tiers la taxe sur les carburants (l'accise), supprimer celle sur l'électricité et mettre fin aux certificats d'économie d'énergie. Les chiffres sont ceux de sa campagne.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

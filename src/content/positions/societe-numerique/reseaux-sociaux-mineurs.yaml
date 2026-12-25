@@ -29,13 +29,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: batho
-    chercheLe: 2026-12-24
+    resume: "Interdire les réseaux sociaux aux moins de 15 ans : elle a voté pour la proposition de loi le 21 juillet 2026."
+    detail: Position tirée de son vote de députée. Le Conseil constitutionnel a censuré cette interdiction le 14 août 2026.
+    citation: "Scrutin public n°8431 sur l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire). […] Écologiste et Social (38 membres) Pour : 19 […] Mme Delphine Batho"
+    groupe: Interdire les réseaux sociaux avant 15 ans
+    sources:
+      - titre: Analyse du scrutin n° 8431
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/scrutins/8431
+        type: primaire
+        publieLe: 2026-07-21
+        consulteLe: 2026-12-24
+      - titre: "Réseaux sociaux : pourquoi le Conseil constitutionnel a censuré l'interdiction pour les moins de 15 ans"
+        editeur: LCP
+        url: https://lcp.fr/actualites/reseaux-sociaux-pourquoi-le-conseil-constitutionnel-a-censure-l-interdiction-pour-les
+        type: presse
+        publieLe: 2026-08-14
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: glucksmann
     resume: Interdire les réseaux sociaux aux moins de 15 ans.
@@ -100,13 +116,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Interdire pour les mineurs les mécanismes qui rendent dépendant, plutôt que l'accès aux réseaux sociaux.
+    detail: Il vise le défilement sans fin, les notifications et la publicité ciblée. Tribune de février 2026, cosignée avec Constance Nebbula, vice-présidente de la région Pays de la Loire.
+    citation: Ce n'est pas l'accès qu'il faut interdire, mais les mécanismes prédateurs — scroll infini, notifications intrusives, publicité ciblée — qui doivent être proscrits pour les mineurs, en imposant aux plateformes un design protecteur par défaut
+    groupe: Imposer des règles aux plateformes
+    sources:
+      - titre: "Réseaux sociaux : « L'interdiction est le dernier refuge de l'impuissance publique »"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/reseaux-sociaux-linterdiction-est-le-dernier-refuge-de-limpuissance-publique/
+        type: candidat
+        publieLe: 2026-02-11
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Demander à l'Europe d'interdire le défilement infini pour les mineurs et d'activer par défaut des réglages protecteurs.
@@ -136,10 +162,17 @@ cases:
         type: candidat
         publieLe: 2026-12-04
         consulteLe: 2026-12-24
+      - titre: "Nicolas Dupont-Aignan : « Il y a une espèce de machine incroyable autour de Lisnard, comme il y a eu pour Macron »"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+        type: presse
+        publieLe: 2026-12-21
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Il critique l'interdiction des réseaux sociaux aux moins de 15 ans, qui sert selon lui à « tracer tous les Français ».
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lepen
     statut: relu
@@ -157,10 +190,20 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Refuser l'interdiction des réseaux sociaux aux moins de 15 ans et laisser ce rôle aux parents.
+    detail: Il craint que la vérification de l'âge oblige chaque utilisateur à montrer sa carte d'identité.
+    citation: La loi Attal-Macron sur l'interdiction des réseaux sociaux aux moins de 15 ans […] est le doigt dans l'engrenage de la surveillance générale. […] Quand l'État veut exercer le rôle des parents à la place des parents, c'est la fin des libertés.
+    groupe: Ne pas interdire les réseaux sociaux aux mineurs
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 24 juillet 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7700
+        type: candidat
+        publieLe: 2026-07-24
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

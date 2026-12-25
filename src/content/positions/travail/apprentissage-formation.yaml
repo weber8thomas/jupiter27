@@ -22,13 +22,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Faire passer le bac professionnel de trois à quatre ans.
+    detail: Mesure de son Plan Jeunesse 2027-2032.
+    citation: Le bac professionnel se déroulera en quatre ans au lieu de trois ans.
+    groupe: Développer l'apprentissage et la voie professionnelle
+    sources:
+      - titre: Plan Jeunesse 2027-2032
+        editeur: Fabien Roussel 2027 (fabienroussel2027.fr)
+        url: https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: batho
     chercheLe: 2026-12-24
@@ -193,10 +202,18 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Ouvrir la voie professionnelle dès la quatrième, avec des stages en entreprise, et doubler le nombre d'élèves en CAP en cinq ans.
+    citation: "Voie professionnelle dès la quatrième […] Avec des stages en entreprise : deux fois plus d’élèves en CAP en cinq ans."
+    groupe: Développer l'apprentissage et la voie professionnelle
+    sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

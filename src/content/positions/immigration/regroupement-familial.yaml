@@ -1,13 +1,28 @@
 theme: immigration
 point: regroupement-familial
 cases:
-  - etat: non_publiee
+  - etat: publiee
     candidat: melenchon
-    chercheLe: 2026-12-24
+    resume: Améliorer le regroupement familial.
+    detail: "Réponse à un questionnaire qui proposait quatre choix : améliorer, stabiliser, réduire ou stopper."
+    citation: "Souhaitez-vous améliorer, stabiliser, réduire ou stopper l'immigration professionnelle, le regroupement familial, l'accueil des étudiants internationaux ? […] Le regroupement familial : améliorer"
+    groupe: L'améliorer
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Jean-Luc Mélenchon au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-jean-luc-melenchon-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Jean-Luc-Melenchon-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation-.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: roussel
     chercheLe: 2026-12-24
@@ -22,13 +37,28 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: glucksmann
-    chercheLe: 2026-12-24
+    resume: Stabiliser le regroupement familial.
+    detail: "Réponse à un questionnaire qui proposait quatre choix : améliorer, stabiliser, réduire ou stopper."
+    citation: "Souhaitez-vous améliorer, stabiliser, réduire ou stopper l'immigration professionnelle, le regroupement familial, l'accueil des étudiants internationaux ? […] Le regroupement familial : stabiliser"
+    groupe: Le stabiliser
+    sources:
+      - titre: "Présidentielle 2027 : les réponses de Raphaël Glucksmann au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-raphael-glucksmann-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
+      - titre: Réponses originales au questionnaire (PDF)
+        editeur: SINGA
+        url: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: attal
     resume: Exiger 24 mois de présence au lieu de 18, la maîtrise du français et des conditions de logement et de ressources renforcées.
@@ -41,10 +71,17 @@ cases:
         type: candidat
         publieLe: 2026-05-23
         consulteLe: 2026-12-24
+      - titre: "Présidentielle 2027 : les réponses de Gabriel Attal au questionnaire SINGA"
+        editeur: SINGA
+        url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-gabriel-attal-au-questionnaire-singa/
+        type: candidat
+        publieLe: 2026-12-08
+        consulteLe: 2026-12-24
     statut: relu
+    detail: Cette mesure vient de son site de campagne. Dans un questionnaire de l'association Singa, publié le 8 décembre 2026, qui proposait quatre choix (améliorer, stabiliser, réduire ou stopper), il répond « améliorer » pour le regroupement familial.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: philippe
     resume: Suspendre le regroupement familial pendant tout le quinquennat.
@@ -155,7 +192,7 @@ cases:
   - etat: publiee
     candidat: zemmour
     resume: Supprimer le regroupement familial.
-    detail: Position rapportée par franceinfo, dans sa présentation des propositions du candidat pour 2027.
+    detail: Position rapportée par franceinfo, dans sa présentation des propositions du candidat pour 2027. Son carnet de campagne de décembre 2026 garde « quelques milliers de visas familiaux et étudiants » par an, sans dire qui pourrait les demander.
     citation: Il milite pour la suppression du droit du sol et du regroupement familial
     groupe: Le supprimer
     sources:
@@ -164,7 +201,12 @@ cases:
         url: https://www.franceinfo.fr/politique/eric-zemmour/
         type: presse
         consulteLe: 2026-12-24
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

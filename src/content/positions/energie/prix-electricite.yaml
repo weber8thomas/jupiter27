@@ -193,10 +193,19 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Supprimer l'accise, une taxe sur l'électricité, pour baisser la facture de 25 %.
+    detail: La baisse de 25 % et les prix du kilowattheure sont les chiffres de sa campagne.
+    citation: "Électricité : −25 % sur la facture […] Suppression de l’accise sur l’électricité : le kilowattheure passe d’environ 20 à 15 centimes. Pour les ménages comme pour les artisans et les entreprises."
+    groupe: Baisser les taxes
+    sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

@@ -17,13 +17,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Régulariser les travailleurs sans papiers.
+    detail: La citation est le titre donné par CNEWS à un extrait du 1er décembre 2026. Dans cet extrait, il dit se battre « pour la régularisation des travailleurs sans papiers », sans le mot « tous ». En juillet 2026, devant le congrès du PCF, il a promis de soutenir les livreurs des plateformes, « souvent sans papiers », pour qu'ils aient « un vrai contrat de travail ».
+    citation: "Fabien Roussel : «Je me bats pour la régularisation de tous les travailleurs sans papiers»"
+    groupe: Faciliter l'accès au séjour
+    sources:
+      - titre: "Fabien Roussel : «Je me bats pour la régularisation de tous les travailleurs sans papiers»"
+        editeur: CNEWS
+        url: https://www.dailymotion.com/video/xc1dk0i
+        type: presse
+        publieLe: 2026-12-01
+        consulteLe: 2026-12-24
+      - titre: "40e congrès : discours de clôture de Fabien Roussel"
+        editeur: Parti communiste français
+        url: https://www.pcf.fr/posts/3aRAPHhjDYkEorg2mlMutT/40e-congres-discours-de-cloture-de-fabien-roussel
+        type: candidat
+        publieLe: 2026-07-08
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: batho
     chercheLe: 2026-12-24
@@ -194,11 +210,16 @@ cases:
       le: 2026-12-24
   - etat: publiee
     candidat: zemmour
-    resume: Arrêter l'immigration légale et illégale.
-    detail: Sa page de priorités ne prévoit pas de règle propre à l'immigration de travail.
-    citation: Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières.
-    groupe: L'arrêter
+    resume: Limiter toutes les entrées d'étrangers à 25 000 par an, contre 500 000 selon lui aujourd'hui.
+    detail: Son carnet de campagne de décembre 2026 cite des visas familiaux et étudiants et l'asile, mais pas de visas de travail. Il veut « plus de départs que d'arrivées ». Sa page de priorités parle d'« arrêter l'immigration légale et illégale ».
+    citation: "Flux entrant ramené de 500 000 à 25 000 par an : quelques milliers de visas familiaux et étudiants, l’asile rendu aux combattants de la liberté, et des contrôles aux frontières."
+    groupe: Limiter toutes les entrées, sans règle propre au travail
     sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
       - titre: Nos priorités pour les Français
         editeur: Site de campagne d'Éric Zemmour
         url: https://www.ericzemmour.fr/priorites
@@ -207,4 +228,4 @@ cases:
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

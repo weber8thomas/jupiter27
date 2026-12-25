@@ -184,10 +184,26 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Interdire le voile dans l'espace public.
+    detail: Le 17 septembre 2026, sur BFMTV, il s'est aussi déclaré favorable à l'interdiction de la kippa dans la rue.
+    citation: Je suis totalement d’accord avec la volonté de Marine Le Pen d’interdire le voile dans l’espace public.
+    groupe: Interdire le voile dans l'espace public
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 1er septembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7721
+        type: candidat
+        publieLe: 2026-09-01
+        consulteLe: 2026-12-24
+      - titre: Eric Zemmour favorable à l'interdiction de la kippa dans l'espace public
+        editeur: Radio J
+        url: https://radioj.media-j.com/article/69772/eric-zemmour-favorable-a-linterdiction-de-la-kippa-dans-lespace-public
+        type: presse
+        publieLe: 2026-09-18
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

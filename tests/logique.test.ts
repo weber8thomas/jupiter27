@@ -109,6 +109,9 @@ describe('citations', () => {
     expect(citationPresente(page, "La ville compte douze ponts, c'est un fait.")).toBe(true);
     expect(citationPresente(page, 'La ville compte […] On en construira d’autres.')).toBe(true);
   });
+  it('lit les lettres accentuées écrites en code HTML', () => {
+    expect(citationPresente('<p>Un imp&ocirc;t sur le co&ucirc;t du c&oelig;ur, &Agrave; No&euml;l&hellip;</p>', 'Un impôt sur le coût du cœur, à Noël…')).toBe(true);
+  });
   it('refuse un mot changé, un ordre inversé, un texte de script ou une citation vide', () => {
     expect(citationPresente(page, 'La ville compte treize ponts')).toBe(false);
     expect(citationPresente(page, 'On en construira […] La ville')).toBe(false);

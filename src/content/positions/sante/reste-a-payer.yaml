@@ -38,13 +38,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: glucksmann
-    chercheLe: 2026-12-24
+    resume: Refuser que les patients paient davantage de franchises médicales.
+    detail: Position prise le 30 août 2026, à propos du budget 2027. Elle porte seulement sur les franchises médicales.
+    citation: Raphaël Glucksmann a notamment évoqué comme "ligne rouge" un éventuel relèvement des plafonds des franchises médicales. "C'est profondément injuste parce que ça fait payer les malades", a-t-il estimé.
+    groupe: Ne pas augmenter le reste à charge
+    sources:
+      - titre: Raphaël Glucksmann soutiendra la censure du gouvernement en cas de « régression sociale et écologique » du budget 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/raphael-glucksmann/raphael-glucksmann-soutiendra-la-censure-du-gouvernement-en-cas-de-regression-sociale-et-ecologique-lors-du-budget-2027_8169527.html
+        type: presse
+        publieLe: 2026-08-30
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: attal
     chercheLe: 2026-12-24
@@ -107,20 +117,45 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: dupontaignan
-    chercheLe: 2026-12-24
+    resume: Réexaminer le remboursement des médicaments jugés trop peu efficaces et rembourser plus vite ceux qui apportent un vrai progrès.
+    detail: L'objectif est de 180 jours entre l'autorisation d'un médicament innovant et son remboursement.
+    citation: Réexaminer le remboursement des médicaments dont le bénéfice thérapeutique est insuffisant et développer la prescription des médicaments génériques. […] les médicaments présentant une véritable innovation thérapeutique devront bénéficier d'une procédure d'accès et de remboursement plus rapide
+    groupe: Revoir la liste des médicaments remboursés
+    sources:
+      - titre: "Projet : santé"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/sante/
+        type: candidat
+        publieLe: 2026-12-18
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
-  - etat: non_publiee
+      le: 2026-12-25
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Créer « des droits nouveaux » pour l'accès aux soins dentaires, aux lunettes et aux prothèses auditives.
+    detail: Elle a annoncé des précisions dans les prochains mois. Pour les soins dentaires, le contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026) prévoit un remboursement à 100 % du tarif de base de la Sécurité sociale, pour 1,4 milliard d'euros.
+    citation: Sur l’accès aux soins, la candidate a annoncé « des droits nouveaux pour l’accès aux soins, en particulier les soins dentaires, les lunettes et les prothèses auditives ». Ces mesures, qui restent à détailler, font déjà l’objet de provisions dans sa trajectoire budgétaire
+    groupe: Mieux prendre en charge les dents, les lunettes et l'audition
+    sources:
+      - titre: "Présidentielle 2027 : Marine Le Pen veut réorganiser la Sécurité sociale et renforcer le contrôle des prescriptions"
+        editeur: Le Moniteur des pharmacies
+        url: https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/presidentielle-2027-marine-le-pen-veut-reorganiser-la-securite-sociale-et-renforcer-le-controle-des-prescriptions
+        type: presse
+        publieLe: 2026-10-26
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: zemmour
     chercheLe: 2026-12-24

@@ -148,13 +148,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lepen
-    chercheLe: 2026-12-24
+    resume: Garder la durée légale de 35 heures par semaine.
+    detail: Position rapportée par franceinfo, sans citation directe de la candidate.
+    citation: Ici, tout le monde est aux 35 heures, un cadre que Raphaël Glucksmann et Marine Le Pen, notamment, souhaitent maintenir.
+    groupe: Garder les 35 heures
+    sources:
+      - titre: "\"C'est du temps qu'on ne récupère jamais\" : que pensent les Français des 35 heures ?"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/emploi/c-est-du-temps-qu-on-ne-recupere-jamais-que-pensent-les-francais-des-35-heures_8337882.html
+        type: presse
+        publieLe: 2026-12-20
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: zemmour
     chercheLe: 2026-12-24

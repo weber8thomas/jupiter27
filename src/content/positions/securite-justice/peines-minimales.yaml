@@ -8,13 +8,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: roussel
-    chercheLe: 2026-12-24
+    resume: Ne pas rendre les peines automatiques.
+    detail: La citation est le titre donné par BFMTV à un extrait de l'émission BFM Politique du 8 juin 2025. Ce titre reprend ses mots, sur les peines planchers.
+    citation: "Peines planchers: \"Qu'il y ait une automaticité des peines, je n'y suis pas favorable\", déclare Fabien Roussel (PCF)"
+    groupe: Non, pas de peine automatique
+    sources:
+      - titre: "Peines planchers : « Qu'il y ait une automaticité des peines, je n'y suis pas favorable », déclare Fabien Roussel (PCF)"
+        editeur: BFMTV, repris par Orange Actualités
+        url: https://actu.orange.fr/videos/politique/peines-planchers-qu-il-y-ait-une-automaticite-des-peines-je-n-y-suis-pas-favorable-declare-fabien-roussel-pcf-CNT000002j4ODI.html
+        type: presse
+        publieLe: 2025-06-08
+        consulteLe: 2026-12-24
+      - titre: "Peines planchers : « Qu'il y ait une automaticité des peines, je n'y suis pas favorable », déclare Fabien Roussel (PCF)"
+        editeur: BFMTV
+        url: https://www.dailymotion.com/video/x9l010o
+        type: presse
+        publieLe: 2025-06-08
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: non_publiee
     candidat: batho
     chercheLe: 2026-12-24

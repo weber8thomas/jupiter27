@@ -12,7 +12,13 @@ export function normaliser(texte: string): string {
     .toLocaleLowerCase('fr');
 }
 
-const ENTITES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', laquo: '«', raquo: '»', rsquo: '’', lsquo: '‘', eacute: 'é', egrave: 'è', agrave: 'à', ccedil: 'ç', ecirc: 'ê' };
+const ENTITES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', thinsp: ' ', laquo: '«', raquo: '»', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', bdquo: '„', ndash: '–', mdash: '—', hellip: '…', euro: '€', deg: '°', oelig: 'œ', aelig: 'æ' };
+/** « &ocirc; » : une lettre, puis le nom de son accent. */
+const ACCENTS: Record<string, string> = { acute: '\u0301', grave: '\u0300', circ: '\u0302', uml: '\u0308', cedil: '\u0327', tilde: '\u0303' };
+function decoder(tout: string, nom: string): string {
+  const [, lettre, accent] = /^([a-z])(acute|grave|circ|uml|cedil|tilde)$/.exec(nom.toLowerCase()) ?? [];
+  return lettre && accent ? (lettre + ACCENTS[accent]).normalize('NFC') : (ENTITES[nom.toLowerCase()] ?? tout);
+}
 
 export function texteDeLaPage(html: string): string {
   return html
@@ -23,7 +29,7 @@ export function texteDeLaPage(html: string): string {
     .replace(/<[^>]+>/g, ' ')
     .replace(/&#x([\da-f]+);/gi, (_, n: string) => String.fromCodePoint(Number.parseInt(n, 16)))
     .replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Number(n)))
-    .replace(/&([a-z]+);/gi, (tout, nom: string) => ENTITES[nom.toLowerCase()] ?? tout);
+    .replace(/&([a-z]+);/gi, decoder);
 }
 
 /** Vrai si chaque morceau de la citation (séparés par « […] ») se trouve dans la page, dans l'ordre. */

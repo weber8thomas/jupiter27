@@ -162,26 +162,20 @@ cases:
   - etat: publiee
     candidat: lepen
     resume: Supprimer une exonération d'impôt sur les éoliennes et augmenter la taxe sur l'éolien en mer.
-    detail: Selon un site spécialisé, son parti propose aussi un moratoire sur l'éolien et le solaire (novembre 2026). Elle a cosigné en janvier 2026 un amendement qui réduit des trois quarts les crédits de l'éolien en mer.
-    citation: Supprimer l'exonération de taxe foncière sur l'éolien et augmenter la taxe éolienne en mer.
+    detail: Mesure du contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026), qui en attend 0,2 milliard d'euros. Selon un site spécialisé, son parti propose aussi un moratoire sur l'éolien et le solaire (novembre 2026). Elle a cosigné en janvier 2026 un amendement qui réduit des trois quarts les crédits de l'éolien en mer.
+    citation: Supprimer l'exonération de taxe foncière sur l'éolien et augmenter la taxe éolienne en mer
     groupe: Supprimer ou réduire les aides publiques
     sources:
-      - titre: Comparateur de programmes, présidentielle 2027
-        editeur: Fondation iFRAP
-        url: https://www.ifrap.org/comparateurs/presidentielle-2027
-        type: presse
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
+        type: candidat
         consulteLe: 2026-12-24
       - titre: Projet de loi de finances pour 2026, amendement n° 1822
         editeur: Assemblée nationale
         url: https://www.assemblee-nationale.fr/dyn/17/amendements/2247/AN/1822.pdf
         type: primaire
         publieLe: 2026-01-09
-        consulteLe: 2026-12-24
-      - titre: Contre-budget 2026 du groupe Rassemblement national
-        editeur: Rassemblement national
-        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
-        type: candidat
-        publieLe: 2025-10-23
         consulteLe: 2026-12-24
       - titre: David Lisnard dévoile sa vision de l'énergie, et l'éolien en mer en fait les frais
         editeur: Les Énergies Renouvelables
@@ -192,17 +186,23 @@ cases:
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
-    resume: Supprimer les aides publiques aux énergies renouvelables.
-    citation: Supprimer l'ensemble des soutiens publics aux énergies renouvelables.
+    resume: Supprimer les aides publiques aux éoliennes et aux autres énergies qui dépendent de la météo.
+    citation: dans une Europe déjà saturée d'éoliennes et de photovoltaïque […] Il faut cesser tout soutien public aux énergies intermittentes qui ne fonctionnent pas
     groupe: Supprimer ou réduire les aides publiques
     sources:
-      - titre: Comparateur de programmes, présidentielle 2027
-        editeur: Fondation iFRAP
-        url: https://www.ifrap.org/comparateurs/presidentielle-2027
-        type: presse
+      - titre: Message d'Éric Zemmour sur Telegram, 12 février 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7447
+        type: candidat
+        publieLe: 2026-02-12
+        consulteLe: 2026-12-24
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
         consulteLe: 2026-12-24
       - titre: "Budget 2027 : le plan de Sarah Knafo"
         editeur: Reconquête
@@ -210,7 +210,7 @@ cases:
         type: candidat
         consulteLe: 2026-12-24
     statut: relu
-    detail: La Fondation iFRAP lui attribue cette mesure. Elle figure dans le plan de budget publié par Sarah Knafo, vice-présidente de son parti, Reconquête.
+    detail: Message de février 2026. Son carnet de campagne de décembre 2026 cite aussi « les subventions aux éoliennes » parmi les économies.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

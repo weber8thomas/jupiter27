@@ -46,13 +46,22 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: glucksmann
-    chercheLe: 2026-12-24
+    resume: Faire entrer l'Ukraine dans l'Union européenne.
+    citation: Le fondateur de Place Publique est favorable à l'entrée de l'Ukraine dans l'Union européenne.
+    groupe: Accepter l'entrée de l'Ukraine
+    sources:
+      - titre: "Aide à l'Ukraine : que proposent les candidats à la présidentielle ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle
+        type: presse
+        publieLe: 2026-11-16
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: attal
     resume: Faire entrer l'Ukraine progressivement, pour protéger les intérêts français, notamment agricoles.
@@ -133,13 +142,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: dupontaignan
-    chercheLe: 2026-12-24
+    resume: Refuser l'entrée de l'Ukraine dans l'Union européenne et en faire un pays neutre.
+    detail: Il veut aussi que la France sorte de l'Union européenne.
+    citation: Nous n'avons pas besoin de l'Ukraine dans l'Union européenne. Faisons-en un pays neutre, défendons sa souveraineté.
+    groupe: Refuser
+    sources:
+      - titre: "Nicolas Dupont-Aignan : « La position du RN est incompréhensible »"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+        type: presse
+        publieLe: 2026-09-20
+        consulteLe: 2026-12-24
+      - titre: « L'adhésion de l'Ukraine à l'UE serait une faute historique majeure », JDNews
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/actualite/ladhesion-de-lukraine-a-lue-serait-une-faute-historique-majeure-%c2%b7-jdnews-10-06-26/
+        type: candidat
+        publieLe: 2026-06-10
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lepen
     resume: Refuser tout nouvel élargissement de l'Union.

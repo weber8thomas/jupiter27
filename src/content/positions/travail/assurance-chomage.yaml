@@ -101,13 +101,29 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Revoir les conditions et la durée d'indemnisation du chômage, pour inciter davantage au travail.
+    detail: Il veut aussi réduire les dépenses de l'assurance chômage.
+    citation: David Lisnard a également plaidé pour une réforme des conditions et des durées d'indemnisation du chômage, afin de renforcer les incitations au travail.
+    groupe: Réduire la durée ou durcir les conditions d'indemnisation
+    sources:
+      - titre: "Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l'attractivité de la France"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/
+        type: candidat
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
+      - titre: "David Lisnard sur CNEWS et Europe 1 : « Je ne suis pas candidat pour un poste. Je viens pour redresser le pays »"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/david-lisnard-sur-cnews-et-europe-1-je-ne-suis-pas-candidat-pour-un-poste-je-viens-pour-redresser-le-pays/
+        type: candidat
+        publieLe: 2026-10-28
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Arrêter l'indemnisation après le refus d'une troisième offre raisonnable et la limiter à six mois après une rupture conventionnelle.

@@ -186,16 +186,28 @@ cases:
       le: 2026-12-24
   - etat: publiee
     candidat: zemmour
-    resume: Supprimer la CSG, ce qui augmenterait selon lui de 10 % les revenus de tous les actifs.
-    citation: 10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG
+    resume: Supprimer la CSG pour tous les actifs, ce qui augmenterait selon lui leur revenu net de 10 %.
+    citation: Fin de la CSG pour tous les actifs […] +10 % de revenu net d’impôt pour tous les salariés, fonctionnaires, indépendants… sans coûter un centime de plus à l’employeur.
     groupe: Baisser les cotisations ou la CSG
     sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
+      - titre: Message d'Éric Zemmour sur Telegram, 13 décembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/8225
+        type: candidat
+        publieLe: 2026-12-13
+        consulteLe: 2026-12-24
       - titre: Nos priorités pour les Français
         editeur: Éric Zemmour 2027
         url: https://www.ericzemmour.fr/priorites
         type: candidat
         consulteLe: 2026-12-24
     statut: relu
+    detail: La mesure porte sur la CSG prélevée sur les revenus d'activité, pour les salariés, les fonctionnaires et les indépendants. Elle ne coûterait rien de plus à l'employeur, selon son carnet de campagne de décembre 2026.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

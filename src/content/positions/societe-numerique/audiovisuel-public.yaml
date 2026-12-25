@@ -103,13 +103,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: lisnard
-    chercheLe: 2026-12-24
+    resume: Privatiser France 2 et garder deux grandes chaînes publiques.
+    detail: Une chaîne serait dédiée à la proximité, l'autre à la culture et à l'international.
+    citation: "Je propose depuis longtemps que France 2 soit privatisée et que l'on conserve deux grandes chaînes publiques : une de proximité et une à vocation culturelle et internationale."
+    groupe: Réduire sa taille ou son budget
+    sources:
+      - titre: "David Lisnard sur franceinfo : « Le problème français est devenu un problème de suradministration et d'impuissance publique »"
+        editeur: Nouvelle Énergie
+        url: https://www.unenouvelleenergie.fr/david-lisnard-sur-franceinfo-le-probleme-francais-est-devenu-un-probleme-de-suradministration-et-dimpuissance-publique/
+        type: candidat
+        publieLe: 2026-05-07
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: retailleau
     resume: Faire des économies sur la culture et l'audiovisuel public.
@@ -127,36 +137,51 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: dupontaignan
-    chercheLe: 2026-12-24
+    resume: Diviser par deux le budget de l'audiovisuel public, avec deux chaînes de télévision et deux de radio.
+    detail: Le budget passerait de 4 à 2 milliards d'euros.
+    citation: Restructurer autour de 2 chaînes de TV et 2 chaînes radio. […] Division par 2 du budget de 4 milliards à 2 milliards.
+    groupe: Réduire sa taille ou son budget
+    sources:
+      - titre: "Projet : culture et patrimoine"
+        editeur: Debout la France
+        url: https://www.debout-la-france.fr/projet/culture-patrimoine/
+        type: candidat
+        publieLe: 2026-12-04
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lepen
-    resume: Avoir un audiovisuel public moins important qu'aujourd'hui.
-    detail: Le contre-budget de son groupe à l'Assemblée, présenté en octobre 2025, prévoyait de baisser la dotation de l'audiovisuel public.
-    citation: Marine Le Pen considère « qu'une grande démocratie n'a pas besoin d'avoir un service audiovisuel public qui soit aussi pléthorique que celui que nous avons ».
-    groupe: Réduire sa taille ou son budget
+    resume: Privatiser une grande partie de l'audiovisuel public.
+    detail: Position réaffirmée le 7 décembre 2026 devant la presse, selon l'AFP. Le contre-budget 2027 du groupe Rassemblement national à l'Assemblée nationale (octobre 2026) prévoit de baisser la dotation de l'audiovisuel public, puis de le privatiser, sauf Franceinfo, Arte et l'outre-mer notamment.
+    citation: Marine Le Pen a réaffirmé son souhait de privatiser une grande partie de l'audiovisuel public
+    groupe: En privatiser une grande partie
     sources:
+      - titre: Sur fond d'hostilité aux médias, Le Pen et Mélenchon revendiquent le droit à la critique
+        editeur: AFP, sur le site de La DH
+        url: https://www.dhnet.be/dernieres-depeches/2026/12/07/rapport-a-la-presse-liberte-dinformer-8-candidats-a-lelysee-sur-le-gril-3KRHLBCGP5DS5OGBSBMO4ML2N4/
+        type: presse
+        publieLe: 2026-12-07
+        consulteLe: 2026-12-24
+      - titre: Contre-budget 2027, travaux parlementaires, octobre 2026
+        editeur: Groupe Rassemblement national à l'Assemblée nationale
+        url: https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf
+        type: candidat
+        consulteLe: 2026-12-24
       - titre: "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer"
         editeur: Public Sénat
         url: https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer
         type: presse
         publieLe: 2026-12-07
         consulteLe: 2026-12-24
-      - titre: Contre-budget 2026 du groupe Rassemblement national
-        editeur: Rassemblement national
-        url: https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf
-        type: candidat
-        publieLe: 2025-10-23
-        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: zemmour
     resume: Privatiser tout l'audiovisuel public et supprimer l'Arcom, l'autorité qui contrôle les médias audiovisuels.

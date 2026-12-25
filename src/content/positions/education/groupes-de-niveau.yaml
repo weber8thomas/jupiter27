@@ -58,13 +58,21 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: philippe
-    chercheLe: 2026-12-24
+    resume: "Ne pas faire de groupes de niveau : garder le collège commun et laisser chaque établissement ajouter des heures ou faire travailler en petits groupes les élèves qui en ont besoin."
+    citation: "Pas des groupes de niveau : des réponses sur mesure. L'autonomie qu'Édouard Philippe souhaite donner aux établissements leur permettra d'ajouter des heures de français dans une classe, de maths dans une autre, et de faire travailler en petits groupes les élèves qui en ont besoin. […] Le collège commun doit rester : mêmes programmes, même socle pour tous."
+    groupe: Ne pas faire de groupes de niveau
+    sources:
+      - titre: "L'école : vos questions, les réponses d'Édouard Philippe"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/questions-reponses/ecoles
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: villepin
     statut: relu
@@ -140,10 +148,15 @@ cases:
       le: 2026-12-24
   - etat: publiee
     candidat: zemmour
-    resume: Mettre fin au collège unique et orienter des élèves vers l'enseignement professionnel dès la quatrième.
-    citation: Éric Zemmour propose, lui, de mettre fin au collège unique et d'orienter les élèves vers l'enseignement professionnel dès la quatrième.
-    groupe: Revoir ou supprimer le collège unique
+    resume: Mettre fin au collège unique et créer des classes de niveau dès la sixième.
+    citation: "Pas d’entrée en sixième sans savoir lire et écrire. Fin du collège unique, classes de niveau dès la sixième : chacun avance à son rythme."
+    groupe: Faire des groupes ou des classes de niveau
     sources:
+      - titre: Carnet militant, Noël 2026
+        editeur: Éric Zemmour (site de campagne)
+        url: https://www.ericzemmour.fr/noel
+        type: candidat
+        consulteLe: 2026-12-24
       - titre: "Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics"
         editeur: Public Sénat
         url: https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
@@ -151,6 +164,7 @@ cases:
         publieLe: 2026-11-12
         consulteLe: 2026-12-24
     statut: relu
+    detail: Il faudrait savoir lire et écrire pour entrer en sixième. Une voie professionnelle serait ouverte dès la quatrième.
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

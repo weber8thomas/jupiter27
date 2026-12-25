@@ -60,13 +60,21 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: philippe
-    chercheLe: 2026-12-24
+    resume: Défendre la liberté de choisir l'école privée et surveiller les établissements hors contrat.
+    citation: "Pas de guerre scolaire : l'école privée fonctionne et la liberté scolaire doit être défendue. Sur les établissements hors contrat, vigilance et exigence."
+    groupe: Défendre la liberté de choisir le privé
+    sources:
+      - titre: "L'école : vos questions, les réponses d'Édouard Philippe"
+        editeur: Site de campagne d'Édouard Philippe
+        url: https://www.edouardphilippe.fr/questions-reponses/ecoles
+        type: candidat
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: villepin
     resume: Donner des objectifs de mixité sociale au privé et faire varier son financement public selon les élèves accueillis.
@@ -136,10 +144,20 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Rompre les accords Lang-Cloupet, pour que l'école privée puisse se développer au-delà de 20 % des écoles.
+    detail: Le chiffre de 20 % est celui qu'il donne.
+    citation: Je propose de rompre les accords Lang-Cloupet. Ces accords empêchent l’école privée de se développer et la limitent à 20% des écoles présentes en France.
+    groupe: Laisser le privé ouvrir des classes
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 14 octobre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/7856
+        type: candidat
+        publieLe: 2026-10-14
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25

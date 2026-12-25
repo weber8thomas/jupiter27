@@ -20,13 +20,13 @@ echiquier:
       publieLe: 2026-08-23
       consulteLe: 2026-12-24
   seDit:
-    citation: J'insiste toujours, dans le Parti communiste français, sur « français ».
+    citation: Nous sommes communistes, communistes et fier de l'être.
     source:
-      titre: "« À l'EHPAD ! » : « Comment peut-on être communiste aujourd'hui ? », Fabien Roussel face aux questions des résidents"
-      editeur: Public Sénat
-      url: https://www.publicsenat.fr/actualites/politique/a-lehpad-comment-peut-on-etre-communiste-aujourdhui-fabien-roussel-face-aux-questions-des-residents
-      type: presse
-      publieLe: 2026-12-10
+      titre: Université d'été 2026 - Discours de Fabien Roussel
+      editeur: Parti communiste français
+      url: https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel
+      type: candidat
+      publieLe: 2026-08-26
       consulteLe: 2026-12-24
 parcours:
   - titre: Adhésion au Parti communiste français
@@ -434,7 +434,7 @@ portrait:
   licence: CC BY-SA 4.0
   urlPhoto: https://commons.wikimedia.org/wiki/File:Fabien_Roussel_2022_(cropped).jpg
   methode: script
+patrimoine: []
 relecture:
   par: agents IA
-  le: 2026-12-24
-patrimoine: []
+  le: 2026-12-25

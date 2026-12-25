@@ -95,13 +95,23 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: villepin
-    chercheLe: 2026-12-24
+    resume: Refaire de la politique agricole commune un outil de puissance et de protection, au service de la souveraineté alimentaire.
+    detail: Il critique les aides versées à l'hectare, qui ont selon lui poussé les fermes à s'agrandir.
+    citation: La politique agricole commune doit redevenir un instrument stratégique de puissance et de protection. […] La PAC, avec ses aides à l'hectare, a longtemps été une machine à agrandir les fermes, à pousser au rachat, à marginaliser les plus petites.
+    groupe: En faire un outil de souveraineté et de protection
+    sources:
+      - titre: Pour la souveraineté agricole et alimentaire
+        editeur: La France humaniste
+        url: https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html
+        type: candidat
+        publieLe: 2026-02-25
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - etat: publiee
     candidat: lisnard
     resume: Recentrer la PAC sur la production, la souveraineté alimentaire et les exportations.

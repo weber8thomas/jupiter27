@@ -134,10 +134,20 @@ cases:
     relecture:
       par: agents IA
       le: 2026-12-24
-  - etat: non_publiee
+  - etat: publiee
     candidat: zemmour
-    chercheLe: 2026-12-24
+    resume: Répondre à la hausse des prix alimentaires en supprimant la CSG sur les revenus d'activité et en baissant les taxes sur l'énergie.
+    detail: Il chiffre à 10 % la hausse de revenu des salariés, des artisans et des indépendants.
+    citation: "Serge Papin, le ministre du Pouvoir d'achat, annonce 4 % d'inflation alimentaire et la juge inévitable. Pour répondre à cette crise, je propose : […] En supprimant la CSG d'activité, j'augmenterai de 10 % les revenus de chacun : salariés, artisans et indépendants. […] De baisser d'un tiers l'accise sur les carburants et de supprimer celle sur l'électricité."
+    groupe: Augmenter les revenus par des baisses d'impôts
+    sources:
+      - titre: Message d'Éric Zemmour sur Telegram, 29 novembre 2026
+        editeur: Éric Zemmour (chaîne Telegram)
+        url: https://t.me/s/EricZemmourOfficiel/8158
+        type: candidat
+        publieLe: 2026-11-29
+        consulteLe: 2026-12-24
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
