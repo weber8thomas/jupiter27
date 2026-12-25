@@ -263,6 +263,36 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Traité européen sur la stabilité, la coordination et la gouvernance (ratification, première lecture)
+    date: 2012-10-09
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/30
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi créant les emplois d'avenir (texte de la commission mixte paritaire)
+    date: 2012-10-09
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/31
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi relatif à la sécurisation de l'emploi (première lecture)
+    date: 2013-04-09
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: abstention
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/481
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi ouvrant le mariage aux couples de personnes de même sexe (deuxième lecture)
     date: 2013-04-23
     chambre: assemblee
@@ -273,6 +303,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Projet de loi organique interdisant le cumul de fonctions exécutives locales avec le mandat de député ou de sénateur (première lecture)
+    date: 2013-07-09
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/559
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi relatif à la transparence de la vie publique
     date: 2013-09-17
     chambre: assemblee
@@ -293,6 +333,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture)
+    date: 2013-12-04
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/738
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi relatif à la transition énergétique pour la croissance verte (première lecture)
     date: 2014-10-14
     chambre: assemblee
@@ -303,6 +353,26 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Motion de censure après le recours au 49-3 sur le projet de loi Macron pour la croissance et l'activité
+    date: 2015-02-19
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1044
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Proposition de loi créant de nouveaux droits pour les malades et les personnes en fin de vie (première lecture)
+    date: 2015-03-17
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1070
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi relatif au renseignement (première lecture)
     date: 2015-05-05
     chambre: assemblee
@@ -313,6 +383,26 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Déclaration du Gouvernement sur l'accord européen relatif à la Grèce (article 50-1 de la Constitution)
+    date: 2015-07-15
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: partage
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1155
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi prorogeant l'état d'urgence et renforçant ses dispositions (première lecture)
+    date: 2015-11-19
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1191
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi constitutionnelle de protection de la Nation (première lecture)
     date: 2016-02-10
     chambre: assemblee
@@ -323,11 +413,94 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
-changements: []
+changements:
+  - sujet: "Camp politique : des clubs rocardiens du PS à l'UMP"
+    avant:
+      annee: 1992
+      position: Pendant ses études à Sciences Po, dont il sort diplômé en 1992, il milite deux ans au Parti socialiste et dans les clubs rocardiens.
+      source:
+        titre: "Édouard Philippe : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-dedouard-philippe
+        type: presse
+        publieLe: 2026-09-22
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2002
+      position: Il rejoint Alain Juppé, participe à la fondation de l'UMP, qui réunit la droite et une partie du centre, et en devient le directeur général des services jusqu'en 2004.
+      source:
+        titre: Edouard Philippe, l’incarnation de la droite Macron-compatible
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/edouard-philippe-l-incarnation-de-la-droite-macron-compatible-60630
+        type: presse
+        publieLe: 2017-05-15
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - sujet: PMA pour les couples de femmes
+    avant:
+      annee: 2013
+      position: Député, il s'oppose « résolument » à la PMA pour les couples de femmes, dans une tribune cosignée avec Nathalie Kosciusko-Morizet.
+      source:
+        titre: VIDEO. Ecologie, PMA... Ces sujets sur lesquels Edouard Philippe dit avoir "évolué"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/mariage/mariage-et-homoparentalite/video-ecologie-pma-ces-sujets-sur-lesquels-edouard-philippe-dit-avoir-evolue_2394038.html
+        type: presse
+        publieLe: 2017-09-28
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2017
+      position: Premier ministre, il y est favorable. Sur France 2, le 28 septembre 2017, il dit avoir changé d'avis.
+      source:
+        titre: VIDEO. Ecologie, PMA... Ces sujets sur lesquels Edouard Philippe dit avoir "évolué"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/mariage/mariage-et-homoparentalite/video-ecologie-pma-ces-sujets-sur-lesquels-edouard-philippe-dit-avoir-evolue_2394038.html
+        type: presse
+        publieLe: 2017-09-28
+        consulteLe: 2026-12-25
+    explication: "Il déclare : « Comme toute la société française, il m'arrive d'évoluer sur ces questions, à mon rythme là encore »."
+    sourceExplication:
+      titre: VIDEO. Ecologie, PMA... Ces sujets sur lesquels Edouard Philippe dit avoir "évolué"
+      editeur: franceinfo
+      url: https://www.franceinfo.fr/societe/mariage/mariage-et-homoparentalite/video-ecologie-pma-ces-sujets-sur-lesquels-edouard-philippe-dit-avoir-evolue_2394038.html
+      type: presse
+      publieLe: 2017-09-28
+      consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - sujet: "Retraites : régime unique ou plusieurs régimes"
+    avant:
+      annee: 2019
+      position: "Premier ministre, il présente un système universel de retraites par points : « Le temps du système universel est venu. Celui des régimes spéciaux s'achève. »"
+      source:
+        titre: "\"Ligne rouge\", \"Le compte n'y est pas\", \"C'est se moquer du monde\"... Les réactions des syndicats aux annonces d'Edouard Philippe sur les retraites"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/ligne-rouge-le-compte-n-y-est-pas-c-est-se-moquer-du-monde-les-reactions-des-syndicats-aux-annonces-d-edouard-philippe-sur-les-retraites_3740055.html
+        type: presse
+        publieLe: 2019-12-11
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2021
+      position: "Dans un entretien à Challenges, il évoque la possibilité de ne pas fusionner les 42 régimes en un seul, mais d'en conserver trois : salariés du privé, fonctionnaires et indépendants."
+      source:
+        titre: "Retraite : Edouard Philippe souhaite repousser l’âge de départ jusqu’à 67 ans"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2021-09-30/retraite-edouard-philippe-souhaite-repousser-lage-de-depart-jusqua-67-ans-1132352
+        type: presse
+        publieLe: 2021-09-30
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
 affaires:
   - titre: Cité numérique du Havre
     statutJuridique: temoin_assiste
-    resume: Il est témoin assisté et n'est pas mis en examen. Une information judiciaire est ouverte à Paris depuis mai 2026, après la plainte d'une ancienne directrice générale adjointe de la communauté urbaine du Havre. Elle porte notamment sur l'animation de la Cité numérique, confiée en juillet 2020 à une association. Les infractions examinées sont le détournement de fonds publics, le favoritisme, la prise illégale d'intérêts, la concussion et le harcèlement moral. Deux juges d'instruction l'ont entendu le 29 octobre 2026. Son statut peut changer si des éléments nouveaux apparaissent. Son avocat parle d'une « décision favorable qui confirme qu'il n'y a rien à lui reprocher dans cette affaire ». Devant les juges, il a défendu des « pratiques explicables », loin de toute infraction.
+    resume: "Il est témoin assisté et n'est pas mis en examen. Il conteste les faits. Une information judiciaire est ouverte à Paris depuis mai 2026, après la plainte d'une ancienne directrice générale adjointe de la communauté urbaine du Havre, qu'il préside. Elle porte notamment sur l'animation de la Cité numérique, confiée en juillet 2020 à une association par une convention qu'il a signée. Infractions examinées : détournement de fonds publics, favoritisme, prise illégale d'intérêts, concussion et harcèlement moral. Deux juges d'instruction l'ont entendu le 29 octobre 2026. Son avocat parle d'une « décision favorable ». Une autre enquête, au Havre, porte sur des frais payés par la communauté urbaine, après une nouvelle plainte de la même personne. Il dénonce une « vendetta judiciaire »."
     sources:
       - titre: Communiqué de presse du procureur de la République financier du 19 mai 2026
         editeur: Tribunal judiciaire de Paris, parquet national financier
@@ -353,11 +526,23 @@ affaires:
         type: presse
         publieLe: 2026-12-07
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+      - titre: Une enquête ouverte après un signalement pour détournement de fonds publics à l'agglomération du Havre, présidée par Édouard Philippe
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/edouard-philippe/une-enquete-ouverte-apres-un-signalement-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe_8297676.html
+        type: presse
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-25
+      - titre: Enquête ouverte pour détournement de fonds publics à l'agglomération du Havre présidée par Édouard Philippe
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/enquete-ouverte-pour-detournement-de-fonds-publics-a-lagglomeration-du-havre-presidee-par-edouard-philippe-2
+        type: presse
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-25
+    controleLe: 2026-12-25
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - titre: Gestion de l'épidémie de Covid-19
     statutJuridique: non_lieu
     resume: La Cour de justice de la République a rendu un non-lieu le 7 juillet 2025 en faveur d'Édouard Philippe, d'Agnès Buzyn et d'Olivier Véran. L'information judiciaire était ouverte depuis juillet 2020, après des plaintes de médecins, de syndicats et de particuliers. Elle portait sur l'abstention volontaire de combattre un sinistre et la mise en danger de la vie d'autrui. Il avait le statut de témoin assisté. Le procureur général près la Cour de cassation avait requis ce non-lieu en mai 2025. Il relevait que le gouvernement avait pris « de nombreuses initiatives » contre l'épidémie.
@@ -631,3 +816,359 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
+decisions:
+  - titre: Abandon du projet d'aéroport de Notre-Dame-des-Landes
+    date: 17 janvier 2018
+    fonction: Premier ministre
+    detail: Il annonce l'abandon du projet et l'évacuation de la zone à défendre. Il dit que son « premier réflexe » aurait été d'autoriser le projet, puis avoir changé d'avis après examen de sa complexité technique et de ses effets écologiques. Il juge qu'un tel projet « ne peut se faire dans un contexte d'opposition exacerbé entre deux parties presque égales de la population ».
+    sources:
+      - titre: "Notre-Dame-des-Landes : « Le projet est abandonné »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/notre-dame-des-landes-le-projet-est-abandonne-81503
+        type: presse
+        publieLe: 2018-01-17
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: "Réforme de la SNCF : fin des embauches au statut de cheminot"
+    date: 26 février 2018
+    fonction: Premier ministre
+    detail: Il annonce la fin à venir des recrutements au statut de cheminot et une réforme par ordonnances. Il précise que les petites lignes ne seront pas supprimées et que le réseau sera ouvert à la concurrence.
+    sources:
+      - titre: "SNCF : fin du statut de cheminot et réforme par ordonnances"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/societe/sncf-fin-du-statut-de-cheminot-et-reforme-par-ordonnances-83151
+        type: presse
+        publieLe: 2018-02-26
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Vitesse limitée à 80 km/h sur les routes secondaires
+    date: 15 juin 2018
+    fonction: Premier ministre
+    detail: Il signe le décret qui abaisse de 90 à 80 km/h la vitesse sur les routes à double sens sans séparateur central, à partir du 1er juillet 2018.
+    resultat: "En janvier 2019, Édouard Philippe présente un premier bilan : 116 vies épargnées depuis juillet 2018."
+    sources:
+      - titre: Edouard Philippe a signé le décret officialisant la limitation à 80 km/h
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/securite-routiere/limitation-de-la-vitesse-a-80-km-h/edouard-philippe-a-signe-le-decret-officialisant-la-limitation-a-80km-h_2803505.html
+        type: presse
+        publieLe: 2018-06-15
+        consulteLe: 2026-12-25
+      - titre: "80km/h : Édouard Philippe se félicite des « 116 vies épargnées depuis juillet »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/80kmh-edouard-philippe-se-felicite-des-116-vies-epargnees-depuis-juillet-137334
+        type: presse
+        publieLe: 2019-01-28
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Suspension de la hausse des taxes sur les carburants
+    date: 4 décembre 2018
+    fonction: Premier ministre
+    detail: Pendant le mouvement des « gilets jaunes », il suspend trois mesures fiscales prévues au 1er janvier 2019, dont la hausse des taxes sur les carburants. Il suspend aussi de nouvelles règles du contrôle technique et la hausse des tarifs du gaz et de l'électricité.
+    sources:
+      - titre: "Gilets jaunes : les annonces d'Édouard Philippe pour revenir au « dialogue »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/gilets-jaunes-les-annonces-d-edouard-philippe-pour-revenir-au-dialogue-136098
+        type: presse
+        publieLe: 2018-12-04
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Recours à l'article 49-3 sur la réforme des retraites
+    date: 29 février 2020
+    fonction: Premier ministre
+    detail: Il engage la responsabilité du Gouvernement pour faire adopter sans vote, en première lecture, le projet de système universel de retraites. Il dit vouloir « mettre fin à cet épisode de non-débat » et « permettre à la suite du processus législatif de s'engager ».
+    resultat: Le 3 mars 2020, les deux motions de censure sont rejetées et le texte est adopté en première lecture.
+    sources:
+      - titre: "Réforme des retraites: Philippe engage la responsabilité du gouvernement par le 49-3"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/reforme-des-retraites-philippe-engage-la-responsabilite-du-gouvernement-par-le-49
+        type: presse
+        publieLe: 2020-02-29
+        consulteLe: 2026-12-25
+      - titre: "Retraites: les motions de censure rejetées, le projet de réforme adopté par l'Assemblée"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/retraites-les-motions-de-censure-rejetees-le-projet-de-reforme-adopte-par-l
+        type: presse
+        publieLe: 2020-03-04
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+conflits:
+  - titre: Rupture avec Les Républicains
+    date: Mai - octobre 2017
+    avec: La direction des Républicains
+    resume: Député LR, Édouard Philippe devient Premier ministre d'Emmanuel Macron en mai 2017. Le 31 octobre, le bureau politique de LR exclut quatre élus ralliés. Il avait déjà pris acte du départ d'Édouard Philippe, sans voter son exclusion. LR leur reproche notamment « leur ralliement individuel à la majorité présidentielle ». Le Premier ministre n'avait pas souhaité s'exprimer devant la commission du parti. Son proche Gilles Boyer répond qu'aux yeux de LR « il est inexcusable de tendre la main à Emmanuel Macron, mais pas à Marion Maréchal Le Pen ».
+    sources:
+      - titre: Les Républicains excluent quatre de leurs membres pro-Macron et "actent le départ" du Premier ministre, Edouard Philippe
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gouvernement-d-edouard-philippe/les-republicains-excluent-quatre-de-leurs-membres-pro-macron-et-actent-le-depart-du-premier-ministre-edouard-philippe_2446106.html
+        type: presse
+        publieLe: 2017-10-31
+        consulteLe: 2026-12-25
+      - titre: LR excluent quatre pro-Macron, "prennent acte" du départ d'Edouard Philippe
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/lr-excluent-quatre-pro-macron-prennent-acte-du-depart-d-edouard-philippe-79376
+        type: presse
+        publieLe: 2017-10-31
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: "Réforme des retraites : désaccord avec la CFDT sur l'âge d'équilibre"
+    date: Décembre 2019
+    avec: Laurent Berger, secrétaire général de la CFDT
+    resume: "Le 11 décembre 2019, le Premier ministre présente un système universel par points, avec un âge d'équilibre fixé à 64 ans en 2027. Il estime que la solution est « de travailler un peu plus longtemps ». Laurent Berger répond que « la ligne rouge est franchie » : la CFDT refusait de mêler la réforme du système et un allongement du travail. Elle rejoint alors la mobilisation. Édouard Philippe assure que « sa porte était ouverte » et « sa main tendue »."
+    sources:
+      - titre: "\"Ligne rouge\", \"Le compte n'y est pas\", \"C'est se moquer du monde\"... Les réactions des syndicats aux annonces d'Edouard Philippe sur les retraites"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/ligne-rouge-le-compte-n-y-est-pas-c-est-se-moquer-du-monde-les-reactions-des-syndicats-aux-annonces-d-edouard-philippe-sur-les-retraites_3740055.html
+        type: presse
+        publieLe: 2019-12-11
+        consulteLe: 2026-12-25
+      - titre: "Réforme des retraites: la CFDT bascule dans la mobilisation"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/reforme-des-retraites-la-cfdt-bascule-dans-la-mobilisation-148330
+        type: presse
+        publieLe: 2019-12-11
+        consulteLe: 2026-12-25
+      - titre: "Philippe: Le temps est venu d'\"un système universel de retraites\""
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/philippe-le-temps-est-venu-d-un-systeme-universel-de-retraites-148309
+        type: presse
+        publieLe: 2019-12-11
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: "Investitures aux législatives : tensions avec le camp d'Emmanuel Macron"
+    date: Avril - mai 2022
+    avec: La République en marche, le MoDem et l'Élysée
+    resume: Après la réélection d'Emmanuel Macron, Horizons dit ne pas avoir été invité aux réunions sur les candidats de la majorité. Selon franceinfo, Édouard Philippe avait longtemps visé 140 circonscriptions, une ambition jugée démesurée par les partenaires, et des représentants du MoDem s'estimaient lésés. Le 3 mai, il parle de « clapotis » à propos des petites phrases à son sujet.
+    suite: Le 5 mai 2022, La République en marche, le MoDem et Horizons annoncent une bannière commune, « Ensemble ».
+    sources:
+      - titre: "Investitures aux législatives : Horizons s’étonne de ne pas être convié aux discussions avec LREM"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/investitures-aux-legislatives-horizons-s-etonne-de-ne-pas-etre-convie-aux
+        type: presse
+        publieLe: 2022-04-27
+        consulteLe: 2026-12-25
+      - titre: "Législatives 2022 : comment les ambitions d'Edouard Philippe ont semé la zizanie au sein de la majorité"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/legislatives-2022-pourquoi-les-ambitions-d-edouard-philippe-sement-la-zizanie-au-sein-de-la-majorite_5117041.html
+        type: presse
+        publieLe: 2022-05-05
+        consulteLe: 2026-12-25
+      - titre: "Législatives : la majorité présidentielle s'affiche unie et présente une première liste de candidats"
+        editeur: LCP
+        url: https://lcp.fr/actualites/legislatives-la-majorite-presidentielle-s-affiche-unie-et-presente-une-premiere-liste-de
+        type: presse
+        publieLe: 2022-05-05
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: "Dissolution de 2024 : il met en cause Emmanuel Macron"
+    date: Juin 2024
+    avec: Emmanuel Macron
+    resume: "Le 9 juin 2024, Emmanuel Macron dissout l'Assemblée nationale. Il dit vouloir redonner aux Français « le choix de notre avenir parlementaire par le vote » et cite le score du RN. Le 20 juin, sur TF1, son ancien Premier ministre déclare : « C'est le président de la République qui a tué la majorité présidentielle. » Il veut construire une nouvelle majorité parlementaire « sur des bases plus larges »."
+    sources:
+      - titre: 'Législatives 2024 : Emmanuel Macron "a décidé de tuer la majorité présidentielle", fustige Edouard Philippe'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/legislatives-2024-emmanuel-macron-a-decide-de-tuer-la-majorite-presidentielle-fustige-edouard-philippe_6616212.html
+        type: presse
+        publieLe: 2024-06-20
+        consulteLe: 2026-12-25
+      - titre: RECIT FRANCEINFO. De l'annonce surprise de la dissolution à la stratégie du "ni-ni" pour les législatives, comment Emmanuel Macron a "tout fait exploser", jusque dans son camp
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/recit-franceinfo-de-l-annonce-surprise-de-la-dissolution-a-la-strategie-du-ni-ni-pour-les-legislatives-comment-emmanuel-macron-a-tout-fait-exploser-jusque-dans-son-camp_6627357.html
+        type: presse
+        publieLe: 2024-06-28
+        consulteLe: 2026-12-25
+      - titre: "Edouard Philippe candidat à la présidentielle : « Il a rompu très officiellement avec Emmanuel Macron »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/edouard-philippe-candidat-a-la-presidentielle-il-a-rompu-tres-officiellement-avec-emmanuel-macron
+        type: presse
+        publieLe: 2024-09-04
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Appel à une présidentielle anticipée
+    date: 7 octobre 2025
+    avec: Emmanuel Macron et ses soutiens
+    resume: "Sur RTL, après la démission du gouvernement Lecornu, Édouard Philippe appelle Emmanuel Macron à organiser « une présidentielle anticipée » après l'adoption d'un budget. Pour sa députée Anne Le Hénanff, il s'agit de « créer un électrochoc » au service de la stabilité. Gabriel Attal refuse de rejoindre ceux qui réclament la démission du président. Le sénateur François Patriat, soutien d'Emmanuel Macron, juge ces propos « dangereux » : la fonction présidentielle serait « à la merci de tous les mouvements populaires »."
+    suite: En décembre 2026, il juge que le second quinquennat d'Emmanuel Macron sera « le plus raté de la cinquième République ».
+    sources:
+      - titre: "Présidentielle anticipée, dissolution, cohabitation, accord politique... : Qui veut quoi ?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-anticipee-dissolution-cohabitation-accord-politique-qui-veut-quoi-406868
+        type: presse
+        publieLe: 2025-10-07
+        consulteLe: 2026-12-25
+      - titre: Les propos d'Edouard Philippe appelant à une présidentielle anticipée sont « dangereux », dénonce François Patriat
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/les-propos-dedouard-philippe-appelant-a-une-presidentielle-anticipee-sont-dangereux-denonce-francois-patriat
+        type: presse
+        publieLe: 2025-10-14
+        consulteLe: 2026-12-25
+      - titre: '"Le plus raté de la Ve République": le jugement sévère d’Edouard Philippe sur le second quinquennat d’Emmanuel Macron'
+        editeur: LCP
+        url: https://lcp.fr/actualites/le-plus-rate-de-la-ve-republique-le-jugement-severe-d-edouard-philippe-sur-le-second
+        type: presse
+        publieLe: 2026-12-03
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Refus d'une primaire de la droite et du centre
+    date: Automne 2026
+    avec: Gabriel Attal, Bruno Retailleau et David Lisnard
+    resume: Ses concurrents demandent une primaire ; Édouard Philippe la refuse. Pour Maël de Calan, de son équipe de campagne, elle « appuierait sur nos divisions au lieu de nous aider à nous rassembler demain avec nos partenaires ». Le 30 novembre, un dîner réuni par Gérard Larcher échoue. Gabriel Attal, David Lisnard et Bruno Retailleau y redisent leur accord pour une primaire. Édouard Philippe se dit favorable à des débats entre les quatre candidats ; David Lisnard les refuse s'ils ne sont pas suivis d'un vote de départage. Un porte-parole de Bruno Retailleau dénonce la « logique kamikaze » d'Édouard Philippe, dont le refus mènerait selon lui à un second tour entre LFI et le RN.
+    sources:
+      - titre: "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la
+        type: presse
+        publieLe: 2026-12-01
+        consulteLe: 2026-12-25
+      - titre: '"Ce serait du suicide" : la primaire proposée par Gabriel Attal en vue de la présidentielle ne convainc ni Edouard Philippe, ni Bruno Retailleau'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/ce-serait-du-suicide-la-primaire-proposee-par-gabriel-attal-en-vue-de-la-presidentielle-ne-convainc-ni-edouard-philippe-ni-bruno-retailleau_8258924.html
+        type: presse
+        publieLe: 2026-10-29
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Déclaration de patrimoine de 2014 et mention « aucune idée »
+    date: 2014, révélé en mai 2017
+    faits: Dans sa déclaration de 2014 à la Haute Autorité pour la transparence de la vie publique (HATVP), le député et maire du Havre répond « aucune idée » sur la valeur de plusieurs de ses biens. Mediapart le révèle en mai 2017, au moment de sa nomination à Matignon.
+    critiques: Selon franceinfo, la HATVP lui avait infligé un blâme pour une déclaration incomplète. Public Sénat écrit alors qu'il « n'est pas un exemple en matière de transparence ».
+    reponse: Il a répondu à Mediapart que c'était l'expression d'une « mauvaise humeur ». Selon Public Sénat, il se serait ensuite mis en conformité.
+    sources:
+      - titre: L’annonce du gouvernement reportée demain pour cause de vérifications de la Haute autorité
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/l-annonce-du-gouvernement-reportee-demain-pour-cause-de-verifications-de-la-haute
+        type: presse
+        publieLe: 2017-05-16
+        consulteLe: 2026-12-25
+      - titre: Qui a le patrimoine le plus modeste ? Qui est millionnaire ? Ce qu'il faut retenir des déclarations des ministres
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gouvernement-d-edouard-philippe/le-patrimoine-des-ministres-publie-par-la-haute-autorite-pour-la-moralisation_2517807.html
+        type: presse
+        publieLe: 2017-12-16
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Vol Tokyo-Paris à 350 000 euros
+    date: Décembre 2017
+    faits: "Au retour de Nouvelle-Calédonie, dans la nuit du 5 au 6 décembre 2017, Matignon loue à Tokyo un avion privé pour le Premier ministre et une partie de la délégation, au lieu de poursuivre dans l'avion militaire. Coût : 350 000 euros."
+    critiques: Le député FN Louis Aliot juge que cela « pose problème à l'heure où l'on demande des sacrifices aux Français ». Le député LR Damien Abad y voit « le symbole de la déconnexion du pouvoir avec les Français ».
+    reponse: "Sur RTL, le 20 décembre : « J'assume complètement cette décision, je l'assume tellement que je veux l'expliquer. » Il invoque l'absence de vol commercial et la nécessité de rentrer avant le départ du président pour l'Algérie, et dit comprendre « la surprise et les interrogations des Français »."
+    sources:
+      - titre: Philippe "assume" le coût de son Tokyo-Paris malgré la polémique
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/philippe-assume-le-cout-de-son-tokyo-paris-malgre-la-polemique-81014
+        type: presse
+        publieLe: 2017-12-20
+        consulteLe: 2026-12-25
+      - titre: 'Matignon affrète un vol Tokyo-Paris à 350 000 euros : le Premier ministre "assume"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gouvernement-d-edouard-philippe/vol-tokyo-paris-a-350-000-euros-c-est-complique-de-deplacer-le-premier-ministre-et-c-est-cher-se-defend-edouard-philippe_2523615.html
+        type: presse
+        publieLe: 2017-12-20
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Limitation à 80 km/h sur les routes secondaires
+    date: "2018"
+    faits: En janvier 2018, le gouvernement d'Édouard Philippe décide d'abaisser de 90 à 80 km/h la vitesse maximale sur les routes à double sens sans séparateur central, à partir du 1er juillet. L'objectif annoncé est de réduire le nombre de morts sur les routes.
+    critiques: Des sénateurs de droite et du centre dénoncent « la posture de la démagogie ». Le député LR Philippe Gosselin critique son « entêtement ». Le député FN Sébastien Chenu juge la mesure « mal pensée, mal instruite, mal communiquée ».
+    reponse: "En janvier 2018 : « Si pour sauver des vies il faut être impopulaire, j'accepte de l'être. » En juin 2026, il dit ne pas croire s'être trompé « sur l'objectif », mais ajoute : « si je devais le refaire, je le referais autrement », en associant davantage les départements."
+    sources:
+      - titre: "Routes secondaires à 80 km/h : Edouard Philippe défend la mesure, au risque d'être \"impopulaire\""
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/securite-routiere/routes-secondaires-a-80-km-h-edouard-philippe-defend-la-mesure-au-risque-d-etre-impopulaire_2549477.html
+        type: presse
+        publieLe: 2018-01-07
+        consulteLe: 2026-12-25
+      - titre: Après le "joker" de Collomb sur les 80 km/h, Edouard Philippe inébranlable
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/apres-le-joker-de-collomb-sur-les-80-kmh-edouard-philippe-inebranlable-86033
+        type: presse
+        publieLe: 2018-05-18
+        consulteLe: 2026-12-25
+      - titre: "Limitation de vitesse à 80km/h : « une lourde erreur » selon les sénateurs"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/limitation-de-vitesse-a-80kmh-une-lourde-erreur-selon-les-senateurs-81270
+        type: presse
+        publieLe: 2018-01-08
+        consulteLe: 2026-12-25
+      - titre: "\"Si je devais le refaire, je le referais autrement\": le mea culpa d'Édouard Philippe sur les 80 km/h"
+        editeur: LCP
+        url: https://lcp.fr/actualites/si-je-devais-le-refaire-je-le-referais-autrement-le-mea-culpa-d-edouard-philippe-sur-les
+        type: presse
+        publieLe: 2026-06-26
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur les pillages du 17 octobre et l'immigration
+    date: Octobre - novembre 2026
+    faits: Dans Le Point, fin octobre 2026, il juge « patente » la « surreprésentation » de « jeunes issus de l'immigration » dans les pillages du 17 octobre. Le 1er novembre, sur TF1, il parle de « jeunes Français, sans doute, que je considère comme des Français, issus de l'immigration ».
+    critiques: Jean-Luc Mélenchon dénonce des « calomnies racistes ». Olivier Faure estime qu'il « dérive dans les eaux noires des préjugés racistes ». Dominique de Villepin déplore un « basculement politique ». Sandrine Rousseau juge ces propos « absolument inadmissibles ».
+    reponse: "Il maintient ses propos. Le 4 novembre : « Oui, il y a un problème d'intégration dans notre pays. Et on n'aurait pas le droit de le dire ? » Il propose un débat à Jean-Luc Mélenchon. La porte-parole du gouvernement, Maud Bregeon, qui le soutient, juge qu'il a « dit tout haut ce que beaucoup de Français pensent tout bas »."
+    sources:
+      - titre: Le camp d'Edouard Philippe critiqué par la gauche pour ses propos sur l'immigration
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/le-camp-d-edouard-philippe-critique-par-la-gauche-pour-ses-propos-sur-l-immigration_8264831.html
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-25
+      - titre: "\"Oui, il y a un problème d'intégration en France\", estime Edouard Philippe, qui propose à Jean-Luc Mélenchon un débat sur l'immigration"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/oui-il-y-a-un-probleme-d-integration-en-france-edouard-philippe-propose-a-jean-luc-melenchon-un-debat-sur-l-immigration_8267711.html
+        type: presse
+        publieLe: 2026-11-04
+        consulteLe: 2026-12-25
+      - titre: "Jean-Luc Mélenchon TF1 : il critique Édouard Philippe"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/melenchon-accuse-tf1-davoir-laisse-philippe-derouler-un-discours-degoutant-sur-limmigration
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-25
+      - titre: Rousseau :"Le sujet n'est pas l'immigration dans le 17 octobre"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/sud-radio/sandrine-rousseau-le-sujet-nest-pas-limmigration-dans-le-17-octobre
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

@@ -42,7 +42,7 @@ Un fichier YAML par élément, dans `src/content/` :
 
 | Dossier | Contenu |
 |---|---|
-| `candidats/<id>.yaml` | identité, échiquier, parcours, votes, affaires, résultats… |
+| `candidats/<id>.yaml` | identité, échiquier, parcours, décisions, votes, conflits, polémiques, affaires, résultats… |
 | `themes/<id>.yaml` | un thème et ses 6 questions |
 | `positions/<theme>/<point>.yaml` | la réponse de chaque candidat à une question |
 | `interviews/<id>.yaml` | média, date, lien, vidéo, extraits annotés |
@@ -55,6 +55,7 @@ Les règles sont dans `src/lib/schemas.ts`. Les principales :
 - chaque affirmation a une source datée ;
 - une vérification a deux sources indépendantes, dont une primaire ;
 - une affaire judiciaire a un statut juridique exact, et une source officielle ou deux médias ;
+- un conflit ou une polémique a deux éditeurs différents, et une polémique donne la réponse de la personne ;
 - un texte n'est publié que s'il est marqué `relu`, avec une signature et une date. `pnpm contenu` refuse tout le reste dans `src/content/`.
 
 `pnpm contenu` contrôle tout sans construire le site. `pnpm citations` vérifie que les citations à relire se trouvent mot pour mot dans la page d'origine (il faut `pdftotext` pour les programmes en PDF).
@@ -70,7 +71,7 @@ Des agents IA écrivent les textes, d'autres les contrôlent. Aucune personne ne
 Les règles, dans `src/lib/relecture.ts` :
 
 - une seule objection écarte un texte ;
-- une affaire judiciaire demande l'accord de deux agents ;
+- une affaire judiciaire ou une polémique demande l'accord de deux agents ;
 - un avis vaut pour un texte exact : s'il change d'un mot, il faut le contrôler de nouveau ;
 - une réponse attend que sa question et la fiche de la personne soient acceptées ;
 - une fiche dont un élément est écarté dit que la rubrique est incomplète.

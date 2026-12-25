@@ -13,7 +13,7 @@ import { stringify } from 'yaml';
 import { jourAParis } from '../src/lib/calendrier';
 import { controler, type Fichier, lireDossier } from '../src/lib/lire-dossier';
 import { lireSuivis } from '../src/lib/suivis';
-import { appliquer, decouper, lireAvis, nonRelus } from '../src/lib/relecture';
+import { accordsRequis, appliquer, decouper, lireAvis, nonRelus } from '../src/lib/relecture';
 
 const [brouillons, dossierAvis, sortie = 'src/content'] = process.argv.slice(2).filter((a) => a !== '--retirer');
 if (!brouillons || !dossierAvis) throw new Error('usage : pnpm valider <brouillons> <avis> [sortie] [--retirer]');
@@ -44,7 +44,7 @@ console.log(`${unites.length} texte(s) : ${gardes.size} gardé(s), ${unites.leng
 for (const u of unites) {
   if (gardes.has(u.cle)) continue;
   const d = decisions.get(u.cle);
-  const motif = d?.objection ? `${d.objection.choix}, ${d.objection.note}` : !d ? 'aucun avis' : u.liste === 'affaires' && d.accords < 2 ? 'un seul accord, il en faut deux' : undefined;
+  const motif = d?.objection ? `${d.objection.choix}, ${d.objection.note}` : !d ? 'aucun avis' : d.accords < accordsRequis(u.liste) ? 'un seul accord, il en faut deux' : undefined;
   // Sans motif propre, le texte attend une fiche ou un thème, nommé plus bas.
   if (motif) console.log(`  ${nommer(u)} ${u.cle} : ${motif}`);
 }

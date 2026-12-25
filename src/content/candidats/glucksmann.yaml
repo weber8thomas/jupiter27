@@ -234,6 +234,39 @@ votes:
       par: agents IA
       le: 2026-12-24
 changements:
+  - sujet: Le libéralisme
+    avant:
+      annee: 2006
+      position: "En septembre 2006, Alternative libérale, un petit parti, l'annonce comme candidat aux législatives de 2007. Il se dit « intéressé par ce mouvement et par cette candidature », puis se retire. En 2019, il récuse : « Je n’ai jamais eu ma carte, ni été candidat, ni rien. »"
+      source:
+        titre: Désintox. Raphaël Glucksmann a bien rejoint le parti « Alternative Libérale » en 2007
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/desintox-raphael-glucksmann-a-bien-rejoint-le-parti-alternative-liberale-en-2007_3252267.html
+        type: verification
+        publieLe: 2019-03-27
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2024
+      position: Tête de liste du Parti socialiste et de Place publique aux européennes, il dit être passé du « libéralisme philosophique à la prise de conscience de l'aporie du néolibéralisme ».
+      source:
+        titre: Intégration de l'Ukraine à l'UE, réforme de l'assurance chômage, immigration... Ce qu'il faut retenir de "Demain l'Europe" avec Raphaël Glucksmann
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/integration-de-l-ukraine-a-l-ue-reforme-de-l-assurance-chomage-immigration-ce-qu-il-faut-retenir-de-demain-l-europe-avec-raphael-glucksmann_6424654.html
+        type: presse
+        publieLe: 2024-03-29
+        consulteLe: 2026-12-25
+    explication: "Il dit que ses « convictions philosophiques libérales se sont heurtées à la crise de la dette, à ce qui s'est passé en Grèce ». Selon lui, l'ouverture des marchés a conduit « à la désindustrialisation, à l'affaiblissement des contrats sociaux dans nos nations, et à la catastrophe écologique ». Il répond aussi : « les gens évoluent »."
+    sourceExplication:
+      titre: Intégration de l'Ukraine à l'UE, réforme de l'assurance chômage, immigration... Ce qu'il faut retenir de "Demain l'Europe" avec Raphaël Glucksmann
+      editeur: franceinfo
+      url: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/integration-de-l-ukraine-a-l-ue-reforme-de-l-assurance-chomage-immigration-ce-qu-il-faut-retenir-de-demain-l-europe-avec-raphael-glucksmann_6424654.html
+      type: presse
+      publieLe: 2024-03-29
+      consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - sujet: Les alliances électorales à gauche
     avant:
       annee: 2024
@@ -472,3 +505,305 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
+decisions: []
+conflits:
+  - titre: Une liste aux européennes contestée au Parti socialiste
+    date: mars-avril 2019
+    avec: Des responsables du Parti socialiste
+    resume: "En mars 2019, le Parti socialiste choisit Raphaël Glucksmann pour conduire sa liste aux élections européennes. C'est la première fois qu'il confie ce rôle à une personne extérieure au parti. La veille de ce choix, Stéphane Le Foll annonce qu'il quitte le bureau national. François Kalfon se retire de la liste et dénonce un manque de respect des sensibilités. Raphaël Glucksmann défend le rassemblement : « si chacun restait dans ses meubles, tout le monde périrait à la fin »."
+    sources:
+      - titre: "Européennes: Glucksmann, une candidature de rassemblement... qui divise au PS"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/europeennes-glucksmann-une-candidature-de-rassemblement-qui-divise-au-ps-139252
+        type: presse
+        publieLe: 2019-03-15
+        consulteLe: 2026-12-25
+      - titre: "\"C'est une erreur stratégique\" : les premiers pas de Raphaël Glucksmann pour les européennes sèment la zizanie au PS"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/europeennes/c-est-une-erreur-strategique-les-premiers-pas-de-raphael-glucksmann-pour-les-europeennes-sement-la-zizanie-au-ps_3272801.html
+        type: presse
+        publieLe: 2019-04-14
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Départs de cofondateurs de Place publique
+    date: mars-octobre 2019
+    avec: Thomas Porcher, Claire Nouvian et d'autres cofondateurs
+    resume: En mars 2019, l'économiste Thomas Porcher quitte Place publique après l'accord avec le Parti socialiste. Il refuse de servir de « caution de gauche au PS » et ne veut pas que Place publique soit « le nouvel emballage d'un produit périmé ». D'autres fondateurs partent et critiquent une décision prise par un petit groupe. Raphaël Glucksmann répond qu'un vote du congrès a réuni « une large majorité » et dit ne pas croire que la moitié des fondateurs soit partie.
+    suite: En octobre 2019, la cofondatrice Claire Nouvian quitte à son tour le mouvement et la politique. Elle dénonce des pratiques « exécrables ».
+    sources:
+      - titre: L'économiste Thomas Porcher quitte Place publique, après l'alliance du mouvement avec le PS
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2019-03-17/leconomiste-thomas-porcher-quitte-place-publique-apres-lalliance-du-mouvement-avec
+        type: presse
+        publieLe: 2019-03-17
+        consulteLe: 2026-12-25
+      - titre: Place publique face à une vague de départs de fondateurs déçus
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/place-publique-face-a-une-vague-de-departs-de-fondateurs-decus-140175
+        type: presse
+        publieLe: 2019-04-13
+        consulteLe: 2026-12-25
+      - titre: Claire Nouvian quitte la politique en dénonçant des pratiques "exécrables"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/claire-nouvian-quitte-la-politique-en-denoncant-des-pratiques-execrables-146508
+        type: presse
+        publieLe: 2019-10-21
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Sanctions de la Chine contre lui
+    date: 22 mars 2021
+    avec: Les autorités chinoises
+    resume: Le 22 mars 2021, l'Union européenne sanctionne des responsables chinois pour la persécution des Ouïghours. Pékin réplique en sanctionnant dix personnalités européennes, dont Raphaël Glucksmann, qu'il interdit de séjour. La Chine leur reproche « de porter gravement atteinte à la souveraineté et aux intérêts de la Chine et de propager des mensonges et de la désinformation ». Raphaël Glucksmann répond que cette sanction est sa « légion d'honneur ».
+    sources:
+      - titre: "Ouïghours : l'Union européenne sanctionne la Chine, qui réplique"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/monde/chine/ouighours-l-ue-sanctionne-la-chine-qui-replique_4343127.html
+        type: presse
+        publieLe: 2021-03-22
+        consulteLe: 2026-12-25
+      - titre: "Raphaël Glucksmann : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-raphael-glucksmann
+        type: presse
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Écarté du cortège du 1er mai à Saint-Étienne
+    date: 1er mai 2024
+    avec: La France insoumise et de jeunes communistes
+    resume: Des militants empêchent Raphaël Glucksmann, candidat aux européennes, de rejoindre le cortège, avec des cris et des jets de peinture. Selon Public Sénat, il s'agit de jeunes communistes locaux, auxquels se seraient mêlés des insoumis. Raphaël Glucksmann met en cause « les Insoumis et d'autres » et des « mois de haine et de calomnies savamment orchestrées ». Jean-Luc Mélenchon condamne l'action des manifestants, mais critique aussi ces accusations.
+    sources:
+      - titre: "Raphaël Glucksmann évincé d’une manifestation du 1er mai : « C’est un spectacle désastreux pour la gauche et pour la démocratie »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/raphael-glucksmann-evince-dune-manifestation-du-1er-mai-cest-un-spectacle-desastreux-pour-la-gauche-et-pour-la-democratie
+        type: presse
+        publieLe: 2024-05-03
+        consulteLe: 2026-12-25
+      - titre: "Européennes 2024 : après le 1er mai, la bataille pour l’hégémonie à gauche se durcit"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/europeennes-2024-apres-le-1er-mai-la-bataille-pour-lhegemonie-a-gauche-se-durcit
+        type: presse
+        publieLe: 2024-05-02
+        consulteLe: 2026-12-25
+      - titre: "«Glucksmann casse-toi», «Palestine vivra» : le candidat PS aux élections européennes empêché de rejoindre le cortège à Saint-Etienne par des militants pro-palestiniens"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2024-05-01/glucksmann-casse-toi-palestine-vivra-le-candidat-ps-aux-elections-europeennes
+        type: presse
+        publieLe: 2024-05-01
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccords avec Olivier Faure sur la primaire et La France insoumise
+    date: janvier-octobre 2026
+    avec: Olivier Faure, premier secrétaire du Parti socialiste
+    resume: En janvier 2026, Raphaël Glucksmann refuse de participer à une primaire de la gauche, qui selon lui évite de choisir entre Jean-Luc Mélenchon et la gauche sociale-démocrate. Candidat ensuite à la primaire sociale-démocrate, il affronte Olivier Faure, qui veut rassembler toute la gauche. Raphaël Glucksmann exclut LFI de son gouvernement. Olivier Faure, qui dit n'avoir « jamais parlé d'une alliance avec Jean-Luc Mélenchon », rappelle l'avoir choisi deux fois aux européennes et lui reproche de « cracher » dans la soupe. Le 1er octobre, ils s'opposent aussi sur le mot « génocide » à propos de Gaza.
+    suite: Le 11 octobre, Raphaël Glucksmann remporte la primaire. Le 6 décembre, Olivier Faure participe à son premier grand meeting à Paris.
+    sources:
+      - titre: "Présidentielle 2027 : Raphaël Glucksmann ne participera pas à la primaire de la gauche"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-01-26/presidentielle-2027-raphael-glucksmann-ne-participera-pas-la-primaire-de-la
+        type: presse
+        publieLe: 2026-01-26
+        consulteLe: 2026-12-25
+      - titre: "Primaire de gauche: Glucksmann et Faure s'affrontent sur fond d'attitude à adopter à l'égard des insoumis"
+        editeur: LCP
+        url: https://lcp.fr/actualites/primaire-de-gauche-glucksmann-et-faure-s-affrontent-sur-fond-d-attitude-a-adopter-a-l
+        type: presse
+        publieLe: 2026-09-17
+        consulteLe: 2026-12-25
+      - titre: Glucksmann face à Royal, divisions sur LFI, lycées… Ce qu’il faut retenir du dernier débat de la primaire socialiste
+        editeur: LCP
+        url: https://lcp.fr/actualites/glucksmann-face-a-royal-divisions-sur-lfi-lycees-ce-qu-il-faut-retenir-du-dernier-debat
+        type: presse
+        publieLe: 2026-10-05
+        consulteLe: 2026-12-25
+      - titre: "«Ce que tu fais est obscène» : à la primaire de gauche, passe d'armes entre Raphael Glucksmann et Olivier Faure autour du mot «génocide»"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-10-02/ce-que-tu-fais-est-obscene-la-primaire-de-gauche-passe-darmes-entre-raphael
+        type: presse
+        publieLe: 2026-10-02
+        consulteLe: 2026-12-25
+      - titre: Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un 'second tour suicidaire' entre Mélenchon et Le Pen
+        editeur: LCP
+        url: https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un
+        type: presse
+        publieLe: 2026-12-06
+        consulteLe: 2026-12-25
+      - titre: Enfariné après sa victoire à la primaire socialiste, Raphaël Glucksmann pointe la responsabilité de Jean-Luc Mélenchon
+        editeur: LCP
+        url: https://lcp.fr/actualites/enfarine-apres-sa-victoire-a-la-primaire-socialiste-raphael-glucksmann-pointe-la
+        type: presse
+        publieLe: 2026-10-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: La prononciation de son nom par Jean-Luc Mélenchon
+    date: 1er mars 2026
+    avec: Jean-Luc Mélenchon
+    resume: "En meeting à Perpignan, Jean-Luc Mélenchon dit : « Monsieur Gluckman, Glucksmann pardon..., après j'en ai pour des heures ». Il est accusé d'antisémitisme. Raphaël Glucksmann répond sur X : « Ok Jean-Marie Le Pen ». Le lendemain, Jean-Luc Mélenchon se dit « désolé » d'avoir « déformé par erreur » ce nom et d'autres. Il rejette l'accusation d'antisémitisme et parle d'une « polémique absurde »."
+    sources:
+      - titre: Jean-Luc Mélenchon se dit "désolé" d'avoir "déformé par erreur" le nom de l'eurodéputé Raphaël Glucksmann, comme ceux d'autres personnalités
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/la-france-insoumise/jean-luc-melenchon-se-dit-desole-d-avoir-deforme-par-erreur-le-nom-de-l-eurodepute-raphael-glucksmann-comme-ceux-d-autres-personnalites_7840526.html
+        type: presse
+        publieLe: 2026-03-02
+        consulteLe: 2026-12-25
+      - titre: Raphaël Glucksmann compare Jean-Luc Mélenchon à Jean-Marie Le Pen après une réflexion sur son nom
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-03-01/raphael-glucksmann-compare-jean-luc-melenchon-jean-marie-le-pen-apres-une
+        type: presse
+        publieLe: 2026-03-01
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Accusations de harcèlement contre La France insoumise
+    date: octobre 2026
+    avec: La France insoumise
+    resume: "Le soir de sa victoire à la primaire, le 11 octobre, Raphaël Glucksmann reçoit de la farine. L'auteur prend la fuite. Raphaël Glucksmann met en cause des militants insoumis. Le 26 octobre, il accuse LFI de mener une « campagne de harcèlement » contre lui, qui le tient à l'écart des manifestations. Des députés insoumis démentent. Antoine Léaument dit que la consigne donnée aux militants est : « Nous n'avons pas d'adversaires à gauche ». Éric Coquerel répond : « On n'a aucune consigne, il faut qu'il arrête de jouer à la victime »."
+    sources:
+      - titre: Enfariné après sa victoire à la primaire socialiste, Raphaël Glucksmann pointe la responsabilité de Jean-Luc Mélenchon
+        editeur: LCP
+        url: https://lcp.fr/actualites/enfarine-apres-sa-victoire-a-la-primaire-socialiste-raphael-glucksmann-pointe-la
+        type: presse
+        publieLe: 2026-10-12
+        consulteLe: 2026-12-25
+      - titre: Raphaël Glucksmann dit être victime d'une "campagne de harcèlement" de LFI
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/raphael-glucksmann-dit-etre-victime-d-une-campagne-de-harcelement-de-lfi_8253889.html
+        type: presse
+        publieLe: 2026-10-26
+        consulteLe: 2026-12-25
+      - titre: "\"Il faut que ça s'arrête\" : Raphaël Glucksmann est-il empêché de faire campagne par des militants Insoumis ?"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/raphael-glucksmann/il-faut-que-ca-s-arrete-raphael-glucksmann-est-il-empeche-de-faire-campagne-par-des-militants-insoumis_8256463.html
+        type: presse
+        publieLe: 2026-10-27
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Son travail de conseiller auprès du président géorgien
+    date: 2019-2026
+    faits: Raphaël Glucksmann a été conseiller du président géorgien Mikheil Saakachvili. Ce passé lui est reproché en campagne, notamment début 2026.
+    critiques: Jean-Luc Mélenchon qualifie Mikheil Saakachvili de « dictateur » et reproche à Raphaël Glucksmann d'avoir été à son service. Selon Sud Radio, Jean-Luc Mélenchon et Jordan Bardella le qualifient de « conseiller des dictateurs ».
+    reponse: "Il défend ce travail et réplique à propos de Jean-Luc Mélenchon : « Et lui ose parler de dictature ? » En 2019, il avait expliqué : « J'étais chargé de coordonner les réformes et la politique qui permettait l'accord d'association de la Géorgie avec l'Union européenne »."
+    sources:
+      - titre: "\"Et lui ose parler de dictature ?\" : Raphaël Glucksmann défend son travail avec l'ex-président géorgien critiqué par Jean-Luc Mélenchon"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/et-lui-ose-parler-de-dictature-raphael-glucksmann-defend-son-travail-avec-l-ex-president-georgien-critique-par-jean-luc-melenchon_7772210.html
+        type: presse
+        publieLe: 2026-01-29
+        consulteLe: 2026-12-25
+      - titre: Raphaël Glucksmann, un candidat aux mille parcours
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/sud-radio/presidentielle-2027-raphael-glucksmann-un-candidat-aux-mille-parcours
+        type: presse
+        consulteLe: 2026-12-25
+      - titre: De la Géorgie aux européennes, comment Raphaël Glucksmann, tête de liste soutenue par le PS, s'est lancé pour de bon en politique
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/de-la-georgie-aux-europeennes-comment-raphael-glucksmann-tete-de-liste-surprise-du-ps-s-est-lance-pour-de-bon-en-politique_3241707.html
+        type: presse
+        publieLe: 2019-04-02
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Une note interne sur les électeurs à viser
+    date: mai 2026
+    faits: "La presse révèle une note de 48 pages préparée en mars 2026 pour sa future campagne. Elle classe des électeurs comme difficiles à mobiliser, « à éviter pour le moment » : les 18-25 ans, les personnes gagnant moins de 1 500 euros, les habitants de banlieue et de plusieurs régions."
+    critiques: La députée insoumise Clémence Guetté affirme qu'il « n'a jamais souhaité être un candidat de gauche. Sa stratégie, c'est d'incarner le renouveau macroniste. En abandonnant les ouvriers, les plus pauvres, les jeunes. »
+    reponse: "Il rejette la note et se dit « à l'opposé » de son contenu. Il parle d'un « document volé » sans « aucune valeur politique » et écrit : « Seule la France m'habite, pas des bouts de France ». Son entourage juge le résumé « caricatural » et évoque une première version."
+    sources:
+      - titre: Conquérir les "libéraux" et éviter les "banlieues"... Une note interne révèle l'électorat à cibler pour Raphaël Glucksmann en vue de la présidentielle
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/conquerir-les-liberaux-et-eviter-les-banlieues-une-note-interne-revele-l-electorat-a-cibler-pour-raphael-glucksmann-en-vue-de-la-presidentielle_7999679.html
+        type: presse
+        publieLe: 2026-05-12
+        consulteLe: 2026-12-25
+      - titre: Raphaël Glucksmann mise tout pour 2027 !
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/sud-radio/raphael-glucksmann-prepare-2027-livre-meeting-et-strategie-pour-devancer-la-gauche
+        type: presse
+        consulteLe: 2026-12-25
+      - titre: Raphaël Glucksmann, un candidat aux mille parcours
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/sud-radio/presidentielle-2027-raphael-glucksmann-un-candidat-aux-mille-parcours
+        type: presse
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Des propos tenus devant des militants et filmés
+    date: septembre-octobre 2026
+    faits: "Le 2 octobre 2026, Le Média diffuse des extraits d'une réunion militante du 17 septembre. Raphaël Glucksmann y dit que Ségolène Royal a fait « la danse du ventre à Macron ». À propos de Marine Le Pen et de Jean-Luc Mélenchon sur le voile et l'abaya, il dit : « On va pas rentrer dedans, on leur pisse dessus »."
+    critiques: Ségolène Royal dénonce un « sexisme consternant » et une « contre-vérité ». Jean-Luc Mélenchon raille la « méthode de la nuance » que Raphaël Glucksmann recommande. Olivier Faure estime que « le plus simple, c'est de s'excuser ».
+    reponse: "Il conteste tout sexisme. Le 4 octobre : « Désolé si ces propos ont été perçus comme étant sexistes. Ils n'avaient pas vocation à sortir. Je suis désolé ». Sur l'autre extrait, il dit « oui j'assume », mais ne pense pas « qu'il faille utiliser ce langage dans le débat public ». Il ajoute : « ce que je disais c'est qu'il ne fallait pas céder à ce que Marine Le Pen était en train de faire, ou Jean-Luc Mélenchon, en encourageant les fièvres identitaires »."
+    sources:
+      - titre: Jean-Luc Mélenchon et Ségolène Royal s'insurgent des propos de Raphaël Glucksmann tenus lors d'une conversation privée, diffusée par "Le Media"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/jean-luc-melenchon-et-segolene-royal-s-insurgent-des-propos-de-raphael-glucksmann-tenus-dans-une-conversation-diffusee-par-le-media_8221423.html
+        type: presse
+        publieLe: 2026-10-03
+        consulteLe: 2026-12-25
+      - titre: "'Danse du ventre à Macron': Glucksmann se dit 'désolé' face à Royal, mais conteste tout sexisme"
+        editeur: LCP
+        url: https://lcp.fr/actualites/danse-du-ventre-a-macron-glucksmann-se-dit-desole-face-a-royal-mais-conteste-tout
+        type: presse
+        publieLe: 2026-10-04
+        consulteLe: 2026-12-25
+      - titre: "«Danse du ventre à Emmanuel Macron» : Raphael Glucksmann se dit «désolé» après ses propos «inélégants» sur Ségolène Royal"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-10-05/danse-du-ventre-emmanuel-macron-raphael-glucksmann-se-dit-desole-apres-ses-propos
+        type: presse
+        publieLe: 2026-10-05
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: La formule « Fureur contre fureur » en meeting
+    date: 6 décembre 2026
+    faits: "À son premier grand meeting à Paris, il refuse un « second tour suicidaire » entre Marine Le Pen et Jean-Luc Mélenchon : « Fureur contre fureur, meute contre meute, Poutine contre Poutine »."
+    critiques: Mathilde Panot (LFI) juge que mettre « un signe égal entre l'extrême droite et la gauche de rupture est une faute morale et politique ». Elle voit dans « fureur » un double sens avec « führer ». Pour Olivier Faure, « mettre sur le même plan gauche radicale et extrême droite serait un contresens historique et philosophique ».
+    reponse: "« Je ne l'avais pas fait avec l'accent allemand, je l'avais fait en français, n'est-ce pas ? 'Fureur contre fureur'. Et le mot 'fureur' est celui employé par Jean-Luc Mélenchon lui-même : 'Je suis le bruit et la fureur'. Donc, c'est une vaine polémique, une fausse polémique »."
+    sources:
+      - titre: Mettre "un signe égal entre l'extrême droite et la gauche de rupture" est "une faute morale et politique", dénonce Mathilde Panot après les propos de Raphaël Glucksmann
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/mettre-un-signe-egal-entre-l-extreme-droite-et-la-gauche-de-rupture-est-une-faute-morale-et-politique-denonce-mathilde-panot-apres-les-propos-de-raphael-glucksmann_8317926.html
+        type: presse
+        publieLe: 2026-12-07
+        consulteLe: 2026-12-25
+      - titre: Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un 'second tour suicidaire' entre Mélenchon et Le Pen
+        editeur: LCP
+        url: https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un
+        type: presse
+        publieLe: 2026-12-06
+        consulteLe: 2026-12-25
+      - titre: Percée de David Lisnard, polémique à gauche… Une nouvelle semaine de bataille pour l'Élysée
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/percee-de-david-lisnard-fureur-et-polemique-a-gauche-une-nouvelle-semaine-de-bataille-pour-l-elysee_8324229.html
+        type: presse
+        publieLe: 2026-12-10
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

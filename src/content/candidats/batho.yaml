@@ -217,6 +217,84 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Projet de loi portant réforme des retraites (première lecture)
+    date: 2010-09-15
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/13/scrutins/jo0601.asp
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi relatif à la transition énergétique pour la croissance verte (première lecture)
+    date: 2014-10-14
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/914
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi relatif au renseignement (première lecture)
+    date: 2015-05-05
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1109
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi constitutionnelle de protection de la Nation, avec la déchéance de nationalité (première lecture)
+    date: 2016-02-10
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: partage
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1237
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Déclaration de politique générale du gouvernement d'Édouard Philippe (vote de confiance)
+    date: 2017-07-04
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: abstention
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/1
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)
+    date: 2018-04-22
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/578
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Ratification de l'accord économique et commercial entre l'Union européenne et le Canada, dit CETA (première lecture)
+    date: 2019-07-23
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/2059
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Proposition de loi relative à la sécurité globale (première lecture)
+    date: 2020-11-24
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3254
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (première lecture)
     date: 2021-05-04
     chambre: assemblee
@@ -266,6 +344,26 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Motion de censure visant le gouvernement de Michel Barnier (article 49, alinéa 3)
+    date: 2024-12-04
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/519
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur, dite loi Duplomb (texte de la commission mixte paritaire)
+    date: 2025-07-08
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/2957
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Proposition de loi relative au droit à l'aide à mourir (lecture définitive)
     date: 2026-07-15
     chambre: assemblee
@@ -277,6 +375,31 @@ votes:
       par: agents IA
       le: 2026-12-24
 changements:
+  - sujet: La place du nucléaire
+    avant:
+      annee: 2013
+      position: "Ministre, elle déclare à l'Assemblée : « nous aurons durablement une part d’énergie nucléaire dans notre mix énergétique ». Le gouvernement veut alors ramener cette part de 75 % à 50 %."
+      source:
+        titre: Compte rendu intégral, deuxième séance du jeudi 30 mai 2013
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/14/pdf/cri/2012-2013/20130255.pdf
+        type: primaire
+        publieLe: 2013-05-30
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2023
+      position: Devant une commission d'enquête, elle dit ne pas souhaiter renouveler le parc nucléaire. Il faut selon elle fermer des réacteurs, mais le retard pris « commande très certainement d’en prolonger d’autres, puisque nous n’avons pas de moyens de remplacement immédiat ».
+      source:
+        titre: Commission d'enquête sur la souveraineté et l'indépendance énergétique, compte rendu n° 42, audition de Mme Delphine Batho
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/ceindener/l16ceindener2223042_compte-rendu.pdf
+        type: primaire
+        publieLe: 2023-02-09
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - sujet: La croissance économique
     avant:
       annee: 2012
@@ -494,3 +617,255 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
+decisions:
+  - titre: Rejet de demandes de permis de recherche liées à la fracturation hydraulique
+    date: 26 septembre 2012
+    fonction: Ministre de l'Écologie, du Développement durable et de l'Énergie
+    detail: Le 14 septembre 2012, le président de la République demande à la ministre de l'Écologie de rejeter sept demandes de permis. Le 26 septembre, elle signe des arrêtés de rejet. Ils visent huit demandes qui supposaient la fracturation hydraulique, interdite par la loi du 13 juillet 2011.
+    sources:
+      - titre: Question écrite n° 102, réponse du ministère de l'Écologie (permis de recherche d'hydrocarbures)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE102.pdf
+        type: primaire
+        consulteLe: 2026-12-25
+      - titre: Compte rendu analytique officiel du 6 novembre 2012
+        editeur: Sénat
+        url: https://www.senat.fr/cra/s20121106/s20121106_6.html
+        type: primaire
+        publieLe: 2012-11-06
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Mesures d'urgence pour la filière photovoltaïque
+    date: 7 janvier 2013
+    fonction: Ministre de l'Écologie, du Développement durable et de l'Énergie
+    detail: Elle prend des mesures pour relancer la filière solaire. L'objectif de nouveaux projets passe de 500 à au moins 1 000 mégawatts en 2013. Elle annonce un appel d'offres pour les grandes installations. Les mesures entrent en vigueur le 1er février 2013.
+    sources:
+      - titre: Question écrite n° 10349, réponse du ministère de l'Écologie (énergie photovoltaïque)
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE10349.pdf
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Débat national sur la transition énergétique
+    date: Lancé le 29 novembre 2012
+    fonction: Ministre de l'Écologie, du Développement durable et de l'Énergie
+    detail: Le président de la République décide d'organiser ce débat. La ministre constitue le comité de pilotage, chargé de sa gouvernance. En juin 2013, devant les députés, elle dit souhaiter « que le Parlement soit pleinement associé ». Les régions volontaires organisent des débats dans leur territoire. Elle dit alors que le projet de loi devrait être présenté à l'automne.
+    sources:
+      - titre: Compte rendu n° 85 de la commission des affaires économiques, audition de Mme Delphine Batho
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/14/pdf/cr-eco/12-13/c1213085.pdf
+        type: primaire
+        publieLe: 2013-06-05
+        consulteLe: 2026-12-25
+      - titre: Compte rendu n° 22 de la commission du développement durable, audition de M. Bruno Rebelle, 28 novembre 2012
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/14/pdf/cr-dvp/12-13/c1213022.pdf
+        type: primaire
+        publieLe: 2012-11-28
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Renforts pour le contrôle de la sécurité des installations nucléaires
+    date: Annoncé le 30 mai 2013
+    fonction: Ministre de l'Écologie, du Développement durable et de l'Énergie
+    detail: À l'Assemblée nationale, elle dit avoir décidé de doubler les effectifs du département de la sécurité nucléaire du haut fonctionnaire de défense et de sécurité, pour accroître le rythme des inspections et des exercices.
+    sources:
+      - titre: Débat sur la sûreté nucléaire, compte rendu intégral de la séance du 30 mai 2013
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/14/pdf/CRI/2012-2013/20130255.pdf
+        type: primaire
+        publieLe: 2013-05-31
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+conflits:
+  - titre: Départ du gouvernement après ses critiques du budget 2014
+    date: 2 au 7 juillet 2013
+    avec: Jean-Marc Ayrault, François Hollande et Ségolène Royal
+    resume: Le 2 juillet 2013, la ministre de l'Écologie juge « mauvais » le budget 2014, qui réduit de 7 % les crédits de son ministère. Elle est écartée le jour même. Jean-Marc Ayrault invoque un « problème de solidarité gouvernementale ». Delphine Batho répond le 4 juillet qu'elle n'en a pas manqué et a ouvert « un débat politique nécessaire ». Elle accuse le gouvernement d'avoir cédé à des « forces économiques ». Elle dénonce un « tournant de la rigueur qui ne dit pas son nom et qui prépare la marche au pouvoir de l'extrême droite dans notre pays ».
+    suite: Le 7 juillet, Ségolène Royal, dont elle avait été porte-parole en 2007, qualifie ces derniers propos de « tout à fait choquants et scandaleux ».
+    sources:
+      - titre: Compte rendu intégral, première séance du mercredi 3 juillet 2013
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/14/pdf/cri/2012-2013-extra/20131003.pdf
+        type: primaire
+        publieLe: 2013-07-03
+        consulteLe: 2026-12-25
+      - titre: Les explications d'Ayrault sur le limogeage de Batho
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/video-ayrault-brandit-un-probleme-de-coherence-pour-expliquer-le-limogeage-de-batho_362066.html
+        type: presse
+        publieLe: 2013-07-03
+        consulteLe: 2026-12-25
+      - titre: "Delphine Batho : « En aucun cas je n'ai manqué à la solidarité gouvernementale »"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/delphine-batho-en-aucun-cas-je-n-ai-manque-a-la-solidarite-gouvernementale_1660535.html
+        type: presse
+        publieLe: 2013-07-04
+        consulteLe: 2026-12-25
+      - titre: "Royal à Batho : « C'est tout à fait choquant et scandaleux »"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/video-royal-a-batho-c-est-tout-a-fait-choquant-et-scandaleux_364964.html
+        type: presse
+        publieLe: 2013-07-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccords avec le gouvernement sur les pesticides néonicotinoïdes
+    date: 2015 et 2017
+    avec: Ségolène Royal (2015) et Stéphane Travert (2017)
+    resume: Le 19 mars 2015, l'Assemblée adopte en première lecture, contre l'avis du gouvernement, un amendement de Gérard Bapt et Delphine Batho qui interdit les néonicotinoïdes. La ministre de l'Écologie, Ségolène Royal, s'y oppose, au motif notamment que « le cadre européen ne permet pas une interdiction stricte ». Delphine Batho demande un moratoire et met en avant la mortalité des abeilles.
+    suite: "Le 26 juin 2017, elle dénonce un « coup de force des lobbies » : le ministre de l'Agriculture, Stéphane Travert, veut assouplir l'interdiction votée en 2016, qu'il juge non conforme au droit européen. Le même jour, le Premier ministre, Édouard Philippe, confirme l'interdiction."
+    sources:
+      - titre: L'Assemblée vote l'interdiction de produits phytosanitaires réputés toxiques pour les abeilles
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/environnement/l-assemblee-vote-l-interdiction-des-produits-phytosanitaires-reputes-toxiques-pour-les-abeilles_853247.html
+        type: presse
+        publieLe: 2015-03-19
+        consulteLe: 2026-12-25
+      - titre: "Néonicotinoïdes : Batho (PS) dénonce « le coup de force des lobbies »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/neonicotinoides-batho-ps-denonce-le-coup-de-force-des-lobbies-75200
+        type: presse
+        publieLe: 2017-06-26
+        consulteLe: 2026-12-25
+      - titre: Premier désaccord gouvernemental, sur les insecticides « tueurs d'abeilles »
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/premier-desaccord-gouvernemental-sur-les-insecticides-tueurs-d-abeilles-75196
+        type: presse
+        publieLe: 2017-06-26
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Contestation du congrès du Parti socialiste, puis départ du parti
+    date: Janvier à mai 2018
+    avec: La direction du Parti socialiste
+    resume: "Candidate à la tête du PS, elle conteste en janvier 2018 les règles du congrès, qui exigent 16 parrainages. Elle parle d'une « petite mafia politique » et saisit la justice en référé, qui la déboute. Le coordinateur du PS, Rachid Temal, juge ces propos inacceptables et la menace de sanctions. Faute de parrainages suffisants, sa candidature est rejetée. Le 2 mai, elle quitte le PS pour prendre la tête de Génération écologie. Elle dit avoir voulu faire du PS « une force écologiste et féministe » et ajoute : « Un autre chemin, conservateur, a été choisi »."
+    suite: "Le premier secrétaire du PS, Olivier Faure, se dit « surpris » et déclare : « Je cherche la cohérence de ce geste »."
+    sources:
+      - titre: Batho, une candidature surprise dans le marigot socialiste
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/batho-une-candidature-surprise-dans-le-marigot-socialiste-81384
+        type: presse
+        publieLe: 2018-01-15
+        consulteLe: 2026-12-25
+      - titre: Rachid Temal menace Delphine Batho de « sanctions », si « ses attaques » ne cessent pas
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/rachid-temal-menace-delphine-batho-de-sanctions-si-ses-attaques-ne-cessent-pas
+        type: presse
+        publieLe: 2018-01-25
+        consulteLe: 2026-12-25
+      - titre: « Sans regrets », Delphine Batho met les voiles du Parti socialiste et prend la tête de Génération écologie
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/ps/sans-regrets-delphine-batho-met-les-voiles-du-parti-socialiste-et-prend-la-tete-de-generation-ecologie_2733271.html
+        type: presse
+        publieLe: 2018-05-02
+        consulteLe: 2026-12-25
+      - titre: Delphine Batho quitte le PS pour prendre la tête de Génération écologie
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/delphine-batho-quitte-le-ps-pour-prendre-la-tete-de-generation-ecologie-85531
+        type: presse
+        publieLe: 2018-05-02
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Opposition au gouvernement sur la réserve d'eau de Sainte-Soline
+    date: Octobre 2022
+    avec: Christophe Béchu et Gérald Darmanin
+    resume: Le 25 octobre 2022, à l'Assemblée, elle demande l'arrêt des travaux de réserves d'irrigation et un référendum local. Selon elle, l'État a piétiné un protocole de dialogue. Le ministre Christophe Béchu répond qu'elle a signé ce protocole en 2018, qui prévoit des bassines. Elle se dit « une opposante démocratique à ce projet ». Après la manifestation de Sainte-Soline, Gérald Darmanin qualifie d'« écoterrorisme » les violences de certains manifestants. Elle condamne la violence mais rejette ce terme.
+    sources:
+      - titre: Gestion de l'eau dans les Deux-Sèvres, question au Gouvernement n° 219
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG219.pdf
+        type: primaire
+        publieLe: 2022-10-26
+        consulteLe: 2026-12-25
+      - titre: "« Écoterrorisme » : « Le ministre de l'Intérieur doit apprendre à garder son sang-froid », réagit Delphine Batho"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gerald-darmanin/ecoterrorisme-le-ministre-de-l-interieur-doit-apprendre-a-garder-son-sang-froid-reagit-delphine-batho_5450425.html
+        type: presse
+        publieLe: 2022-10-31
+        consulteLe: 2026-12-25
+      - titre: Compte rendu de la première séance du mardi 25 octobre 2022
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2022-2023/premiere-seance-du-mardi-25-octobre-2022
+        type: primaire
+        publieLe: 2022-10-25
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rupture de stratégie avec Les Écologistes pour la présidentielle de 2027
+    date: Novembre 2025 à décembre 2026
+    avec: Les Écologistes et Marine Tondelier
+    resume: En novembre 2025, elle annonce sa candidature et refuse la primaire de la gauche que Les Écologistes veulent rejoindre. Pour elle, cela prive les électeurs d'un bulletin écologiste au premier tour. Le 30 novembre 2026, Marine Tondelier annonce un accord avec La France insoumise et soutient Jean-Luc Mélenchon. Elle explique que la gauche peut ainsi atteindre le second tour. Delphine Batho y voit « le fruit d’une longue dérive qui tourne le dos aux électeurs écologistes ».
+    suite: Le 13 décembre 2026, les militants des Écologistes approuvent l'alliance à 67 %.
+    sources:
+      - titre: L'ex-ministre Delphine Batho candidate à la présidentielle « pour reconstruire une écologie capable de gouverner »
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eelv/l-ex-ministre-delphine-batho-candidate-a-la-presidentielle-pour-reconstruire-une-ecologie-capable-de-gouverner_7639496.html
+        type: presse
+        publieLe: 2025-11-25
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle 2027 : Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean
+        type: presse
+        publieLe: 2026-11-30
+        consulteLe: 2026-12-25
+      - titre: Les Écologistes se rallient à Jean-Luc Mélenchon pour l'élection présidentielle de 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/marine-tondelier/les-ecologistes-se-rallient-a-jean-luc-melenchon-pour-l-election-presidentielle-de-2027_8328324.html
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Accusation sur la transmission d'un amendement à un lobby de l'agrochimie
+    date: 22 mai 2018
+    faits: À l'Assemblée, elle affirme que son amendement pour interdire le glyphosate en trois ans est parvenu à l'Union des industries de la protection des plantes (UIPP) plus de 90 heures avant d'être publié et porté à la connaissance des députés. Elle demande une enquête, des réponses et des sanctions.
+    critiques: "Delphine Guey, de l'UIPP, conteste l'accusation : l'organisation dit avoir « suivi le protocole », agir « en toute transparence » et ne pas comprendre cette accusation."
+    reponse: Le 23 mai, sur franceinfo, elle maintient son accusation et parle d'« une atteinte grave ». Le 24 mai, le président de l'Assemblée, François de Rugy, indique qu'une enquête interne n'a pas permis de déterminer d'où venait la fuite.
+    sources:
+      - titre: Compte rendu de la deuxième séance du mardi 22 mai 2018
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2017-2018/deuxieme-seance-du-mardi-22-mai-2018
+        type: primaire
+        publieLe: 2018-05-22
+        consulteLe: 2026-12-25
+      - titre: "Glyphosate : Delphine Batho accuse l'Union des industries phytosanitaires d'avoir eu accès à son amendement « 90h avant » les députés"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/emploi/metiers/agriculture/glyphosate-delphine-batho-accuse-l-union-des-industries-phytosanitaires-d-avoir-eu-acces-a-son-amendement-90h-avant-les-deputes_2766391.html
+        type: presse
+        publieLe: 2018-05-23
+        consulteLe: 2026-12-25
+      - titre: "Glyphosate : l'Assemblée enquête, sans succès, sur une fuite en faveur d'un lobby"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/article/politique/glyphosate-l-assemblee-enquete-sans-succes-sur-une-fuite-en-faveur-d-un-lobby
+        type: presse
+        publieLe: 2018-05-24
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

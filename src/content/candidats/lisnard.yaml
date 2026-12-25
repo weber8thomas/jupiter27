@@ -245,7 +245,40 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes: []
-changements: []
+changements:
+  - sujet: Appartenance aux Républicains et soutien à Bruno Retailleau
+    avant:
+      annee: 2025
+      position: Membre des Républicains, il soutient Bruno Retailleau dans l'élection à la présidence du parti. Il lui conseille ensuite d'envisager de quitter le gouvernement Bayrou.
+      source:
+        titre: "Présidence des Républicains : \"Il faut qu'on regarde plus loin et plus large que cette simple élection\", assure David Lisnard"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/bruno-retailleau/presidence-lr-il-faut-qu-on-regarde-plus-loin-et-plus-large-que-cette-simple-election-assure-david-lisnard_7258476.html
+        type: presse
+        publieLe: 2025-05-19
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2026
+      position: Il quitte Les Républicains, présidés par Bruno Retailleau, et se présente à l'élection présidentielle, pour laquelle Bruno Retailleau est aussi candidat.
+      source:
+        titre: "Présidentielle 2027 : David Lisnard, maire de Cannes, annonce sa candidature et quitte officiellement les LR"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr
+        type: presse
+        publieLe: 2026-04-01
+        consulteLe: 2026-12-25
+    explication: "Il déclare : « Je quitte LR parce que le parti n’a pas levé ses ambiguïtés, notamment vis-à-vis de la macronie ». Il conteste aussi le refus d'une primaire ouverte."
+    sourceExplication:
+      titre: "Présidentielle 2027 : David Lisnard, maire de Cannes, annonce sa candidature et quitte officiellement les LR"
+      editeur: Public Sénat
+      url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr
+      type: presse
+      publieLe: 2026-04-01
+      consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
 affaires: []
 resultats:
   - scrutin: Élections municipales, Cannes
@@ -517,3 +550,337 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
+decisions:
+  - titre: Poursuite du désendettement de la ville
+    date: 2014-2020
+    fonction: Maire de Cannes
+    detail: La commune poursuit la baisse de sa dette, commencée en 2009, avant son élection comme maire. L'encours du budget principal était de 315 millions d'euros fin 2008. La commune s'était donné pour objectif de passer sous 200 millions en 2020.
+    resultat: L'encours passe de 213,4 à 197,3 millions d'euros entre 2016 et 2020. Selon la chambre régionale des comptes, le transfert de 5 millions de dette à l'agglomération en 2016 compte pour près d'un tiers de cette baisse.
+    sources:
+      - titre: Rapport d'observations définitives sur la gestion de la commune de Cannes, exercices 2010 et suivants
+        editeur: Chambre régionale des comptes Provence-Alpes-Côte d'Azur
+        url: https://www.ccomptes.fr/sites/default/files/2018-02/PAR2018-184.pdf
+        type: primaire
+        consulteLe: 2026-12-25
+      - titre: Commune de Cannes, rapport d'observations définitives, exercices 2016 et suivants
+        editeur: Chambre régionale des comptes Provence-Alpes-Côte d'Azur
+        url: https://www.ccomptes.fr/sites/default/files/2023-10/PAR2023-0137.pdf
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Arrêté interdisant le burkini sur les plages de Cannes
+    date: 28 juillet 2016
+    fonction: Maire de Cannes
+    detail: L'arrêté interdit jusqu'au 31 août l'accès aux plages aux personnes dont la tenue ne respecte pas « la laïcité ». La mairie invoque aussi l'hygiène, la sécurité de la baignade et le risque de troubles à l'ordre public. Le tribunal administratif de Nice rejette le 13 août une demande de suspension en urgence.
+    resultat: Le 30 août 2016, le tribunal administratif de Nice suspend l'arrêté, quatre jours après la suspension par le Conseil d'État d'un arrêté semblable à Villeneuve-Loubet.
+    sources:
+      - titre: "La mairie de Cannes interdit le burkini sur ses plages : \"C'est l'uniforme d'un mouvement contre lequel nous sommes en guerre\""
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/la-mairie-de-cannes-interdit-le-burkini-sur-ses-plages-c-est-l-uniforme-d-un-mouvement-contre-lequel-nous-sommes-en-guerre_1586349.html
+        type: presse
+        publieLe: 2016-08-11
+        consulteLe: 2026-12-25
+      - titre: La justice valide l'arrêté anti-burkini de la mairie de Cannes
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/la-justice-valide-l-arrete-anti-burkini-de-la-mairie-de-cannes_1589175.html
+        type: presse
+        publieLe: 2016-08-13
+        consulteLe: 2026-12-25
+      - titre: "Cannes : l'arrêté anti-burkini suspendu par le Tribunal administratif de Nice"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/laicite/polemique-sur-le-burkini/cannes-l-arrete-anti-burkini-suspendu-par-le-tribunal-administratif-de-nice_1801979.html
+        type: presse
+        publieLe: 2016-08-30
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Délégation unique de l'assainissement pour les cinq communes de l'agglomération
+    date: "2018"
+    fonction: Président de l'agglomération Cannes Pays de Lérins
+    detail: L'agglomération conclut une délégation de service public d'assainissement couvrant tout son périmètre, avec une prise d'effet échelonnée de 2019 à 2022. Le but est d'harmoniser les tarifs et de les diminuer.
+    resultat: Selon la chambre régionale des comptes, le service de collecte et de traitement des eaux usées urbaines est unifié au 1er janvier 2022.
+    sources:
+      - titre: Communauté d'agglomération Cannes Pays de Lérins, rapport d'observations définitives, exercices 2015 et suivants
+        editeur: Chambre régionale des comptes Provence-Alpes-Côte d'Azur
+        url: https://www.ccomptes.fr/sites/default/files/2023-10/PAR2023-510.pdf
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Arrêté rendant le masque obligatoire dans les lieux fréquentés
+    date: Mai 2020
+    fonction: Maire de Cannes
+    detail: "Le 11 mai, premier jour du déconfinement, il annonce sur franceinfo avoir pris un arrêté qui impose le masque dans les « lieux de densité humaine, d'interaction humaine » : transports publics, marchés, commerces, guichets et rues commerçantes très denses. Il juge le masque « indispensable » car « on ne peut pas toujours respecter les distances »."
+    sources:
+      - titre: "Cannes : \"J'ai pris un arrêté pour donner de la clarté, pour que le masque soit obligatoire dans les lieux de densité humaine\", annonce le maire"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/sante/maladie/coronavirus/cannes-j-ai-pris-un-arrete-pour-donner-de-la-clarte-pour-que-le-masque-soit-obligatoire-dans-les-lieux-de-densite-humaine-annonce-le-maire_3959117.html
+        type: presse
+        publieLe: 2020-05-11
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+conflits:
+  - titre: "Municipales de Cannes : deux listes issues de l'UMP face à face"
+    date: Mars 2014
+    avec: Philippe Tabarot (UMP)
+    resume: David Lisnard, premier adjoint au maire, et Philippe Tabarot, élu UMP, se disputent la mairie. franceinfo présente le premier comme filloniste et le second comme copéiste, du nom des deux rivaux de l'UMP, François Fillon et Jean-François Copé. Pour le premier tour, le parti n'investit ni l'un ni l'autre.
+    suite: David Lisnard l'emporte et devient maire de Cannes en 2014.
+    sources:
+      - titre: "VIDEO. Municipales : à Cannes, une bataille serrée entre deux UMP"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/municipales/video-municipales-a-cannes-bataille-serree-de-popularite-pour-deux-ump_552655.html
+        type: presse
+        publieLe: 2014-03-14
+        consulteLe: 2026-12-25
+      - titre: David Lisnard, maire libéral qui aspire à devenir un "punk"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/david-lisnard-le-maire-liberal-qui-aspire-a-devenir-un-president-punk
+        type: presse
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccord avec Bercy sur les dépenses des collectivités
+    date: Septembre à novembre 2024
+    avec: Le ministère de l'Économie et des Finances (Bercy)
+    resume: "Bercy estime que les dépenses des collectivités sont en partie responsables du dérapage des comptes publics, à hauteur de 16 milliards d'euros. David Lisnard, président de l'Association des maires de France, conteste : selon lui, « le problème est ailleurs ». Il accuse Bercy de postures de « démagogues d’État ». En novembre, il refuse que l'effort des communes alimente « le puits sans fond d’un État qui lui ne se réforme jamais et ne s’applique pas les efforts qu’il demande aux autres »."
+    sources:
+      - titre: "Budget des collectivités : David Lisnard pointe les « démagogues » de Bercy"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/budget-des-collectivites-david-lisnard-pointe-les-demagogues-de-bercy
+        type: presse
+        publieLe: 2024-09-26
+        consulteLe: 2026-12-25
+      - titre: 'Congrès des maires de France : David Lisnard critique "un État qui ne se réforme jamais et ne s’applique pas les efforts qu’il demande aux autres"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/budget/le-president-de-l-association-des-maires-de-france-critique-un-etat-qui-ne-se-reforme-jamais-et-ne-s-applique-pas-les-efforts-qu-il-demande-aux-autres_6910880.html
+        type: presse
+        publieLe: 2024-11-21
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Départ des Républicains
+    date: Mars 2026
+    avec: Les Républicains, présidés par Bruno Retailleau
+    resume: "Le bureau politique de LR écarte une primaire ouverte et soumet trois options aux adhérents. David Lisnard dénonce un vote « truqué » et « biaisé » et quitte le parti. Il critique aussi le maintien de ministres LR au gouvernement. Bruno Retailleau répond : « David, c’est un ami, donc je ne dirai pas de mal de lui. Simplement, sa décision, je ne la comprends pas. Je pense qu’il l’avait préparé depuis des semaines ou des mois. Il a créé sa boutique, je ne suis pas dupe »."
+    suite: Il annonce le 31 mars sa candidature à la présidentielle.
+    sources:
+      - titre: David Lisnard quitte LR et dénonce un vote 'truqué' au sein du parti pour la présidentielle
+        editeur: LCP
+        url: https://lcp.fr/actualites/david-lisnard-quitte-lr-et-denonce-un-vote-truque-au-sein-du-parti-pour-la
+        type: presse
+        publieLe: 2026-03-25
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle 2027 : David Lisnard, maire de Cannes, annonce sa candidature et quitte officiellement les LR"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr
+        type: presse
+        publieLe: 2026-04-01
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Présidence de l'Association des maires de France et candidature à l'Élysée
+    date: Novembre 2026
+    avec: Philippe Laurent, maire UDI de Sceaux, et des maires de gauche
+    resume: "Candidat à la présidentielle, David Lisnard brigue aussi un nouveau mandat à la tête de l'association. Des maires, notamment socialistes, dénoncent un « mélange des genres ». Philippe Laurent, son rival, dénonce une « instrumentalisation » de l'association. David Lisnard ne voit aucune « incompatibilité juridique, éthique » et dit : « Pour ma part, je ne vais pas faire entrer la présidentielle dans l’AMF. Je constate que ceux qui me le reprochent le font régulièrement »."
+    suite: Il est réélu le 25 novembre avec 72 % des voix.
+    sources:
+      - titre: "Tensions à l’Association des maires de France : David Lisnard assure ne pas « faire entrer la présidentielle dans l’AMF, ceux qui me le reprochent le font »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/tensions-a-lassociation-des-maires-de-france-david-lisnard-assure-ne-pas-faire-entrer-la-presidentielle-dans-lamf-ceux-qui-me-le-reprochent-le-font
+        type: presse
+        publieLe: 2026-11-04
+        consulteLe: 2026-12-25
+      - titre: La double candidature de David Lisnard, pour la tête de l'Association des maires de France et la présidentielle, fait grincer des dents
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/david-lisnard/la-double-candidature-de-david-lisnard-pour-la-tete-de-l-association-des-maires-de-france-et-la-presidentielle-fait-grincer-des-dents_8297235.html
+        type: presse
+        publieLe: 2026-11-24
+        consulteLe: 2026-12-25
+      - titre: "David Lisnard largement réélu à la tête de l’AMF : « J’y vois la mobilisation d’une France du terrain qui ne veut plus se laisser dicter son destin »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/david-lisnard-largement-reelu-a-la-tete-de-lassociation-des-maires-de-france
+        type: presse
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rivalité avec Édouard Philippe sur le débat et l'extrême droite
+    date: Novembre 2026
+    avec: Édouard Philippe (Horizons)
+    resume: "Édouard Philippe propose un débat télévisé à David Lisnard et lui reproche de ne pas être clairement « étanche avec l'extrême droite ». Il le soupçonne de vouloir « travailler avec la droite extrême », ce que David Lisnard rejette. Celui-ci réclame un débat suivi d'un vote, ouvert aussi à Bruno Retailleau et Gabriel Attal : « Faisons le débat que je propose depuis un an et demi, avec un vote, ça s'appelle la démocratie »."
+    sources:
+      - titre: David Lisnard, maire libéral qui aspire à devenir un "punk"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/david-lisnard-le-maire-liberal-qui-aspire-a-devenir-un-president-punk
+        type: presse
+        publieLe: 2026-11-25
+        consulteLe: 2026-12-25
+      - titre: 'Présidentielle 2027 : "Je compte continuer à déranger ce petit théâtre", déclare David Lisnard'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/david-lisnard/presidentielle-2027-je-compte-continuer-a-deranger-ce-petit-theatre-declare-david-lisnard_8300889.html
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Échange avec François Bayrou
+    date: 17 au 19 décembre 2026
+    avec: François Bayrou (MoDem)
+    resume: "François Bayrou qualifie David Lisnard d'« un ultra » et l'accuse « d’ouvrir la porte à une entente avec l'extrême droite ». David Lisnard avait déclaré à Valeurs actuelles qu'il « ne gouvernerait pas » avec le Rassemblement national, mais qu'un membre de ce parti ou d'un autre adhérant sincèrement à son projet pourrait le rejoindre. Il répond sur X : « Il faut partir maintenant. Parce que vous n’avez plus de mandat, qu’on connaît votre incapacité à obtenir le moindre résultat, que vous êtes avec vos amis donneurs de leçons une des principales causes de la montée des extrêmes ». François Bayrou réplique que son projet donne le « pouvoir » à « l'argent »."
+    sources:
+      - titre: "«Il faut partir maintenant» : David Lisnard répond à François Bayrou après les critiques de l'ancien Premier ministre"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2026-12-19/il-faut-partir-maintenant-david-lisnard-repond-francois-bayrou-apres-les
+        type: presse
+        publieLe: 2026-12-19
+        consulteLe: 2026-12-25
+      - titre: Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le "pouvoir" à "l'argent"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html
+        type: presse
+        publieLe: 2026-12-19
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Arrêté sur les tenues de plage, dit « anti-burkini », à Cannes
+    date: Juillet et août 2016
+    faits: Le 28 juillet 2016, le maire de Cannes interdit jusqu'au 31 août l'accès aux plages et à la baignade à toute personne sans « tenue correcte, respectueuse des bonnes mœurs et de la laïcité ». L'arrêté vise les tenues manifestant de manière ostentatoire une appartenance religieuse, dans un contexte d'attaques terroristes. Trois femmes sont verbalisées. Le 13 août, le tribunal administratif de Nice rejette une demande de suspension en référé. Le 30 août, le même tribunal suspend l'arrêté, quatre jours après la décision du Conseil d'État suspendant celui de Villeneuve-Loubet.
+    critiques: Feiza Ben Mohamed, porte-parole de la Fédération des Musulmans du Sud, parle d'un « arrêté de la honte ». Sefen Guez Guez, avocat du Collectif contre l'islamophobie en France, estime que la décision du tribunal « ouvre la porte à l'interdiction de tout signe religieux dans l'espace public ».
+    reponse: "Il déclare à Nice-Matin : « J’ai pris cet arrêté parmi tant d’autres pour assurer la sécurité de ma ville dans un contexte d’état d’urgence. » Et : « On n’interdit pas le voile, ni la kippa, ni les croix, j’interdis simplement un uniforme qui est le symbole de l’extrémisme islamiste. »"
+    sources:
+      - titre: A Cannes, les femmes en burkini sont interdites de plage
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2016-08-12/cannes-les-femmes-en-burqini-sont-interdites-de-plage-736232
+        type: presse
+        publieLe: 2016-08-12
+        consulteLe: 2026-12-25
+      - titre: L'arrêté anti-burkini de la mairie de Cannes validé par la justice
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/l-arrete-anti-burkini-de-la-mairie-de-cannes-valide-par-la-justice-18317
+        type: presse
+        publieLe: 2016-08-13
+        consulteLe: 2026-12-25
+      - titre: A Cannes, les premières amendes pour port du burkini sont tombées
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/laicite/polemique-sur-le-burkini/a-cannes-les-premieres-amendes-pour-port-du-burkini-sont-tombees_1593325.html
+        type: presse
+        publieLe: 2016-08-17
+        consulteLe: 2026-12-25
+      - titre: "Cannes : l'arrêté anti-burkini suspendu par le Tribunal administratif de Nice"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/laicite/polemique-sur-le-burkini/cannes-l-arrete-anti-burkini-suspendu-par-le-tribunal-administratif-de-nice_1801979.html
+        type: presse
+        publieLe: 2016-08-30
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Réponse sur le massacre du 17 octobre 1961
+    date: 19 octobre 2026
+    faits: "Sur LCI, une étudiante proche de La France insoumise l'interroge sur la répression du 17 octobre 1961, alors qu'il parle des violences et pillages du moment. Il répond : « Non mais je m'en fous madame, j'en ai rien à foutre, j'en ai rien à cirer, j'étais pas né, depuis il y a eu l'indépendance de l'Algérie ». Il ajoute : « C'est très grave, c'est dramatique, mais c'était en 61 »."
+    critiques: "Public Sénat rapporte l'indignation du Parti socialiste, avec qui il avait conclu un accord à l'Association des maires de France (AMF). Philippe Laurent, maire UDI de Sceaux et candidat à la présidence de l'AMF, déclare : « Un président de l’AMF ne devrait pas dire ça, un président de la République non plus »."
+    reponse: "Le 22 octobre, sur ICI Azur, interrogé sur la forme et le fond de sa réponse, il affirme : « ce qui est un dérapage insupportable, c'est cette rhétorique d'extrême gauche qu'on connaît parfaitement, qui consiste à utiliser des drames du passé »."
+    sources:
+      - titre: "\"Je m'en fous\" : le candidat à la présidentielle David Lisnard s'agace après avoir été interrogé sur le 17 octobre 1961"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/je-m-en-fous-le-candidat-a-la-presidentielle-david-lisnard-s-agace-apres-avoir-ete-interroge-sur-le-17-octobre-1961_8245099.html
+        type: presse
+        publieLe: 2026-10-20
+        consulteLe: 2026-12-25
+      - titre: "\"L'extrême gauche a une grave responsabilité puisqu'elle attise l'incendie\", estime David Lisnard"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/l-extreme-gauche-a-une-grave-responsabilite-puisqu-elle-attise-l-incendie-estime-david-lisnard-candidat-a-la-presidentielle-et-maire-de-cannes_8248552.html
+        type: presse
+        publieLe: 2026-10-22
+        consulteLe: 2026-12-25
+      - titre: "« Ça me fait doucement sourire » : David Lisnard balaye les critiques sur sa candidature à la présidence de l’AMF et à la présidentielle"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/ca-me-fait-doucement-sourire-david-lisnard-balaye-les-critiques-sur-sa-candidature-a-la-presidence-de-lamf-et-a-la-presidentielle
+        type: presse
+        publieLe: 2026-11-23
+        consulteLe: 2026-12-25
+      - titre: "« Le congrès des maires de France ne peut pas devenir un temps de la présidentielle » : avec David Lisnard contesté, il se passe quelque chose… à l’AMF"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/le-congres-des-maires-de-france-ne-peut-pas-devenir-un-temps-de-la-presidentielle-avec-david-lisnard-conteste-il-se-passe-quelque-chose-a-lamf
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Anciens messages publiés sur Twitter
+    date: 2010-2013, relayés en novembre 2026
+    faits: "Des cadres du Rassemblement national relaient d'anciens messages de son compte. En 2010, il écrit : « A mon avis, la camionneuse Marine n'est pas 'blanc bleu' ». En 2011, deux jours après la catastrophe de Fukushima : « Demain, Madame Le Pen (fille) sera sur l'île de Lampedusa. Proposons-lui de prolonger jusqu'à Fukushima. Et puis boum ! »"
+    critiques: "Jean-Philippe Tanguy, député RN, dénonce « des propos misogynes et orduriers ». Sébastien Chenu, président du groupe RN à l'Assemblée, juge cela « Inadmissible ». Marine Le Pen dit : « ce n'est pas non plus un délit, disons que c'est un peu beauf »."
+    reponse: "Son équipe n'a d'abord pas répondu à franceinfo. Selon Public Sénat, il est ensuite revenu sur ces messages devant ses soutiens. Un sénateur résume : « Il a dit qu’il aimait l’humour, que c’était lui qui faisait l’intégralité de ses tweets, qu’il ne renie rien de ce qu’il a fait ». Le sénateur Pierre-Jean Rochette confirme : « Il assume totalement ». Un cadre ajoute qu'il a jugé ces messages hors contexte aujourd'hui."
+    sources:
+      - titre: '"Des propos misogynes et orduriers" : il se passe quelque chose avec les vieux tweets de David Lisnard, relayés en masse par le RN'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/david-lisnard/des-propos-misogynes-et-orduriers-il-se-passe-quelque-chose-avec-les-vieux-tweets-de-david-lisnard-relayes-en-masse-par-le-rn_8312466.html
+        type: presse
+        publieLe: 2026-12-03
+        consulteLe: 2026-12-25
+      - titre: "« On est dans une crise de croissance » : en rassemblant ses parlementaires, David Lisnard veut professionnaliser sa campagne"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/on-est-dans-une-crise-de-croissance-en-rassemblant-ses-parlementaires-david-lisnard-veut-professionnaliser-sa-campagne
+        type: presse
+        publieLe: 2026-12-09
+        consulteLe: 2026-12-25
+      - titre: David Lisnard RN bouscule la stratégie du parti lepéniste
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/face-a-lisnard-qui-escalade-le-rn-cherche-la-parade
+        type: presse
+        publieLe: 2026-12-10
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Proposition de mettre la Sécurité sociale en concurrence
+    date: Août à décembre 2026
+    faits: Il propose, en s'inspirant des Pays-Bas, de « mettre en compétition, en concurrence la Sécurité sociale » avec des organismes privés. Les assurés choisiraient leur organisme et l'État fixerait un panier de soins obligatoires. La mesure, évoquée fin août, est débattue en décembre.
+    critiques: Jean-Luc Mélenchon l'accuse de vouloir « saccager la Sécurité sociale ». François Bayrou craint que les assurés n'aient « pas les mêmes soins » selon leur état de santé ou leur âge. Bruno Retailleau dit ne pas proposer de privatiser la Sécurité sociale.
+    reponse: "Sur France 2, il déclare : « Si je suis président de la République, je vais veiller à ce qu'on sauve la Sécurité sociale ». Le site de son mouvement indique qu'il « propose une mise en concurrence, pas une suppression »."
+    sources:
+      - titre: "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580
+        type: presse
+        publieLe: 2026-12-10
+        consulteLe: 2026-12-25
+      - titre: En quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

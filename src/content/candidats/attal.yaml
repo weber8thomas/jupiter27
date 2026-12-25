@@ -248,6 +248,76 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Projet de loi d'habilitation à réformer le droit du travail par ordonnances (première lecture)
+    date: 2017-07-13
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/49
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi renforçant la sécurité intérieure et la lutte contre le terrorisme (première lecture)
+    date: 2017-10-03
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/138
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi mettant fin à la recherche et à l'exploitation des hydrocarbures (première lecture)
+    date: 2017-10-10
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/139
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi pour un nouveau pacte ferroviaire (première lecture)
+    date: 2018-04-17
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/477
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)
+    date: 2018-04-22
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/578
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Déclaration du Gouvernement sur les négociations de l'accord entre l'Union européenne et le Mercosur (article 50-1 de la Constitution)
+    date: 2024-11-26
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/456
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Proposition de loi contre la vie chère dans les territoires d'outre-mer (première lecture)
+    date: 2025-01-23
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: abstention
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/596
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches (première lecture)
     date: 2025-02-20
     chambre: assemblee
@@ -258,6 +328,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Proposition de loi modifiant la définition pénale du viol et des agressions sexuelles (première lecture)
+    date: 2025-04-01
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/1202
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission mixte paritaire)
     date: 2025-04-29
     chambre: assemblee
@@ -268,6 +348,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Proposition de loi renforçant l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire)
+    date: 2025-05-13
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/17/scrutins/1624
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Proposition de loi relative au droit à l'aide à mourir (première lecture)
     date: 2025-05-27
     chambre: assemblee
@@ -309,6 +399,31 @@ votes:
       par: agents IA
       le: 2026-12-24
 changements:
+  - sujet: Parti d'appartenance
+    avant:
+      annee: 2006
+      position: Il adhère au Parti socialiste. En 2012, il entre au cabinet de Marisol Touraine, ministre de la Santé.
+      source:
+        titre: "Gabriel Attal : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-gabriel-attal
+        type: presse
+        publieLe: 2026-10-21
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2016
+      position: Il rejoint En marche !, le mouvement lancé par Emmanuel Macron.
+      source:
+        titre: "Remaniement : Gabriel Attal, un Premier ministre fidèle du président, biberonné à l'école de la macronie"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/remaniement/remaniement-gabriel-attal-un-premier-ministre-fidele-du-president-biberonne-a-l-ecole-de-la-macronie_6290568.html
+        type: presse
+        publieLe: 2024-01-09
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - sujet: Âge légal de départ à la retraite
     avant:
       annee: 2023
@@ -561,3 +676,383 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
+decisions:
+  - titre: Phase pilote du service national universel
+    date: Janvier à juin 2019
+    fonction: Secrétaire d'État auprès du ministre de l'Éducation nationale
+    detail: Il annonce le 16 janvier 2019 une première phase du service national universel en juin, dans 13 départements, sur la base du volontariat. Environ 3 000 jeunes sont alors attendus. Le dispositif est présenté comme devant être à terme obligatoire.
+    resultat: À partir du 16 juin 2019, 2 000 volontaires de 15 et 16 ans, choisis parmi 4 000 candidats, participent à cette première phase.
+    sources:
+      - titre: "Service national universel: Attal annonce 13 départements pilotes"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/service-national-universel-attal-annonce-13-departements-pilotes-137010
+        type: presse
+        publieLe: 2019-01-16
+        consulteLe: 2026-12-25
+      - titre: Le service national universel promis par Emmanuel Macron est lancé
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/education/service-national-universel/le-service-national-universel-promis-par-emmanuel-macron-est-lance_3497053.html
+        type: presse
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Plan de lutte contre la fraude fiscale
+    date: Mai 2023
+    fonction: Ministre délégué chargé des Comptes publics
+    detail: Il présente un plan contre la fraude fiscale. Il annonce une hausse de 25 % des contrôles des plus gros patrimoines d'ici à la fin du quinquennat, un service de renseignement fiscal et 1 500 agents supplémentaires d'ici à 2027.
+    resultat: "Bilan présenté par le Gouvernement le 20 mars 2024 : 15,2 milliards d'euros mis en recouvrement fiscal en 2023, soit 600 millions de plus qu'en 2022."
+    sources:
+      - titre: Hausse des contrôles, plus d'effectifs, un service de renseignement... Le gouvernement dévoile son plan de lutte contre la fraude fiscale
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/fraude/hausse-des-controles-plus-d-effectifs-un-service-de-renseignement-le-gouvernement-devoile-son-plan-de-lutte-contre-la-fraude-fiscale_5814017.html
+        type: presse
+        publieLe: 2023-05-08
+        consulteLe: 2026-12-25
+      - titre: "Fraude fiscale : Gabriel Attal annonce 15,2 milliards d'euros recouvrés en 2023, un record"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/economie/fraude-fiscale-gabriel-attal-annonce-152-milliards-deuros-recouvres-en-2023-un-record
+        type: presse
+        publieLe: 2024-03-20
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Interdiction de l'abaya à l'école
+    date: 27 août 2023
+    fonction: Ministre de l'Éducation nationale et de la Jeunesse
+    detail: Il annonce l'interdiction du port de l'abaya dans les écoles, collèges et lycées publics à la rentrée, au nom de la loi de 2004 sur les signes religieux.
+    resultat: Le Conseil d'État rejette un recours en urgence le 7 septembre 2023, puis confirme l'interdiction au fond le 27 septembre 2024.
+    sources:
+      - titre: Comment va s'appliquer l'interdiction de l'abaya à l'école voulue par Gabriel Attal ?
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/comment-va-sappliquer-linterdiction-de-labaya-a-lecole-voulue-par-gabriel-attal
+        type: presse
+        publieLe: 2023-08-28
+        consulteLe: 2026-12-25
+      - titre: Le Conseil d'Etat valide l'interdiction de l'abaya à l'école, jugée compatible avec les libertés fondamentales
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/religion-laicite/interdiction-de-l-abaya-a-l-ecole-le-conseil-d-etat-valide-l-interdiction-a-l-ecole_6049031.html
+        type: presse
+        publieLe: 2023-09-07
+        consulteLe: 2026-12-25
+      - titre: Le Conseil d'Etat confirme l'interdiction de l'abaya à l'école
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/education/le-conseil-d-etat-confirme-l-interdiction-de-l-abaya-a-l-ecole_6805891.html
+        type: presse
+        publieLe: 2024-09-27
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Plan « choc des savoirs » à l'école et au collège
+    date: 5 décembre 2023
+    fonction: Ministre de l'Éducation nationale et de la Jeunesse
+    detail: Il annonce des groupes de niveau en français et en mathématiques au collège, le dernier mot à l'équipe pédagogique sur le redoublement et une réforme du brevet.
+    resultat: "Le 28 novembre 2024, le Conseil d'État annule les groupes au collège, à compter de la rentrée 2025, pour une raison de compétence : un décret était requis, et non un arrêté. En avril 2025, un décret signé par le Premier ministre d'alors permet de poursuivre les groupes en 6e et en 5e."
+    sources:
+      - titre: Redoublement, groupes de niveau, réforme du brevet... Ce qu'il faut retenir des mesures annoncées par Gabriel Attal
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/education/classement-pisa/redoublement-groupes-de-niveaux-reforme-du-brevet-ce-qu-il-faut-retenir-des-mesures-annoncees-aux-enseignants-par-gabriel-attal_6224502.html
+        type: presse
+        publieLe: 2023-12-05
+        consulteLe: 2026-12-25
+      - titre: Le Conseil d'Etat annule les groupes de niveau au collège pour la rentrée 2025/2026
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/education/info-public-senat-le-conseil-detat-annule-les-groupes-de-niveau-au-college-pour-la-rentree-2025-2026
+        type: presse
+        publieLe: 2024-11-28
+        consulteLe: 2026-12-25
+      - titre: Un décret entérine les groupes de besoins au collège, dans les classes de 6e et 5e
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/education/scolarite/guide-parents/college/un-decret-enterine-les-groupes-de-besoins-au-college-en-classes-de-6e-et-5e_7174101.html
+        type: presse
+        publieLe: 2025-04-06
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Abandon de la hausse de la taxe sur le gazole non routier
+    date: 26 janvier 2024
+    fonction: Premier ministre
+    detail: Face au mouvement des agriculteurs, il renonce à la hausse prévue jusqu'en 2030 de la fiscalité sur le gazole non routier. Il annonce aussi des mesures de simplification et des contrôles renforcés pour faire respecter les lois Egalim.
+    sources:
+      - titre: "Colère des agriculteurs : choc de simplification et « sursaut », les annonces de Gabriel Attal"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/economie/colere-des-agriculteurs-choc-de-simplification-et-sursaut-les-annonces-de-gabriel-attal
+        type: presse
+        publieLe: 2024-01-26
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Suspension de la réforme de l'assurance chômage
+    date: 30 juin 2024
+    fonction: Premier ministre
+    detail: Au soir du premier tour des législatives, il suspend le décret prévu pour le 1er juillet. Ce texte devait porter la durée de travail requise à 8 mois sur 20, contre 6 sur 24, et réduire la durée d'indemnisation de 18 à 15 mois. Il explique que sa publication aurait été perçue comme « une forme de passage en force ».
+    sources:
+      - titre: Pourquoi le gouvernement a suspendu la réforme de l'assurance chômage
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/pourquoi-le-gouvernement-a-suspendu-la-reforme-de-lassurance-chomage
+        type: presse
+        publieLe: 2024-07-02
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+conflits:
+  - titre: Désaccord avec le MoDem sur la taxation des « super-dividendes »
+    date: Octobre 2022
+    avec: Jean-Paul Mattei et le groupe MoDem, allié de la majorité
+    resume: Jean-Paul Mattei, président du groupe MoDem, fait adopter contre l'avis du gouvernement un amendement taxant davantage les « super-dividendes ». Des députés Renaissance le votent aussi. Gabriel Attal, ministre délégué aux Comptes publics, met en garde contre un dispositif « qui nuirait à la confiance des investisseurs ». Jean-Paul Mattei soutient que « La mesure est bien encadrée, ce n'est pas une révolution fiscale ».
+    suite: Le ministre Franck Riester laisse entendre que le gouvernement ne gardera pas l'amendement quand il recourra à l'article 49.3.
+    sources:
+      - titre: "Taxe sur les \"super-dividendes\" : les députés votent un amendement MoDem contre l'avis du gouvernement"
+        editeur: LCP
+        url: https://lcp.fr/actualites/taxe-sur-les-super-dividendes-les-deputes-votent-un-amendement-modem-contre-l-avis-du
+        type: presse
+        publieLe: 2022-10-12
+        consulteLe: 2026-12-25
+      - titre: "Taxation des superdividendes : « Cela tombe typiquement dans notre ligne rouge, c'est une hausse de la fiscalité », déplore Franck Riester"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/taxation-des-superdividendes-cela-tombe-typiquement-dans-notre-ligne-rouge-c
+        type: presse
+        publieLe: 2022-10-17
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccord avec Emmanuel Macron sur la dissolution de 2024
+    date: 2024 à 2026
+    avec: Emmanuel Macron
+    resume: Gabriel Attal, Premier ministre en juin 2024, dit en avril 2026 que la dissolution est « une décision qui m'a été cachée » et que le président, interrogé, ne lui a pas répondu. Emmanuel Macron a défendu en décembre 2024 une décision « à mes yeux en effet inéluctable », citant l'avance du Rassemblement national aux européennes et les annonces de censure pour l'automne. Il a aussi reconnu qu'elle n'avait pas été comprise.
+    sources:
+      - titre: "\"La dissolution est une décision qui m'a été cachée\", explique Gabriel Attal"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gabriel-attal/la-dissolution-est-une-decision-qui-m-a-ete-cachee-quand-j-ai-interroge-le-president-sur-le-sujet-il-ne-m-a-pas-repondu-explique-gabriel-attal-qui-revient-dans-son-livre-en-homme-libre-sur-cet-episode-historique_7958870.html
+        type: presse
+        publieLe: 2026-04-23
+        consulteLe: 2026-12-25
+      - titre: Adresse aux Français
+        editeur: Élysée
+        url: https://www.elysee.fr/emmanuel-macron/2024/06/09/adresse-aux-francais-5
+        type: primaire
+        publieLe: 2024-12-05
+        consulteLe: 2026-12-25
+      - titre: Emmanuel Macron a accepté la démission de Gabriel Attal et de son gouvernement
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/emmanuel-macron-sapprete-a-accepter-la-demission-de-gabriel-attal-et-de-son-gouvernement
+        type: presse
+        publieLe: 2024-07-16
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccord avec Michel Barnier sur les impôts et la formation du gouvernement
+    date: Septembre 2024
+    avec: Michel Barnier, Premier ministre
+    resume: "Gabriel Attal, président du groupe Ensemble pour la République, écrit à ses députés ne pas encore disposer « d’une visibilité claire sur la ligne politique », citant d'« éventuelles hausses d’impôts », avant de décider d'une participation au gouvernement. Matignon reporte une rencontre : selon l'entourage de Michel Barnier, Gabriel Attal voulait venir avec une délégation trop nombreuse. Le Premier ministre déclare que la situation budgétaire « mérite mieux que des petites phrases »."
+    suite: Le 19 septembre, après une réunion à Matignon, Gabriel Attal dit à ses députés, selon des participants, avoir eu des réponses « sur le fond ». Il rapporte que Michel Barnier n'envisage pas de hausses d'impôts sur les classes moyennes et les Français qui travaillent.
+    sources:
+      - titre: "Composition du gouvernement : la tension avec les macronistes peut-elle conduire à « l'échec » de Michel Barnier ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/composition-du-gouvernement-la-tension-avec-les-macronistes-peut-elle-conduire-a-lechec-de-michel-barnier
+        type: presse
+        publieLe: 2024-09-18
+        consulteLe: 2026-12-25
+      - titre: Ligne politique, équilibres gouvernementaux... Le point sur la formation de l'équipe Barnier après la réunion à Matignon
+        editeur: LCP
+        url: https://lcp.fr/actualites/ligne-politique-equilibres-gouvernementaux-le-point-sur-la-formation-de-l-equipe-barnier
+        type: presse
+        publieLe: 2024-09-19
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Critique des décisions d'Emmanuel Macron pendant la crise gouvernementale
+    date: 6 octobre 2025
+    avec: Emmanuel Macron ; Marc Fesneau (MoDem)
+    resume: "Sur TF1, Gabriel Attal déclare : « Comme beaucoup de Français, je ne comprends plus les décisions du président de la République ». Il demande un changement de méthode et un partage du pouvoir. Marc Fesneau, président du groupe MoDem, répond : « Un ancien Premier ministre d’Emmanuel Macron ne devrait pas dire ça ». Il estime que les gouvernements tombent faute d'accord à l'Assemblée, et non à cause du président."
+    sources:
+      - titre: '"Ultimes négociations" menées par Sébastien Lecornu : les réactions politiques'
+        editeur: LCP
+        url: https://lcp.fr/actualites/ultimes-negociations-menees-par-sebastien-lecornu-les-reactions-politiques-406309
+        type: presse
+        publieLe: 2025-10-06
+        consulteLe: 2026-12-25
+      - titre: "Propos de Gabriel Attal sur Emmanuel Macron : « Un ancien premier ministre ne devrait pas dire ça », affirme Marc Fesneau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/propos-de-gabriel-attal-sur-emmanuel-macron-un-ancien-premier-ministre-ne-devrait-pas-dire-ca-affirme-marc-fesneau
+        type: presse
+        publieLe: 2025-10-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Élisabeth Borne quitte la direction de Renaissance
+    date: 6 mai 2026
+    avec: Élisabeth Borne
+    resume: "Candidate à la tête du parti en août 2024, Élisabeth Borne s'était retirée après un accord avec Gabriel Attal, qui lui donnait la présidence du Conseil national. En mai 2026, elle quitte la direction en se disant « en désaccord avec la ligne actuelle ». Elle cite le respect du droit international et de l'État de droit. Des proches de Gabriel Attal contestent : le sénateur Xavier Iacovelli voit « plutôt un problème de personne » ; la députée Prisca Thevenot parle d'« un non-événement »."
+    suite: Elle dit rester « simple adhérente » de Renaissance et se consacrer à sa structure, « Bâtissons ensemble ».
+    sources:
+      - titre: Elisabeth Borne claque la porte de la direction de Renaissance et critique la ligne Attal
+        editeur: LCP
+        url: https://lcp.fr/actualites/elisabeth-borne-claque-la-porte-de-la-direction-de-renaissance-et-critique-la-ligne
+        type: presse
+        publieLe: 2026-05-06
+        consulteLe: 2026-12-25
+      - titre: "Elisabeth Borne prend ses distances avec Gabriel Attal : « Non-événement » ou symptôme « des doutes » chez Renaissance avant 2027 ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/elisabeth-borne-prend-ses-distances-avec-gabriel-attal-non-evenement-ou-symptome-des-doutes-chez-renaissance-avant-2027
+        type: presse
+        publieLe: 2026-05-06
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: "Primaire pour la présidentielle : désaccord avec Édouard Philippe"
+    date: Juin à décembre 2026
+    avec: Édouard Philippe (Horizons)
+    resume: "Gabriel Attal propose une primaire pour départager les candidats. Édouard Philippe la refuse : « Cette primaire, c'est une primaire de la division et une primaire de la confusion ». Gabriel Attal répond qu'il ne voit pas d'autre moyen qu'une primaire pour créer une dynamique de rassemblement capable d'atteindre le second tour."
+    suite: En décembre 2026, Gabriel Attal constate que la primaire n'aura pas lieu, accuse Édouard Philippe d'avoir « torpillé » son organisation et maintient sa candidature.
+    sources:
+      - titre: "'C'est inéluctable': Gabriel Attal s'accroche à sa primaire, malgré le refus d'Édouard Philippe"
+        editeur: LCP
+        url: https://lcp.fr/actualites/c-est-ineluctable-gabriel-attal-s-accroche-a-sa-primaire-malgre-le-refus-d-edouard
+        type: presse
+        publieLe: 2026-11-02
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle 2027 : « Le comité de liaison a acté qu'il y avait sur la primaire un désaccord entre Edouard Philippe et Gabriel Attal »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-comite-de-liaison-a-acte-quil-y-avait-sur-la-primaire-un-desaccord-entre-edouard-philippe-et-gabriel-attal
+        type: presse
+        publieLe: 2026-06-10
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa
+        type: presse
+        publieLe: 2026-12-14
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Le mot « gréviculture » pendant le conflit à la SNCF
+    date: 2 avril 2018
+    faits: Porte-parole de La République en marche, Gabriel Attal dit sur France Inter ne pas comprendre la grève contre la réforme de la SNCF, et que « l'important serait peut-être de sortir de la gréviculture ».
+    critiques: Le député LFI Alexis Corbière l'accuse de mépriser ceux qui défendent le service public et affirme que ce mot a été utilisé par les Le Pen. La députée PCF Elsa Faucillon juge qu'il y a dans ce terme quelque chose « d'odieux, de méprisant ».
+    reponse: "Il a répondu à Alexis Corbière : « Votre obsession constante et inquiétante pour les Le Pen vous fait raconter n’importe quoi. D’où vient le terme? De la CFDT »."
+    sources:
+      - titre: 'SNCF: Attal (LREM) appelle à sortir "de la gréviculture"'
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/sncf-attal-lrem-appelle-a-sortir-de-la-greviculture-84320
+        type: presse
+        publieLe: 2018-04-02
+        consulteLe: 2026-12-25
+      - titre: 'Grève SNCF : le terme "grèviculture" a "quelque chose de méprisant"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/greve-sncf-le-terme-greviculture-a-quelque-chose-de-meprisant_2687540.html
+        type: presse
+        publieLe: 2018-04-03
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: L'émission « Sans filtre » avec des influenceurs
+    date: 24 février 2021
+    faits: Porte-parole du Gouvernement, Gabriel Attal lance sur Twitch et YouTube une émission tournée à l'Élysée. Cinq influenceurs l'interrogent, notamment sur la situation des étudiants pendant la crise sanitaire.
+    critiques: "Sous le mot-dièse #etudiantspasinfluenceurs, des internautes reprochent l'absence d'étudiants et dénoncent une opération de communication. Thomas Porcher écrit à propos du porte-parole : « c'est vraiment qu'il vous prend pour des idiots ». L'invitée EnjoyPhoenix avait elle-même souhaité, pendant l'émission, la présence d'un étudiant ou d'un jeune journaliste."
+    reponse: Son entourage a répondu qu'« il n’a jamais été question que les jeunes invités représentent qui que ce soit » et qu'une prochaine édition pourrait être consacrée aux étudiants.
+    sources:
+      - titre: "#etudiantspasinfluenceurs: l'émission «Sans filtre» de Gabriel Attal sur Twitch vivement critiquée"
+        editeur: CNEWS
+        url: https://www.cnews.fr/france/2021-02-27/etudiantspasinfluenceurs-lemission-sans-filtre-de-gabriel-attal-sur-twitch
+        type: presse
+        publieLe: 2021-02-27
+        consulteLe: 2026-12-25
+      - titre: "#Etudiantspasinfluenceurs : la communication numérique du gouvernement avec les jeunes critiquée sur les réseaux sociaux"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/sante/maladie/coronavirus/etudiantspasinfluenceurs-la-communication-numerique-du-gouvernement-critiquee-sur-les-reseaux-sociaux_4313411.html
+        type: presse
+        publieLe: 2021-02-27
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: L'interdiction de l'abaya à l'école
+    date: 27 août 2023
+    faits: Ministre de l'Éducation nationale, Gabriel Attal annonce sur TF1 que l'abaya, robe longue et ample, ne pourra plus être portée à l'école, au titre de la loi de 2004 sur les signes religieux.
+    critiques: La France insoumise et les écologistes contestent la mesure. La députée LFI Clémentine Autain parle de « police du vêtement ». Jean-Luc Mélenchon dénonce une « nouvelle absurde guerre de religion entièrement artificielle à propos d’un habit féminin ». Le sénateur écologiste Thomas Dossus y voit « une diversion grossière et irresponsable ».
+    reponse: "Il a défendu la mesure au nom de la laïcité : « quand vous rentrez dans une salle de classe, vous ne devez pas être capable d’identifier ou de distinguer la religion d’un élève en le regardant ». Le 7 septembre 2023, le Conseil d'État a refusé de suspendre l'interdiction."
+    sources:
+      - titre: Comment va s'appliquer l'interdiction de l'abaya à l'école voulue par Gabriel Attal ?
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/education/comment-va-sappliquer-linterdiction-de-labaya-a-lecole-voulue-par-gabriel-attal
+        type: presse
+        publieLe: 2023-08-28
+        consulteLe: 2026-12-25
+      - titre: "Éducation : l'interdiction de l'abaya crée la discorde"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/religion-laicite/education-l-interdiction-de-l-abaya-cree-la-discorde_6030674.html
+        type: presse
+        publieLe: 2023-08-28
+        consulteLe: 2026-12-25
+      - titre: Le Conseil d'Etat valide l'interdiction de l'abaya à l'école
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/religion-laicite/interdiction-de-l-abaya-a-l-ecole-le-conseil-d-etat-valide-l-interdiction-a-l-ecole_6049031.html
+        type: presse
+        publieLe: 2023-09-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: La proposition d'interdire le voile aux moins de 15 ans dans l'espace public
+    date: Mai 2025
+    faits: Secrétaire général de Renaissance, Gabriel Attal propose d'interdire le port du voile dans l'espace public aux mineures de moins de 15 ans et de créer un délit de contrainte visant les parents.
+    critiques: Le sénateur écologiste Guillaume Gontard y voit la stigmatisation d'une seule religion, la sénatrice centriste Nathalie Goulet juge l'idée « complètement idiot ». Élisabeth Borne exprime ses « plus grands doutes sur la constitutionnalité ». Jordan Bardella (RN) parle de revirement.
+    reponse: Il invoque « la protection de l'enfance » et dit que la mesure a été travaillée avec des juristes. Il assure qu'« il est assez clair que ce n'est évidemment pas des fillettes qui vont être verbalisées ou poursuivies ».
+    sources:
+      - titre: Gabriel Attal propose d'interdire le voile pour les moins de 15 ans et souhaite une nouvelle loi séparatisme
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/gabriel-attal-propose-dinterdire-le-voile-pour-les-moins-de-15-ans-et-souhaite-une-nouvelle-loi-separatisme
+        type: presse
+        publieLe: 2025-05-21
+        consulteLe: 2026-12-25
+      - titre: L'interdiction du voile aux mineures de moins de 15 ans « va à l'encontre de la laïcité et des lois de 1905 », martèle Guillaume Gontard
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/linterdiction-du-voile-aux-mineures-de-moins-de-15-ans-va-a-lencontre-de-la-laicite-et-des-lois-de-1905-martele-guillaume-gontard
+        type: presse
+        publieLe: 2025-05-21
+        consulteLe: 2026-12-25
+      - titre: "Proposition de Gabriel Attal sur \"l'entrisme musulman\" : \"Il va interdire les babouches aussi ?\", ironise la sénatrice Nathalie Goulet"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/replay-radio/le-grand-temoin/proposition-de-gabriel-attal-sur-l-entrisme-musulman-il-va-interdire-les-babouches-aussi-ironise-la-senatrice-nathalie-goulet_7252923.html
+        type: presse
+        publieLe: 2025-05-21
+        consulteLe: 2026-12-25
+      - titre: "Interdiction du voile pour les moins de 15 ans : Gabriel Attal se défend"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/interdiction-du-voile-pour-les-moins-de-15-ans-la-question-de-l-autorite-republicaine-ce-n-est-pas-un-slogan-c-est-une-colonne-vertebrale-se-defend-gabriel-attal_7275351.html
+        type: presse
+        publieLe: 2025-05-27
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

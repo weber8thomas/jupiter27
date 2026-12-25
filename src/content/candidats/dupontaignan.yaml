@@ -284,6 +284,81 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Projet de loi autorisant la ratification du traité d'Amsterdam
+    date: 1999-03-03
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/11/scrutins/jo0160.asp
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi portant réforme des retraites (texte de la commission mixte paritaire)
+    date: 2003-07-24
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/12/scrutins/jo0313.asp
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi sur l'application du principe de laïcité dans les écoles, collèges et lycées publics (première lecture)
+    date: 2004-02-10
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/12/scrutins/jo0436.asp
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi autorisant la ratification du traité de Lisbonne (article unique)
+    date: 2008-02-07
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/13/scrutins/jo0083.asp
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Déclaration du Gouvernement sur la politique étrangère, dont le retour dans le commandement militaire intégré de l'OTAN (vote de confiance, article 49, alinéa 1)
+    date: 2009-03-17
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/13/scrutins/jo0359.asp
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi portant réforme des retraites (texte de la commission mixte paritaire)
+    date: 2010-10-27
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/13/scrutins/jo0646.asp
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi ouvrant le mariage aux couples de personnes de même sexe (deuxième lecture)
+    date: 2013-04-23
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/511
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi relatif au renseignement (première lecture)
+    date: 2015-05-05
+    chambre: assemblee
+    vote: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/14/scrutins/1109
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi confortant le respect des principes de la République (première lecture)
     date: 2021-02-16
     chambre: assemblee
@@ -339,6 +414,39 @@ votes:
       par: agents IA
       le: 2026-12-24
 changements:
+  - sujet: Rapport au Front national de Marine Le Pen
+    avant:
+      annee: 2016
+      position: Candidat à la présidentielle, il met en cause en septembre les « excès » et l'« arrière-boutique » du Front national, qui selon lui ne feront jamais « gagner les patriotes ».
+      source:
+        titre: Nicolas Dupont-Aignan reproche à Nicolas Sarkozy, "beaucoup de paroles", mais "pas d'actes qui suivent"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/replay-radio/8h30-aphatie/nicolas-dupont-aignan-reproche-a-nicolas-sarkozy-beaucoup-de-paroles-mais-pas-d-actes-qui-suivent_1837187.html
+        type: presse
+        publieLe: 2016-09-29
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2017
+      position: Entre les deux tours de la présidentielle, il soutient Marine Le Pen et conclut avec elle un pacte. En mai, il dit assumer un « choix de second tour », qu'il juge « forcément imparfait », et nie avoir « rallié » le parti.
+      source:
+        titre: 'Législatives: après son pacte avec le FN, Dupont-Aignan joue sa réélection "à un rien"'
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislatives-apres-son-pacte-avec-le-fn-dupont-aignan-joue-sa-reelection-a-un-rien
+        type: presse
+        publieLe: 2017-05-25
+        consulteLe: 2026-12-25
+    explication: Il dit avoir voulu faire barrage à Emmanuel Macron, « le libéral qui prend ses ordres à Bruxelles », avoir « infléchi » le programme du Front national et « fait sauter le front républicain créé par Mitterrand, pour diviser la droite et faire gagner une gauche minoritaire ».
+    sourceExplication:
+      titre: 'Législatives: après son pacte avec le FN, Dupont-Aignan joue sa réélection "à un rien"'
+      editeur: Public Sénat
+      url: https://www.publicsenat.fr/actualites/politique/legislatives-apres-son-pacte-avec-le-fn-dupont-aignan-joue-sa-reelection-a-un-rien
+      type: presse
+      publieLe: 2017-05-25
+      consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - sujet: Appartenance de la France à l'Union européenne
     avant:
       annee: 2019
@@ -596,3 +704,345 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
+decisions:
+  - titre: Lancement d'un plan de restauration de la propriété Caillebotte
+    date: 1995-2017
+    fonction: Maire de Yerres
+    detail: En 1995, la commune lance un plan de restauration sur vingt ans de la propriété du peintre Gustave Caillebotte, acquise en 1973 et alors à l'abandon. La maison Caillebotte, dernière étape, ouvre en juin 2017.
+    resultat: La chambre régionale des comptes relève environ 31 000 visiteurs en 2018, soit trois fois plus qu'en 2013, « mais encore loin de l'objectif affiché de 600 000 visiteurs par an ».
+    sources:
+      - &a2
+        titre: Commune d'Yerres, rapport d'observations définitives, exercices 2013 et suivants
+        editeur: Chambre régionale des comptes Île-de-France
+        url: https://www.ccomptes.fr/sites/default/files/2023-10/IDR2020-13.pdf
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Suspension d'aides sociales aux familles de délinquants multirécidivistes
+    date: "2001"
+    fonction: Maire de Yerres
+    detail: La commune prend une décision permettant de priver ces familles d'aides du centre communal d'action sociale. Saisi par la préfecture, le tribunal administratif l'annule. Selon le maire, cité par franceinfo, le tribunal a jugé que « les statuts du CCAS ne prévoyaient pas de lutter contre la délinquance ». Il fait appel et annonce une modification de ces statuts.
+    resultat: En 2021, franceinfo rapporte que la mesure « continue d'être appliquée dans la commune ». Nicole Lamoth, adjointe chargée des affaires sociales, assure qu'elle l'est « en toute légalité » et que trois ou quatre familles voient leurs aides suspendues chaque année en moyenne.
+    sources:
+      - titre: ENQUETE FRANCEINFO. Comment des maires menacent de priver d'aides certaines familles pour lutter contre la délinquance des jeunes
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/enfance-et-adolescence/enquete-franceinfo-comment-des-maires-menacent-de-priver-d-aides-certaines-familles-pour-lutter-contre-la-delinquance-des-jeunes_4646141.html
+        type: presse
+        publieLe: 2021-06-13
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Construction de salles de spectacles et de piscines intercommunales
+    date: 2003-2008
+    fonction: Président de la communauté d'agglomération du Val d'Yerres
+    detail: L'agglomération, créée en 2002 par six communes, engage des investissements dans des salles de spectacles et des piscines, avec des financements du département et de la région. La chambre régionale des comptes relève une mise en service progressive de ces grands équipements depuis 2006.
+    resultat: Selon la réponse du président reprise par la chambre, la programmation culturelle est passée de 9 spectacles en 2004-2005 à 41 en 2007-2008.
+    sources:
+      - &a1
+        titre: Val d'Yerres, communauté d'agglomération, rapport d'observations définitives, exercices 2003 et suivants
+        editeur: Chambre régionale des comptes Île-de-France
+        url: https://www.ccomptes.fr/sites/default/files/EzPublish/IFR200860.pdf
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Création d'une société d'économie mixte pour le développement économique
+    date: Février 2005
+    fonction: Président de la communauté d'agglomération du Val d'Yerres
+    detail: La société d'économie mixte « Val d'Yerres Développement » est créée à l'initiative de l'agglomération, qui détient 85 % de son capital. Elle doit favoriser l'implantation d'entreprises sur le territoire.
+    resultat: "Dans son rapport arrêté en 2008, la chambre régionale des comptes juge que « des incertitudes pèsent sur l'ampleur des résultats obtenus » par cette société au regard de ses objectifs. Le président de l'agglomération indique des mesures mises en œuvre en 2008 : réduire les moyens de la société, mieux cibler ses actions et diminuer de moitié la subvention."
+    sources:
+      - *a1
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Réduction des effectifs permanents de la commune
+    date: 2013-2016
+    fonction: Maire de Yerres
+    detail: Les effectifs permanents de la commune, comptés en équivalents temps plein, diminuent en moyenne de 3,8 % par an de 2013 à 2016. Ils augmentent ensuite de nouveau entre 2016 et 2018, en partie avec la titularisation d'agents auparavant vacataires.
+    resultat: Selon la chambre régionale des comptes, cette baisse a permis de stabiliser les dépenses de personnel. Elle relève aussi des irrégularités dans la gestion du personnel.
+    sources:
+      - *a2
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+conflits:
+  - titre: Mise à l'écart au RPR sur le traité d'Amsterdam
+    date: Janvier 1999
+    avec: La direction du RPR
+    resume: Membre du RPR, il y était chargé des fédérations depuis 1998. Selon Sud Radio, il est écarté de ce poste en janvier 1999 parce qu'il s'oppose publiquement à la ratification du traité européen d'Amsterdam. Il rejoint ensuite pour une courte période le Rassemblement pour la France (RPF) de Charles Pasqua. Nous n'avons pas trouvé la version de la direction du RPR.
+    sources:
+      - titre: "Nicolas Dupont-Aignan : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan
+        type: presse
+        publieLe: 2026-09-08
+        consulteLe: 2026-12-25
+      - titre: Dupont-Aignan, le souverainiste entre droite et FN
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/dupont-aignan-le-souverainiste-entre-droite-et-fn-58791
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Candidatures à la présidence de l'UMP contre Juppé puis Sarkozy
+    date: 2002 et 2004
+    avec: Alain Juppé, puis Nicolas Sarkozy
+    resume: À la création de l'UMP, en 2002, il se présente à sa présidence face à Alain Juppé et obtient 14,9 % des voix. En 2004, il se présente face à Nicolas Sarkozy et obtient 9,1 %. Public Sénat rapporte qu'il a mis en cause des scrutins « truqués ». Nous n'avons pas trouvé de réponse des vainqueurs à cette accusation.
+    sources:
+      - titre: "Nicolas Dupont-Aignan : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan
+        type: presse
+        publieLe: 2026-09-08
+        consulteLe: 2026-12-25
+      - titre: Dupont-Aignan, le souverainiste entre droite et FN
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/dupont-aignan-le-souverainiste-entre-droite-et-fn-58791
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Départ de l'UMP avant la présidentielle de 2007
+    date: Janvier 2007
+    avec: Nicolas Sarkozy et l'UMP
+    resume: "Partisan du « non » à la Constitution européenne en 2005, il quitte l'UMP en janvier 2007. Selon Sud Radio, il refuse de s'aligner sur la politique de Nicolas Sarkozy, qui va être le candidat du parti, et fonde ensuite un parti souverainiste. En 2016, il revient sur ce départ : « S'il y en a un dans le monde politique qui a pris ses responsabilités et qui a dit les choses avant les autres, c'est bien moi ». Nous n'avons pas trouvé la réaction de l'UMP à l'époque."
+    sources:
+      - titre: Dupont-Aignan, le souverainiste entre droite et FN
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/dupont-aignan-le-souverainiste-entre-droite-et-fn-58791
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-25
+      - titre: "Nicolas Dupont-Aignan : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan
+        type: presse
+        publieLe: 2026-09-08
+        consulteLe: 2026-12-25
+      - titre: Nicolas Dupont-Aignan reproche à Nicolas Sarkozy, "beaucoup de paroles", mais "pas d'actes qui suivent"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/replay-radio/8h30-aphatie/nicolas-dupont-aignan-reproche-a-nicolas-sarkozy-beaucoup-de-paroles-mais-pas-d-actes-qui-suivent_1837187.html
+        type: presse
+        publieLe: 2016-09-29
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Départs à Debout la France après son soutien à Marine Le Pen
+    date: Avril et mai 2017
+    avec: Des cadres de Debout la France
+    resume: "Le 28 avril 2017, il annonce soutenir Marine Le Pen au second tour. Dominique Jamet, vice-président du parti, le quitte en désaccord avec ce ralliement. Éric Anceau, responsable du projet, renonce à ses fonctions. D'autres cadres approuvent : le secrétaire général adjoint Laurent Jacobelli salue son « courage ». Le candidat dit avoir fait un choix de second tour pour faire barrage à Emmanuel Macron, et met en avant « 2.000 adhésions » nouvelles."
+    suite: "En mai, Laurent Jacobelli et Maxime Thiébaut partent au Front national. Nicolas Dupont-Aignan dit « regretter profondément » ces départs et ajoute : « Ceux qui cherchent des postes montrent leur vrai visage »."
+    sources:
+      - titre: Après le soutien de Dupont-Aignan à Le Pen, démissions et remous à Debout la France
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/apres-le-soutien-de-dupont-aignan-a-le-pen-demissions-et-remous-a-debout-la-france
+        type: presse
+        publieLe: 2017-04-28
+        consulteLe: 2026-12-25
+      - titre: 'Législatives: après son pacte avec le FN, Dupont-Aignan joue sa réélection "à un rien"'
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislatives-apres-son-pacte-avec-le-fn-dupont-aignan-joue-sa-reelection-a-un-rien
+        type: presse
+        publieLe: 2017-05-25
+        consulteLe: 2026-12-25
+      - titre: Dupont-Aignan "regrette profondément" le départ de deux proches au FN
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/dupont-aignan-regrette-profondement-le-depart-de-deux-proches-au-fn-60824
+        type: presse
+        publieLe: 2017-05-19
+        consulteLe: 2026-12-25
+      - titre: '"Je ne me suis pas rallié au Front national" : la volte-face de Nicolas Dupont-Aignan'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/front-national/video-je-ne-me-suis-pas-rallie-au-front-national-la-volte-face-de-nicolas-dupont-aignan_2195394.html
+        type: presse
+        publieLe: 2017-05-17
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Refus d'une liste commune avec Marine Le Pen aux européennes
+    date: Juin 2018
+    avec: Marine Le Pen et le Rassemblement national
+    resume: "Marine Le Pen lui propose d'occuper avec elle les deux dernières places d'une liste commune pour 2019. Le 3 juin 2018, il refuse à ce stade : « C'est une question de cuisine politicienne qui ne m'intéresse pas ». Il dit vouloir élargir au-delà du tête-à-tête avec elle. Marine Le Pen répond que ce n'est « pas très grave » s'il « souhaite partir seul », malgré ses « discours sur le rassemblement »."
+    suite: En octobre 2018, une phrase de lui captée par un micro irrite des responsables du RN, qui y voient une attaque contre Marine Le Pen. Il répond que ses propos ont été mal compris et qu'il visait Emmanuel Macron.
+    sources:
+      - titre: "Européennes: Dupont-Aignan refuse pour l'heure la proposition de liste commune de Marine Le Pen"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/europeennes-dupont-aignan-refuse-pour-l-heure-la-proposition-de-liste-commune-de
+        type: presse
+        publieLe: 2018-06-03
+        consulteLe: 2026-12-25
+      - titre: "Européennes : Dupont-Aignan refuse pour le moment de s'allier avec Le Pen"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/debout-la-france/europeennes-dupont-aignan-refuse-pour-le-moment-de-s-allier-avec-le-pen_2785137.html
+        type: presse
+        publieLe: 2018-06-04
+        consulteLe: 2026-12-25
+      - titre: "\"Le plus dingue n'était pas celui que l'on croit\" : la pique de Dupont-Aignan qui irrite les proches de Marine Le Pen"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/front-national/video-le-plus-dingue-n-etait-pas-celui-que-l-on-croit-au-debat-du-second-tour-la-pique-de-dupont-aignan-qui-irrite-les-proches-de-marine-le-pen_2973529.html
+        type: presse
+        publieLe: 2018-10-06
+        consulteLe: 2026-12-25
+      - titre: 'N. Dupont-Aignan : "Le plus perché du débat du 2nd tour était sans doute Macron"'
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/politique/n-dupont-aignan-le-plus-perche-du-debat-du-2nd-tour-etait-sans-doute-macron
+        type: presse
+        publieLe: 2018-10-08
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Départ de Jean-Philippe Tanguy vers le Rassemblement national
+    date: Novembre 2020
+    avec: Jean-Philippe Tanguy
+    resume: "Jean-Philippe Tanguy, son bras droit pendant huit ans, quitte Debout la France pour le Rassemblement national. Il critique son choix de ne pas s'allier à Marine Le Pen aux législatives de 2017 et aux européennes de 2019, et estime que Nicolas Dupont-Aignan « ne souhaite pas que d'autres députés de son mouvement soient élus ». En 2022, ce dernier répond à franceinfo : « Je ne m'abaisse pas dans le caniveau dans lequel font commerce certains. Ils apprendront qu'on ne réussit jamais sans pouvoir se regarder dans la glace »."
+    sources:
+      - titre: "Journées parlementaires du RN : Jean-Philippe Tanguy, nouveau visage d'un parti qui rêve de gouverner"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/portrait-journees-parlementaires-du-rn-jean-philippe-tanguy-nouveau-visage-d-un-parti-qui-reve-de-gouverner_5337169.html
+        type: presse
+        publieLe: 2022-09-18
+        consulteLe: 2026-12-25
+      - titre: "Jean-Philippe Tanguy : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-jean-philippe-tanguy
+        type: presse
+        publieLe: 2026-09-21
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccords avec Florian Philippot sur l'union des souverainistes
+    date: 2024 et 2025
+    avec: Florian Philippot (Les Patriotes)
+    resume: En mars 2024, Nicolas Dupont-Aignan renonce à présenter une liste aux européennes. En septembre 2025, Florian Philippot affirme qu'une liste commune, menée par Nicolas Dupont-Aignan, était sur le point d'être faite quand celui-ci s'est retiré. Ce dernier répond qu'il jugeait que « c'était une folie de partir dans deux listes face à face avec Asselineau ». Les deux hommes s'opposent aussi sur les conditions d'une primaire souverainiste pour 2027.
+    sources:
+      - titre: "Elections européennes 2024 : Nicolas Dupont-Aignan renonce à présenter une liste"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/nicolas-dupont-aignan/elections-europeennes-2024-nicolas-dupont-aignan-renonce-a-presenter-une-liste_6448429.html
+        type: presse
+        publieLe: 2024-03-26
+        consulteLe: 2026-12-25
+      - titre: "Primaire souverainiste : passe d'armes Philippot vs Dupont-Aignan"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/sud-radio/primaire-souverainiste-passe-darmes-entre-dupont-aignan-et-philippot
+        type: presse
+        publieLe: 2025-09-17
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Départ du journal de 20 heures de TF1 en direct
+    date: 18 mars 2017
+    faits: Candidat à la présidentielle et non invité au débat de TF1 entre cinq candidats, il quitte le plateau du 20 heures pendant son entretien. Le CSA puis le Conseil d'État avaient auparavant rejeté ses demandes.
+    critiques: Le lendemain, le groupe TF1 lui reproche d'avoir « estimé nécessaire de prendre les téléspectateurs en otage sur une supposée 'manipulation médiatique' », au mépris de ces décisions.
+    reponse: "Sur le plateau, il explique son geste : « Je souhaite que par mon geste, votre chaîne renoue avec la démocratie »."
+    sources:
+      - titre: Nicolas Dupont-Aignan quitte le plateau de TF1 pour contester son absence au débat organisé par la chaîne
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/video-nicolas-dupont-aignan-quitte-le-plateau-de-tf1-pour-contester-son-absence-au-debat-organise-par-la-chaine_2103851.html
+        type: presse
+        publieLe: 2017-03-18
+        consulteLe: 2026-12-25
+      - titre: 'Débat présidentiel : "La rédaction travaille en toute indépendance", répond TF1 à Nicolas Dupont-Aignan'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/debout-la-republique/debat-presidentiel-la-redaction-travaille-en-toute-independance-repond-tf1-a-nicolas-dupont-aignan_2104946.html
+        type: presse
+        publieLe: 2017-03-19
+        consulteLe: 2026-12-25
+      - titre: Privé de débat sur TF1, Dupont-Aignan va chez Hanouna
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/prive-de-debat-sur-tf1-dupont-aignan-va-chez-hanouna-57552
+        type: presse
+        publieLe: 2017-03-20
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur le traité franco-allemand d'Aix-la-Chapelle
+    date: Janvier 2019
+    faits: Il attaque le traité de coopération franco-allemande signé le 22 janvier 2019, qu'il présente comme un abandon de souveraineté. Il affirme que la France va devoir partager avec l'Allemagne son siège au Conseil de sécurité de l'ONU. Le traité fait de l'admission de l'Allemagne à ce Conseil une priorité de la diplomatie franco-allemande.
+    critiques: franceinfo écrit que le traité ne prévoit rien de tel. Alain Juppé juge « invraisemblable » que des responsables politiques reprennent des « mensonges » sur ce texte ; selon Public Sénat, il vise sans les citer le Rassemblement national et Debout la France. Emmanuel Macron dénonce les « mensonges » relayés notamment par l'extrême droite.
+    reponse: "Dans les pages lues, nous n'avons pas trouvé de réponse de sa part sur le siège à l'ONU. Le 17 juillet 2019, en commission à l'Assemblée, il déclare : « Ce traité fait croire qu’il y a un couple franco-allemand égalitaire, alors que, depuis vingt ans, la relation se dégrade ». Contredit par une députée, il ajoute : « Il faut arrêter ce chantage affectif, et je maintiens ce que j’ai dit. Cela ne veut pas dire que je n’aime pas les Allemands ni que je ne veux pas travailler avec eux. »"
+    sources:
+      - titre: "Info/Intox : ce que contient le traité d'Aix-la-Chapelle"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/monde/europe/relations-franco-allemandes/info-intox-ce-que-contient-le-traite-d-aix-la-chapelle_3157461.html
+        type: presse
+        publieLe: 2019-01-22
+        consulteLe: 2026-12-25
+      - titre: Macron dénonce les "mensonges" sur le nouveau traité franco-allemand
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/macron-denonce-les-mensonges-sur-le-nouveau-traite-franco-allemand-137152
+        type: presse
+        publieLe: 2019-01-22
+        consulteLe: 2026-12-25
+      - titre: 'Traité franco-allemand: Alain Juppé fustige les "mensonges"'
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/traite-franco-allemand-alain-juppe-fustige-les-mensonges-137195
+        type: presse
+        publieLe: 2019-01-23
+        consulteLe: 2026-12-25
+      - titre: Compte rendu n° 80, commission des affaires étrangères, 17 juillet 2019
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/cion_afetr/l15cion_afetr1819080_compte-rendu.pdf
+        type: primaire
+        publieLe: 2019-07-17
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Prises de position sur le pass sanitaire et la vaccination contre le Covid-19
+    date: "2021"
+    faits: En avril 2021, il juge la balance entre bénéfices et risques de la vaccination « très défavorable » pour les enfants et les jeunes. En juillet, il manifeste contre le pass sanitaire, qu'il compare à un « coup d'Etat », et y voit « le début d'un engrenage vers une dictature ».
+    critiques: En août 2021, franceinfo écrit que plusieurs dirigeants souverainistes, dont lui, ont remis en cause les chiffres de la pandémie, le confinement, le masque ou les vaccins, « Quitte à verser dans la "fake news" ».
+    reponse: "En mai 2021, il dit ne pas être « un anti-vaccin » et déplore d'avoir été « caricaturé comme jamais » sur ses positions. En juillet, sur Sud Radio, il déclare : « Je suis pour la vaccination à bon escient ». Selon franceinfo, il n'a pas répondu à ses sollicitations pour l'article d'août."
+    sources:
+      - titre: "\"Le Parti communiste a toujours pris ses responsabilités face à l'extrême-droite\", estime Ian Brossat (débat avec Nicolas Dupont-Aignan)"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/replay-magazine/france-3/dimanche-en-politique/dimanche-en-politique-le-parti-communiste-a-toujours-pris-ses-responsabilites-face-a-l-extreme-droite-estime-ian-brossat_4634907.html
+        type: presse
+        publieLe: 2021-05-23
+        consulteLe: 2026-12-25
+      - titre: 'Nicolas Dupont-Aignan - Pass sanitaire : 25 millions de Français "auront moins de droits qu’un fiché S terroriste"'
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/politique/nicolas-dupont-aignan-pass-sanitaire-25-millions-de-francais-auront-moins-de-droits-quun-fiche-s-terroriste
+        type: presse
+        publieLe: 2021-07-19
+        consulteLe: 2026-12-25
+      - titre: Pass sanitaire, vaccins contre le Covid-19... Comment les leaders souverainistes se placent en tête du mouvement de contestation
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/sante/maladie/coronavirus/pass-sanitaire/pass-sanitaire-vaccins-contre-le-covid-19-comment-les-leaders-souverainistes-se-placent-en-tete-du-mouvement-de-contestation_4735365.html
+        type: presse
+        publieLe: 2021-08-21
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

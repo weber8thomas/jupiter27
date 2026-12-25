@@ -211,6 +211,56 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Projet de loi pour la confiance dans la vie publique (première lecture)
+    date: 2017-07-28
+    chambre: assemblee
+    vote: abstention
+    voteDuGroupe: abstention
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/103
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi d'habilitation à prendre par ordonnances les mesures pour le renforcement du dialogue social, réforme du Code du travail (texte de la commission mixte paritaire)
+    date: 2017-08-01
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/106
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi renforçant la sécurité intérieure et la lutte contre le terrorisme (première lecture)
+    date: 2017-10-03
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/138
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi pour un nouveau pacte ferroviaire, réforme de la SNCF (texte de la commission mixte paritaire)
+    date: 2018-06-13
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/942
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi prorogeant l'état d'urgence sanitaire et complétant ses dispositions (texte de la commission mixte paritaire)
+    date: 2020-05-09
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/2741
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi confortant le respect des principes de la République (première lecture)
     date: 2021-02-16
     chambre: assemblee
@@ -231,6 +281,36 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Proposition de loi visant à assurer la revalorisation des pensions de retraites agricoles les plus faibles (première lecture)
+    date: 2021-06-17
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3827
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi relatif à la bioéthique, qui ouvre la procréation médicalement assistée aux couples de femmes et aux femmes seules (lecture définitive)
+    date: 2021-06-29
+    chambre: assemblee
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3855
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat (texte de la commission mixte paritaire)
+    date: 2022-08-03
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/186
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Motion de censure déposée par Bertrand Pancher lors de la réforme des retraites
     date: 2023-03-20
     chambre: assemblee
@@ -241,6 +321,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Proposition de loi visant à protéger les logements contre l'occupation illicite (deuxième lecture)
+    date: 2023-04-04
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/1361
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi sur l'accélération des procédures liées à la construction de nouvelles installations nucléaires (texte de la commission mixte paritaire)
     date: 2023-05-16
     chambre: assemblee
@@ -251,6 +341,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Projet de loi de programmation militaire pour les années 2024 à 2030 (texte de la commission mixte paritaire)
+    date: 2023-07-12
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/16/scrutins/2256
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi « contrôler l'immigration, améliorer l'intégration » (texte de la commission mixte paritaire)
     date: 2023-12-19
     chambre: assemblee
@@ -453,3 +553,300 @@ patrimoine: []
 relecture:
   par: agents IA
   le: 2026-12-25
+decisions: []
+conflits:
+  - titre: "Congrès de 2018 : le texte de la direction du PCF est battu"
+    date: Octobre-novembre 2018
+    avec: Pierre Laurent, secrétaire national sortant
+    resume: "En octobre 2018, les adhérents placent en tête le « Manifeste pour un PCF du 21e siècle », soutenu par Fabien Roussel, devant le texte de la direction de Pierre Laurent. Le Manifeste critique le soutien donné à Jean-Luc Mélenchon et défend des candidats communistes aux élections. Pierre Laurent estime alors que le PCF « n'est plus un parti d'avant-garde ». Fabien Roussel juge que le vote dénote « un besoin de changement et d'avoir une orientation: savoir où on va »."
+    suite: Fabien Roussel succède à Pierre Laurent au congrès d'Ivry-sur-Seine, en novembre 2018.
+    sources:
+      - titre: "PCF: avant le congrès, la direction désavouée avec la défaite de son texte"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/pcf-avant-le-congres-la-direction-desavouee-avec-la-defaite-de-son-texte-133877
+        type: presse
+        publieLe: 2018-10-06
+        consulteLe: 2026-12-25
+      - titre: La transition entre Pierre Laurent et Fabien Roussel au cœur du Congrès du PCF
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/la-transition-entre-pierre-laurent-et-fabien-roussel-au-coeur-du-congres-du-pcf
+        type: presse
+        publieLe: 2018-11-22
+        consulteLe: 2026-12-25
+      - titre: Rivalité Roussel-Mélenchon, avenir de la Nupes, alliances à gauche... Pourquoi le fossé se creuse-t-il entre communistes et "insoumis" ?
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/parti-communiste-francais/rivalite-roussel-melenchon-avenir-de-la-nupes-alliances-a-gauche-pourquoi-le-fosse-se-creuse-t-il-entre-communistes-et-insoumis_5759705.html
+        type: presse
+        publieLe: 2023-04-08
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Candidature à la présidentielle de 2022 face à Jean-Luc Mélenchon
+    date: 2021-2023
+    avec: Jean-Luc Mélenchon et La France insoumise
+    resume: "En 2012 et 2017, le PCF avait soutenu Jean-Luc Mélenchon. En mars 2021, celui-ci dit qu'il se sentirait « meurtri » et « affaibli » sans ce soutien. En avril, la conférence nationale du PCF choisit Fabien Roussel. Après le scrutin, LFI lui reproche d'avoir coûté à son candidat la qualification au second tour. Fabien Roussel répond dans un livre de 2023 : « Jean-Luc Mélenchon a donné son parrainage à Philippe Poutou du NPA, qui lui a pris 270 000 voix »."
+    sources:
+      - titre: "Présidentielle : Fabien Roussel investi candidat par le PCF"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-investi-candidat-par-le-pcf_4368159.html
+        type: presse
+        publieLe: 2021-04-11
+        consulteLe: 2026-12-25
+      - titre: Rivalité Roussel-Mélenchon, avenir de la Nupes, alliances à gauche... Pourquoi le fossé se creuse-t-il entre communistes et "insoumis" ?
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/parti-communiste-francais/rivalite-roussel-melenchon-avenir-de-la-nupes-alliances-a-gauche-pourquoi-le-fosse-se-creuse-t-il-entre-communistes-et-insoumis_5759705.html
+        type: presse
+        publieLe: 2023-04-08
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle : la candidature du communiste Fabien Roussel, une épine dans le pied de Jean-Luc Mélenchon ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-la-candidature-du-communiste-fabien-roussel-une-epine-dans-le-pied-de-jean-luc-melenchon
+        type: presse
+        publieLe: 2026-09-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccords avec La France insoumise sur l'avenir de la Nupes
+    date: Avril-juillet 2023
+    avec: Manuel Bompard, coordinateur de La France insoumise
+    resume: "En avril 2023, Fabien Roussel juge la Nupes « dépassée » et plaide pour une union plus large. Manuel Bompard demande « des clarifications ». Fabien Roussel lui répond : « Mêlez-vous de vos affaires ». Il défend un PCF « libre et autonome » et critique la stratégie parlementaire de LFI sur les retraites. En juillet, Manuel Bompard juge que tenir la Nupes pour dépassée est « une erreur grave » et conteste que les désaccords viennent de Jean-Luc Mélenchon."
+    sources:
+      - titre: Rivalité Roussel-Mélenchon, avenir de la Nupes, alliances à gauche... Pourquoi le fossé se creuse-t-il entre communistes et "insoumis" ?
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/parti-communiste-francais/rivalite-roussel-melenchon-avenir-de-la-nupes-alliances-a-gauche-pourquoi-le-fosse-se-creuse-t-il-entre-communistes-et-insoumis_5759705.html
+        type: presse
+        publieLe: 2023-04-08
+        consulteLe: 2026-12-25
+      - titre: "Nupes : « Je mets en garde ceux qui voudraient revenir au hollandisme », avertit Manuel Bompard"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/nupes-je-mets-en-garde-ceux-qui-voudraient-revenir-au-hollandisme-avertit-manuel-bompard
+        type: presse
+        publieLe: 2023-07-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccords avec La France insoumise au sein du Nouveau Front populaire
+    date: Juillet-décembre 2024
+    avec: La France insoumise
+    resume: "En juillet 2024, des enregistrements faits à son insu le montrent s'interrogeant sur une majorité « sans les insoumis ». Son entourage les authentifie ; il conteste vouloir rompre l'alliance. La députée LFI Alma Dufour juge qu'il « fait une erreur tragique ». En décembre, le PCF participe aux consultations de l'Élysée, sans LFI, qui avait décliné la précédente invitation et n'a pas été réinvitée. Jean-Luc Mélenchon dénonce une « coalition pour négocier avec les droites ». Fabien Roussel regrette l'absence de LFI : « J'aurais préféré qu'ils viennent dialoguer »."
+    suite: Le 6 décembre 2026, à Avion, il lance sa campagne présidentielle en écartant une alliance avec les Insoumis.
+    sources:
+      - titre: "Législatives 2024 : ce que l'on sait des enregistrements de Fabien Roussel autour d'une potentielle coalition sans La France insoumise à l'Assemblée"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/legislatives-2024-ce-que-l-on-sait-des-enregistrements-de-fabien-roussel-autour-d-une-potentielle-coalition-sans-la-france-insoumise-a-l-assemblee_6657921.html
+        type: presse
+        publieLe: 2024-07-10
+        consulteLe: 2026-12-25
+      - titre: "Consultations à l'Elysée : La France insoumise tire à boulets rouges sur ses alliés du Nouveau Front populaire"
+        editeur: LCP
+        url: https://lcp.fr/actualites/consultations-a-l-elysee-la-france-insoumise-tire-a-boulets-rouges-sur-ses-allies-du
+        type: presse
+        publieLe: 2024-12-10
+        consulteLe: 2026-12-25
+      - titre: "Fabien Roussel campagne : il lance sa campagne sans alliance"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/societe/on-ira-jusquau-bout-au-meeting-de-fabien-roussel-le-camp-communiste-determine-a-garder-son-candidat
+        type: presse
+        publieLe: 2026-12-06
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: "Candidature de 2027 : La France insoumise la conteste"
+    date: Septembre 2026
+    avec: La France insoumise
+    resume: "LFI reproche au PCF d'avoir empêché Jean-Luc Mélenchon d'atteindre le second tour en 2022. Manuel Bompard aurait préféré que les communistes le soutiennent dès le premier tour. Fabien Roussel avait déclaré en juillet : « L'absence du PCF à la présidentielle renforcerait l'abstention ». Il dit aussi aspirer à « l'union du peuple »."
+    suite: Les adhérents du PCF ont approuvé sa candidature le 6 septembre 2026.
+    sources:
+      - titre: "Présidentielle: Fabien Roussel bientôt candidat, malgré les attaques de LFI"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-fabien-roussel-bientot-candidat-malgre-les-attaques-de-lfi-440943
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle: à la Fête de l'Huma, Fabien Roussel au défi de prouver l'utilité d'une candidature communiste"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-a-la-fete-de-l-huma-fabien-roussel-au-defi-de-prouver-l-utilite-d-une
+        type: presse
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle : la candidature du communiste Fabien Roussel, une épine dans le pied de Jean-Luc Mélenchon ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-la-candidature-du-communiste-fabien-roussel-une-epine-dans-le-pied-de-jean-luc-melenchon
+        type: presse
+        publieLe: 2026-09-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Des députés communistes contestent sa candidature et soutiennent Mélenchon
+    date: Septembre-novembre 2026
+    avec: Stéphane Peu, Elsa Faucillon et d'autres députés
+    resume: En septembre 2026, Stéphane Peu, président du groupe qui réunit les députés communistes, dit son « incompréhension vis-à-vis de cette candidature isolée ». Elsa Faucillon dénonce « une stratégie d'isolement et d'échec jusqu'au bout ». Ian Brossat, directeur de campagne de Fabien Roussel, répond que la question a été tranchée par un vote des militants. Le 5 novembre, quatre des huit députés communistes du groupe et cinq élus ultramarins annoncent leur soutien à Jean-Luc Mélenchon.
+    suite: Le 8 novembre, sur franceinfo, Fabien Roussel « regrette » et « condamne » la décision des députés communistes. « De manière très inélégante, je [l'ai appris] par la presse », dit-il. Il souligne que les cinq élus ultramarins ne sont pas membres du PCF.
+    sources:
+      - titre: "Présidentielle : la candidature du communiste Fabien Roussel, une épine dans le pied de Jean-Luc Mélenchon ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-la-candidature-du-communiste-fabien-roussel-une-epine-dans-le-pied-de-jean-luc-melenchon
+        type: presse
+        publieLe: 2026-09-07
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle: à la Fête de l'Huma, Fabien Roussel au défi de prouver l'utilité d'une candidature communiste"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-a-la-fete-de-l-huma-fabien-roussel-au-defi-de-prouver-l-utilite-d-une
+        type: presse
+        publieLe: 2026-09-11
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle: la moitié des députés communistes choisit Jean-Luc Mélenchon plutôt que Fabien Roussel"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-la-moitie-des-deputes-communistes-choisit-jean-luc-melenchon-plutot-que
+        type: presse
+        publieLe: 2026-11-05
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle 2027: divisés entre Mélenchon et Roussel, les députés communistes s'imposent le silence sur le sujet dans l'hémicycle"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-2027-divises-entre-melenchon-et-roussel-les-deputes-communistes-s
+        type: presse
+        publieLe: 2026-11-10
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Présence au rassemblement des syndicats de policiers
+    date: 19 mai 2021
+    faits: "Fabien Roussel participe devant l'Assemblée nationale à un rassemblement appelé par les syndicats de police, deux semaines après le meurtre d'un policier à Avignon. Des élus de presque tous les bords sont présents, dont Olivier Faure (PS) et Yannick Jadot (EELV). À la tribune, le secrétaire général d'Alliance déclare : « le problème de la police, c'est la justice »."
+    critiques: Jean-Luc Mélenchon dénonce une manifestation au caractère « factieux » ; les députés LFI n'y participent pas, disant ne pas partager les revendications. En 2023, Manuel Bompard dit avoir « un désaccord majeur » avec Fabien Roussel sur sa participation.
+    reponse: "Dans une tribune à L'Humanité, il écrit : « J’ai défendu l’idée que la gauche devait prendre à bras-le-corps les questions d’insécurité qui gangrènent l’existence de tant de villes et quartiers populaires. C’est la raison pour laquelle j’ai participé, avec d’autres parlementaires et élus du PCF au rassemblement des syndicats de policiers, le 19 mai, devant l’Assemblée nationale »."
+    sources:
+      - titre: "Manifestation des policiers : des milliers de personnes devant l'Assemblée nationale"
+        editeur: LCP
+        url: https://lcp.fr/actualites/manifestation-des-policiers-des-milliers-de-personnes-devant-l-assemblee-nationale-65640
+        type: presse
+        publieLe: 2021-05-19
+        consulteLe: 2026-12-25
+      - titre: "Manifestation des policiers : « Le problème de la police, c’est la justice ! »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/manifestation-des-policiers-le-probleme-de-la-police-c-est-la-justice-189254
+        type: presse
+        publieLe: 2021-05-19
+        consulteLe: 2026-12-25
+      - titre: "Nupes : « Je mets en garde ceux qui voudraient revenir au hollandisme », avertit Manuel Bompard"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/nupes-je-mets-en-garde-ceux-qui-voudraient-revenir-au-hollandisme-avertit-manuel-bompard
+        type: presse
+        publieLe: 2023-07-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur le vin, la viande et le fromage
+    date: 9 janvier 2022
+    faits: "Sur France 3, il déclare : « Un bon vin, une bonne viande, un bon fromage, pour moi c’est la gastronomie française. Mais pour avoir accès à ce bon, à cette bonne gastronomie, il faut avoir des moyens. »"
+    critiques: Sandrine Rousseau, ancienne candidate à la primaire écologiste, estime que ces propos « excluent une partie de la gastronomie qui a lieu en France ». Selon franceinfo, d'autres critiques lui reprochent de banaliser l'alcool ou de promouvoir un modèle d'élevage qu'ils jugent néfaste.
+    reponse: "Le 18 février, sur Public Sénat : « Ça a choqué quelques extrémistes alors qu’au contraire, ma proposition est très écologique. Ce que je propose sur la viande, c’est d'en manger moins mais qu’on en mange tous et de la bonne, de la Française et issue du système herbagé en plein air. » Le 24 mars, selon franceinfo, il redit face à Sandrine Rousseau qu'il faut « augmenter la consommation de viande en France pour préserver cette gastronomie qui est sacrée »."
+    sources:
+      - titre: '"Un bon vin, une bonne viande, un bon fromage, pour moi, c’est la gastronomie française" : la phrase de Fabien Roussel remise dans son contexte'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/parti-communiste-francais/video-un-bon-vin-une-bonne-viande-un-bon-fromage-pour-moi-cest-la-gastronomie-francaise-la-phrase-de-fabien-roussel-remise-dans-son-contexte_4928541.html
+        type: presse
+        publieLe: 2022-01-25
+        consulteLe: 2026-12-25
+      - titre: "Alimentation : Fabien Roussel défend son « système écolo-coco »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/alimentation-fabien-roussel-defend-son-systeme-ecolo-coco-194209
+        type: presse
+        publieLe: 2022-02-18
+        consulteLe: 2026-12-25
+      - titre: "VIDEO. Présidentielle 2022 : \"Cette France où on interdit tout, ce n'est pas ma France\", assure Fabien Roussel face à l'écologiste Sandrine Rousseau"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/candidats/video-presidentielle-2022-cette-france-ou-on-interdit-tout-ce-n-est-pas-ma-france-assure-fabien-roussel-face-a-l-ecologiste-sandrine-rousseau_5043091.html
+        type: presse
+        publieLe: 2022-03-24
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur « la gauche des allocations »
+    date: 9-10 septembre 2022
+    faits: À la Fête de l'Humanité, il déclare que « la gauche doit défendre le travail et le salaire et ne pas être la gauche des allocations, minima sociaux et revenus de substitution ».
+    critiques: L'eurodéputé écologiste David Cormand juge que cette logique « a toujours été celle de la droite ». Jean-Luc Mélenchon « demande qu’on arrête les jérémiades ». Des élus LFI, écologistes et socialistes le critiquent à des degrés divers ; le socialiste Patrick Kanner estime qu'il pose « un vrai problème ».
+    reponse: "Le 12 septembre, sur Sud Radio : « Je ne regrette pas, j'enfonce le clou même ! » Il précise viser le RSA et le chômage, pas les allocations familiales, et dit que ces protections restent nécessaires tant que le chômage n'est pas éradiqué."
+    sources:
+      - titre: Derrière la polémique sur « la gauche des alloc’ », l’enjeu de la reconquête des classes populaires à gauche
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/derriere-la-polemique-sur-la-gauche-des-alloc-l-enjeu-de-la-reconquete-des-classes
+        type: presse
+        publieLe: 2022-09-12
+        consulteLe: 2026-12-25
+      - titre: "Fabien Roussel contre « la gauche des allocs » : « Cette logique a toujours été celle de la droite », tacle David Cormand"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/fabien-roussel-contre-la-gauche-des-allocs-cette-logique-a-toujours-ete-celle-de
+        type: presse
+        publieLe: 2022-09-12
+        consulteLe: 2026-12-25
+      - titre: 'Fabien Roussel - Gauche des allocations : "Je ne regrette pas !"'
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/parlons-vrai-chez-bourdin/fabien-roussel-gauche-des-allocations-je-ne-regrette-pas-jenfonce-le-clou-meme
+        type: presse
+        publieLe: 2022-09-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Appel à « envahir » préfectures et grandes surfaces contre l'inflation
+    date: 14 septembre 2023
+    faits: "Sur franceinfo, il demande des mesures pour bloquer les prix et ajoute : « Si, tout cela n'est pas fait dans les semaines qui viennent, oui, nous appelons à envahir les stations-essence, les grandes surfaces, les préfectures, parce que l'Etat est responsable »."
+    critiques: Selon Public Sénat, ces propos agacent à gauche, et un politologue interrogé par ce média rapporte que Jean-Luc Mélenchon a dénoncé « une initiative violente ».
+    reponse: Il parle de « légitime défense » face à la hausse des prix et se dit partisan de « l’action non-violente ». Il explique préférer que des partis, des syndicats et des associations organisent la colère et l'expriment auprès des représentants de l'État.
+    sources:
+      - titre: 'Inflation : Fabien Roussel appelle à "envahir" les préfectures, les grandes surfaces et les stations-essence'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/economie/automobile/essence/inflation-c-est-comme-de-la-legitime-defense-affirme-fabien-roussel-qui-appelle-a-envahir-les-prefectures-les-grandes-surfaces-et-les-stations-essence_6061563.html
+        type: presse
+        publieLe: 2023-09-14
+        consulteLe: 2026-12-25
+      - titre: "Appel de Fabien Roussel à envahir les préfectures : « Une volonté de concurrencer Jean-Luc Mélenchon »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/appel-de-fabien-roussel-a-envahir-les-prefectures-une-volonte-de-concurrencer-jean-luc-melenchon
+        type: presse
+        publieLe: 2023-09-15
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur le « racisme anti-Blancs »
+    date: 25 mars 2025
+    faits: "Sur CNews, il répond que le racisme anti-Blancs existe : « Bien sûr qu’il existe ». Il cite aussi le racisme anti-Noirs, anti-Chinois et anti-Asiatiques. Selon franceinfo, la notion est contestée par des sociologues."
+    critiques: Le député LFI Bastien Lachaud estime qu'il « repousse les limites » et l'accuse de banaliser des notions venues de l'extrême droite. Les députés LFI Aly Diouara et Nadège Abomangoli le critiquent aussi.
+    reponse: "Dans le même entretien, avant ces critiques, il dit que le racisme « de toutes sortes » est « fait pour diviser le peuple, pour diviser les Français, quelles que soient leur couleur et leur origine ». Il ajoute : « Pendant qu'en bas, le peuple se déchire et se divise, (...) et je suis meurtri par ça »."
+    sources:
+      - titre: Le racisme anti-Blancs, "bien sûr qu'il existe", affirme le communiste Fabien Roussel
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/le-racisme-antiblanc-bien-sur-qu-il-existe-affirme-le-communiste-fabien-roussel_7151493.html
+        type: presse
+        publieLe: 2025-03-25
+        consulteLe: 2026-12-25
+      - titre: "Racisme anti-Blancs : « Je suis extrêmement surprise du buzz autour de cette phrase », déclare Sophie Primas"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/racisme-anti-blancs-je-suis-extremement-surprise-du-buzz-autour-de-cette-phrase-setonne-sophie-primas
+        type: presse
+        publieLe: 2025-03-26
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

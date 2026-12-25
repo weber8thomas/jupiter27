@@ -688,3 +688,232 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
+decisions: []
+conflits:
+  - titre: Décompte de son temps de parole et arrêt de sa chronique sur CNews
+    date: Septembre 2021
+    avec: Le Conseil supérieur de l'audiovisuel (CSA)
+    resume: "Le 8 septembre 2021, le CSA demande aux médias de décompter son temps de parole sur le débat politique national, dont il le considère comme « un acteur ». Il n'est pas alors candidat déclaré. Éric Zemmour écrit : « Censure : le CSA prend désormais le relais des juges. Je ne me tairai pas. » Le 13 septembre, CNews annonce l'arrêt de ses chroniques. Le président du CSA, Roch-Olivier Maistre, répond que le Conseil « n'intervient jamais dans la programmation des chaînes, il ne peut pas imposer, ni récuser un intervenant »."
+    suite: En décembre 2021, Roch-Olivier Maistre explique que le CSA a considéré qu'Éric Zemmour avait changé de statut et qu'il était dans l'action politique.
+    sources:
+      - titre: Le CSA demande aux médias de décompter le temps de parole d'Eric Zemmour, possible candidat à la prochaine présidentielle
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/le-csa-demande-aux-medias-de-decompter-le-temps-de-parole-d-eric-zemmour-possible-candidat-a-la-prochaine-presidentielle_4764515.html
+        type: presse
+        publieLe: 2021-09-08
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle : CNews met fin aux chroniques du possible candidat Eric Zemmour"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/presidentielle-cnews-met-fin-aux-chroniques-du-possible-candidat-eric-zemmour-apres-la-decision-du-csa-de-decompter-son-temps-de-parole_4769613.html
+        type: presse
+        publieLe: 2021-09-13
+        consulteLe: 2026-12-25
+      - titre: "Audiovisuel : « Le CSA n’est pas une autorité de censure », rappelle Roch-Olivier Maistre"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/audiovisuel-le-csa-n-est-pas-une-autorite-de-censure-rappelle-roch-olivier-maistre
+        type: presse
+        publieLe: 2021-12-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rivalité avec Marine Le Pen avant la présidentielle de 2022
+    date: 2021-2022
+    avec: Marine Le Pen et le Rassemblement national
+    resume: En octobre 2021, Éric Zemmour, pas encore candidat, affirme que « le vote pour Marine Le Pen ne sert à rien puisqu'elle ne peut pas gagner la présidentielle, puisqu'elle n'a pas l'alliance avec une partie de la bourgeoisie ». Marine Le Pen estime qu'il n'a « aucune chance d'arriver au second tour ». Elle lui reproche un « choix de la provocation » et de « vieilles mesures libérales », comme la retraite à 64 ans. Plusieurs personnalités venues du RN le rejoignent ensuite.
+    suite: Éliminé au premier tour en avril 2022, il appelle ses partisans à voter pour Marine Le Pen au second.
+    sources:
+      - titre: "Présidentielle 2022 : Eric Zemmour et Marine Le Pen poursuivent leur échange de piques à distance"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/presidentielle-2022-eric-zemmour-et-marine-le-pen-poursuivent-leur-echange-de-piques-a-distance_4820229.html
+        type: presse
+        publieLe: 2021-10-24
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle : après une entrée fracassante en campagne, la dégringolade d’Éric Zemmour"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-apres-une-entree-fracassante-en-campagne-la-degringolade-d-eric
+        type: presse
+        publieLe: 2022-04-10
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Refus par le RN d'une alliance aux législatives de 2022
+    date: Avril 2022
+    avec: Le Rassemblement national
+    resume: "Au soir du second tour de la présidentielle, Éric Zemmour propose une coalition avec notamment le RN pour les législatives. Il déclare : « Nous devons oublier nos querelles et unir nos forces. » Le RN refuse tout accord entre partis. Son porte-parole Laurent Jacobelli annonce : « Le RN présentera 577 candidats ». Il demande aussi : « Pourquoi chercher à faire alliance avec un parti que l'on méprise et une candidate dont on n'arrête pas de critiquer l'action ? » Le sénateur Stéphane Ravier, rallié à Reconquête, reproche au RN de s'obstiner à se présenter seul."
+    sources:
+      - titre: VIDEO. Après la défaite de Marine Le Pen, Eric Zemmour réclame une "union des droites et des patriotes" en vue des élections législatives
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/video-presidentielle-2022-eric-zemmour-reclame-une-union-des-droites-et-des-patriotes-en-vue-des-elections-legislatives_5100382.html
+        type: presse
+        publieLe: 2022-04-24
+        consulteLe: 2026-12-25
+      - titre: "Législatives : le torchon brûle entre le RN et Reconquête !"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislatives-le-torchon-brule-entre-le-rn-et-reconquete-204250
+        type: presse
+        publieLe: 2022-04-25
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rupture avec Marion Maréchal et exclusion de Reconquête
+    date: Juin 2024
+    avec: Marion Maréchal, vice-présidente et tête de liste de Reconquête aux européennes
+    resume: Après la dissolution, le RN refuse un accord avec Reconquête. Éric Zemmour décide de présenter des candidats. Le 12 juin 2024, Marion Maréchal appelle à soutenir les candidats uniques du RN et d'Éric Ciotti. Elle dit refuser de « participer à une énième division des droites » et estime que présenter des candidats de Reconquête risque de faire gagner des députés macronistes ou d'extrême gauche. Le soir même, sur BFMTV, Éric Zemmour annonce son exclusion et l'accuse de « trahison ».
+    sources:
+      - titre: "Législatives : Marion Maréchal, en désaccord avec Éric Zemmour, appelle à soutenir les candidats de l’alliance RN - Ciotti"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislatives-marion-marechal-en-desaccord-avec-eric-zemmour-appelle-a-soutenir-les-candidats-de-lalliance-rn-ciotti
+        type: presse
+        publieLe: 2024-06-12
+        consulteLe: 2026-12-25
+      - titre: Éric Ciotti exclu des Républicains, Marion Maréchal exclue de Reconquête... Les législatives accélèrent la recomposition politique
+        editeur: LCP
+        url: https://lcp.fr/actualites/eric-ciotti-exclu-des-republicains-marion-marechal-exclue-de-reconquete-les-legislatives
+        type: presse
+        publieLe: 2024-06-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccord sur sa participation à une primaire de la droite et du centre
+    date: Novembre 2026
+    avec: Bruno Retailleau, candidat LR à la présidentielle
+    resume: "Éric Zemmour se dit prêt à participer à une primaire. Bruno Retailleau s'y oppose : « Si vous dites demain : “Éric Zemmour doit faire partie de la primaire”, en réalité, vous flinguez la primaire. » David Lisnard défend au contraire sa participation. Le 29 novembre, Éric Zemmour dit sur franceinfo : « J'ai été invité, j'ai accepté. Donc oui, j'irai, s'il y a une primaire. » Selon lui, le refus montre que Bruno Retailleau « se sent plus proche de M. Attal que de moi »."
+    suite: Le 30 novembre, un dîner au Sénat entre quatre candidats, auquel Éric Zemmour n'est pas invité, ne permet pas de s'accorder sur une méthode de départage.
+    sources:
+      - titre: "Présidentielle 2027 : la participation d’Éric Zemmour « flinguerait la primaire », estime Bruno Retailleau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-la-participation-deric-zemmour-flinguerait-la-primaire-estime-bruno-retailleau
+        type: presse
+        publieLe: 2026-11-18
+        consulteLe: 2026-12-25
+      - titre: 'Présidentielle 2027 : Éric Zemmour se dit "le seul à vouloir l’union des droites"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html
+        type: presse
+        publieLe: 2026-11-29
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html
+        type: presse
+        publieLe: 2026-12-01
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Fusil pointé vers des journalistes au salon Milipol
+    date: 20 octobre 2021
+    faits: "En visitant le salon Milipol, consacré à la sécurité, Éric Zemmour, pas encore candidat déclaré, prend en main un fusil de précision et vise des journalistes. Il leur dit : « Ça rigole plus hein, poussez vous, reculez ! »"
+    critiques: "La ministre déléguée Marlène Schiappa juge le geste « horrifiant ». Elle écrit : « Dans une démocratie, la liberté de la presse n'est pas une blague et ne doit jamais être menacée »."
+    reponse: "Il a déclaré à la presse : « Il n'y avait pas de message politique, pas de menace ». Il a aussi assuré au journaliste visé que c'était « pour rire »."
+    sources:
+      - titre: Eric Zemmour pointe des journalistes avec un fusil, Marlène Schiappa dénonce un geste "horrifiant"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/c-est-horrifiant-s-indigne-la-ministre-marlene-schiappa-apres-qu-eric-zemmour-s-amuse-a-cibler-des-journalistes-avec-un-fusil_4814695.html
+        type: presse
+        publieLe: 2021-10-20
+        consulteLe: 2026-12-25
+      - titre: La majorité présidentielle tente d’accorder ses violons pour contrer Zemmour
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/article/politique/la-majorite-presidentielle-tente-d-accorder-ses-violons-pour-contrer-zemmour
+        type: presse
+        publieLe: 2021-10-26
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos à Bordeaux et devant le Bataclan sur François Hollande
+    date: 12 et 13 novembre 2021
+    faits: "La veille, à Bordeaux, Éric Zemmour déclare : « Le pouvoir était au courant du danger et il a préféré que des Français meurent plutôt que d'empêcher des migrants de venir en France ». Le jour des six ans des attentats, devant le Bataclan, il affirme que François Hollande avait dit savoir que des terroristes seraient infiltrés parmi les migrants et n'avait pas arrêté leur arrivée. Il conclut : « Donc François Hollande n'a pas protégé les Français et a pris une décision criminelle de laisser les frontières ouvertes »."
+    critiques: "L'association de victimes Life for Paris dénonce une « instrumentalisation politicienne des victimes des attentats ». Marine Le Pen déclare : « ce ne sont pas des lieux de polémique ». Mis en cause dès la veille à Bordeaux, François Hollande répond le 13 novembre que le sens de ses décisions était « d'assurer la sécurité et la protection de nos concitoyens »."
+    reponse: Nous n'avons pas trouvé de réponse publique de sa part à ces critiques.
+    sources:
+      - titre: "Attentats du 13-Novembre : Eric Zemmour déclenche la colère d'une association de victimes après ses propos devant le Bataclan"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/faits-divers/terrorisme/attaques-du-13-novembre-a-paris/attentats-du-13-novembre-eric-zemmour-declenche-la-colere-des-associations-des-victimes-apres-ses-propos-devant-le-bataclan_4844477.html
+        type: presse
+        publieLe: 2021-11-14
+        consulteLe: 2026-12-25
+      - titre: "VIDEO. Propos d'Éric Zemmour devant le Bataclan : \"Il ne sait rien faire d'autre que de polémiquer\", déplore Marine Le Pen"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/marine-le-pen/video-propos-d-eric-zemmour-devant-le-bataclan-il-ne-sait-rien-faire-d-autre-que-de-polemiquer-deplore-marine-le-pen_4845513.html
+        type: presse
+        publieLe: 2021-11-15
+        consulteLe: 2026-12-25
+      - titre: "Congrès LR : Gérard Larcher veut rassembler et « soutiendra celui qui sera choisi » le 4 décembre"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/congres-lr-gerard-larcher-veut-rassembler-et-soutiendra-celui-qui-sera-choisi-le-4
+        type: presse
+        publieLe: 2021-11-16
+        consulteLe: 2026-12-25
+      - titre: 'Attentats du 13-Novembre : mis en cause par Eric Zemmour, François Hollande appelle à rester "unis face à ce drame"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/faits-divers/terrorisme/attaques-du-13-novembre-a-paris/attentats-du-13-novembre-mis-en-cause-par-eric-zemmour-francois-hollande-appelle-a-rester-unis-face-a-ce-drame_4843709.html
+        type: presse
+        publieLe: 2021-11-13
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur la scolarisation des enfants handicapés
+    date: 14 janvier 2022
+    faits: "À Honnecourt-sur-Escaut (Nord), Éric Zemmour, candidat, déclare à propos des enfants handicapés qu'« il faut effectivement des établissements spécialisés, sauf pour les gens légèrement handicapés, évidemment ». Il ajoute : « Pour le reste, oui, je pense que l'obsession de l'inclusion est une mauvaise manière faite aux autres enfants et à ces enfants-là qui sont, les pauvres, complètement dépassés par les autres enfants. Donc je pense qu'il faut des enseignants spécialisés qui s'en occupent. »"
+    critiques: La secrétaire d'État Sophie Cluzel parle d'une « déclaration pitoyable ». Le député LR Damien Abad demande des excuses publiques. Marine Le Pen juge « impardonnable » de « s'attaquer aux enfants fragilisés par un handicap ».
+    reponse: "Le lendemain, il dit : « Ce que j'ai voulu dire, c'est que je ne veux pas que l'obsession de l'inclusion nous prive et nous conduise à négliger la nécessité d'établissements spécialisés ». Il dénonce des propos détournés, puis un manque de moyens pour ces établissements."
+    sources:
+      - titre: "Eric Zemmour et la scolarisation des enfants handicapés : retour sur la polémique en cinq actes"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/sante/handicap/eric-zemmour-et-la-scolarisation-des-enfants-handicapes-retour-sur-la-polemique-en-quatre-actes_4918887.html
+        type: presse
+        publieLe: 2022-01-16
+        consulteLe: 2026-12-25
+      - titre: "Scolarisation des enfants handicapés : « Zemmour n’a pas de cœur, il n’aime pas les gens », dénonce Jean Rottner"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/scolarisation-des-enfants-handicapes-zemmour-n-a-pas-de-coeur-il-n-aime-pas-les
+        type: presse
+        publieLe: 2022-01-17
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur l'accueil des réfugiés ukrainiens
+    date: 28 février 2022
+    faits: Quelques jours après le début de l'invasion de l'Ukraine, Éric Zemmour estime que l'arrivée de réfugiés ukrainiens risque de « déstabiliser la France ». Il dit préférer qu'ils restent en Pologne.
+    critiques: Geoffroy Didier, eurodéputé LR et directeur de la communication de Valérie Pécresse, se dit « écœuré » par ce refus.
+    reponse: "Il a ensuite nuancé ses propos, en affirmant : « s'il y en a qui arrivent je ne vais pas les renvoyer »."
+    sources:
+      - titre: "Présidentielle : Éric Zemmour trébuche sur l'accueil des réfugiés ukrainiens"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/presidentielle-eric-zemmour-trebuche-sur-l-accueil-des-refugies-ukrainiens_4990370.html
+        type: presse
+        publieLe: 2022-03-03
+        consulteLe: 2026-12-25
+      - titre: "VIDEO. Guerre en Ukraine : le Républicain Geoffroy Didier \"écœuré de voir qu’Éric Zemmour refuse d'accueillir ne serait-ce qu'une personne issue d'Ukraine\""
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/video-guerre-en-ukraine-le-republicain-geoffroy-didier-ecoeure-de-voir-queric-zemmour-refuse-d-accueillir-ne-serait-ce-qu-une-personne-issue-d-ukraine_4994010.html
+        type: presse
+        publieLe: 2022-03-06
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle : après une entrée fracassante en campagne, la dégringolade d’Éric Zemmour"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-apres-une-entree-fracassante-en-campagne-la-degringolade-d-eric
+        type: presse
+        publieLe: 2022-04-10
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
