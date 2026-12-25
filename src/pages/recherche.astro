@@ -1,0 +1,40 @@
+---
+import ChampRecherche from '../components/ChampRecherche.astro';
+import Verdict from '../components/Verdict.astro';
+import Page from '../layouts/Page.astro';
+import { VERDICTS } from '../lib/schemas';
+
+const EXEMPLES = ['Le smic a-t-il augmenté ?', 'Combien coûte l’immigration ?', 'Retraite à 60 ans'];
+const LISTES = [
+  ['phrase', 'Phrases vérifiées'],
+  ['programme', 'Dans les programmes'],
+] as const;
+---
+
+<Page titre="Vérifier une information" description="Chercher une phrase, un chiffre ou un sujet dans les propos vérifiés et les programmes de la présidentielle 2027.">
+  <div data-page-recherche class="flex flex-col gap-8">
+    <section class="flex max-w-3xl flex-col gap-5">
+      <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Vérifier une information</h1>
+      <ChampRecherche id="question" />
+      <p class="text-encre-douce text-base">La recherche se fait dans votre navigateur. Votre question n’est envoyée nulle part.</p>
+      <ul data-exemples class="flex flex-wrap gap-2">
+        {EXEMPLES.map((e) => <li><button type="button" data-exemple class="border-bleu bg-carte text-bleu font-titre appui min-h-11 cursor-pointer rounded-full border-2 px-4 font-bold">{e}</button></li>)}
+      </ul>
+    </section>
+    <p data-etat role="status" class="font-titre text-xl leading-tight font-bold empty:hidden"></p>
+    {
+      LISTES.map(([type, titre]) => (
+        <section data-resultats={type} hidden class="flex flex-col gap-2">
+          <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">{titre}</h2>
+          {type === 'phrase' && <p>Le verdict porte sur la phrase citée, pas sur votre question.</p>}
+          <ul />
+          <button type="button" data-plus class="bouton appui mt-3 self-start">Voir plus</button>
+        </section>
+      ))
+    }
+    {VERDICTS.map((v) => <template data-verdict={v}><Verdict verdict={v} /></template>)}
+  </div>
+  <script>
+    import '../scripts/recherche';
+  </script>
+</Page>

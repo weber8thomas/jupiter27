@@ -5,6 +5,9 @@ type Verdict = (typeof VERDICTS)[number];
 /** Sous ce nombre de phrases tranchées, un pourcentage ne voudrait rien dire : on ne montre que le compte. */
 export const SEUIL = 5;
 
+/** Le bilan d'un candidat ne compte que ses propres phrases : celles des autres figures de son camp sont à part. */
+export const separer = <T extends { fonction?: string | undefined }>(phrases: T[]) => ({ siennes: phrases.filter((v) => !v.fonction), camp: phrases.filter((v) => v.fonction) });
+
 export interface Bilan {
   total: number;
   compte: Record<Verdict, number>;

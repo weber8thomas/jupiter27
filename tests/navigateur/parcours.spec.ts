@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 
-const PAGES = ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes', '/themes/theme-1', '/verifications', '/verifications/2027-01-05/propos-1', '/verifications/2027-01-05/propos-3', '/verifications/bilan', '/interviews/2027-01-04-radio-modele', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales', '/404'];
+const PAGES = ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes', '/themes/theme-1', '/verifications', '/verifications/2027-01-05/propos-1', '/verifications/2027-01-05/propos-3', '/verifications/bilan', '/recherche', '/recherche#q=arbres', '/interviews/2027-01-04-radio-modele', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales', '/404'];
 
 const externes = (page: Page) => {
   const vues: string[] = [];
@@ -198,9 +198,9 @@ test('une longue liste s’affiche par vingt', async ({ page }) => {
   await page.goto('/verifications');
   const lignes = page.locator('[data-ligne]:visible');
   await expect(lignes).toHaveCount(20);
-  await expect(page.getByRole('heading', { name: '30 phrases' })).toBeVisible();
-  await page.getByRole('button', { name: 'Voir 10 phrases de plus' }).click();
-  await expect(lignes).toHaveCount(30);
+  await expect(page.getByRole('heading', { name: '31 phrases' })).toBeVisible();
+  await page.getByRole('button', { name: 'Voir 11 phrases de plus' }).click();
+  await expect(lignes).toHaveCount(31);
   await expect(lignes.nth(20).getByRole('link')).toBeFocused();
   await page.getByLabel('Verdict').selectOption('trompeur');
   await expect(page.getByRole('heading', { name: '1 phrase', exact: true })).toBeVisible();
@@ -250,6 +250,52 @@ test('de l’interview annotée à la vérification, puis au bilan', async ({ pa
   await expect(fiche).not.toContainText('%');
   await fiche.getByText('Phrases et dates').click();
   await expect(fiche.getByText('4 janvier 2027')).toBeVisible();
+});
+
+test('une phrase du parti ne compte pas pour le candidat', async ({ page }) => {
+  await page.goto('/verifications/bilan');
+  const fiche = page.locator('[data-bilan="modele"]');
+  await expect(fiche).toContainText('1 phrase vérifiée');
+  await expect(fiche).toContainText('À part, son camp : 1 phrase');
+  await page.goto('/candidats/modele#verifications');
+  await expect(page.getByText('Dominique Relais, porte-parole du Parti Témoin')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Dans son camp' })).toBeVisible();
+  await page.goto('/verifications');
+  const ligne = page.locator('[data-ligne]', { hasText: 'trente gares' });
+  await expect(ligne).toContainText('Dominique Relais, porte-parole');
+  // Jamais le portrait du candidat à côté des mots d'un autre.
+  await expect(ligne.locator('img')).toHaveCount(0);
+});
+
+test('vérifier une information depuis l’accueil, sans rien envoyer', async ({ page }) => {
+  const adresses: string[] = [];
+  page.on('request', (r) => adresses.push(r.url()));
+  await page.goto('/');
+  await page.getByLabel('Information à vérifier').fill('Combien de gares dans la ville ?');
+  await page.getByLabel('Information à vérifier').press('Enter');
+  const phrases = page.locator('[data-resultats="phrase"]');
+  await expect(phrases.getByRole('link').first()).toContainText('trente gares');
+  await expect(phrases.getByRole('link').first()).toContainText('Plutôt vrai');
+  expect(adresses.filter((a) => /gares/.test(a) && !a.includes('#'))).toEqual([]);
+  await page.getByLabel('Information à vérifier').fill('zeppelin');
+  await page.getByRole('button', { name: 'Chercher' }).click();
+  await expect(page.getByText('Nous n’avons encore rien vérifié là-dessus')).toBeVisible();
+  await expect(phrases).toBeHidden();
+  await page.goBack();
+  await expect(phrases.getByRole('link').first()).toContainText('trente gares');
+  await phrases.getByRole('link').first().click();
+  await expect(page).toHaveURL(/verifications\/2027-01-05\/relais/);
+});
+
+test('la loupe reste à côté du nom, même sur un petit téléphone', async ({ page }) => {
+  for (const width of [320, 360, 412, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/candidats');
+    const nom = (await page.getByRole('link', { name: 'Les yeux dans les yeux 2027' }).boundingBox())!;
+    const loupe = (await page.getByRole('link', { name: 'Vérifier une information' }).boundingBox())!;
+    expect(loupe.x).toBeGreaterThanOrEqual(nom.x + nom.width);
+    expect(loupe.y).toBeLessThan(nom.y + nom.height);
+  }
 });
 
 test('au retour en arrière, les menus et la page disent la même chose', async ({ page }) => {

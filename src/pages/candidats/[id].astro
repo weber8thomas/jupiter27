@@ -4,12 +4,12 @@ import Echiquier from '../../components/Echiquier.astro';
 import Bilan from '../../components/Bilan.astro';
 import Icone from '../../components/Icone.astro';
 import Nom from '../../components/Nom.astro';
+import Phrases from '../../components/Phrases.astro';
 import Portrait from '../../components/Portrait.astro';
 import Source from '../../components/Source.astro';
-import Verdict from '../../components/Verdict.astro';
 import Page from '../../layouts/Page.astro';
 import { casePubliee, type FicheCandidat, lireCandidats, lirePositions, lireThemes, lireVerifications } from '../../lib/contenu';
-import { bilan } from '../../lib/bilan';
+import { bilan, separer } from '../../lib/bilan';
 import { FLECHE, ICONES_THEMES } from '../../lib/icones';
 import { NOMS_CHAMBRES, NOMS_STATUTS, NOMS_VOTES } from '../../lib/libelles';
 import type { LISTES_FICHE } from '../../lib/schemas';
@@ -25,7 +25,7 @@ const { candidat: c } = Astro.props;
 const nom = `${c.prenom} ${c.nom}`;
 const themes = await lireThemes();
 const positions = await lirePositions();
-const verifications = (await lireVerifications()).filter((v) => v.candidat === c.id).sort((a, b) => b.dit.localeCompare(a.dit));
+const { siennes, camp } = separer((await lireVerifications()).filter((v) => v.candidat === c.id).sort((a, b) => b.dit.localeCompare(a.dit)));
 const programme = themes.map((theme) => ({
   theme,
   points: theme.points.map((point) => {
@@ -295,29 +295,18 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
 
       <section id="verifications" class="flex flex-col gap-6">
         <h2 class={H2}>Propos vérifiés</h2>
-        <p>{verifications.length ? `${verifications.length > 1 ? `${verifications.length} propos vérifiés` : 'Un propos vérifié'}. Un verdict porte sur une phrase, jamais sur une personne.` : 'Aucun propos vérifié pour l’instant.'}</p>
-        <Bilan bilan={bilan(verifications.map((v) => v.verdict))} />
-        {[verifications.slice(0, 5), verifications.slice(5)].map((lot, i) => {
-          const liste = (
-            <ul>
-              {lot.map((v) => (
-                <li class="border-filet border-b-2 py-4">
-                  <a href={`/verifications/${v.id}`} class="group text-encre flex flex-col items-start gap-2 no-underline">
-                    <span class="flex flex-wrap items-center gap-x-3 gap-y-1"><Verdict verdict={v.verdict} /><span class="text-encre-douce text-base">{dateLongue(v.dit)}{v.media && `, ${v.media}`}</span></span>
-                    <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
-                    <span class="text-xl leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          );
-          return i === 0 ? liste : lot.length > 0 && (
-            <details>
-              <summary class="font-titre min-h-11 content-center text-lg font-bold">{lot.length > 1 ? `Les ${lot.length} autres phrases` : 'L’autre phrase'}</summary>
-              {liste}
-            </details>
-          );
-        })}
+        <p>{siennes.length ? `${siennes.length > 1 ? `${siennes.length} propos vérifiés` : 'Un propos vérifié'}. Un verdict porte sur une phrase, jamais sur une personne.` : 'Aucun propos vérifié pour l’instant.'}</p>
+        <Bilan bilan={bilan(siennes.map((v) => v.verdict))} />
+        <Phrases phrases={siennes} />
+        {
+          camp.length > 0 && (
+            <>
+              <h3 class="font-titre pt-4 text-[1.6rem] leading-tight font-extrabold tracking-tight">Dans son camp</h3>
+              <p>Phrases d’autres figures de son parti ou de ses alliés. Elles ne comptent pas dans son pourcentage.</p>
+              <Phrases phrases={camp} />
+            </>
+          )
+        }
       </section>
     </div>
   </div>

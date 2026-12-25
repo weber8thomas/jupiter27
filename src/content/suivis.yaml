@@ -1,0 +1,224 @@
+attal:
+- nom: Maxime Cordier
+  fonction: codirecteur de campagne de Gabriel Attal
+  source: https://attalpresident.fr/
+  controleLe: '2026-12-25'
+- nom: Franck Riester
+  fonction: codirecteur de campagne de Gabriel Attal
+  source: https://attalpresident.fr/
+  controleLe: '2026-12-25'
+- nom: Fanny Anor
+  fonction: codirectrice de campagne de Gabriel Attal
+  source: https://attalpresident.fr/
+  controleLe: '2026-12-25'
+- nom: Xavier Iacovelli
+  fonction: président du groupe RDPI au Sénat
+  source: https://www.senat.fr/senateurs/grp.html
+  controleLe: '2026-12-25'
+- nom: Jean-Charles Orsucci
+  fonction: porte-parole de Gabriel Attal
+  source: https://attalpresident.fr/
+  controleLe: '2026-12-25'
+- nom: Violette Spillebout
+  fonction: porte-parole de Gabriel Attal
+  source: https://attalpresident.fr/
+  controleLe: '2026-12-25'
+batho:
+- nom: Laure Haag-Cassaigne
+  fonction: secrétaire générale de Génération écologie
+  source: https://www.generationecologie.fr/a-propos/notre-organisation/lequipe/
+  controleLe: '2026-12-25'
+dupontaignan:
+- nom: Alexis Villepelet
+  fonction: porte-parole de Debout la France
+  source: https://www.debout-la-france.fr/membres/
+  controleLe: '2026-12-25'
+- nom: Frédéric Guyard
+  fonction: secrétaire général de Debout la France
+  source: https://www.debout-la-france.fr/membres/
+  controleLe: '2026-12-25'
+glucksmann:
+- nom: Aurore Lalucq
+  fonction: coprésidente de Place publique
+  source: https://lcp.fr/actualites/equipe-de-campagne-de-raphael-glucksmann-apres-les-divisions-de-la-primaire-l-heure-du
+  controleLe: '2026-12-25'
+- nom: Alexandre Ouizille
+  fonction: directeur de campagne de Raphaël Glucksmann
+  source: https://www.publicsenat.fr/actualites/politique/document-lorganigramme-de-campagne-complet-de-raphael-glucksmann-olivier-faure-membre-du-comite-politique
+  controleLe: '2026-12-25'
+- nom: Olivier Faure
+  fonction: premier secrétaire du Parti socialiste
+  source: https://www.publicsenat.fr/actualites/politique/document-lorganigramme-de-campagne-complet-de-raphael-glucksmann-olivier-faure-membre-du-comite-politique
+  controleLe: '2026-12-25'
+- nom: Emmanuel Maurel
+  fonction: animateur national de la GRS
+  source: https://g-r-s.fr/emmanuel-maurel-defend-la-motion-de-censure-sur-le-budget-2027-18-decembre-2026/
+  controleLe: '2026-12-25'
+- nom: Jérôme Guedj
+  fonction: porte-parole de Raphaël Glucksmann
+  source: https://www.publicsenat.fr/actualites/politique/document-lorganigramme-de-campagne-complet-de-raphael-glucksmann-olivier-faure-membre-du-comite-politique
+  controleLe: '2026-12-25'
+- nom: Pierre Jouvet
+  fonction: porte-parole de campagne et secrétaire général du PS
+  source: https://lcp.fr/actualites/equipe-de-campagne-de-raphael-glucksmann-apres-les-divisions-de-la-primaire-l-heure-du
+  controleLe: '2026-12-25'
+lepen:
+- nom: Jordan Bardella
+  fonction: président du RN
+  source: https://rassemblementnational.fr/instances/bureau-executif
+  controleLe: '2026-12-25'
+- nom: Julien Sanchez
+  fonction: directeur de campagne de Marine Le Pen
+  source: https://marinelepen.com/actualites/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-27-novembre-2027
+  controleLe: '2026-12-25'
+- nom: Sébastien Chenu
+  fonction: président du groupe RN à l'Assemblée nationale
+  source: https://www.assemblee-nationale.fr/dyn/deputes/PA720468
+  controleLe: '2026-12-25'
+- nom: Edwige Diaz
+  fonction: présidente du groupe RN-UDR au Sénat
+  source: https://www.edwigediaz.fr/nomination-a-la-presidence-du-groupe-rn-udr-au-senat/29/09/2026/
+  controleLe: '2026-12-25'
+- nom: Jean-Paul Garraud
+  fonction: chef de la délégation RN au Parlement européen
+  source: https://www.touteleurope.eu/institutions/infographie-les-81-deputes-europeens-francais-par-groupe-politique-au-parlement-europeen/
+  controleLe: '2026-12-25'
+- nom: Laure Lavalette
+  fonction: porte-parole de Marine Le Pen
+  source: https://journal-info.fr/2026/09/14/marine-le-pen-devoile-son-equipe-de-choc-pour-2027/
+  controleLe: '2026-12-25'
+lisnard:
+- nom: Philippe Castanet
+  fonction: directeur de campagne de David Lisnard
+  source: https://www.sudradio.fr/politique/presidentielle-qui-sont-les-piliers-engages-aux-cotes-de-david-lisnard
+  controleLe: '2026-12-25'
+- nom: Alexandra Borchio Fontimp
+  fonction: porte-parole de David Lisnard
+  source: https://www.cnews.fr/france/2026-12-16/presidentielle-2027-president-de-region-deputes-ancien-footballeur-qui-sont-les
+  controleLe: '2026-12-25'
+- nom: Béatrice de Montille
+  fonction: porte-parole de David Lisnard
+  source: https://www.lyoncapitale.fr/actualite/presidentielle-2027-l-ancien-senateur-du-rhone-etienne-blanc-prend-des-responsabilites-dans-la-campagne-de-david-lisnard
+  controleLe: '2026-12-25'
+- nom: Étienne Blanc
+  fonction: porte-parole et trésorier de David Lisnard
+  source: https://www.lyoncapitale.fr/actualite/presidentielle-2027-l-ancien-senateur-du-rhone-etienne-blanc-prend-des-responsabilites-dans-la-campagne-de-david-lisnard
+  controleLe: '2026-12-25'
+- nom: Alexandra Martin
+  fonction: secrétaire générale de Nouvelle Énergie
+  source: https://www.sudradio.fr/politique/presidentielle-qui-sont-les-piliers-engages-aux-cotes-de-david-lisnard
+  controleLe: '2026-12-25'
+melenchon:
+- nom: Manuel Bompard
+  fonction: coordinateur de LFI et directeur de campagne
+  source: https://www.institutmontaigne.org/rencontres/cycle-directeurs-de-campagne-manuel-bompard-la-france-insoumise
+  controleLe: '2026-12-25'
+- nom: Mathilde Panot
+  fonction: présidente du groupe LFI à l'Assemblée nationale
+  source: https://www.assemblee-nationale.fr/dyn/deputes/PA720892
+  controleLe: '2026-12-25'
+- nom: Marina Mesure
+  fonction: cheffe de la délégation LFI au Parlement européen
+  source: https://www.touteleurope.eu/institutions/infographie-les-81-deputes-europeens-francais-par-groupe-politique-au-parlement-europeen/
+  controleLe: '2026-12-25'
+- nom: Marine Tondelier
+  fonction: secrétaire nationale des Écologistes
+  source: https://www.dhnet.be/dernieres-depeches/2026/12/14/marine-tondelier-en-premier-meeting-avec-les-insoumis-mardi-a-lille-Z3SFDPJZT5HIBCGZ5JCE7O3DWE/
+  controleLe: '2026-12-25'
+- nom: Benjamin Lucas-Lundy
+  fonction: codirigeant de Génération.s
+  source: https://lcp.fr/actualites/presidentielle-generations-officialise-son-soutien-a-jean-luc-melenchon-445502
+  controleLe: '2026-12-25'
+- nom: Hella Kribi-Romdhane
+  fonction: codirigeante de Génération.s
+  source: https://lcp.fr/actualites/presidentielle-generations-officialise-son-soutien-a-jean-luc-melenchon-445502
+  controleLe: '2026-12-25'
+philippe:
+- nom: Christophe Béchu
+  fonction: président par intérim d'Horizons, codirecteur de campagne
+  source: https://my-angers.info/12/11/a-angers-christophe-bechu-defend-ses-choix-sur-la-securite-et-le-periscolaire-tout-en-maintenant-edouard-philippe-dans-la-course-a-lelysee/204145
+  controleLe: '2026-12-25'
+- nom: Gilles Boyer
+  fonction: codirecteur de campagne d'Édouard Philippe
+  source: https://www.edouardphilippe.fr/a-propos
+  controleLe: '2026-12-25'
+- nom: Marie Guévenoux
+  fonction: codirectrice de campagne d'Édouard Philippe
+  source: https://www.edouardphilippe.fr/a-propos
+  controleLe: '2026-12-25'
+- nom: Laurent Marcangeli
+  fonction: président du groupe Horizons à l'Assemblée nationale
+  source: https://www.assemblee-nationale.fr/dyn/deputes/PA605782
+  controleLe: '2026-12-25'
+- nom: Claude Malhuret
+  fonction: président du groupe Les Indépendants au Sénat
+  source: https://www.publicsenat.fr/actualites/politique/a-droite-et-au-centre-la-primaire-de-la-zizanie-estime-le-senateur-horizons-claude-malhuret
+  controleLe: '2026-12-25'
+- nom: Maël de Calan
+  fonction: porte-parole d'Édouard Philippe
+  source: https://www.edouardphilippe.fr/a-propos
+  controleLe: '2026-12-25'
+retailleau:
+- nom: Franck Robine
+  fonction: directeur de campagne de Bruno Retailleau
+  source: https://www.publicsenat.fr/actualites/politique/primaire-les-equipes-dattal-retailleau-et-lisnard-salignent-sur-un-vote-en-janvier-moins-sur-le-cas-deric-zemmour
+  controleLe: '2026-12-25'
+- nom: Mathieu Darnaud
+  fonction: président du groupe LR au Sénat
+  source: https://www.publicsenat.fr/actualites/politique/rivalite-lisnard-retailleau-la-presidentielle-est-une-course-de-fond-tempere-mathieu-darnaud-lr
+  controleLe: '2026-12-25'
+- nom: François-Xavier Bellamy
+  fonction: chef de la délégation LR au Parlement européen
+  source: https://www.touteleurope.eu/institutions/infographie-les-81-deputes-europeens-francais-par-groupe-politique-au-parlement-europeen/
+  controleLe: '2026-12-25'
+- nom: Agnès Evren
+  fonction: porte-parole de Bruno Retailleau et de LR
+  source: https://www.publicsenat.fr/actualites/politique/presidentielle-qui-sont-les-porte-parole-de-bruno-retailleau
+  controleLe: '2026-12-25'
+- nom: Pierre-Henri Dumont
+  fonction: porte-parole de Bruno Retailleau
+  source: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/presence-du-rn-a-l-hommage-a-ginette-kolinka-on-ne-fait-pas-de-la-politique-sur-le-dos-des-morts-juge-pierre-henri-dumont-porte-parole-de-bruno-retailleau_8332488.html
+  controleLe: '2026-12-25'
+roussel:
+- nom: Ian Brossat
+  fonction: directeur de campagne de Fabien Roussel
+  source: https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-lundi-07-septembre-2026_8167895.html
+  controleLe: '2026-12-25'
+- nom: Cécile Cukierman
+  fonction: présidente du groupe communiste au Sénat
+  source: https://www.senat.fr/senateurs/grp.html
+  controleLe: '2026-12-25'
+- nom: Gladys Grelaud
+  fonction: porte-parole de Fabien Roussel
+  source: https://www.pcf.fr/portrait_porte_parole_gladys_grelaud
+  controleLe: '2026-12-25'
+- nom: Denis Öztorun
+  fonction: porte-parole de Fabien Roussel
+  source: https://www.titrespresse.com/31600292603/denis-oztorun-fabien
+  controleLe: '2026-12-25'
+- nom: Guillaume Roubaud-Quashie
+  fonction: porte-parole du PCF
+  source: https://www.economiematin.fr/nationalisations-pcf-10-12-milliards-an-obligations-etat-roubaud-quashie
+  controleLe: '2026-12-25'
+- nom: Léon Deffontaines
+  fonction: porte-parole du PCF
+  source: https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-ne-peut-pas-apporter-un-soutien-infini-a-l-ukraine-selon-leon-deffontaines-porte-parole-du-pcf_8239255.html
+  controleLe: '2026-12-25'
+villepin:
+- nom: Benoît Jimenez
+  fonction: président de La France humaniste
+  source: https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html
+  controleLe: '2026-12-25'
+- nom: Brigitte Girardin
+  fonction: porte-parole de La France humaniste
+  source: https://la1ere.franceinfo.fr/presidentielle-2027-melenchon-le-pen-glucksmann-de-villepin-plusieurs-candidats-declares-bientot-en-outre-mer-quels-sont-leurs-programmes-1766135.html
+  controleLe: '2026-12-25'
+zemmour:
+- nom: Sarah Knafo
+  fonction: vice-présidente de Reconquête, dirige la campagne
+  source: https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html
+  controleLe: '2026-12-25'
+- nom: Hilaire Bouyé
+  fonction: porte-parole de Reconquête
+  source: https://www.franceinfo.fr/elections/presidentielle/candidats/elle-va-apporter-son-capital-popularite-quel-sera-le-role-de-sarah-knafo-aupres-d-eric-zemmour-dans-la-campagne-pour-la-presidentielle_8269433.html
+  controleLe: '2026-12-25'

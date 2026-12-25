@@ -2,15 +2,17 @@
 import Echiquier from '../components/Echiquier.astro';
 import Page from '../layouts/Page.astro';
 import { lireCandidats, lireVerifications } from '../lib/contenu';
+import { lireSuivis } from '../lib/suivis';
 import { SEUIL } from '../lib/bilan';
 import { equilibre } from '../lib/equite';
 import { NOM } from '../lib/site';
 import { VERDICTS } from '../lib/schemas';
-import { dateLongue } from '../lib/texte';
+import { dateLongue, typo } from '../lib/texte';
 import { NOMS_VERDICTS, SENS_VERDICTS } from '../lib/verdicts';
 
 const candidats = await lireCandidats();
 const verifications = await lireVerifications();
+const suivis = lireSuivis();
 /** Le décompte s'arrête à la dernière vérification publiée. */
 const dernier = verifications.map((v) => v.date).sort().at(-1);
 const decompte = dernier ? equilibre(verifications, candidats.map((c) => c.id), dernier) : [];
@@ -59,10 +61,28 @@ const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none f
   <section class="rubrique">
     <h2 class={H2}>Les vérifications</h2>
     <div class="flex max-w-[68ch] flex-col gap-4">
-      <p>Nous choisissons des phrases qui portent sur un fait : un chiffre, une date, une comparaison. Jamais une opinion ni une promesse. Le décompte des 14 derniers jours, plus bas, montre si un candidat est trop ou trop peu vérifié. Sur l’accueil, le propos le plus récent vient toujours en premier, quel que soit son verdict.</p>
+      <p>Nous choisissons des phrases qui portent sur un fait : un chiffre, une date, une comparaison. Jamais une opinion ni une promesse. Le décompte des 14 derniers jours, plus bas, montre si un camp est plus ou moins vérifié que les autres. Sur l’accueil, le propos le plus récent vient toujours en premier, quel que soit son verdict.</p>
       <p>Chaque verdict s’appuie sur deux sources indépendantes au moins, dont une officielle. Une seconde analyse est faite sans connaître le premier verdict, et tout écart est signalé.</p>
       <p>Le bilan par candidat compte ces phrases. Il ne dit pas si une personne ment ou non : il dépend des phrases choisies. Le pourcentage réunit « vrai » et « plutôt vrai », sans les phrases invérifiables, et n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
       <p>Les extraits d’interview sont courts, copiés mot pour mot d’une page écrite. Chaque note renvoie à une vérification, à une réponse du programme ou à une source. Pour l’interview entière, un lien mène au média.</p>
+      <p>Chaque jour, nous vérifions jusqu’à cinq phrases par camp, selon les interviews des dernières 24 heures. Un camp plus présent dans les médias peut donc avoir plus de phrases. Personne n’est vérifié pour faire le nombre.</p>
+      <p>Nous suivons le candidat et, pour tous selon la même règle, six autres figures au plus : la tête du parti, la direction de campagne, les responsables des groupes parlementaires, les porte-parole, le numéro deux, puis la tête des partis alliés. Quelqu’un qui soutient un autre candidat, ou qui conteste cette candidature, n’y est pas. Leurs phrases sont comptées à part et n’entrent jamais dans le pourcentage du candidat.</p>
+      {
+        Object.values(suivis).some((s) => s.length) && (
+          <details>
+            <summary class="font-titre min-h-11 content-center font-bold">Les figures suivies, camp par camp</summary>
+            <dl class="flex flex-col gap-4 pt-2">
+              {candidats.map((c) => (
+                <div>
+                  <dt class="font-bold">{c.prenom} {c.nom}, {typo(c.parti)}</dt>
+                  {suivis[c.id]?.filter((s) => !s.fin).map((s) => <dd><a href={s.source}>{s.nom}</a>, {typo(s.fonction)}</dd>)}
+                  {!suivis[c.id]?.some((s) => !s.fin) && <dd>Le candidat seulement.</dd>}
+                </div>
+              ))}
+            </dl>
+          </details>
+        )
+      }
       <p>En cas d’hésitation entre deux verdicts, nous retenons le plus favorable à la personne et expliquons la nuance.</p>
     </div>
     <dl class="flex max-w-3xl flex-col gap-2">

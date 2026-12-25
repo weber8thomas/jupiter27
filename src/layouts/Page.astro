@@ -1,6 +1,8 @@
 ---
 import '../styles/theme.css';
+import Icone from '../components/Icone.astro';
 import Logo from '../components/Logo.astro';
+import { LOUPE } from '../lib/icones';
 import { PREVERSION } from '../lib/contenu';
 import { EDITION, NOM } from '../lib/site';
 
@@ -76,10 +78,11 @@ const PIED = [
     <div class="mx-auto flex max-w-[1200px] flex-col gap-6 px-5 pt-3 pb-28 sm:px-10 md:gap-10 md:pt-5">
       <header class="flex flex-col gap-2">
         <!-- Au-dessus du grand titre : ses lettres débordent de leur ligne et capteraient les clics. -->
-        <div class="relative z-10 flex flex-wrap items-end justify-between gap-x-7 gap-y-1">
+        <div class="relative z-10 flex flex-wrap items-end justify-between gap-x-2 gap-y-1 md:gap-x-7">
           <Logo une={une} />
+          {!une && <a href="/recherche" aria-current={chemin === '/recherche' ? 'page' : undefined} class="appui bg-bleu text-carte hover:text-carte flex size-11 flex-none items-center justify-center self-center rounded-full md:order-1"><Icone trace={LOUPE} /><span class="sr-only">Vérifier une information</span></a>}
           <!-- Sur téléphone : une barre au pouce, toujours visible. Plus large : une ligne de liens dans l’en-tête. -->
-          <nav aria-label="Rubriques" class="font-titre max-md:border-filet max-md:bg-carte/92 max-md:backdrop-blur-md max-md:z-10 max-md:px-1 max-md:pt-1 flex text-base md:gap-x-5 font-bold max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:border-t max-md:pb-[env(safe-area-inset-bottom)]">
+          <nav aria-label="Rubriques" class="font-titre max-md:border-filet max-md:bg-carte/92 max-md:backdrop-blur-md max-md:z-10 max-md:px-1 max-md:pt-1 flex text-base md:ml-auto md:gap-x-5 font-bold max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:border-t max-md:pb-[env(safe-area-inset-bottom)]">
             {
               RUBRIQUES.map(([href, nom, dessin]) => (
                 <a

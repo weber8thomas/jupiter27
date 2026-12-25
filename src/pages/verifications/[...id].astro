@@ -20,7 +20,7 @@ const candidat = (await lireCandidats()).find((c) => c.id === v.candidat);
 const interview = v.interview ? (await lireInterviews()).find((i) => i.id === v.interview) : undefined;
 const toutes = await lireVerifications();
 const themes = await lireThemes();
-const contexte = interview ? `${v.auteur}, ${interview.emission ? `${interview.emission}, ` : ''}${interview.media}, ${dateLongue(interview.date)}` : `${v.auteur}, ${v.media}, ${dateLongue(v.dit)}`;
+const contexte = interview ? `${v.qui}, ${interview.emission ? `${interview.emission}, ` : ''}${interview.media}, ${dateLongue(interview.date)}` : `${v.qui}, ${v.media}, ${dateLongue(v.dit)}`;
 const accord = v.secondAvis.verdict === v.verdict;
 const H2 = 'font-titre text-[clamp(min(1.9rem,8vw),4vw,2.6rem)] leading-none font-extrabold tracking-tight';
 ---
@@ -37,7 +37,7 @@ const H2 = 'font-titre text-[clamp(min(1.9rem,8vw),4vw,2.6rem)] leading-none fon
       <Partager texte="Partager" />
     </div>
     <div class="min-w-0 flex-[1_1_20rem]">
-      <Video candidat={candidat} titre={typo(interview?.emission ?? contexte)} url={interview?.url ?? v.pageCitation} video={interview?.video} media={interview?.media} debut={v.minutage} />
+      <Video candidat={v.fonction ? undefined : candidat} titre={typo(interview?.emission ?? contexte)} url={interview?.url ?? v.pageCitation} video={interview?.video} media={interview?.media} debut={v.minutage} />
     </div>
   </section>
 

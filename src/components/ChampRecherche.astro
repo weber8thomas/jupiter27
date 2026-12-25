@@ -1,0 +1,16 @@
+---
+import { LOUPE } from '../lib/icones';
+import Icone from './Icone.astro';
+
+/** Le champ qui mène à la page Recherche. La question passe dans l'ancre de l'adresse : le serveur ne la reçoit jamais. */
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+---
+
+<form data-recherche action="/recherche" class="flex gap-2">
+  <label for={id} class="sr-only">Information à vérifier</label>
+  <input id={id} type="search" enterkeyhint="search" autocomplete="off" maxlength="300" placeholder="Une phrase, un chiffre, un sujet" class="champ flex-1" />
+  <button type="submit" class="bouton appui flex-none gap-2 max-md:px-4"><Icone trace={LOUPE} /><span class="max-md:sr-only">Chercher</span></button>
+</form>

@@ -28,6 +28,7 @@ const autres = verifications.filter((v) => v.interview === i.id && !cites.has(v.
   <section class="flex flex-wrap items-start gap-x-14 gap-y-5">
     <div class="flex min-w-0 flex-[999_1_28rem] flex-col items-start gap-4">
       <h1 class="font-titre w-full text-[2.9rem] leading-none font-extrabold tracking-tight lg:text-[4rem]"><Nom texte={i.invite} /></h1>
+      {i.fonction && <p class="font-titre text-xl leading-tight font-bold">{typo(i.fonction)}</p>}
       <p class="font-titre text-xl leading-tight font-bold">{typo(ou)}</p>
       <p class="text-encre-douce">{dateLongue(i.date)}</p>
       <p>Extraits choisis et annotés par des IA. Touchez les mots surlignés pour lire la note.</p>
@@ -35,7 +36,7 @@ const autres = verifications.filter((v) => v.interview === i.id && !cites.has(v.
       <Partager texte="Partager" />
     </div>
     <div class="min-w-0 flex-[1_1_20rem]">
-      <Video candidat={candidat} titre={typo(ou)} url={i.url} video={i.video} media={i.media} />
+      <Video candidat={i.fonction ? undefined : candidat} titre={typo(ou)} url={i.url} video={i.video} media={i.media} />
     </div>
   </section>
   {

@@ -70,6 +70,12 @@ VERDICTS.forEach((verdict, i) => {
   );
 });
 
+/** Une porte-parole inventée : ses phrases restent à part du bilan de son candidat. */
+const suivi = { nom: 'Dominique Relais', fonction: 'porte-parole du Parti Témoin' };
+ecrire('suivis', { [ids[2]!]: [{ ...suivi, source: 'https://parti.example/equipe', controleLe: '2027-01-05' }] });
+ecrire('interviews/2027-01-03-radio-relais', { media: 'Radio Témoin', date: '2027-01-03', invite: suivi.nom, fonction: suivi.fonction, candidat: ids[2], url: 'https://radio.example/relais', ...relu });
+ecrire('verifications/2027-01-05/relais', verification({ verdict: 'plutot_vrai', secondAvis: { verdict: 'plutot_vrai' }, candidat: ids[2]!, auteur: suivi.nom, fonction: suivi.fonction, citation: 'La ville compte trente gares.', interview: '2027-01-03-radio-relais', ...relu }));
+
 /** Une personne très vérifiée : la liste s'affiche par vingt, sa fiche en montre cinq. */
 for (let i = 0; i < 25; i++)
   ecrire(
