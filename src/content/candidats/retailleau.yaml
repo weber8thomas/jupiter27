@@ -10,6 +10,22 @@ fonctions:
   - Sénateur de la Vendée
 site: https://www.avecretailleau.fr/
 programme: https://www.avecretailleau.fr/projet
+enBref:
+  pouvoir-achat: Remplacer allocations et quotient familiaux par 240 euros par mois et par enfant, après cinq ans d'activité, et baisser les cotisations.
+  impots-dette: Baisser de 40 milliards d'euros cotisations et impôts des entreprises et ne pas remplacer 400 000 départs en retraite d'agents publics en cinq ans.
+  retraites: Permettre le départ dès 63 ans avec une pension réduite, garantir le taux plein à 65 ans et ouvrir un compte de retraite à chaque salarié.
+  travail: Porter le temps de travail annuel de 1 607 à 1 623 heures, payées, et supprimer les cotisations sociales au-delà.
+  sante: Réguler l'installation des médecins où l'offre manque, faire un bilan de la loi sur la fin de vie après un an, puis envisager un vote des Français.
+  education: Créer un examen d'entrée en sixième pour répartir les collégiens en groupes de niveau et supprimer la carte scolaire.
+  environnement: Abroger les zones à faibles émissions et remplacer le zéro artificialisation nette des sols par des objectifs fixés avec chaque intercommunalité.
+  energie: Construire 6 réacteurs nucléaires, puis 8 de plus si les premiers avancent comme prévu, et arrêter les aides aux nouveaux projets éoliens et solaires.
+  agriculture: Abandonner l'objectif de réduire de 50 % l'usage des pesticides et demander à l'Europe des normes réciproques dans tous les accords commerciaux.
+  logement: Supprimer l'encadrement des loyers et ouvrir le prêt à taux zéro à tous les premiers achats, dans le neuf comme dans l'ancien.
+  securite-justice: Construire 40 000 places de prison et abaisser la majorité pénale à 15 ans, après une révision de la Constitution par référendum.
+  immigration: Limiter l'immigration de travail aux talents et aux saisonniers, supprimer le droit du sol et l'aide médicale d'État.
+  europe-defense: Porter le budget de la défense à 100 milliards d'euros à la fin du quinquennat et placer le droit européen au-dessous de la Constitution.
+  institutions: Ouvrir le référendum à tous les sujets de loi et permettre au peuple ou au Congrès d'autoriser une loi censurée par le Conseil constitutionnel.
+  societe-numerique: Interdire les signes religieux ostensibles à l'université et demander à l'Europe d'interdire le défilement infini pour les mineurs.
 echiquier:
   bloc: droite
   regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Les Républicains » dans le bloc « droite ».
@@ -508,4 +524,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

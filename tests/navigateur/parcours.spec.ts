@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 
-const PAGES = ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes', '/themes/theme-1', '/verifications', '/verifications/2027-01-05/propos-1', '/verifications/2027-01-05/propos-3', '/verifications/bilan', '/recherche', '/recherche#q=arbres', '/interviews/2027-01-04-radio-modele', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales', '/404'];
+const PAGES = ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes', '/themes/theme-1', '/verifications', '/verifications/2027-01-05/propos-1', '/verifications/2027-01-05/propos-3', '/verifications/bilan', '/recherche', '/programmes', '/programmes/modele', '/programmes/modele#theme-1', '/recherche#q=arbres', '/interviews/2027-01-04-radio-modele', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales', '/404'];
 
 const externes = (page: Page) => {
   const vues: string[] = [];
@@ -296,6 +296,26 @@ test('la loupe reste à côté du nom, même sur un petit téléphone', async ({
     expect(loupe.x).toBeGreaterThanOrEqual(nom.x + nom.width);
     expect(loupe.y).toBeLessThan(nom.y + nom.height);
   }
+});
+
+test('lire un programme en bref et comparer un point sur place', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Modèle', exact: true }).first().click();
+  await expect(page).toHaveURL(/programmes\/modele$/);
+  await expect(page.getByText('selon Modèle')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Comparer : / }).first()).toBeHidden();
+  await page.getByText('selon Modèle').click();
+  const bouton = page.locator('[data-comparer-ici]').first();
+  await bouton.click();
+  await expect(bouton).toHaveAttribute('aria-expanded', 'true');
+  await expect(page.getByText('Comme Modèle')).toBeVisible();
+  await expect(page.getByText('Réponse de Exemple au point 1.')).toBeVisible();
+  await bouton.press('Space');
+  await expect(page.getByText('Comme Modèle')).toBeHidden();
+  // Changer de personne garde le thème ouvert.
+  await page.getByLabel('Lire un autre programme').selectOption('patron');
+  await expect(page).toHaveURL(/programmes\/patron#theme-1$/);
+  await expect(page.locator('#theme-1').getByText('Réponse de Patron au point 1.')).toBeVisible();
 });
 
 test('au retour en arrière, les menus et la page disent la même chose', async ({ page }) => {

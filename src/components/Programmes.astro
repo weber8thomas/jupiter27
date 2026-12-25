@@ -1,0 +1,20 @@
+---
+import { lireCandidats } from '../lib/contenu';
+import Portrait from './Portrait.astro';
+
+/** Les visages, de gauche à droite : un geste pour ouvrir un programme. */
+const candidats = await lireCandidats();
+---
+
+<ul class="grid grid-cols-3 gap-2.5 sm:grid-cols-4 lg:grid-cols-6">
+  {
+    candidats.map((c) => (
+      <li class="min-w-0">
+        <a href={`/programmes/${c.id}`} class="border-filet bg-carte text-encre hover:text-encre hover:border-bleu appui flex flex-col overflow-hidden rounded-2xl border-2 no-underline">
+          <span class="trame-ciel flex justify-center px-3 pt-2"><Portrait candidat={c} class="w-full max-w-28" /></span>
+          <span class="font-titre border-filet border-t-2 px-1 py-2 text-center text-[min(0.95rem,3.4vw)] leading-tight font-bold whitespace-nowrap">{c.nom}</span>
+        </a>
+      </li>
+    ))
+  }
+</ul>

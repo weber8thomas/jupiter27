@@ -5,6 +5,7 @@ import Icone from '../components/Icone.astro';
 import Interview from '../components/Interview.astro';
 import Nom from '../components/Nom.astro';
 import Portrait from '../components/Portrait.astro';
+import Programmes from '../components/Programmes.astro';
 import Silhouette from '../components/Silhouette.astro';
 import Source from '../components/Source.astro';
 import Titre from '../components/Titre.astro';
@@ -118,6 +119,15 @@ const interviews = (await lireInterviews()).slice(0, 4);
       <section class="flex max-w-2xl flex-col gap-4">
         <h1 class="font-titre text-[clamp(min(2.4rem,10.1vw),5vw,4rem)] leading-none font-extrabold tracking-tight">{candidats.length ? 'Comparer avant de choisir' : 'Site en préparation'}</h1>
         <p class="text-xl">Comparer les programmes point par point, et vérifier les propos des candidats, sources à l’appui.</p>
+      </section>
+    )
+  }
+
+  {
+    candidats.length > 0 && (
+      <section class="rubrique">
+        <Titre>Les programmes en bref</Titre>
+        <Programmes />
       </section>
     )
   }

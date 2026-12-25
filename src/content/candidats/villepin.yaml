@@ -9,6 +9,22 @@ fonctions:
   - Fondateur de La France humaniste
 site: https://villepin.fr/
 programme: https://lafrancehumaniste.fr/france2027.html
+enBref:
+  pouvoir-achat: Augmenter les salaires nets en transférant des cotisations vers la CSG en dix ans et garder le carburant entre 1,75 et 2,50 euros le litre.
+  impots-dette: Passer de plus de 400 taxes à neuf impôts, rétablir l'impôt sur la fortune et ramener le déficit sous 3 % en 2031.
+  retraites: "Soumettre à référendum une retraite à points : âge de départ libre, pension calculée selon cet âge et part de capitalisation publique."
+  travail: Réserver la durée du travail à la négociation entre syndicats et patronat et créer un revenu de reconversion, versé deux ans au plus.
+  sante: Plafonner le reste à charge annuel selon le revenu et construire 100 000 places d'Ehpad et de logements intermédiaires en dix ans.
+  education: Transformer Parcoursup en outil d'aide pour les conseillers d'orientation et augmenter d'au moins 10 % tous les personnels scolaires.
+  environnement: Inscrire la neutralité carbone en 2050 dans la Constitution et proposer un million de voitures électriques en location sociale en cinq ans.
+  energie: Construire les six réacteurs EPR2 prévus et garantir, pour 95 % de la facture d'électricité, un prix proche du coût de production français.
+  agriculture: Réduire de moitié l'usage des pesticides d'ici 2030 et garantir un revenu minimum annuel aux agriculteurs des exploitations familiales.
+  logement: Produire 100 000 logements sociaux par an et créer 30 000 places d'hébergement pour les personnes sans abri.
+  securite-justice: Déployer environ 75 brigades spécialisées dans les territoires touchés par le narcotrafic et ouvrir des places en semi-liberté.
+  immigration: Fixer par une loi des objectifs annuels d'immigration par catégorie et signer avec les pays d'origine des traités liant visas et retours.
+  europe-defense: Créer un conseil de sécurité européen de cinq pays et viser 3,5 % du PIB pour la défense, selon la croissance et l'état des comptes publics.
+  institutions: Créer un référendum citoyen sur pétition, hors révision de la Constitution, et donner plus d'autonomie fiscale aux collectivités.
+  societe-numerique: Réserver 4 % de l'impôt sur le revenu à l'audiovisuel public et interdire les algorithmes de défilement infini.
 echiquier:
   bloc: centre
   regle: "Aucune nuance officielle : son parti est absent de la grille du ministère et il n'a jamais disputé d'élection. Le bloc « centre » s'appuie sur ses propres mots : la justice sociale le « met à gauche », l'ordre républicain le « met à droite »."
@@ -471,4 +487,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25
