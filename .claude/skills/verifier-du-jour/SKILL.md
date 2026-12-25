@@ -68,7 +68,7 @@ Une affaire qui a changé et que le site ne met pas à jour est une faute grave.
 2. Rien de neuf : change seulement `controleLe`. Du neuf : réécris le texte et le statut avec leurs sources, une officielle ou deux médias.
 3. Donne tous ces textes à deux agents neufs, qui rendent chacun leur avis. Une date changée compte comme un texte modifié.
 4. Au moindre doute, l'avis est `retirer`. Relance alors `pnpm valider` avec `--retirer` : toutes les fiches rappellent déjà que cette liste peut être incomplète, sans viser personne.
-5. Relis aussi `suivis.yaml` : fonction toujours exacte, même règle pour tous (écrite dans `src/pages/methode.astro`), six personnes au plus par camp. Quelqu'un qui part reçoit une date de `fin`, il n'est jamais effacé. Quelqu'un qui arrive doit être confirmé par une page ouverte et par un second agent. Modifie directement `src/content/suivis.yaml` : `pnpm valider` ne le copie pas.
+5. Relis aussi `suivis.yaml` : fonction toujours exacte, même règle pour tous (écrite dans `src/pages/methode.astro`), six personnes au plus par camp, personne qui soutienne un autre candidat ou conteste cette candidature. Quelqu'un qui part reçoit une date de `fin`, il n'est jamais effacé. Quelqu'un qui arrive doit être confirmé par une page ouverte et par un second agent. Modifie directement `src/content/suivis.yaml` : `pnpm valider` ne le copie pas.
 6. Tout part dans la même pull request que les propos du jour, qui dit seulement combien d'affaires et de fonctions ont été revues.
 
 ## 6. Faire contrôler
