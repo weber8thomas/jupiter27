@@ -1,0 +1,12 @@
+---
+import Programmes from '../components/Programmes.astro';
+import Page from '../layouts/Page.astro';
+---
+
+<Page titre="Les programmes en bref" description="Le programme de chaque candidat à la présidentielle 2027, résumé en une phrase par thème.">
+  <section class="flex max-w-3xl flex-col gap-4">
+    <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Les programmes en bref</h1>
+    <p class="text-lg md:text-xl">Une phrase par thème, pour chaque candidat.</p>
+  </section>
+  <Programmes />
+</Page>

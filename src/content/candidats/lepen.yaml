@@ -8,6 +8,22 @@ naissance: 1968
 fonctions:
   - Députée du Pas-de-Calais (11e circonscription)
 site: https://marinelepen.com/
+enBref:
+  pouvoir-achat: Supprimer la TVA sur cent produits de première nécessité et la baisser de 20 % à 5,5 % sur les carburants, le gaz, l'électricité et le fioul.
+  impots-dette: Exonérer la résidence principale de droits de succession jusqu'à 850 000 euros et ramener le déficit sous 3 % du PIB d'ici à 2030.
+  retraites: Fixer l'âge de départ entre 60 et 62 ans, selon l'âge du premier emploi, et créer une part de capitalisation obligatoire.
+  travail: Garder la durée légale de 35 heures par semaine et maintenir la défiscalisation des heures supplémentaires.
+  sante: Supprimer les agences régionales de santé et placer dans chaque établissement scolaire une infirmière formée aux difficultés psychologiques.
+  education: Supprimer Parcoursup, fonder l'entrée dans le supérieur sur le seul baccalauréat et instaurer une tenue unique à l'école.
+  environnement: Viser la neutralité carbone avant 2050, abroger les zones à faibles émissions et supprimer la loi sur le zéro artificialisation nette des sols.
+  energie: Relancer le nucléaire, supprimer les tarifs d'achat préférentiels du solaire et baisser la TVA sur l'énergie de 20 % à 5,5 %.
+  agriculture: Sortir l'agriculture des accords de libre-échange et lancer un plan national de stockage de l'eau, piloté par l'État.
+  logement: Donner aux Français la priorité d'accès au logement social et supprimer les interdictions de louer liées au diagnostic énergétique (DPE).
+  securite-justice: Rétablir les peines planchers, abaisser la majorité pénale à 16 ans et supprimer les aménagements de peine pour les violences aggravées.
+  immigration: Faire payer 1 000 euros par an l'embauche d'un étranger venu d'un pays hors de l'Union européenne et supprimer le droit du sol par référendum.
+  europe-defense: Arrêter en six mois l'aide financière à l'Ukraine, mais pas les armes défensives, et quitter après la guerre le commandement intégré de l'Otan.
+  institutions: Créer un référendum d'initiative populaire (environ deux millions de signatures) et élire les députés à la proportionnelle, avec prime au premier.
+  societe-numerique: Soumettre à référendum une loi qui sanctionne le port du voile dans l'espace public et privatiser une grande partie de l'audiovisuel public.
 echiquier:
   bloc: extreme_droite
   regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Rassemblement national » dans le bloc « extrême droite ».
@@ -797,4 +813,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

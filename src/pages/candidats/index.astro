@@ -15,6 +15,7 @@ const zones = BLOCS.map((bloc) => ({ bloc, qui: candidats.filter((c) => c.echiqu
   <section class="flex max-w-3xl flex-col gap-4">
     <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Les candidats</h1>
     <p class="text-lg md:text-xl">De gauche à droite, selon les blocs du ministère de l’Intérieur.</p>
+    <a href="/programmes" class="bouton self-start">Les programmes en bref</a>
   </section>
 
   {candidats.length === 0 && <p>Aucune fiche n’est encore ouverte.</p>}

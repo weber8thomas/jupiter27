@@ -9,6 +9,22 @@ fonctions:
   - Président de Reconquête
 site: https://www.ericzemmour.fr/
 programme: https://www.ericzemmour.fr/priorites
+enBref:
+  pouvoir-achat: Supprimer la CSG sur les revenus d'activité, baisser le prix du carburant de 40 centimes le litre et réserver les allocations familiales aux Français.
+  impots-dette: Baisser l'impôt sur le revenu de quatre points par tranche, en supprimant des niches fiscales, et viser à terme 280 milliards d'économies par an.
+  retraites: Relever l'âge de départ à 64 ans, puis à 65 ans, et inciter les personnes nées à partir de 1980 à épargner davantage pour leur retraite.
+  travail: Ramener l'indemnisation du chômage de 18 à 12 mois et doubler le nombre d'élèves en CAP en cinq ans.
+  sante: Exonérer d'impôt les revenus des médecins retraités qui exercent et abroger la loi sur l'aide à mourir.
+  education: Créer des classes de niveau dès la sixième et instaurer la blouse à l'école primaire et l'uniforme au collège et au lycée.
+  environnement: Augmenter les capacités de stockage d'eau des exploitations agricoles.
+  energie: Construire six réacteurs EPR d'ici 2035 et quatorze d'ici 2045, et supprimer les aides publiques aux éoliennes et au solaire.
+  agriculture: Supprimer les normes françaises plus strictes que les règles européennes et sortir des accords de libre-échange, mais pas du marché commun européen.
+  logement: Supprimer la loi SRU, qui impose un quota de logements sociaux à certaines communes, et l'aide à la rénovation MaPrimeRénov'.
+  securite-justice: Construire 100 000 places de prison en 24 mois et supprimer les aménagements de peine.
+  immigration: Limiter toutes les entrées d'étrangers à 25 000 par an et supprimer le regroupement familial et le droit du sol.
+  europe-defense: Aider à une négociation entre la Russie et l'Ukraine pour arrêter la guerre.
+  institutions: Organiser un référendum sur la politique migratoire et fusionner les départements et les régions en 47 provinces.
+  societe-numerique: Interdire le voile dans l'espace public et privatiser tout l'audiovisuel public.
 echiquier:
   bloc: extreme_droite
   regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Reconquête » dans le bloc « extrême droite ».
@@ -671,4 +687,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

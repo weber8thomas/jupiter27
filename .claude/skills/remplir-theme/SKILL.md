@@ -25,6 +25,7 @@ Elle est neutre et finit par « ? ». Pas de « enfin », « trop », « vraimen
 - Préfère le programme à la presse. Un article convient s'il attribue clairement la position à la personne.
 - Ne déduis jamais une position du parti ou du camp de quelqu'un.
 - Si tu ne trouves rien : `etat: non_publiee`, avec la date de la recherche.
+- Quand une réponse change, relis la phrase du thème dans `enBref` (`candidats/<id>.yaml`). Elle résume en 150 caractères les deux mesures les plus concrètes, sans rien ajouter aux réponses. Même règle pour tous.
 
 ## Relire
 

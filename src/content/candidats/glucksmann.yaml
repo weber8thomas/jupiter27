@@ -9,6 +9,22 @@ fonctions:
   - Député européen
   - Coprésident de Place publique
 site: https://glucks2027.fr/
+enBref:
+  pouvoir-achat: Relever le Smic et baisser la CSG au 1er septembre 2027, et verser un chèque énergie de 200 ou 500 euros à 16 millions de ménages.
+  impots-dette: Prélever une seule fois 5 % sur les patrimoines de plus de 100 millions d'euros et taxer davantage les héritages de plus de 2 millions.
+  retraites: Revenir à un âge légal de 62 ans, refuser la capitalisation et augmenter les petites pensions plus vite que l'inflation.
+  travail: Abroger la réforme de l'assurance chômage faite sous Emmanuel Macron et créer un capital de formation utilisable à tout moment de la vie.
+  sante: Financer l'hôpital par un budget sur plusieurs années, et non à l'acte, et réserver les Ehpad aux plus dépendants en créant d'autres logements.
+  education: Augmenter tous les enseignants de 10 %, et jusqu'à 25 % en milieu de carrière, et remplacer Parcoursup par un autre logiciel.
+  environnement: Viser la neutralité carbone en 2050 et proposer un million de voitures électriques en cinq ans, à 100 euros par mois et sans apport.
+  energie: Prolonger les réacteurs nucléaires existants et au moins doubler les capacités d'énergies renouvelables d'ici 2035.
+  agriculture: Interdire les pesticides les plus nocifs, dont le glyphosate, fixer des prix planchers et refuser les mégabassines.
+  logement: Encadrer les loyers dans les zones où le logement manque le plus et taxer davantage les logements vides depuis longtemps.
+  securite-justice: Augmenter les effectifs d'enquête sur le narcotrafic et adapter les peines aux profils des détenus pour réduire la surpopulation des prisons.
+  immigration: Régulariser les travailleurs sans papiers ayant au moins six mois d'activité sur deux ans et répartir les demandes d'asile entre pays de l'Union.
+  europe-defense: Supprimer le droit de veto des États dans l'Union et créer un fonds européen de défense de 500 milliards d'euros, par un emprunt commun.
+  institutions: Permettre aux citoyens de déclencher des référendums, élire l'Assemblée à la proportionnelle et supprimer l'article 49.3.
+  societe-numerique: Interdire les réseaux sociaux aux moins de 15 ans et permettre au Défenseur des droits de prononcer des sanctions.
 echiquier:
   bloc: gauche
   regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Place publique », comme celle du Parti socialiste, dans le bloc « gauche ».
@@ -455,4 +471,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

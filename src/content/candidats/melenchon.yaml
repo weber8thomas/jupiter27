@@ -9,6 +9,22 @@ fonctions:
   - Coprésident de l'Institut La Boétie
 site: https://melenchon2027.fr/
 programme: https://melenchon2027.fr/programme/laec/
+enBref:
+  pouvoir-achat: Porter le Smic à 1 700 euros net par mois, indexer les salaires sur l'inflation et bloquer le prix des carburants à 1,70 euro le litre.
+  impots-dette: Passer de 5 à 14 tranches d'impôt sur le revenu et créer un impôt minimal de 2 % sur le patrimoine au-delà de 100 millions d'euros.
+  retraites: Abaisser l'âge de départ jusqu'à 60 ans, avec 40 ans de cotisation, et porter les pensions des carrières complètes au moins au Smic.
+  travail: Rétablir les 35 heures, puis aller vers 32, d'abord pour les métiers pénibles ou de nuit, et majorer les heures supplémentaires de 25 %, puis 50 %.
+  sante: Recruter 100 000 soignants et médecins à l'hôpital, supprimer les franchises médicales et rembourser à 100 % les soins prescrits.
+  education: Supprimer Parcoursup, ouvrir le supérieur sans sélection à tous les bacheliers et viser moins de 19 élèves par classe en moyenne.
+  environnement: Baisser de 65 % les émissions de gaz à effet de serre d'ici 2033 et supprimer les vols intérieurs si le train met moins de quatre heures.
+  energie: Arrêter le programme de nouveaux réacteurs, fermer peu à peu les centrales nucléaires et viser 100 % d'énergies renouvelables en 2060.
+  agriculture: Interdire les pesticides les plus dangereux, dont le glyphosate, et fixer des prix planchers pour les agriculteurs.
+  logement: Geler les loyers, puis les encadrer partout, et produire 200 000 logements publics par an.
+  securite-justice: Rétablir la police de proximité, réguler le nombre de détenus et interdire la reconnaissance faciale dans les espaces publics.
+  immigration: Régulariser les travailleurs sans papiers et remplacer les centres de rétention par un hébergement ouvert et un accompagnement juridique.
+  europe-defense: Soumettre de nouveaux traités européens à référendum et quitter le commandement intégré de l'Otan, puis l'Otan par étapes.
+  institutions: Créer un référendum d'initiative citoyenne, élire l'Assemblée à la proportionnelle et passer à une 6e République parlementaire.
+  societe-numerique: Financer l'audiovisuel public par une contribution progressive payée par tous et créer une autorité qui autorise les IA à haut risque.
 echiquier:
   bloc: extreme_gauche
   regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « La France insoumise » dans le bloc « extrême gauche ». Le parti conteste ce classement.
@@ -593,5 +609,5 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25
 patrimoine: []

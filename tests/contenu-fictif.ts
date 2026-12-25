@@ -31,6 +31,7 @@ PERSONNES.forEach((nom, i) =>
       parti: `Parti ${nom}`,
       resume: 'Personne inventée. Maire, puis ministre, à la tête de son parti depuis 2023.',
       echiquier: { bloc: BLOCS[i % 5]!, regle: 'Nuance inventée.', sources: [primaire], seDit: { citation: 'ni ici ni là', source: presse }, autresLectures: [{ texte: 'Son parti conteste ce classement.', source: presse }] },
+      enBref: { 'theme-1': `Garder le premier point et changer le deuxième, selon ${nom}.` },
       parcours: [fait('Entre au conseil municipal', '2001'), fait('Rejoint un autre parti', '2017')],
       votes: [{ texte: 'Loi inventée', date: '2024-03-12', chambre: 'assemblee', vote: 'abstention', voteDuGroupe: 'pour', scrutin: 'https://assemblee.example/1', ...relu }],
       changements: [{ sujet: 'Une taxe inventée', avant: { annee: 2020, position: 'La créer.', source: presse }, apres: { annee: 2026, position: 'La supprimer.', source: autrePresse }, ...relu }],

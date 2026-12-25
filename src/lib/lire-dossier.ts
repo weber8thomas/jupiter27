@@ -51,6 +51,7 @@ export function controler(fichiers: Fichier[], suivis: Suivis = {}): Probleme[] 
   const ids = (c: NomCollection) => new Set(fichiers.filter((f) => f.collection === c).map((f) => f.id));
   const candidats = ids('candidats');
   const interviews = ids('interviews');
+  const themes = ids('themes');
   const verifications = ids('verifications');
   const points = new Set<string>();
   const valides: { fichier: Fichier; nom: string; data: unknown }[] = [];
@@ -90,6 +91,8 @@ export function controler(fichiers: Fichier[], suivis: Suivis = {}): Probleme[] 
       if (f.id !== `${p.theme}/${p.point}`) problemes.push({ fichier: nom, message: `le chemin attendu est positions/${p.theme}/${p.point}.yaml` });
       if (!points.has(`${p.theme}/${p.point}`)) inconnu(nom, 'point', `${p.theme}/${p.point}`);
       for (const c of p.cases) if (!candidats.has(c.candidat)) inconnu(nom, 'candidat', c.candidat);
+    } else if (f.collection === 'candidats') {
+      for (const t of Object.keys(SCHEMAS.candidats.parse(f.donnees).enBref)) if (!themes.has(t)) inconnu(nom, 'thème', t);
     } else if (f.collection === 'interviews') {
       const i = SCHEMAS.interviews.parse(f.donnees);
       if (!candidats.has(i.candidat)) inconnu(nom, 'candidat', i.candidat);

@@ -148,6 +148,8 @@ export const schemaCandidat = z
     candidature: z.enum(['declaree', 'officielle', 'retiree']),
     /** Une ou deux phrases neutres : fonctions et parcours, sans qualificatif. */
     resume: texte(400).optional(),
+    /** Le programme en bref : une phrase par thème, tirée des seules réponses du site. À revoir quand une réponse change. */
+    enBref: z.record(slug, texte(170)).default({}),
     naissance: z.int().min(1930).max(1990).optional(),
     fonctions: z.array(texte(120)).max(5).default([]),
     site: adresse.optional(),

@@ -10,6 +10,17 @@ fonctions:
   - Coordinatrice nationale de Génération écologie
 site: https://www.delphinebatho.fr/
 programme: https://www.delphinebatho.fr/priorites/
+enBref:
+  pouvoir-achat: Investir dans la rénovation des logements et la sortie des énergies fossiles. Vote pour les allocations familiales dès le premier enfant, en 2025.
+  impots-dette: Recruter 20 000 pompiers professionnels et 50 000 volontaires, et investir dans la sortie des énergies fossiles pour freiner la hausse de la dette.
+  sante: Réguler par une loi l'installation des médecins et créer des centres de santé. Vote pour la loi sur l'aide à mourir, en juillet 2026.
+  environnement: Viser la neutralité carbone en réduisant la consommation d'énergie et créer des conseils citoyens de l'eau dans les territoires.
+  energie: Investir dans la sortie des énergies fossiles, réduire la consommation d'énergie et respecter les contrats solaires déjà signés.
+  agriculture: Sortir des pesticides en cinq ans et réserver les aides publiques à l'agriculture biologique et à l'agroécologie à la fin du quinquennat.
+  logement: Investir dans la rénovation des logements pour réduire les factures et la consommation d'énergie.
+  europe-defense: Augmenter le budget de la défense, renforcer le soutien à l'Ukraine et s'appuyer sur une alliance européenne plutôt que sur l'Otan.
+  institutions: Donner plus de place au Parlement et aux citoyens face au président, et plus de responsabilités et des ressources autonomes aux territoires.
+  societe-numerique: Appliquer les règles européennes sur l'IA pour protéger les œuvres. Vote pour l'interdiction des réseaux sociaux avant 15 ans, censurée en 2026.
 echiquier:
   bloc: gauche
   regle: Sa nuance officielle aux élections législatives de 2024 est « écologiste ». La circulaire du 23 août 2026 range cette nuance dans « Autres », sans bloc de gauche ou de droite. Le bloc retenu est donc celui où elle se place elle-même dans sa profession de foi de 2024.
@@ -482,4 +493,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

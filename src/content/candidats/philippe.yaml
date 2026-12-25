@@ -11,6 +11,22 @@ fonctions:
   - Président d'Horizons
 site: https://www.edouardphilippe.fr/
 programme: https://www.edouardphilippe.fr/programme
+enBref:
+  pouvoir-achat: Créer une allocation familiale dès le premier enfant, jusqu'à 350 euros par mois selon le revenu, et viser 30 % d'allocataires du RSA en moins.
+  impots-dette: Viser près de 150 milliards d'euros d'économies en fin de quinquennat et baisser de 50 milliards chacun impôts de production et aides aux entreprises.
+  retraites: Porter progressivement l'âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans, en gardant des départs anticipés.
+  travail: Laisser chaque entreprise fixer son temps de travail par accord et limiter le chômage indemnisé à 12 mois pour les moins de 50 ans.
+  sante: Obliger chaque médecin à donner au moins une semaine par an aux zones qui manquent de soignants et faire un bilan de santé mentale à 6 et 12 ans.
+  education: Augmenter le salaire des enseignants de 20 % en moyenne sur le quinquennat et réduire les effectifs par classe en maternelle et en primaire.
+  environnement: Porter la part du train à 20 % du transport de marchandises et supprimer l'objectif de zéro artificialisation nette des sols.
+  energie: Construire 14 nouveaux réacteurs nucléaires, dont 6 déjà prévus, et obliger les projets solaires à prévoir du stockage.
+  agriculture: Garder la loi qui permet de réautoriser l'acétamipride, un insecticide, par dérogation, et accélérer le stockage de l'eau agricole.
+  logement: Laisser les maires décider de l'encadrement des loyers et supprimer les taxes d'achat du premier logement des moins de 35 ans.
+  securite-justice: Construire 30 000 places de prison pour les peines courtes et supprimer le juge de l'application des peines.
+  immigration: Viser une immigration légale divisée par deux, avec des quotas de travail, et suspendre le regroupement familial pendant le quinquennat.
+  europe-defense: Adopter une nouvelle loi de programmation militaire, avec 250 000 réservistes contre 45 000, et aider à créer un pilier européen dans l'Otan.
+  institutions: Créer des votes citoyens d'orientation, sans valeur de loi, et garder le scrutin majoritaire pour élire les députés.
+  societe-numerique: Réécrire la loi qui interdit les réseaux sociaux aux moins de 15 ans, pour la faire adopter, et refuser la gestation pour autrui.
 echiquier:
   bloc: centre
   regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Horizons » dans le bloc « centre ».
@@ -614,4 +630,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

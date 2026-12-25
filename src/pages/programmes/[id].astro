@@ -1,0 +1,44 @@
+---
+import Nom from '../../components/Nom.astro';
+import Partager from '../../components/Partager.astro';
+import Portrait from '../../components/Portrait.astro';
+import Programme from '../../components/Programme.astro';
+import Page from '../../layouts/Page.astro';
+import { type FicheCandidat, lireCandidats } from '../../lib/contenu';
+import { de, typo } from '../../lib/texte';
+
+export async function getStaticPaths() {
+  return (await lireCandidats()).map((candidat) => ({ params: { id: candidat.id }, props: { candidat } }));
+}
+interface Props {
+  candidat: FicheCandidat;
+}
+const { candidat: c } = Astro.props;
+const candidats = await lireCandidats();
+const nom = `${c.prenom} ${c.nom}`;
+---
+
+<Page titre={`Le programme ${de(c.prenom)} ${c.nom} en bref`} description={`Le programme de ${nom} (${c.parti}) pour la présidentielle 2027, résumé en une phrase par thème et comparé aux autres.`}>
+  <section class="flex items-end gap-4 md:gap-8">
+    <Portrait candidat={c} class="w-[min(6.5rem,26vw)] flex-none md:w-40" />
+    <div class="flex min-w-0 flex-1 flex-col gap-2 pb-1">
+      <p class="font-titre leading-tight font-bold">Le programme en bref</p>
+      <h1 class="font-titre text-[2.6rem] leading-none font-extrabold tracking-tight lg:text-[4rem]"><Nom texte={nom} /></h1>
+      <p class="text-encre-douce leading-tight">{typo(c.parti)}</p>
+    </div>
+  </section>
+  <div class="flex max-w-4xl flex-col gap-4">
+    <label class="font-titre flex flex-col gap-1.5 font-bold">
+      <span class="sr-only">Lire un autre programme</span>
+      <select data-autre-programme class="champ font-bold">{candidats.map((x) => <option value={x.id} selected={x.id === c.id}>{x.prenom} {x.nom}</option>)}</select>
+    </label>
+    <p>Une phrase par thème. Touchez un thème pour lire le détail et le comparer aux autres.</p>
+    <Programme candidat={c} />
+    <p class="text-encre-douce text-base">Même règle pour tous : la phrase garde les deux ou trois mesures les plus concrètes du thème, pas tout le programme. Certaines viennent de son parti, de textes plus anciens ou de ses votes : la source est sous chaque réponse.</p>
+    <p class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2">
+      <a href={`/candidats/${c.id}`} class="bouton">Sa fiche complète</a>
+      {c.programme && <a href={c.programme} class="py-2.5">Son programme d’origine</a>}
+      <Partager texte="Partager" />
+    </p>
+  </div>
+</Page>

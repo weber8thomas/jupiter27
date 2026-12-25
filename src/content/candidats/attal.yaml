@@ -12,6 +12,22 @@ fonctions:
   - Conseiller municipal de Vanves
 site: https://attalpresident.fr/
 programme: https://attalpresident.fr/programme
+enBref:
+  pouvoir-achat: Supprimer la CSG sur les 3 000 premiers euros bruts de salaire et ne pas augmenter les prestations sociales en 2028, sauf les petites retraites.
+  impots-dette: N'augmenter aucun impôt pendant le quinquennat, viser 150 milliards d'euros d'économies en cinq ans et zéro déficit en 2037.
+  retraites: Supprimer l'âge légal, garder la durée de cotisation comme seule règle, avec une pension réduite si on part tôt, et créer une part de capitalisation.
+  travail: Supprimer le plafond légal d'heures supplémentaires et limiter l'indemnisation du chômage à 15 mois, après au moins 8 mois de cotisation.
+  sante: Former 20 000 médecins et prévoir au moins deux bilans de santé mentale avec un professionnel avant 18 ans.
+  education: Passer à moins de 20 élèves par classe en primaire d'ici cinq ans et augmenter les enseignants de 200 euros nets par mois dès 2027.
+  environnement: Réduire de moitié les émissions de gaz à effet de serre en dix ans et rendre une voiture électrique française accessible à 10 000 euros.
+  energie: Confirmer la commande de 14 réacteurs EPR2 et ramener les énergies fossiles à 40 % de la consommation en 2030, puis à 30 % en 2035.
+  agriculture: Fixer des prix planchers selon les coûts de production pour le lait, la viande et les céréales, et refuser le traité avec le Mercosur.
+  logement: Créer une banque nationale qui achète une partie du logement avec le ménage et confier aux maires l'attribution des logements sociaux.
+  securite-justice: Mobiliser 47 000 réservistes en priorité sur la voie publique et supprimer le juge de l'application des peines.
+  immigration: Fixer des quotas d'immigration de travail votés tous les deux ans et exiger 24 mois de présence, au lieu de 18, pour le regroupement familial.
+  europe-defense: Porter le budget de la défense à 3 % du PIB d'ici 2032, puis à 3,5 % en 2035, et faire entrer l'Ukraine progressivement dans l'Union.
+  institutions: Organiser chaque année une journée de référendum sur les grands choix du pays et supprimer un échelon de collectivités.
+  societe-numerique: Interdire par référendum les réseaux sociaux avant 15 ans et investir 200 milliards d'euros publics et privés d'ici 2040 dans l'IA et l'innovation.
 echiquier:
   bloc: centre
   regle: La circulaire du ministère de l'Intérieur du 23 août 2026 classe la nuance « Renaissance » dans le bloc « centre ».
@@ -544,4 +560,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

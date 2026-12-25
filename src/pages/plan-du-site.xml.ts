@@ -2,13 +2,14 @@ import type { APIRoute } from 'astro';
 import { lireCandidats, lireInterviews, lireThemes, lireVerifications } from '../lib/contenu';
 import { EDITION } from '../lib/site';
 
-const FIXES = ['/', '/candidats', '/comparer', '/themes', '/verifications', '/verifications/bilan', '/recherche', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales'];
+const FIXES = ['/', '/candidats', '/comparer', '/themes', '/verifications', '/verifications/bilan', '/recherche', '/programmes', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales'];
 
 /** Le plan pour les moteurs de recherche. Vide tant que l'adresse publique n'est pas connue. */
 export const GET: APIRoute = async () => {
   const pages = [
     ...FIXES,
     ...(await lireCandidats()).map((c) => `/candidats/${c.id}`),
+    ...(await lireCandidats()).map((c) => `/programmes/${c.id}`),
     ...(await lireThemes()).map((t) => `/themes/${t.id}`),
     ...(await lireInterviews()).filter((i) => i.extraits.length).map((i) => `/interviews/${i.id}`),
     ...(await lireVerifications()).map((v) => `/verifications/${v.id}`),

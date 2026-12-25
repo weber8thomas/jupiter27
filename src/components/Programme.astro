@@ -1,0 +1,60 @@
+---
+import { casePubliee, type FicheCandidat, lireCandidats, lirePositions, lireThemes } from '../lib/contenu';
+import { FLECHE, ICONES_THEMES } from '../lib/icones';
+import { typo } from '../lib/texte';
+import Icone from './Icone.astro';
+import Portrait from './Portrait.astro';
+import Source from './Source.astro';
+
+/** Le programme en bref : une phrase par thème. On ouvre un thème pour ses six réponses, et chaque réponse se compare sur place. */
+interface Props {
+  candidat: FicheCandidat;
+}
+const { candidat: c } = Astro.props;
+const candidats = await lireCandidats();
+const positions = await lirePositions();
+const themes = (await lireThemes()).map((theme) => ({
+  theme,
+  bref: c.enBref[theme.id],
+  points: theme.points.map((point) => {
+    const cle = `${theme.id}/${point.id}`;
+    return { point, reponse: casePubliee(positions, cle, c.id), relue: positions.get(cle)?.has(c.id) ?? false };
+  }),
+}));
+---
+
+<div data-programme={c.id}>
+  {
+    themes.map(({ theme, bref, points }) => {
+      const n = points.filter((p) => p.reponse).length;
+      return (
+        <details id={theme.id} class="border-filet group scroll-mt-16 border-b-2">
+          <summary class="flex items-start gap-3 py-4 [&::-webkit-details-marker]:hidden">
+            <Icone trace={ICONES_THEMES[theme.id] ?? FLECHE} class="text-bleu mt-0.5 size-6" />
+            <span class="flex min-w-0 flex-1 flex-col gap-1">
+              <span class="font-titre text-xl leading-tight font-bold">{theme.nom}</span>
+              <span class:list={['leading-snug md:text-xl', !n && 'text-encre-douce']}>{n ? typo(bref ?? `${n} réponse${n > 1 ? 's' : ''} sur 6.`) : 'Rien trouvé à ce stade.'}</span>
+            </span>
+            <svg viewBox="0 0 20 20" class="stroke-bleu mt-1.5 size-4 flex-none fill-none transition-transform group-open:rotate-180" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7l7 7 7-7" /></svg>
+          </summary>
+          <dl class="flex flex-col gap-4 pb-7 md:pl-9">
+            {points.map(({ point, reponse, relue }) => (
+              <div class="cadre flex flex-col gap-1.5 !p-4">
+                <dt class="font-titre leading-tight font-bold">{typo(point.titre)}</dt>
+                <dd class:list={['leading-snug', !reponse && 'text-encre-douce']}>{reponse ? typo(reponse.resume) : relue ? 'Rien trouvé à ce stade.' : 'À vérifier.'}</dd>
+                <dd class="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+                  <a href={`/themes/${theme.id}#${point.id}`} data-comparer-ici={`${theme.id}/${point.id}`} class="bouton min-h-11">Comparer<span class="sr-only"> : {typo(point.titre)}</span></a>
+                  {reponse && <Source source={reponse.sources[0]!} bref />}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </details>
+      );
+    })
+  }
+  {candidats.map((x) => <template data-personne={x.id} data-nom={x.nom}><Portrait candidat={x} class="w-11 flex-none" /></template>)}
+</div>
+<script>
+  import '../scripts/programme';
+</script>

@@ -2,15 +2,14 @@
 import BoutonCarnet from '../../components/BoutonCarnet.astro';
 import Echiquier from '../../components/Echiquier.astro';
 import Bilan from '../../components/Bilan.astro';
-import Icone from '../../components/Icone.astro';
 import Nom from '../../components/Nom.astro';
 import Phrases from '../../components/Phrases.astro';
 import Portrait from '../../components/Portrait.astro';
+import Programme from '../../components/Programme.astro';
 import Source from '../../components/Source.astro';
 import Page from '../../layouts/Page.astro';
 import { casePubliee, type FicheCandidat, lireCandidats, lirePositions, lireThemes, lireVerifications } from '../../lib/contenu';
 import { bilan, separer } from '../../lib/bilan';
-import { FLECHE, ICONES_THEMES } from '../../lib/icones';
 import { NOMS_CHAMBRES, NOMS_STATUTS, NOMS_VOTES } from '../../lib/libelles';
 import type { LISTES_FICHE } from '../../lib/schemas';
 import { dateLongue, typo } from '../../lib/texte';
@@ -77,6 +76,7 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
       <p class="font-titre text-lg leading-tight font-bold md:text-xl">{typo(c.parti)}</p>
       {c.resume && <p class="max-w-[56ch] leading-normal md:text-xl">{typo(c.resume)}</p>}
       <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <a href={`/programmes/${c.id}`} class="bouton bouton-plein">Son programme en bref</a>
         <BoutonCarnet id={c.id} nom={c.nom} />
         {c.programme && <a href={c.programme} class="px-2 py-2.5">Son programme complet</a>}
         {c.site && <a href={c.site} class="px-2 py-2.5">Son site</a>}
@@ -126,46 +126,9 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
       <section id="programme" class="flex flex-col gap-6">
         <h2 class={H2}>Programme</h2>
         <p>
-          {nom} a une réponse publiée sur {remplis} des {total} questions suivies.{attendues > 0 && (attendues === 1 ? ' Une autre attend un contrôle.' : ` ${attendues} autres attendent un contrôle.`)} Quand nous n’avons rien trouvé, la case le dit.
+          {nom} a une réponse publiée sur {remplis} des {total} questions suivies.{attendues > 0 && (attendues === 1 ? ' Une autre attend un contrôle.' : ` ${attendues} autres attendent un contrôle.`)} Touchez un thème pour le détail.
         </p>
-        <div>
-          {
-            programme.map(({ theme, points }) => {
-              const n = points.filter((p) => p.reponse).length;
-              return (
-                <details class="border-filet group border-b-2" open={theme.ordre === 1}>
-                  <summary class="font-titre flex items-center justify-between gap-x-4 py-3.5 text-xl leading-tight font-bold [&::-webkit-details-marker]:hidden">
-                    <span class="flex min-w-0 items-center gap-3"><Icone trace={ICONES_THEMES[theme.id] ?? FLECHE} class="text-bleu size-6" />{theme.nom}</span>
-                    <span class="text-encre-douce flex flex-none items-center gap-3 text-base font-medium">
-                      {n} sur 6
-                      <svg viewBox="0 0 20 20" class="stroke-bleu size-4 fill-none transition-transform group-open:rotate-180" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7l7 7 7-7" /></svg>
-                    </span>
-                  </summary>
-                  <dl class="flex flex-col gap-5 pt-1 pb-7">
-                    {points.map(({ point, reponse, relue }) => (
-                      <div class="flex flex-col gap-1">
-                        <dt class="font-semibold">
-                          <a href={`/themes/${theme.id}#${point.id}`} class="text-encre no-underline hover:underline">
-                            {typo(point.titre)}
-                          </a>
-                        </dt>
-                        <dd class:list={['leading-snug', !reponse && 'text-encre-douce']}>
-                          {reponse ? (
-                            <>
-                              {typo(reponse.resume)} <Source source={reponse.sources[0]!} bref />
-                            </>
-                          ) : (
-                            relue ? 'Rien trouvé à ce stade.' : 'À vérifier.'
-                          )}
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                </details>
-              );
-            })
-          }
-        </div>
+        <Programme candidat={c} />
       </section>
 
       {

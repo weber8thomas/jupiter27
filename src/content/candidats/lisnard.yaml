@@ -12,6 +12,22 @@ fonctions:
   - Président de Nouvelle Énergie
 site: https://www.lisnard2027.fr/
 programme: https://www.unenouvelleenergie.fr/notre-programme/
+enBref:
+  pouvoir-achat: Baisser les cotisations sur les salaires, après des économies publiques, et verser 150 euros par mois dès le premier enfant, sans condition de revenu.
+  impots-dette: Viser 80 milliards d'euros d'économies la première année, puis baisser les impôts de production de 40 milliards.
+  retraites: Fixer l'âge légal de départ à 65 ans, demander 43 ans et demi de cotisation et ajouter une part de capitalisation obligatoire.
+  travail: Permettre aux accords d'entreprise de s'écarter de la durée légale et payer les heures supplémentaires 10 % de plus, sauf accord différent.
+  sante: Doubler le nombre d'étudiants en médecine d'ici 2030 et supprimer les agences régionales de santé.
+  education: Augmenter les enseignants de 20 % en cinq ans, en échange d'une nouvelle organisation du travail, et abroger la carte scolaire.
+  environnement: Viser la neutralité carbone en 2050, dans une stratégie internationale, et supprimer par une loi les zones à faibles émissions.
+  energie: Construire de nouveaux EPR et des mini-réacteurs, et prolonger les réacteurs actuels jusqu'à 60 ans.
+  agriculture: Garder l'accord avec le Mercosur sauf l'élevage et suspendre les règles françaises de bien-être animal si l'Europe ne les adopte pas en deux ans.
+  logement: Supprimer les quotas de logements sociaux imposés aux communes et le diagnostic de performance énergétique (DPE).
+  securite-justice: Construire 20 000 places de prison et abaisser la majorité pénale à 16 ans.
+  immigration: Diviser par huit le nombre de titres de séjour délivrés et porter la durée de rétention avant expulsion à 24 mois.
+  europe-defense: Augmenter le budget de la défense, poursuivre le soutien militaire à l'Ukraine et rester dans l'Otan.
+  institutions: Rétablir un mandat présidentiel de sept ans et réunir, par référendum, départements et régions en une cinquantaine de provinces.
+  societe-numerique: Interdire le voile à l'université et privatiser France 2, en gardant deux grandes chaînes publiques.
 echiquier:
   bloc: droite
   regle: Son parti n'a pas de nuance propre. Aux municipales de 2026, le ministère de l'Intérieur a donné à sa liste la nuance « divers droite », que la circulaire du 23 août 2026 classe dans le bloc « droite ».
@@ -500,4 +516,4 @@ portrait:
   methode: script
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25
