@@ -1,0 +1,35 @@
+---
+import type { Bilan } from '../lib/bilan';
+import { VERDICTS } from '../lib/schemas';
+import { NOMS_VERDICTS } from '../lib/verdicts';
+
+/** La répartition des verdicts, à l'encre noire comme les verdicts. */
+interface Props {
+  bilan: Bilan;
+}
+const { bilan: b } = Astro.props;
+const FONDS = { vrai: 'bg-carte', plutot_vrai: 'bg-carte trame-claire', trompeur: 'bg-carte trame-dense', faux: 'bg-noir', inverifiable: 'bg-papier' };
+const presents = VERDICTS.filter((v) => b.compte[v]);
+const pluriel = b.total > 1 ? 's' : '';
+---
+
+{
+  b.total > 0 && (
+    <div class="flex flex-col gap-2">
+      <p class="font-titre text-noir flex flex-wrap items-baseline gap-x-2.5 leading-tight">
+        {b.part === undefined ? (
+          <strong class="text-xl font-extrabold">{b.total} phrase{pluriel} vérifiée{pluriel}</strong>
+        ) : (
+          <>
+            <strong class="text-[2.2rem] leading-none font-extrabold tracking-tight">{b.part}&nbsp;%</strong>
+            <span>vrai ou plutôt vrai, sur {b.tranchees} phrases</span>
+          </>
+        )}
+      </p>
+      <div class="border-noir flex h-6 overflow-hidden rounded-full border-2" aria-hidden="true">
+        {presents.map((v, i) => <span class:list={[FONDS[v], i > 0 && 'border-noir border-l-2']} style={`flex:${b.compte[v]}`} />)}
+      </div>
+      <p class="text-base leading-snug">{presents.map((v) => `${NOMS_VERDICTS[v]} : ${b.compte[v]}`).join(', ')}</p>
+    </div>
+  )
+}

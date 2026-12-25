@@ -45,6 +45,10 @@ Lance un agent neuf qui reçoit seulement la citation, l'auteur, la date et la p
 - `sujet` dit de quoi parle la phrase en trois ou quatre mots neutres (« Article 49.3 », « Colonies de vacances »). Il ne laisse pas deviner le verdict.
 - `chiffres` va dans le même sens que la phrase : si elle parle de ceux qui partent, pas la part de ceux qui restent. Le chiffre qui tranche vient en premier. Un calcul de ta part le dit dans son libellé.
 - `resume` répond en une ou deux phrases. `explication` tient en trois à cinq courts paragraphes : ce qui est dit, ce que montrent les données, ce qui manque.
+- Chaque interview lue à l'écrit reçoit des `extraits` : 1 à 4 passages de 80 à 600 caractères, moins de 1 500 au total. C'est une citation, pas une copie : l'interview entière reste chez le média.
+  - `passage` : les mots exacts de la personne, coupures marquées ` […] `. La phrase vérifiée y figure.
+  - `notes` : `mots` est le morceau à surligner ; `texte` éclaire un fait en une ou deux phrases neutres. Chaque note renvoie à la vérification (`verification`), à une réponse du site (`point`) ou à une page ouverte (`sources`).
+- Le bilan par candidat se calcule tout seul. Ne choisis jamais une phrase pour améliorer ou abaisser un pourcentage ; vise le même nombre de phrases pour chacun.
 - Phrases courtes, aucun adjectif de jugement, mêmes tournures pour tous les bords.
 - Une vidéo n'est ajoutée que si elle vient de la chaîne du média, ou à défaut de celle de la personne interviewée, et que `https://www.youtube.com/oembed` répond.
 

@@ -1,0 +1,15 @@
+---
+/** Passe de la liste des phrases au bilan par candidat. */
+interface Props {
+  ici: 'liste' | 'bilan';
+}
+const { ici } = Astro.props;
+const VUES = [
+  ['liste', '/verifications', 'Les phrases'],
+  ['bilan', '/verifications/bilan', 'Par candidat'],
+] as const;
+---
+
+<nav aria-label="Vues" class="border-bleu bg-carte font-titre flex max-w-md rounded-full border-2 p-0.5">
+  {VUES.map(([id, href, nom]) => <a href={href} aria-current={id === ici ? 'page' : undefined} class="appui courant:bg-bleu courant:text-carte flex min-h-11 flex-1 items-center justify-center rounded-full px-2 text-[min(1.05rem,4.3vw)] font-bold whitespace-nowrap no-underline">{nom}</a>)}
+</nav>

@@ -35,7 +35,7 @@ export async function lireVerifications() {
     .map(({ id, data }) => {
       const interview = data.interview ? interviews.get(data.interview) : undefined;
       /** Où et quand la phrase a été dite. */
-      return { id, ...data, dit: interview?.date ?? data.date, media: interview?.media };
+      return { id, ...data, dit: interview?.date ?? data.date, media: interview?.media, extrait: interview?.extraits.find((e) => e.notes.some((n) => n.verification === id)) };
     })
     .sort(ordreVerifications);
 }
@@ -44,6 +44,8 @@ export type FicheVerification = Awaited<ReturnType<typeof lireVerifications>>[nu
 export async function lireInterviews() {
   return (await lire('interviews')).map(({ id, data }) => ({ id, ...data })).sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 }
+
+export type FicheInterview = Awaited<ReturnType<typeof lireInterviews>>[number];
 
 type Case = Awaited<ReturnType<typeof lire<'positions'>>>[number]['data']['cases'][number];
 export type CasePubliee = Extract<Case, { etat: 'publiee' }>;

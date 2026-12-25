@@ -44,6 +44,7 @@ export function controler(fichiers: Fichier[]): Probleme[] {
   const ids = (c: NomCollection) => new Set(fichiers.filter((f) => f.collection === c).map((f) => f.id));
   const candidats = ids('candidats');
   const interviews = ids('interviews');
+  const verifications = ids('verifications');
   const points = new Set<string>();
   const valides: { fichier: Fichier; nom: string; data: unknown }[] = [];
 
@@ -68,6 +69,10 @@ export function controler(fichiers: Fichier[]): Probleme[] {
     } else if (f.collection === 'interviews') {
       const i = SCHEMAS.interviews.parse(f.donnees);
       if (!candidats.has(i.candidat)) inconnu(nom, 'candidat', i.candidat);
+      for (const n of i.extraits.flatMap((e) => e.notes)) {
+        if (n.point && !points.has(n.point)) inconnu(nom, 'point', n.point);
+        if (n.verification && !verifications.has(n.verification)) inconnu(nom, 'propos vérifié', n.verification);
+      }
     } else if (f.collection === 'verifications') {
       const v = SCHEMAS.verifications.parse(f.donnees);
       if (!f.id.startsWith(`${v.date}/`)) problemes.push({ fichier: nom, message: `le fichier doit être rangé dans verifications/${v.date}/` });

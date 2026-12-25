@@ -8,7 +8,7 @@
 import { execFileSync } from 'node:child_process';
 import { citationPresente } from '../src/lib/citations';
 import { lireDossier } from '../src/lib/lire-dossier';
-import { schemaPosition, schemaVerification } from '../src/lib/schemas';
+import { schemaInterview, schemaPosition, schemaVerification } from '../src/lib/schemas';
 
 interface Citation {
   id: string;
@@ -20,6 +20,10 @@ const citations: Citation[] = lireDossier(process.argv[2] ?? 'src/content').fich
   if (f.collection === 'verifications') {
     const v = schemaVerification.parse(f.donnees);
     return v.statut === 'relu' ? [] : [{ id: f.id, texte: v.citation, pages: [v.pageCitation] }];
+  }
+  if (f.collection === 'interviews') {
+    const i = schemaInterview.parse(f.donnees);
+    return i.statut === 'relu' ? [] : i.extraits.map((e) => ({ id: `${f.id} (${e.sujet})`, texte: e.passage, pages: [e.page] }));
   }
   if (f.collection === 'positions')
     return schemaPosition.parse(f.donnees).cases.flatMap((c) => (c.etat === 'publiee' && c.statut !== 'relu' ? [{ id: `${f.id} (${c.candidat})`, texte: c.citation, pages: c.sources.map((s) => s.url) }] : []));

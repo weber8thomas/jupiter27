@@ -4,6 +4,8 @@ import { compteARebours, ECHEANCES, enReserve, joursAvantVote } from '../src/lib
 import { citationPresente } from '../src/lib/citations';
 import { BLOCS, parts, position, rayonPoint } from '../src/lib/echiquier';
 import { accord, ecrireEtat, lireEtat } from '../src/lib/etat-comparer';
+import { bilan } from '../src/lib/bilan';
+import { surligner } from '../src/lib/extraits';
 import { prefixer, relativiser, relativiserCss } from '../src/lib/exporter';
 import { versSite } from '../src/lib/liens';
 import { de, typo } from '../src/lib/texte';
@@ -14,6 +16,18 @@ import type { Fichier } from '../src/lib/lire-dossier';
 import { appliquer, type Avis, decouper, lireAvis, nonRelus, SIGNATURE } from '../src/lib/relecture';
 import { LISTES_FICHE } from '../src/lib/schemas';
 import { EDITION, manques } from '../src/lib/site';
+
+describe('bilan et extraits', () => {
+  it('ne donne un pourcentage qu’à partir de cinq phrases tranchées', () => {
+    expect(bilan(['vrai', 'faux', 'vrai', 'inverifiable', 'vrai']).part).toBeUndefined();
+    expect(bilan(['vrai', 'faux', 'plutot_vrai', 'inverifiable', 'vrai', 'trompeur'])).toMatchObject({ total: 6, tranchees: 5, exactes: 3, part: 60 });
+  });
+  it('coupe le passage aux mots surlignés, sans rien perdre', () => {
+    const e = { passage: 'Il y a douze ponts et douze quais.', notes: [{ mots: 'douze', texte: 'a', sources: [] }, { mots: 'douze quais', texte: 'b', sources: [] }] };
+    expect(surligner(e).map((m) => m.texte).join('')).toBe(e.passage);
+    expect(surligner(e).filter((m) => m.note !== undefined)).toEqual([{ texte: 'douze', note: 0 }, { texte: 'douze quais', note: 1 }]);
+  });
+});
 
 describe('publication', () => {
   const relu = { statut: 'relu', relecture: { par: 'x', le: '2027-01-05' } };

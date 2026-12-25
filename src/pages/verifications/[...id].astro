@@ -1,10 +1,11 @@
 ---
+import Extrait from '../../components/Extrait.astro';
 import Partager from '../../components/Partager.astro';
 import Source from '../../components/Source.astro';
 import Verdict from '../../components/Verdict.astro';
 import Video from '../../components/Video.astro';
 import Page from '../../layouts/Page.astro';
-import { type FicheVerification, lireCandidats, lireInterviews, lireVerifications } from '../../lib/contenu';
+import { type FicheVerification, lireCandidats, lireInterviews, lireThemes, lireVerifications } from '../../lib/contenu';
 import { dateLongue, de, typo } from '../../lib/texte';
 import { NOMS_VERDICTS } from '../../lib/verdicts';
 
@@ -17,6 +18,8 @@ interface Props {
 const { verification: v } = Astro.props;
 const candidat = (await lireCandidats()).find((c) => c.id === v.candidat);
 const interview = v.interview ? (await lireInterviews()).find((i) => i.id === v.interview) : undefined;
+const toutes = await lireVerifications();
+const themes = await lireThemes();
 const contexte = interview ? `${v.auteur}, ${interview.emission ? `${interview.emission}, ` : ''}${interview.media}, ${dateLongue(interview.date)}` : `${v.auteur}. Vérifié le ${dateLongue(v.date)}`;
 const accord = v.secondAvis.verdict === v.verdict;
 const H2 = 'font-titre text-[clamp(min(1.9rem,8vw),4vw,2.6rem)] leading-none font-extrabold tracking-tight';
@@ -50,6 +53,16 @@ const H2 = 'font-titre text-[clamp(min(1.9rem,8vw),4vw,2.6rem)] leading-none fon
             </div>
           ))}
         </dl>
+      </section>
+    )
+  }
+
+  {
+    v.extrait && (
+      <section class="rubrique">
+        <h2 class={H2}>Dans l’interview</h2>
+        <Extrait extrait={v.extrait} cle="extrait" verifications={toutes} themes={themes} ici={v.id} />
+        <p><a href={`/interviews/${v.interview}`}>Tous les extraits annotés de cette interview</a></p>
       </section>
     )
   }

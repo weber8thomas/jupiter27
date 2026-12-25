@@ -226,6 +226,20 @@
 }
 
 @layer components {
+  /* Un coup de surligneur sur des mots d'interview, et leur note. */
+  .surligne {
+    @apply text-encre decoration-bleu;
+    background: linear-gradient(transparent 12%, color-mix(in srgb, var(--color-bleu) 16%, transparent) 12% 90%, transparent 90%);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .surligne sup {
+    @apply font-titre text-bleu ml-0.5 text-[0.7em] font-bold;
+  }
+  .note:target {
+    @apply border-bleu;
+    box-shadow: 0 0 0 3px var(--color-filet);
+  }
   /* Un nom tient toujours sur une ligne : sa taille suit la place, sans dépasser celle du texte autour. */
   .nom-ligne {
     display: block;
