@@ -45,6 +45,22 @@ extraits:
       - mots: le double de logements d'aujourd'hui
         texte: En 2006, 493 800 logements ont été mis en chantier, contre 264 800 en 2025, soit 1,9 fois plus. La construction repart en 2026.
         verification: 2026-12-25/villepin-construction-de-logements
+  - sujet: Budget, défense, santé, référendum
+    passage: une totale aberration à l’heure d’une dette proche de 120 % du PIB et d’un déficit supérieur à 5 % […] nous sommes le seul pays doté de l’arme nucléaire au sein de l’Union européenne et le seul à disposer d’un siège de membre permanent du Conseil de sécurité […] près de 30 % des jeunes filles de 15 ans ont aujourd’hui des pensées suicidaires […] depuis Jacques Chirac, il n’y a quasiment pas eu de référendum
+    page: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+    notes:
+      - mots: une dette proche de 120 % du PIB et d’un déficit supérieur à 5 %
+        texte: C'est exact. La dette atteignait 119,0 % du PIB fin juin 2026. Le déficit de 2025 était de 5,1 % du PIB.
+        verification: 2026-12-25/villepin-dette-et-deficit
+      - mots: le seul pays doté de l’arme nucléaire au sein de l’Union européenne
+        texte: C'est exact depuis le départ du Royaume-Uni en 2020. La France est aussi le seul pays de l'Union européenne qui a un siège permanent au Conseil de sécurité.
+        verification: 2026-12-25/villepin-france-nucleaire-onu
+      - mots: près de 30 % des jeunes filles de 15 ans
+        texte: En 2024, 27,0 % des filles de seconde disaient avoir eu des pensées suicidaires dans l'année. Pour toutes les lycéennes, c'est 24,9 %.
+        verification: 2026-12-25/villepin-pensees-suicidaires
+      - mots: il n’y a quasiment pas eu de référendum
+        texte: Le dernier référendum national date du 29 mai 2005, sous Jacques Chirac. Aucun président n'en a organisé depuis.
+        verification: 2026-12-25/villepin-referendums-depuis-chirac
 statut: relu
 relecture:
   par: agents IA

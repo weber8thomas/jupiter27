@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-09-01
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Niveau des élèves en mathématiques
+citation: Sur le niveau en mathématique qui pose aujourd’hui problème, comme le montrent toutes les études internationales
+pageCitation: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "L'enquête TIMSS 2023 place la France loin sous la moyenne européenne : 484 points contre 524 en CM1. PISA 2025 est moins net : à 15 ans, la France obtient 458 points, près de la moyenne de l'OCDE (463), mais son score baisse de 16 points depuis 2022."
+resume: "L'enquête Timss place la France sous la moyenne : 479 points contre 507 en quatrième. L'enquête Pisa, elle, la situe dans la moyenne de l'OCDE à 15 ans, avec un score en baisse."
+chiffres:
+  - valeur: 479 contre 507
+    libelle: "points en quatrième : France et moyenne des pays de l’UE et de l’OCDE (Timss 2023)"
+  - valeur: 458 contre 463
+    libelle: "points à 15 ans : France et moyenne de l'OCDE (Pisa 2025), un écart jugé non significatif"
+  - valeur: "- 16 points"
+    libelle: pour la France à Pisa entre 2022 et 2025
+explication: |-
+  Deux grandes enquêtes internationales mesurent le niveau en mathématiques. Timss 2023 donne à la France 479 points en classe de quatrième. La moyenne des pays participants de l'Union européenne et de l'OCDE est de 507 points. Ce score est stable depuis 2019.
+
+  Pisa évalue les élèves de 15 ans. En 2025, la France obtient 458 points, contre 463 en moyenne dans l'OCDE. Elle reste donc dans la moyenne. Son score a baissé de 16 points depuis 2022, contre 9 points en moyenne dans l'OCDE.
+
+  Les deux enquêtes montrent des difficultés, mais pas de la même façon. La phrase a été écrite une semaine avant la publication de Pisa 2025.
+sources:
+  - titre: "Note d’information n° 24.48 : Timss 2023 en quatrième (copie sur le site du Café pédagogique)"
+    editeur: Ministère de l'Éducation nationale
+    url: https://cafepedagogique.net/wp-content/uploads/2024/12/depp-ni-2024-48.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Note d’information n° 26.40 : Pisa 2025, compréhension de l’écrit et culture mathématique"
+    editeur: Ministère de l'Éducation nationale
+    url: https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-40pisa-mathspdf-520231.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Une alerte collective : les performances scolaires des élèves français en chute libre"
+    editeur: Euronews
+    url: https://fr.euronews.com/my-europe/2026/09/08/une-alerte-collective-les-performances-scolaires-des-eleves-francais-en-chute-libre
+    type: presse
+    publieLe: 2026-09-08
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

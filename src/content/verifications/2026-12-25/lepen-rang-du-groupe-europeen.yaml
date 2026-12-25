@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-12-13
+  ou: Discours à Bouéni (Mayotte)
+sujet: Rang de son groupe au Parlement européen
+citation: nous avons utilisé tout le poids de notre groupe politique, le troisième au Parlement européen
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-a
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le groupe Patriotes pour l'Europe, où siège le Rassemblement national, est le troisième du Parlement européen, avec environ 85 élus sur 720. Il vient après le Parti populaire européen et les sociaux-démocrates.
+resume: C'est exact. Les Patriotes pour l'Europe, où siège le Rassemblement national, sont le troisième groupe du Parlement européen. Il compte 85 députés, un de plus que le groupe suivant.
+chiffres:
+  - valeur: "85"
+    libelle: députés européens dans le groupe des Patriotes pour l'Europe en décembre 2026 (notre comptage, données du Parlement européen)
+  - valeur: "84"
+    libelle: députés dans le groupe suivant, les Conservateurs et réformistes européens (même comptage)
+explication: |-
+  Le Parlement européen publie la liste de ses députés et leur groupe. Nous l'avons comptée le 25 décembre 2026. Le Parti populaire européen a 183 députés, les Socialistes et démocrates 135, les Patriotes pour l'Europe 85.
+
+  Le groupe des Conservateurs et réformistes européens suit de très près, avec 84 députés. L'ordre peut donc changer si un député change de groupe.
+
+  Le Rassemblement national est le premier parti du groupe, présidé par Jordan Bardella.
+sources:
+  - titre: Liste des députés européens en exercice (données ouvertes)
+    editeur: Parlement européen
+    url: https://data.europarl.europa.eu/api/v2/meps/show-current?format=application%2Fld%2Bjson
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Les groupes du Parlement européen : les Patriotes pour l'Europe"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/institutions/les-groupes-du-parlement-europeen-les-patriotes-pour-l-europe/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

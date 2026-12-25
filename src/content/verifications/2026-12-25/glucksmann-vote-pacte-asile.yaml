@@ -1,0 +1,69 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-singa-glucksmann
+sujet: Son vote sur le pacte européen sur l'asile
+citation: J'ai voté contre le Pacte en avril 2024
+pageCitation: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le 10 avril 2024, il a voté contre le pacte, à rebours de la majorité de son groupe européen, selon Public Sénat. Le Parlement européen a adopté l'ensemble des textes ce jour-là.
+resume: C'est exact. Le 10 avril 2024, il a voté contre sept des dix textes du pacte sur la migration et l'asile, dont le texte central. Il a voté pour les trois autres. La majorité de son groupe a voté pour le texte central. Le pacte a été adopté.
+chiffres:
+  - valeur: 7 sur 10
+    libelle: textes du pacte contre lesquels Raphaël Glucksmann a voté, le 10 avril 2024
+  - valeur: 3 sur 10
+    libelle: "textes pour lesquels il a voté : accueil, conditions de protection et réinstallation"
+  - valeur: 322 voix contre 266
+    libelle: résultat du vote sur le texte central, la gestion de l'asile et de la migration
+explication: |-
+  Le pacte est un ensemble de dix textes sur l'accueil et le renvoi des migrants dans l'Union européenne. Le Parlement les a votés un par un le 10 avril 2024.
+
+  Raphaël Glucksmann a voté contre sept d'entre eux : gestion de l'asile, procédure commune, situations de crise, retour à la frontière, filtrage aux frontières, casiers judiciaires et fichier Eurodac.
+
+  Il a voté pour les trois autres : les conditions d'accueil des demandeurs d'asile, les conditions pour obtenir une protection, et la réinstallation de réfugiés.
+
+  Sur le texte central, 104 députés de son groupe, les sociaux-démocrates, ont voté pour et 11 contre. Six des sept élus socialistes français étaient parmi ces 11, selon Public Sénat.
+sources:
+  - titre: Gestion de l'asile et de la migration, fiche de procédure
+    editeur: Parlement européen
+    url: https://oeil.europarl.europa.eu/oeil/fr/procedure-file?reference=2020/0279(COD)
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Asylum and migration management, vote par député
+    editeur: HowTheyVote.eu
+    url: https://howtheyvote.eu/votes/167531
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Pacte européen asile et migration : qu'ont voté les eurodéputés français ?"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/pacte-europeen-asile-et-migration-quont-vote-les-eurodeputes-francais
+    type: presse
+    publieLe: 2024-04-11
+    consulteLe: 2026-12-25
+  - titre: Standards for the reception of applicants for international protection, vote par député
+    editeur: HowTheyVote.eu
+    url: https://howtheyvote.eu/votes/167007
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Standards for the qualification of beneficiaries of international protection, vote par député
+    editeur: HowTheyVote.eu
+    url: https://howtheyvote.eu/votes/167357
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Union Resettlement Framework, vote par député
+    editeur: HowTheyVote.eu
+    url: https://howtheyvote.eu/votes/167683
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Pacte asile et migration : le Parlement européen adopte l'ensemble des textes"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/l-ue-dans-le-monde/pacte-asile-et-migration-le-parlement-europeen-adopte-l-ensemble-des-textes-apres-8-ans-de-travail/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

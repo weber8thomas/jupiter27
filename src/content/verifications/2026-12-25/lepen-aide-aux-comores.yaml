@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-12-13
+  ou: Discours à Bouéni (Mayotte)
+sujet: Aide de la France aux Comores
+citation: La France n'a pas à subir le chantage d'un État auquel elle apporte chaque année des dizaines de millions d'euros en aides diverses.
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-a
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Selon les données de l'OCDE reprises par la Banque mondiale, l'aide bilatérale française aux Comores a varié entre 19 et 55 millions de dollars par an de 2015 à 2023. La France a aussi signé en 2019 un plan de 150 millions d'euros. Une partie passe par des projets et non par des versements directs à l'État comorien.
+resume: L'ordre de grandeur est exact. Selon l'OCDE, l'aide publique de la France aux Comores a été de 41 à 61 millions de dollars par an entre 2021 et 2025.
+chiffres:
+  - valeur: 49 millions
+    libelle: de dollars d'aide publique de la France aux Comores en 2025 (OCDE, dollars de 2024)
+  - valeur: 150 millions
+    libelle: d'euros sur trois ans prévus par l'accord de 2019 entre les deux pays (ministère des Affaires étrangères)
+explication: |-
+  Nous vérifions seulement le montant de l'aide. L'OCDE suit l'aide publique versée par chaque pays. Pour la France vers les Comores, elle compte 47 millions de dollars en 2021, 61 millions en 2022, 41 millions en 2023, 53 millions en 2024 et 49 millions en 2025.
+
+  Les montants étaient plus bas avant : 20 millions en 2018 et 23 millions en 2019. Cette année-là, les deux pays ont signé un accord qui prévoyait 150 millions d'euros sur trois ans.
+
+  Ces sommes ne sont pas toutes versées à l'État comorien. L'aide publique comprend aussi des projets, par exemple dans la santé ou l'éducation.
+sources:
+  - titre: Aide publique nette de la France aux Comores (tableau DAC2A)
+    editeur: OCDE
+    url: https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC2@DF_DAC2A,/FRA.COM.206.USD.Q?startPeriod=2018
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: France and the Comoros
+    editeur: Ministère de l'Europe et des Affaires étrangères
+    url: https://www.diplomatie.gouv.fr/en/information-by-country/comoros-islands/france-and-the-comoros
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-10-25
+  ou: Discours à Orléans
+sujet: Votes de son parti sur le budget des armées
+citation: La sécurité extérieure sera une préoccupation majeure avec le respect des engagements budgétaires que nous avons soutenus et votés.
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Les députés RN ont voté la loi de programmation militaire 2024-2030 en juin 2023, puis sa mise à jour le 1er juillet 2026, qui ajoute 36 milliards d'euros. Ces lois fixent une trajectoire de dépenses. Les crédits sont ensuite votés chaque année dans le budget de l'État.
+resume: Les députés du Rassemblement national ont voté pour la loi de programmation militaire en juillet 2023, puis pour son actualisation le 1er juillet 2026. Ils ont aussi formulé des critiques sur ces textes.
+chiffres:
+  - valeur: 436 milliards
+    libelle: d'euros prévus pour les armées de 2024 à 2030, après l'actualisation de 2026 (LCP)
+  - valeur: 375 contre 113
+    libelle: le vote de l'Assemblée du 1er juillet 2026 sur cette actualisation
+explication: |-
+  Nous vérifions les votes passés, pas l'engagement pour l'avenir. Une loi de programmation militaire fixe les dépenses des armées sur plusieurs années. Celle de 2023 prévoyait 413 milliards d'euros de 2024 à 2030. Le groupe du Rassemblement national a voté pour.
+
+  En 2026, un nouveau texte a ajouté 36 milliards d'euros. L'Assemblée l'a adopté le 1er juillet par 375 voix contre 113. Le groupe du Rassemblement national a encore voté pour.
+
+  Dans les deux cas, ses orateurs ont aussi formulé des critiques. En 2023, elles visaient par exemple les projets industriels menés avec d'autres pays européens.
+sources:
+  - titre: "Scrutin public n° 7905 : actualisation de la programmation militaire"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/7905
+    type: primaire
+    publieLe: 2026-07-01
+    consulteLe: 2026-12-25
+  - titre: La loi de programmation militaire définitivement adoptée par le Parlement
+    editeur: LCP
+    url: https://lcp.fr/actualites/la-loi-de-programmation-militaire-definitivement-adoptee-par-le-parlement-203997
+    type: presse
+    publieLe: 2023-07-12
+    consulteLe: 2026-12-25
+  - titre: "Programmation militaire : l'Assemblée adopte définitivement l'effort budgétaire supplémentaire"
+    editeur: LCP
+    url: https://lcp.fr/actualites/programmation-militaire-l-assemblee-adopte-definitivement-l-effort-budgetaire
+    type: presse
+    publieLe: 2026-07-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

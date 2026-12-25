@@ -36,6 +36,22 @@ extraits:
       - mots: nationaliser une grande banque
         texte: Il fait cette proposition dans la partie de son discours consacrée à la dette.
         point: impots-dette/deficit-dette
+  - sujet: Coût de la vie
+    passage: Et le prix des fruits et légumes ? Depuis la guerre en Ukraine, eux ont augmenté de 20 à 50 %. […] Le SMIC à 1 420 € net ne permet plus de vivre dignement. […] Et le coût de la vie pour un étudiant, lui, a augmenté de 35 % sur la même période. Quant aux retraités, ils le savent, ils ont perdu près de 10 % de pouvoir d'achat.
+    page: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+    notes:
+      - mots: eux ont augmenté de 20 à 50 %
+        texte: Entre février 2022 et août 2026, les prix ont augmenté de 21 % pour les fruits et de 25 % pour les légumes. Seuls certains légumes approchent 50 %.
+        verification: 2026-12-25/roussel-prix-fruits-et-legumes
+      - mots: Le SMIC à 1 420 € net
+        texte: Le Smic net était de 1 478 euros par mois au moment du discours.
+        verification: 2026-12-25/roussel-montant-du-smic-net
+      - mots: a augmenté de 35 % sur la même période
+        texte: Ce chiffre vient du syndicat étudiant Unef, qui calcule 35,84 % de hausse depuis 2017. Ce n'est pas une statistique officielle.
+        verification: 2026-12-25/roussel-cout-de-la-vie-etudiante
+      - mots: perdu près de 10 % de pouvoir d'achat
+        texte: Depuis leur départ, la perte est de 8 à 11 % pour des retraités cadres du privé et de 5 à 6 % pour des non-cadres.
+        verification: 2026-12-25/roussel-pouvoir-achat-retraites
 statut: relu
 relecture:
   par: agents IA

@@ -1,0 +1,56 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-06-16
+  ou: Assemblée nationale
+sujet: Vote des Corses à la présidentielle
+citation: Mais cela fait aussi dix ans qu'ils votent pour Marine Le Pen à l'élection présidentielle !
+pageCitation: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/troisieme-seance-du-mardi-16-juin-2026
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Marine Le Pen est arrivée en tête en Corse au premier tour en 2017 (27,9 %) et en 2022 (28,6 %), puis au second tour en 2022 (58,1 %). Mais au second tour de 2017, Emmanuel Macron y était devant, avec 51,5 %. Le premier de ces votes remonte à neuf ans.
+resume: Elle est arrivée en tête en Corse au premier tour de 2017, puis aux deux tours de 2022. Mais au second tour de 2017, Emmanuel Macron l'a devancée de peu sur l'île.
+chiffres:
+  - valeur: 58,08 %
+    libelle: des voix pour Marine Le Pen en Corse au second tour de 2022 (ministère de l'Intérieur)
+  - valeur: 48,52 %
+    libelle: au second tour de 2017, contre 51,48 % pour Emmanuel Macron
+  - valeur: 27,88 %
+    libelle: au premier tour de 2017, où elle est arrivée en tête sur l'île
+explication: |-
+  La période citée compte deux élections présidentielles. En 2017, Marine Le Pen est arrivée en tête du premier tour en Corse, avec 27,88 % des voix. Au second tour, elle a obtenu 48,52 %, derrière Emmanuel Macron.
+
+  En 2022, elle est arrivée en tête au premier tour, avec 28,58 %, puis au second, avec 58,08 %. Au niveau national, Emmanuel Macron a gagné ces deux élections.
+
+  Le premier de ces votes date d'avril 2017. Cela fait neuf ans au moment du discours, donc « dix ans » est un arrondi.
+sources:
+  - titre: "Élection présidentielle 2022 : résultats du second tour par région"
+    editeur: Ministère de l'Intérieur (data.gouv.fr)
+    url: https://static.data.gouv.fr/resources/election-presidentielle-des-10-et-24-avril-2022-resultats-du-second-tour/20220425-100310/resultats-par-niveau-reg-t2-france-entiere.txt
+    type: primaire
+    publieLe: 2022-04-25
+    consulteLe: 2026-12-25
+  - titre: "Présidentielle : en Corse, Marine Le Pen gagne largement le deuxième tour"
+    editeur: Corse Net Infos
+    url: https://www.corsenetinfos.corsica/Presidentielle-en-Corse-Marine-Le-Pen-gagne-largement-le-deuxieme-tour_a64269.html
+    type: presse
+    publieLe: 2022-04-24
+    consulteLe: 2026-12-25
+  - titre: "Présidentielle : comment la Corse a-t-elle voté en 2017 ?"
+    editeur: Corse Net Infos
+    url: https://www.corsenetinfos.corsica/Presidentielle-comment-la-Corse-a-t-elle-vote-en-2017_a63821.html
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: En Corse, Emmanuel Macron devance de peu Marine Le Pen, en tête au premier tour
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/en-corse-emmanuel-macron-devance-de-peu-marine-le-pen-en-tete-au-premier-tour
+    type: presse
+    publieLe: 2017-05-07
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

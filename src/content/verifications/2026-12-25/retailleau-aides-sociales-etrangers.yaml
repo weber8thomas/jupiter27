@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-09-02-le-figaro-retailleau
+sujet: Aides sociales et loi immigration
+citation: la fin des aides sociales automatiques pour les étrangers, qui avait été votée par le Parlement mais censurée par le Conseil constitutionnel
+pageCitation: https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: La loi immigration votée fin 2023 imposait aux étrangers une durée de résidence pour toucher certaines aides, sans les supprimer. Le Conseil constitutionnel a censuré cette mesure le 25 janvier 2024, mais pour une raison de procédure (« cavalier législatif »), pas sur le fond.
+resume: Le vote et la censure sont exacts. Mais la mesure ne visait pas toutes les aides ni tous les étrangers. Elle fixait une durée de résidence ou de travail pour les étrangers non européens, pour quatre types d'aides.
+chiffres:
+  - valeur: 5 ans
+    libelle: de résidence en France, ou 30 mois d'activité professionnelle, demandés par la mesure censurée
+  - valeur: 25 janvier 2024
+    libelle: date de la censure par le Conseil constitutionnel
+explication: |-
+  C'est l'article 19 de la loi immigration votée fin 2023. Il demandait cinq ans de résidence, ou trente mois d'activité professionnelle, aux étrangers non européens. Il visait le droit au logement, l'aide au logement, l'allocation d'autonomie des personnes âgées et les prestations familiales.
+
+  Le Conseil constitutionnel l'a censuré le 25 janvier 2024 pour une raison de procédure : la mesure n'avait pas de lien avec le texte de départ. Il a précisé qu'il ne jugeait pas le contenu.
+
+  Il s'est prononcé sur le contenu en avril 2024, à propos d'une proposition de référendum des Républicains. Elle reprenait les mêmes durées pour des prestations sociales. Il l'a jugée contraire à la Constitution.
+sources:
+  - titre: Décision n° 2023-863 DC du 25 janvier 2024
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm
+    type: primaire
+    publieLe: 2024-01-25
+    consulteLe: 2026-12-25
+  - titre: "Loi « immigration » : le Conseil constitutionnel censure 32 articles considérés comme « cavaliers législatifs »"
+    editeur: Le Club des juristes
+    url: https://www.leclubdesjuristes.com/en-bref/loi-immigration-le-conseil-constitutionnel-opte-pour-la-censure-dune-grande-partie-du-texte-4573/
+    type: presse
+    publieLe: 2024-01-25
+    consulteLe: 2026-12-25
+  - titre: "RIP sur l'immigration : le Conseil constitutionnel rejette la demande des LR"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/rip-sur-limmigration-le-conseil-constitutionnel-rejette-la-demande-des-lr
+    type: presse
+    publieLe: 2024-04-11
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+prononce:
+  le: 2026-09-29
+  ou: "vidéo « Retraites : ma réforme pour sauver le système », YouTube"
+sujet: Espérance de vie depuis 1983
+citation: en 1983 […] nous vivons aujourd'hui en moyenne huit ans de plus
+pageCitation: https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Il compare avec 1983. L'espérance de vie à la naissance était alors de 70,7 ans pour les hommes et 78,8 ans pour les femmes, contre 80,3 et 85,9 ans en 2025 : un gain moyen d'un peu plus de huit ans. À 60 ans, le gain est plus faible : 5,3 ans pour les femmes et 6,3 ans pour les hommes."
+resume: C'est exact. Depuis 1983, l'espérance de vie à la naissance a augmenté de 7,1 ans pour les femmes et de 9,6 ans pour les hommes, soit un peu plus de huit ans en moyenne. L'âge de la retraite cité dans la même phrase est vérifié à part.
+chiffres:
+  - valeur: + 7,1 ans
+    libelle: "pour les femmes : 78,8 ans en 1983, 85,9 ans en 2025 (notre calcul, données Insee)"
+  - valeur: + 9,6 ans
+    libelle: "pour les hommes : 70,7 ans en 1983, 80,3 ans en 2025 (notre calcul, données Insee)"
+explication: |-
+  Édouard Philippe compare avec 1983. Cette année-là, l'espérance de vie à la naissance était de 78,8 ans pour les femmes et de 70,7 ans pour les hommes. En 2025, elle est de 85,9 ans et de 80,3 ans. Les chiffres de 2025 sont provisoires.
+
+  La moyenne des deux hausses est de 8,35 ans. Le chiffre de huit ans est donc un bon arrondi. Les données de 1983 portent sur la France métropolitaine, celles de 2025 sur toute la France. Cela change peu le résultat.
+
+  Cette mesure tient compte des décès à tous les âges. Elle ne dit pas de combien la retraite s'est allongée. En 2025, une femme de 60 ans peut espérer vivre encore 27,9 ans, et un homme 23,9 ans.
+sources:
+  - titre: Espérance de vie à divers âges, données annuelles de 1994 à 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2416631
+    type: primaire
+    publieLe: 2026-01-13
+    consulteLe: 2026-12-25
+  - titre: Espérance de vie - Mortalité, Tableaux de l'économie française
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/4277640
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La baisse des naissances s'est poursuivie en 2025 en France, les décès sont désormais plus nombreux
+    editeur: Vidal
+    url: https://www.vidal.fr/actualites/37334-la-baisse-des-naissances-s-est-poursuivie-en-2025-en-france-les-deces-sont-desormais-plus-nombreux-insee.html
+    type: presse
+    publieLe: 2026-01-15
+    consulteLe: 2026-12-25
+  - titre: Espérance de vie - Mortalité, Bilan démographique 2023, tableaux rétrospectifs
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/7746166
+    type: primaire
+    publieLe: 2024-01-16
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

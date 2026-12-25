@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-10-29-agra-presse-batho
+sujet: Part de la France dans le budget de la PAC
+citation: il n'est pas question d'accepter une diminution de 20 % des budgets alloués à la France
+pageCitation: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: La baisse de 20 % est celle du budget européen de la Pac proposé par la Commission, de 387 à 300 milliards d'euros. Pour la France, la somme garantie passerait d'environ 65 à 50,9 milliards, soit 22 % de moins. Bruxelles conteste la comparaison, car les États pourraient ajouter d'autres fonds.
+resume: L'ordre de grandeur est juste. Dans la proposition de la Commission européenne, l'argent de la PAC réservé à la France baisse de 21,7 %, selon le Sénat. C'est un minimum, qui peut être complété. La négociation n'était pas terminée fin 2026.
+chiffres:
+  - valeur: "- 21,7 %"
+    libelle: pour les crédits de la PAC réservés à la France, de 2028 à 2034 (Sénat)
+  - valeur: 50,9 milliards d'euros
+    libelle: réservés à la France sur 2028-2034, contre 65 milliards sur 2021-2027 (Sénat)
+  - valeur: 17,3 %
+    libelle: "de l'enveloppe totale : la France resterait le premier pays bénéficiaire (Sénat)"
+explication: |-
+  La PAC est la politique agricole de l'Union européenne. Son prochain budget couvrira les années 2028 à 2034. Selon une note du Sénat de février 2026, la France passerait de 9,3 à 7,3 milliards d'euros par an dans la proposition de la Commission. Ces montants ne tiennent pas compte de la hausse des prix.
+
+  Ces 50,9 milliards sont un minimum réservé à l'agriculture. La France pourrait y ajouter une partie des autres fonds européens qu'elle recevra. À la fin de novembre 2026, le président du Conseil européen a proposé d'ajouter des crédits pour le développement rural. La France a jugé cet ajout insuffisant.
+sources:
+  - titre: Note d'actualité sur la politique agricole commune post-2027
+    editeur: Sénat
+    url: https://www.senat.fr/fileadmin/Europe_et_international/Europe/Notes/Note_actu_PAC.pdf
+    type: primaire
+    publieLe: 2026-02-18
+    consulteLe: 2026-12-25
+  - titre: "Budget européen : quelques avancées pour la Pac, jugées insuffisantes"
+    editeur: Agra Presse
+    url: https://www.agra.fr/articles/budget-europeen-quelques-avancees-pour-la-pac-jugees-insuffisantes
+    type: presse
+    publieLe: 2026-11-26
+    consulteLe: 2026-12-25
+  - titre: "Question écrite n° 8962 : crédits européens alloués à la PAC 2028-2034"
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE8962.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

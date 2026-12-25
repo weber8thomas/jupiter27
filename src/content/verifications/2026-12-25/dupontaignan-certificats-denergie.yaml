@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-09-20-sud-radio-dupontaignan
+sujet: Certificats d'économies d'énergie
+citation: "Je supprime les certificats d’économie d’énergie inventés par une directive européenne : 15 centimes."
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Le montant est proche des estimations du secteur pétrolier : 16,57 centimes par litre en septembre 2026. Mais ces certificats ont été créés par une loi française de juillet 2005, avant la directive européenne de 2012 à laquelle ils répondent aujourd'hui."
+resume: Le montant de 15 centimes par litre est proche des estimations de la profession pétrolière. Mais ces certificats ont été créés par une loi française de 2005, pas par une directive européenne.
+chiffres:
+  - valeur: 13 juillet 2005
+    libelle: date de la loi française qui a créé les certificats d'économies d'énergie
+  - valeur: 15 à 17 centimes
+    libelle: baisse par litre avancée par ceux qui veulent supprimer le dispositif, en septembre 2026
+  - valeur: 7,3 centimes
+    libelle: coût par litre en 2023, selon la Cour des comptes
+explication: |-
+  Les certificats obligent les vendeurs d'énergie à financer des économies d'énergie chez leurs clients. Ils ont été créés par les articles 14 à 17 de la loi du 13 juillet 2005. Une loi de 2010 les a étendus aux vendeurs de carburants.
+
+  La directive européenne sur l'efficacité énergétique date de 2012. Elle fixe un objectif d'économies d'énergie. La France a indiqué à la Commission que ses certificats serviraient à l'atteindre. Ils existaient déjà.
+
+  Sur le montant, l'Ufip, qui représente le secteur pétrolier, donne une estimation proche de 15 à 17 centimes. La Cour des comptes comptait 7,3 centimes par litre en 2023. Depuis, les obligations ont augmenté.
+sources:
+  - titre: Dispositif des certificats d'économies d'énergie
+    editeur: Ministère de la Transition écologique
+    url: https://www.ecologie.gouv.fr/politiques-publiques/dispositif-certificats-deconomies-denergie
+    type: primaire
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+  - titre: "Prix du carburant : à quoi servent les certificats d'énergie ?"
+    editeur: Connaissance des énergies / AFP
+    url: https://www.connaissancedesenergies.org/afp/prix-du-carburant-a-quoi-servent-les-certificats-denergie-260923
+    type: presse
+    publieLe: 2026-09-23
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

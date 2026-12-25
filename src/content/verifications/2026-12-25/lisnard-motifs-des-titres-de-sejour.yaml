@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-11-27-le-figaro-magazine-lisnard
+sujet: Motifs des titres de séjour
+citation: Je rappelle que dans les titres de séjour accordés, seuls 13 % le sont pour des motifs professionnels. 87 %, c’est du regroupement familial, de l’immigration de peuplement.
+pageCitation: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Le chiffre de 13 % est exact : 51 190 premiers titres sur 384 230 ont un motif économique en 2025. Mais les 87 % restants ne sont pas du regroupement familial. Les études viennent en tête (31 %), puis l'asile et l'humanitaire (24 %) et tous les motifs familiaux (24 %)."
+resume: La part de 13 % pour le travail est exacte. Mais les 87 % restants ne sont pas du regroupement familial. Les études sont le premier motif (31 %), devant la famille et les motifs humanitaires (24 % chacun).
+chiffres:
+  - valeur: 31 %
+    libelle: des premiers titres délivrés pour des études en 2025 (notre calcul, ministère de l'Intérieur)
+  - valeur: 24 %
+    libelle: pour un motif familial en 2025 (notre calcul, ministère de l'Intérieur)
+  - valeur: 24 %
+    libelle: pour un motif humanitaire en 2025 (notre calcul, ministère de l'Intérieur)
+  - valeur: 17 812
+    libelle: titres pour regroupement familial au sens strict en 2024, sur 345 587 (ministère de l'Intérieur)
+explication: |-
+  En 2025, 51 190 premiers titres de séjour sur 384 230 ont été délivrés pour un motif économique, soit 13 %. Ce point est exact.
+
+  Les 87 % restants ont plusieurs motifs. Les étudiants arrivent en tête avec 117 970 titres. Viennent ensuite les motifs humanitaires (92 610), dont les réfugiés, puis la famille (91 100) et les motifs divers (31 360).
+
+  La famille comprend surtout des proches de Français et des liens personnels. Le regroupement familial au sens de la loi, quand un étranger fait venir sa famille, représentait 17 812 titres en 2024, soit 5 % du total. « Immigration de peuplement » n'est pas une catégorie des statistiques.
+sources:
+  - titre: Les étrangers en France, rapport au Parlement 2025
+    editeur: Ministère de l'Intérieur
+    url: https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Immigration, intégration et discriminations
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8996938
+    type: primaire
+    publieLe: 2026-10-15
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-08-22
+  ou: Discours à l'université d'été du PCF, à Toulouse
+sujet: Hausse des prix en cinq ans
+citation: Nous avons subi 20 % d'inflation en cinq ans de plus
+pageCitation: https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: L’indice des prix de l’Insee a augmenté d’environ 17 % entre juillet 2021 et juillet 2026. L’ordre de grandeur est bon, mais 20 % est un arrondi large. Pour l’alimentation seule, la hausse est d’environ 25 %.
+resume: L'ordre de grandeur est juste, un peu arrondi vers le haut. Entre juillet 2021 et juillet 2026, les prix ont augmenté de 16,7 % selon l'indice français et de 19,1 % selon l'indice européen.
+chiffres:
+  - valeur: +16,7 %
+    libelle: hausse des prix entre juillet 2021 et juillet 2026 (calcul à partir des indices de l'Insee)
+  - valeur: +19,1 %
+    libelle: hausse sur la même période avec l'indice européen (calcul à partir des indices d'Eurostat)
+explication: |-
+  Deux indices officiels mesurent la hausse des prix en France. Celui de l'Insee passe de 87,97 en juillet 2021 à 102,68 en juillet 2026. Cela fait 16,7 % de hausse en cinq ans.
+
+  L'indice européen, publié par Eurostat, passe de 86,51 à 103,00 pour la France. Cela fait 19,1 %. Il ne donne pas le même poids à chaque dépense.
+
+  Le chiffre de 20 % est donc proche de l'indice européen. Il est au-dessus de l'indice français. Le discours date d'août 2026 : nous avons pris juillet, le dernier mois complet.
+sources:
+  - titre: Indice des prix à la consommation, ensemble des ménages, France
+    editeur: Insee
+    url: https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/011814630?startPeriod=2021-07
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Indice des prix à la consommation harmonisé, France
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=FR&coicop18=TOTAL&unit=I25&time=2021-07&time=2026-07
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Indice des prix à la consommation, produits alimentaires et boissons non alcoolisées, France
+    editeur: Insee
+    url: https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/011814667?startPeriod=2021-07
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

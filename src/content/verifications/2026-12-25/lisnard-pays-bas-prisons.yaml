@@ -1,0 +1,62 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-11-27-le-figaro-magazine-lisnard
+sujet: Dépenses publiques et prisons aux Pays-Bas
+citation: Ce pays réussit à avoir 13 points de moins que nous de dépenses publiques, à avoir une meilleure couverture sociale que nous, et de vrais résultats en matière d’insécurité. Leurs prisons ne sont plus pleines.
+pageCitation: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+verdict: trompeur
+secondAvis:
+  verdict: faux
+  remarque: "L'écart de dépenses publiques est proche : 12 points de PIB en 2025 selon Eurostat. Mais les prisons néerlandaises manquent de places depuis fin 2023, selon le gouvernement du pays. Des détenus y sont libérés plus tôt et des peines attendent faute de cellules. La « meilleure couverture sociale » dépend du critère choisi."
+resume: "L'écart de dépenses publiques est proche de la réalité : 12 points de PIB en 2025. Mais les prisons des Pays-Bas sont pleines. Leur gouvernement parlait en 2025 d'un taux d'occupation de plus de 99,5 %."
+chiffres:
+  - valeur: 12,1 points
+    libelle: de PIB d'écart de dépenses publiques en 2025 (notre calcul, données Eurostat)
+  - valeur: 57,3 %
+    libelle: du PIB en France en 2025, contre 45,2 % aux Pays-Bas (Eurostat)
+  - valeur: 99,5 %
+    libelle: taux d'occupation des prisons dépassé aux Pays-Bas en 2025 (gouvernement des Pays-Bas)
+explication: |-
+  En 2025, la dépense publique représente 57,3 % du PIB en France et 45,2 % aux Pays-Bas, selon Eurostat. L'écart est de 12 points. Il était de 13 points en 2023, une fois arrondi.
+
+  Sur les prisons, l'affirmation ne correspond pas à la situation actuelle. En mars 2025, le gouvernement des Pays-Bas a présenté des mesures contre la surpopulation : plusieurs détenus par cellule, et des sorties anticipées si besoin. En juin 2026, il a annoncé au Parlement un nouveau plan. Il prévoyait qu'il manquerait environ 300 places en décembre 2026.
+
+  Le 10 décembre 2026, sur France 2, David Lisnard a nuancé son exemple : « Il y avait les Pays-Bas, mais il paraît que le taux remonte. »
+
+  Nous n'avons pas noté la comparaison des couvertures sociales et de l'insécurité, car David Lisnard ne cite pas de mesure précise.
+sources:
+  - titre: Dépenses des administrations publiques en % du PIB, France et Pays-Bas
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&geo=FR&geo=NL&unit=PC_GDP&na_item=TE&sector=S13&sinceTimePeriod=2023
+    type: primaire
+    publieLe: 2026-10-21
+    consulteLe: 2026-12-25
+  - titre: New approach to relieve overcrowded prisons
+    editeur: Gouvernement des Pays-Bas
+    url: https://www.government.nl/latest/news/2025/03/07/new-approach-to-relieve-overcrowded-prisons
+    type: primaire
+    publieLe: 2025-03-07
+    consulteLe: 2026-12-25
+  - titre: More day releases to help prisons bursting at the seams
+    editeur: DutchNews
+    url: https://www.dutchnews.nl/2026/06/more-day-releases-to-help-prisons-bursting-at-the-seams-nos/
+    type: presse
+    publieLe: 2026-06-25
+    consulteLe: 2026-12-25
+  - titre: Lettre au Parlement sur le manque de places de prison, n° 24587-1134
+    editeur: Gouvernement des Pays-Bas
+    url: https://zoek.officielebekendmakingen.nl/kst-1258814.pdf
+    type: primaire
+    publieLe: 2026-06-26
+    consulteLe: 2026-12-25
+  - titre: David Lisnard interrogé par Eugénie Bastié dans L'Heure de vérité
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-david-lisnard-interroge-par-eugenie-bastie-dans-l-heure-de-verite-une-vision-conservatrice-de-la-societe_8323800.html
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

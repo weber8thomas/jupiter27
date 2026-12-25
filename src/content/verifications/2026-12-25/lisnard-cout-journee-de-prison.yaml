@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-11-27-le-figaro-magazine-lisnard
+sujet: Coût d'une journée de prison
+citation: Une place de prison en France coûte 130 euros par jour au contribuable.
+pageCitation: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le ministère de la Justice chiffre la journée de détention à 129,33 euros en moyenne en 2024. C'est un coût par personne détenue. Il varie beaucoup : environ 118 euros en maison d'arrêt, 262 euros en maison centrale."
+resume: C'est exact. En 2024, une journée de détention a coûté 129,33 euros en moyenne, selon le ministère de la Justice. Le coût varie beaucoup d'un type d'établissement à l'autre.
+chiffres:
+  - valeur: 129,33 €
+    libelle: coût moyen d'une journée de détention en 2024 (ministère de la Justice)
+  - valeur: 118,16 €
+    libelle: dans une maison d'arrêt en 2024 (ministère de la Justice)
+  - valeur: 262,27 €
+    libelle: dans une maison centrale en 2024 (ministère de la Justice)
+explication: |-
+  Le ministère de la Justice a donné ce chiffre dans une réponse à un député. Une journée de détention a coûté 129,33 euros en moyenne en 2024. Les dépenses de personnel en représentent 95,48 euros.
+
+  Le coût est de 118 euros dans les maisons d'arrêt, où sont placées les personnes qui attendent leur procès ou qui ont une courte peine. Il est de 262 euros dans les maisons centrales et de 699 euros dans les établissements pour mineurs.
+
+  Ce coût moyen additionne les dépenses de personnel et d'exploitation.
+sources:
+  - titre: Réponse du ministère de la Justice à la question écrite n° 13927
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13927.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Budget 2027 : le Sénat vote un amendement pour taxer les détenus à hauteur de cinq euros par jour"
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/votre-argent/actualites/111475/budget-2027-le-senat-vote-un-amendement-pour-taxer-les-detenus-a-hauteur-de-cinq-euros-par-jour
+    type: presse
+    publieLe: 2026-11-28
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

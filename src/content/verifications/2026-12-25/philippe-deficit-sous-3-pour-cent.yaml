@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-12-02-le-crayon-philippe
+sujet: Déficit sous 3 % en vingt ans
+citation: les deux seules fois où le déficit de l'Etat a été inférieur à 3% au cours des 20 dernières années, c'est quand j'étais Premier ministre
+pageCitation: https://www.franceinfo.fr/politique/edouard-philippe/le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312316.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le déficit public est de 2,3 % du PIB en 2018 et 2,4 % en 2019, les seules années nettement sous 3 % depuis 2007, année à 3,0 %. Il était aussi sous ce seuil en 2006, à 2,7 %. Ces chiffres couvrent toutes les administrations : pour l'État seul, 2007 est aussi sous 3 %."
+resume: En 2018 et 2019, le déficit public était de 2,3 % et 2,4 % du PIB. Depuis 2007, ce sont les deux seules années nettement sous 3 %. En 2007, il était de 3,0 %. En 2006, il était aussi plus bas, à 2,7 %.
+chiffres:
+  - valeur: 2,3 %
+    libelle: "du PIB : déficit public en 2018 (Insee)"
+  - valeur: 2,4 %
+    libelle: "du PIB : déficit public en 2019 (Insee)"
+  - valeur: 3,0 %
+    libelle: "du PIB : déficit public en 2007 (Insee)"
+  - valeur: 2,7 %
+    libelle: "du PIB : déficit public en 2006 (Insee)"
+explication: |-
+  Édouard Philippe a été Premier ministre de mai 2017 à juillet 2020. Selon l'Insee, le déficit public était de 2,3 % du PIB en 2018 et de 2,4 % en 2019.
+
+  Tout dépend de l'année où commence le compte. Sur la période 2007-2026, aucune autre année n'est affichée sous 3 %. L'année 2007 est à 3,0 %. Mais si l'on compte les vingt dernières années connues, de 2006 à 2025, il faut ajouter 2006, à 2,7 %. Sur ce point, franceinfo a jugé fausse une phrase proche, dite le 9 décembre.
+
+  Le seuil de 3 % concerne toutes les administrations : l'État, les collectivités et la Sécurité sociale. Pour l'État seul, le déficit était de 2,7 % en 2018 et en 2019. Il était aussi sous 3 % en 2006 et en 2007.
+sources:
+  - titre: Dette et déficit publics au sens de Maastricht en 2025, tableaux 3.101 et 3.106
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8988843
+    type: primaire
+    publieLe: 2026-08-28
+    consulteLe: 2026-12-25
+  - titre: Est-il vrai qu'Édouard Philippe est le seul Premier ministre à avoir maintenu le déficit à 3% du PIB ou moins en 20 ans ?
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-est-il-vrai-qu-edouard-philippe-est-le-seul-premier-ministre-a-avoir-maintenu-le-deficit-a-3-du-pib-ou-moins-en-20-ans_8300544.html
+    type: verification
+    publieLe: 2026-12-10
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

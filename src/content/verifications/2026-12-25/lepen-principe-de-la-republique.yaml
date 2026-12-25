@@ -1,0 +1,37 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-10-25
+  ou: Discours à Orléans
+sujet: Principe de la République dans la Constitution
+citation: "Dois-je rappeler que l'article 2 de la Constitution pose comme principe de la République : « Le gouvernement du peuple, par le peuple et pour le peuple. »"
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Elle cite correctement la fin de l'article 2 de la Constitution : « Son principe est : gouvernement du peuple, par le peuple et pour le peuple. »"
+resume: "La citation est exacte. L'article 2 de la Constitution dit de la République : « Son principe est : gouvernement du peuple, par le peuple et pour le peuple. »"
+chiffres:
+  - valeur: Article 2
+    libelle: "« Son principe est : gouvernement du peuple, par le peuple et pour le peuple. »"
+explication: |-
+  La phrase se trouve à la fin de l'article 2 de la Constitution de 1958. Le même article fixe la langue, le drapeau, l'hymne et la devise de la République.
+
+  L'article 3 précise comment le peuple exerce la souveraineté : par ses représentants et par la voie du référendum.
+sources:
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La Constitution de la Cinquième République
+    editeur: Élysée
+    url: https://www.elysee.fr/la-presidence/la-constitution-de-la-cinquieme-republique
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

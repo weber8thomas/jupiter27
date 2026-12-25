@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-18
+  ou: Message sur Telegram
+sujet: Histoire des peines planchers
+citation: les peines planchers, qui ont existé de Napoléon à François Mitterrand
+pageCitation: https://t.me/s/EricZemmourOfficiel/8258
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le code pénal de 1810 fixait des peines minimales, supprimées par le nouveau code entré en vigueur en 1994, sous François Mitterrand. Les juges pouvaient toutefois descendre plus bas en retenant des circonstances atténuantes.
+resume: C'est exact. Le code pénal de 1810, sous Napoléon, a créé des peines minimales. Celui de 1994, sous François Mitterrand, les a supprimées. Elles sont revenues sous une autre forme de 2007 à 2014.
+chiffres:
+  - valeur: "1810"
+    libelle: le code pénal crée des peines minimales (Assemblée nationale)
+  - valeur: "1994"
+    libelle: le nouveau code pénal les supprime (Assemblée nationale)
+  - valeur: 2007 à 2014
+    libelle: elles reviennent pour les récidivistes, avec des exceptions possibles (Assemblée nationale)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 18 décembre 2026. Une peine plancher est une peine minimale fixée par la loi.
+
+  Selon un document de travail de l'Assemblée nationale, le code pénal de 1810 a été le premier à en prévoir. Napoléon était alors empereur. Le code pénal de 1994 les a supprimées. François Mitterrand était président jusqu'en mai 1995.
+
+  La phrase ne parle pas de leur retour plus récent. Une loi du 10 août 2007 a créé des peines planchers pour les récidivistes. Le juge pouvait descendre en dessous, selon les circonstances. La loi du 15 août 2014 les a supprimées.
+sources:
+  - titre: Proposition de loi n° 1410 sur les peines planchers, document de la rapporteure
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/contenu/visualisation/924910/file/EAT%20PPL%201410%20peines%20planchers.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Rétablir des peines planchers : un faux remède aux maux de notre système pénal"
+    editeur: Le Club des juristes
+    url: https://think-tank.leclubdesjuristes.com/wp-content/uploads/2022/05/Antone-Ory-MDS.pdf
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-10
+  ou: Message sur Telegram
+sujet: Annonces pour les étudiants
+citation: 2 milliards de crédits supplémentaires. 100 000 boursiers de plus. 60 000 places de plus à l'université.
+pageCitation: https://t.me/s/EricZemmourOfficiel/8215
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Il reprend les annonces du gouvernement du 7 décembre 2026. Les chiffres sont exacts, mais les 60 000 places concernent tout l'enseignement supérieur, BTS et IUT compris, et les 2 milliards couvrent aussi l'Éducation nationale.
+resume: Le gouvernement a bien annoncé ces trois chiffres le 7 décembre. Mais les 2 milliards comprennent des hausses déjà prévues, et une partie des 60 000 places sera en BTS et en IUT.
+chiffres:
+  - valeur: 60 000
+    libelle: places annoncées dans l'enseignement supérieur, dont 30 000 en 2027 (LCP)
+  - valeur: 16 000
+    libelle: des 30 000 places de 2027 iront aux universités, hors IUT (Maire-info)
+  - valeur: 100 000
+    libelle: boursiers de plus l'an prochain (compte rendu du Sénat)
+  - valeur: 2 milliards
+    libelle: d'euros de plus entre 2026 et 2027, hausses déjà prévues comprises (LCP)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 10 décembre 2026. Il cite les annonces faites par le Premier ministre le 7 décembre.
+
+  Le ministre de l'Enseignement supérieur a confirmé au Sénat, le 9 décembre, 60 000 places au total et 100 000 boursiers de plus l'an prochain. Le plan prévoit aussi 2 milliards d'euros de plus, entre 2026 et 2027, pour l'Éducation nationale et l'Enseignement supérieur. Ce montant comprend les hausses déjà inscrites dans le projet de budget.
+
+  Les 60 000 places concernent tout l'enseignement supérieur, pas seulement l'université. Sur les 30 000 places de 2027, 10 000 sont prévues en BTS, 4 000 en IUT et 16 000 dans les universités. Il s'agit d'annonces : les places ne sont pas encore ouvertes.
+sources:
+  - titre: Compte rendu analytique officiel, séance du 9 décembre 2026
+    editeur: Sénat
+    url: https://www.senat.fr/cra/s20261209/s20261209_mono.html
+    type: primaire
+    publieLe: 2026-12-09
+    consulteLe: 2026-12-25
+  - titre: "100.000 boursiers de plus, 60.000 places supplémentaires dans le supérieur : le plan de Sébastien Lecornu pour répondre à la colère des jeunes"
+    editeur: LCP
+    url: https://www.lcp.fr/actualites/100000-boursiers-de-plus-60000-places-supplementaires-dans-le-superieur-le-plan-de
+    type: presse
+    publieLe: 2026-12-07
+    consulteLe: 2026-12-25
+  - titre: "Lycées et enseignement supérieur : ce qu'il faut retenir des annonces du Premier ministre pour la jeunesse"
+    editeur: Maire-info
+    url: https://www.maire-info.com/2026/jeunesse/lycees-enseignement-superieur-ce-quil-faut-retenir-annonces-du-premier-ministre-pour-la-jeunesse-art26-31369
+    type: presse
+    publieLe: 2026-12-08
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-05-20
+  ou: Assemblée nationale
+sujet: Électeurs nés en Nouvelle-Calédonie
+citation: les 10 500 électeurs nés sur le territoire depuis 1998 ont déjà pu voter lors des trois référendums prévus par l'accord de Nouméa
+pageCitation: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mercredi-20-mai-2026
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le rapport de l'Assemblée compte 10 569 électeurs nés sur place et exclus des provinciales, et confirme que la liste des référendums était plus ouverte aux natifs. Mais il ne dit pas qu'ils sont nés depuis 1998, ni que tous ont pu voter : les plus jeunes n'étaient pas majeurs lors des votes de 2018, 2020 et 2021."
+resume: "Le nombre est bon : 10 569 électeurs. Et la règle des trois référendums admettait bien les personnes nées sur place. Mais les plus jeunes n'avaient pas encore 18 ans en 2018, 2020 ou 2021. Tous n'ont donc pas pu voter trois fois."
+chiffres:
+  - valeur: 10 569
+    libelle: électeurs nés en Nouvelle-Calédonie et exclus des élections provinciales avant la loi de mai 2026
+  - valeur: 2018, 2020 et 2021
+    libelle: années des trois référendums sur l'indépendance
+explication: |-
+  En Nouvelle-Calédonie, tous les électeurs ne pouvaient pas voter aux élections des provinces. Selon le gouvernement, 10 569 exclus étaient nés sur le territoire. Une loi du 28 mai 2026 leur a ouvert ce vote.
+
+  Les règles des trois référendums étaient plus larges. Elles admettaient les personnes nées en Nouvelle-Calédonie qui y ont leurs principaux intérêts. L'argument de Marine Le Pen est donc juste sur ce point.
+
+  Il y a une limite d'âge. Une personne née à partir de 2001 n'avait pas 18 ans au premier référendum, en novembre 2018. Devant les députés, la ministre des outre-mer a dit que ces jeunes avaient « parfois participé » aux trois votes. Le rapport de l'Assemblée décrit des électeurs « souvent jeunes », mais ne dit pas que tous sont nés depuis 1998.
+sources:
+  - titre: Rapport n° 2807 sur l'intégration des natifs au corps électoral provincial
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2807_rapport-fond.pdf
+    type: primaire
+    publieLe: 2026-05-19
+    consulteLe: 2026-12-25
+  - titre: "Nouvelle-Calédonie : la loi élargissant le corps électoral est publiée"
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/nouvelle-caledonie-la-loi-elargissant-le-corps-electoral-est-publiee
+    type: presse
+    publieLe: 2026-05-29
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

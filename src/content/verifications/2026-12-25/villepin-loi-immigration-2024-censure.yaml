@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-12-08
+  ou: Réponses écrites au questionnaire de l'association SINGA
+sujet: Censure de la loi immigration de 2024
+citation: La loi de 2024 comportait beaucoup d’éléments discutables, ou problématiques, dont certains ont été censurés par le Conseil constitutionnel.
+pageCitation: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-dominique-de-villepin-au-questionnaire-singa/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le 25 janvier 2024, le Conseil constitutionnel a censuré 32 articles pour une raison de procédure, car ils étaient sans lien avec le texte de départ. Il en a aussi censuré trois sur le fond, en tout ou partie.
+resume: C'est exact. En janvier 2024, le Conseil constitutionnel a censuré 35 des 86 articles, en tout ou en partie. Pour 32 d'entre eux, la raison était la procédure, pas le contenu.
+chiffres:
+  - valeur: 35 sur 86
+    libelle: articles censurés en tout ou en partie le 25 janvier 2024
+  - valeur: "32"
+    libelle: de ces articles censurés pour une raison de procédure
+  - valeur: "3"
+    libelle: articles censurés sur le fond
+explication: |-
+  Nous vérifions ici la censure, pas l'avis porté sur la loi. Le Conseil constitutionnel a rendu sa décision le 25 janvier 2024. Il a censuré 35 articles sur 86, en tout ou en partie.
+
+  Pour 32 articles, il a jugé qu'ils n'avaient pas de lien suffisant avec le projet de loi de départ. Il ne s'est donc pas prononcé sur leur contenu. Trois autres articles ont été jugés contraires à la Constitution sur le fond, dont celui qui permettait de prendre des empreintes digitales sans accord.
+sources:
+  - titre: Communiqué de la présidente de l'Assemblée nationale, 25 janvier 2024
+    editeur: Assemblée nationale
+    url: https://presidence.assemblee-nationale.fr/pdf/show/35328/communiquePressePDF/Communiqu%C3%A9%20de%20la%20Pr%C3%A9sidente%20-%2025%20janvier%202024.pdf
+    type: primaire
+    publieLe: 2024-01-25
+    consulteLe: 2026-12-25
+  - titre: "Loi immigration : le Conseil constitutionnel censure très largement le texte"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/projet-de-loi-immigration/loi-immigration-le-conseil-constitutionnel-censure-32-articles-du-projet-de-loi
+    type: presse
+    publieLe: 2024-01-25
+    consulteLe: 2026-12-25
+  - titre: "Loi immigration : le Conseil constitutionnel censure largement le texte voté en fin d'année dernière"
+    editeur: LCP
+    url: https://lcp.fr/actualites/loi-immigration-le-conseil-constitutionnel-censure-largement-le-texte-vote-en-fin-d
+    type: presse
+    publieLe: 2024-01-25
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

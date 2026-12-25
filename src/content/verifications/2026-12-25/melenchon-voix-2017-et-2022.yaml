@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-11-06
+  ou: Introduction de son programme, L'Avenir en commun
+sujet: Ses voix en 2017 et en 2022
+citation: Il a rencontré le suffrage universel lors de l'élection présidentielle de 2017, quand il a réuni sept millions de voix, puis en 2022, quand il en a fédéré près de huit millions.
+pageCitation: https://melenchon2027.fr/programme/livre/introduction
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le Conseil constitutionnel lui attribue 7 059 951 voix au premier tour de 2017 et 7 712 520 voix au premier tour de 2022.
+resume: Les deux ordres de grandeur sont exacts. Au premier tour, Jean-Luc Mélenchon a obtenu 7 059 951 voix en 2017 et 7 712 520 voix en 2022.
+chiffres:
+  - valeur: 7 059 951
+    libelle: voix au premier tour en 2017
+  - valeur: 7 712 520
+    libelle: voix au premier tour en 2022 (Conseil constitutionnel)
+explication: |-
+  Dans ce texte, « il » désigne son programme, L'Avenir en commun. Jean-Luc Mélenchon le portait comme candidat aux deux élections présidentielles.
+
+  Au premier tour de 2017, il a obtenu 7 059 951 voix. Au premier tour de 2022, il en a obtenu 7 712 520. L'expression « près de huit millions » est un arrondi vers le haut, au million le plus proche. Il a gagné environ 650 000 voix entre les deux scrutins.
+sources:
+  - titre: Décision n° 2022-195 PDR du 13 avril 2022
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm
+    type: primaire
+    publieLe: 2022-04-13
+    consulteLe: 2026-12-25
+  - titre: "Élection présidentielle de 2017 : résultats"
+    editeur: Digithèque MJP, université de Perpignan
+    url: https://mjp.univ-perp.fr/election/fr/fr2017.htm
+    type: verification
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

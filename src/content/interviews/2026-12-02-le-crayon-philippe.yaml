@@ -1,0 +1,17 @@
+media: Le Crayon
+date: 2026-12-02
+invite: Édouard Philippe
+candidat: philippe
+url: https://www.franceinfo.fr/politique/edouard-philippe/le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312316.html
+extraits:
+  - sujet: Déficit sous 3 %
+    passage: les deux seules fois où le déficit de l'Etat a été inférieur à 3% au cours des 20 dernières années, c'est quand j'étais Premier ministre
+    page: https://www.franceinfo.fr/politique/edouard-philippe/le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312316.html
+    notes:
+      - mots: les deux seules fois
+        texte: En 2018 et 2019, le déficit était de 2,3 % et 2,4 % du PIB. En 2007, il était de 3,0 %, et en 2006 de 2,7 %, selon l'Insee.
+        verification: 2026-12-25/philippe-deficit-sous-3-pour-cent
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

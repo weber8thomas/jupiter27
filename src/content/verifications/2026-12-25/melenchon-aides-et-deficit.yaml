@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-10-14
+  ou: Conférence de presse sur le budget
+sujet: Aides aux entreprises et déficit
+citation: C'est 16 milliards de plus que le déficit (…) Les aides sont le déficit et le déficit, c'est la dette (…) Ce trou est exclusivement dû aux aides
+pageCitation: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Bercy chiffre les aides à 166 milliards d'euros en 2024. Cette année-là, le déficit public était de 169,1 milliards selon l'Insee, donc un peu plus élevé ; il était de 152,5 milliards en 2025. Des montants proches ne prouvent pas que l'un cause l'autre : le déficit est l'écart entre toutes les dépenses et toutes les recettes."
+resume: "Il compare les 166 milliards d'aides aux entreprises de 2024 avec le déficit. Mais en 2024, le déficit était un peu plus élevé : 169,1 milliards. Et le déficit vient de l'écart entre toutes les recettes et toutes les dépenses, pas d'une seule d'entre elles."
+chiffres:
+  - valeur: 166 milliards €
+    libelle: d'aides aux entreprises en 2024, au sens large, selon le ministère de l'Économie
+  - valeur: 169,1 milliards €
+    libelle: de déficit public en 2024 (Insee)
+  - valeur: 152,5 milliards €
+    libelle: de déficit public en 2025 (Insee)
+  - valeur: 60 milliards €
+    libelle: d'aides aux entreprises en 2024, dans le périmètre le plus étroit du ministère
+explication: |-
+  Jean-Luc Mélenchon s'appuie sur un rapport du ministère de l'Économie d'octobre 2026. Ce rapport compte 166 milliards d'euros d'aides aux entreprises en 2024. Le total comprend 60 milliards d'aides au sens étroit. Il ajoute surtout des baisses de cotisations et des taux réduits de TVA.
+
+  L'article de Public Sénat ne dit pas à quelle année de déficit il compare ce montant. En 2024, le déficit public était de 169,1 milliards d'euros. Les aides étaient donc un peu inférieures. L'écart se rapproche de 16 milliards seulement avec le déficit de 2025, qui était de 152,5 milliards : il est alors de 13,5 milliards.
+
+  Les deux montants sont proches, c'est exact. Mais cela ne prouve pas que l'un cause l'autre. Le déficit est la différence entre toutes les dépenses publiques et toutes les recettes.
+sources:
+  - titre: Le compte des administrations publiques en 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8997691
+    type: primaire
+    publieLe: 2026-05-29
+    consulteLe: 2026-12-25
+  - titre: Les collectivités dans le halo des aides aux entreprises
+    editeur: Localtis, Banque des Territoires
+    url: https://www.banquedesterritoires.fr/les-collectivites-dans-le-halo-des-aides-aux-entreprises
+    type: presse
+    publieLe: 2026-10-13
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

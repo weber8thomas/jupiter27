@@ -1,0 +1,55 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-07-crif-retailleau
+sujet: Niveau de vie en France et en Europe
+citation: le niveau de vie des Français est désormais inférieur à la moyenne européenne
+pageCitation: https://www.crif.org/articles/entretiens/2026-12-07/bruno-retailleau-lr-lurgence-est-davoir-un-debat-de-fond/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le PIB par habitant de la France est bien inférieur de 4 % à la moyenne européenne en 2025, selon Eurostat. Mais il mesure la production. La consommation réelle par habitant, autre mesure d'Eurostat, plus proche de la situation des ménages, est 1 % au-dessus de la moyenne.
+resume: "C'est juste avec la mesure la plus courante, la richesse produite par habitant : la France est à 96 quand la moyenne européenne est à 100. Mais avec la consommation des habitants, elle est à 101, juste au-dessus."
+chiffres:
+  - valeur: "96"
+    libelle: richesse produite par habitant en France en 2025, pour une moyenne européenne de 100 (Eurostat, provisoire)
+  - valeur: "101"
+    libelle: consommation par habitant en France en 2025, pour une moyenne européenne de 100 (Eurostat, provisoire)
+  - valeur: "2022"
+    libelle: année où la richesse par habitant est passée sous la moyenne (97)
+explication: |-
+  Le produit intérieur brut (PIB) par habitant mesure la richesse produite dans un pays, divisée par le nombre d'habitants. On le corrige des différences de prix entre pays. La France était à 100 en 2021, puis à 97 en 2022. Elle est à 96 en 2025 selon Eurostat. En juillet 2026, l'Insee donnait 98 pour la même année.
+
+  Une autre mesure officielle compte ce que les habitants consomment, services publics gratuits compris, comme l'école ou les soins. Elle est plus proche de la vie des ménages. Sur ce point, la France reste au-dessus de la moyenne : 103 en 2024 et 101 en 2025. L'écart se réduit.
+
+  La phrase est donc juste ou non selon la mesure choisie. Bruno Retailleau ne précise pas laquelle il utilise.
+sources:
+  - titre: Parités de pouvoir d'achat et dépenses réelles par habitant, jeu de données prc_ppp_ind_1
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?geo=FR&geo=EU27_2020&geo=DE&time=2022&time=2023&time=2024&time=2025&indic_ppp=VI_PPS_EU27_2020_HAB&ppp_cat18=GDP&ppp_cat18=A01
+    type: primaire
+    publieLe: 2026-12-17
+    consulteLe: 2026-12-25
+  - titre: PIB par habitant en standards de pouvoir d'achat, jeu de données tec00114
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00114?geo=FR
+    type: primaire
+    publieLe: 2026-12-17
+    consulteLe: 2026-12-25
+  - titre: Produit intérieur brut par habitant dans l'Union européenne
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2830288
+    type: primaire
+    publieLe: 2026-07-16
+    consulteLe: 2026-12-25
+  - titre: "Niveau de vie : la France toujours en dessous de la moyenne européenne"
+    editeur: Europe 1
+    url: https://www.europe1.fr/economie/niveau-de-vie-la-france-toujours-en-dessous-de-la-moyenne-europeenne-890818
+    type: presse
+    publieLe: 2026-02-05
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-12-06
+  ou: Discours à Avion (Pas-de-Calais)
+sujet: Vote sur l'indexation des salaires
+citation: Nous aurions réussi à faire voter l’indexation des salaires sur l’inflation alors que les députés RN ont voté contre.
+pageCitation: https://liberte-actus.fr/politique/vie-politique/article/une-france-courage-une-france-honnete
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le 20 juillet 2022, les députés RN ont bien voté contre trois amendements de gauche pour indexer des salaires sur l’inflation, sans aucune voix pour. Dire que ces textes seraient passés avec plus de députés communistes reste une hypothèse.
+resume: Le 20 juillet 2022, les 69 députés RN présents au vote ont voté contre l'indexation des salaires du privé sur l'inflation. Ce vote date de l'Assemblée précédente. Le reste de la phrase est une hypothèse.
+chiffres:
+  - valeur: 69 contre
+    libelle: votes des députés RN sur l'amendement n° 938, le 20 juillet 2022 (Assemblée nationale)
+  - valeur: 108 contre 269
+    libelle: voix pour et voix contre sur cet amendement, qui a été rejeté (Assemblée nationale)
+explication: |-
+  Le vote existe. Le 20 juillet 2022, un amendement proposait d'indexer les salaires du secteur privé sur l'inflation. Il a été rejeté par 269 voix contre 108. Les 69 députés du Rassemblement national qui ont pris part au vote ont tous voté contre.
+
+  Ce vote a eu lieu sous l'Assemblée élue en 2022, pas sous l'Assemblée actuelle. Depuis 2024, nous n'avons pas trouvé de vote des députés en séance sur ce sujet.
+
+  L'autre partie de la phrase imagine ce que les communistes auraient obtenu avec autant de députés que le RN. C'est une hypothèse, qui ne peut pas être vérifiée.
+sources:
+  - titre: Scrutin public n° 42 sur l'amendement n° 938 au projet de loi pouvoir d'achat
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/scrutins/42
+    type: primaire
+    publieLe: 2022-07-20
+    consulteLe: 2026-12-25
+  - titre: "Vote n° 42 : indexer les salaires du privé sur l'inflation"
+    editeur: Datan
+    url: https://datan.fr/votes/legislature-16/vote_42
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

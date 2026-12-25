@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-16-acteurs-publics-retailleau
+sujet: Postes ajoutés dans les préfectures
+citation: Nous avons obtenu des équivalents temps plein supplémentaires, 104 exactement en 2025.
+pageCitation: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le bilan officiel du budget 2025 indique 101 équivalents temps plein de plus pour les préfectures, et non 104. Ils viennent de postes redéployés à l'intérieur du ministère : la loi de finances 2025 ne prévoyait aucune création."
+resume: C'est juste à trois postes près. Le bilan officiel compte 101 équivalents temps plein ajoutés en 2025 dans les préfectures et leurs secrétariats généraux. Ils viennent d'autres services du ministère de l'Intérieur.
+chiffres:
+  - valeur: "101"
+    libelle: équivalents temps plein ajoutés en 2025 dans les préfectures et leurs secrétariats généraux (bilan officiel du budget 2025)
+  - valeur: "83"
+    libelle: de ces postes sont allés aux services des étrangers
+explication: |-
+  Le budget de 2025 prévoyait un poste en moins dans l'administration des préfectures. Le ministre de l'Intérieur a ensuite décidé d'y ajouter 101 équivalents temps plein. Bruno Retailleau était ministre de l'Intérieur à ce moment-là.
+
+  Le bilan officiel parle d'un « redéploiement interne au ministère » : les postes ont été pris sur d'autres services du ministère. Sur les 101, 83 sont allés aux services des étrangers et 18 à d'autres missions.
+
+  Nous n'avons pas trouvé le chiffre de 104 dans les documents publics. L'écart est de trois postes.
+sources:
+  - titre: Rapport annuel de performances 2025, mission Administration générale et territoriale de l'État
+    editeur: Assemblée nationale (annexe au projet de loi sur les comptes de 2025)
+    url: https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109796/file/Administration_generale_territoriale_Etat_AB.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Moyens supplémentaires pour les services déconcentrés : les précisions de la place Beauvau"
+    editeur: Acteurs publics
+    url: https://acteurspublics.fr/articles/moyens-supplementaires-pour-les-services-deconcentres-les-precisions-de-la-place-beauvau/
+    type: presse
+    publieLe: 2025-10-03
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

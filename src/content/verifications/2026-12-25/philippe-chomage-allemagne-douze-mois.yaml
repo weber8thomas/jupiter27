@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-08-27-afp-philippe
+sujet: Durée du chômage en Allemagne
+citation: Sur l'assurance chômage, ma direction, c'est de faire comme l'Allemagne. Douze mois d'indemnisation maximum pour les moins de 50 ans
+pageCitation: https://www.franceinfo.fr/elections/presidentielle/edouard-philippe-veut-faire-comme-l-allemagne-et-limiter-a-12-mois-l-indemnisation-chomage-des-moins-de-50-ans_8164973.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: En Allemagne, la loi limite l'allocation chômage à douze mois avant 50 ans, à condition d'avoir cotisé au moins 24 mois. La durée monte ensuite par paliers, jusqu'à 24 mois à partir de 58 ans.
+resume: C'est bien la règle allemande. Avant 50 ans, un chômeur y est indemnisé 12 mois au maximum. La durée augmente ensuite avec l'âge, jusqu'à 24 mois à partir de 58 ans.
+chiffres:
+  - valeur: 12 mois
+    libelle: durée maximale en Allemagne avant 50 ans (ministère allemand du Travail)
+  - valeur: 24 mois
+    libelle: durée maximale en Allemagne à partir de 58 ans (ministère allemand du Travail)
+  - valeur: 18 mois
+    libelle: durée maximale en France avant 55 ans, en août 2026 (franceinfo)
+explication: |-
+  Le ministère allemand du Travail fixe la durée maximale à 12 mois pour les personnes de moins de 50 ans. Pour l'obtenir, il faut avoir travaillé au moins 24 mois au cours des cinq dernières années.
+
+  Après 50 ans, la durée augmente : 15 mois à 50 ans, 18 mois à 55 ans et 24 mois à 58 ans, si la personne a travaillé assez longtemps.
+
+  En France, au moment de cette phrase, la durée maximale était de 18 mois avant 55 ans, selon franceinfo. Notre vérification porte sur la durée. Les autres règles, comme le montant versé, diffèrent aussi entre les deux pays.
+sources:
+  - titre: Anspruchsdauer (durée du droit à l'allocation chômage)
+    editeur: Ministère allemand du Travail (BMAS)
+    url: https://www.bmas.de/DE/Arbeit/Arbeitslosengeld/Anspruchsdauer/anspruchsdauer.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Le chômage en Allemagne
+    editeur: Cleiss
+    url: https://www.cleiss.fr/docs/regimes/regime_allemagne8.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Edouard Philippe veut « faire comme l'Allemagne » et limiter à 12 mois l'indemnisation chômage des moins de 50 ans
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/elections/presidentielle/edouard-philippe-veut-faire-comme-l-allemagne-et-limiter-a-12-mois-l-indemnisation-chomage-des-moins-de-50-ans_8164973.html
+    type: presse
+    publieLe: 2026-08-27
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

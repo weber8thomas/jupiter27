@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+interview: 2026-12-21-le-grand-continent-melenchon
+sujet: Compte bancaire des femmes
+citation: dans mes discours, je rappelle souvent aux jeunes que leur grand-mère n'avait pas le droit d'ouvrir un compte bancaire sans l'autorisation d'un homme !
+pageCitation: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: La loi du 13 juillet 1965, appliquée en février 1966, a permis aux femmes mariées d'ouvrir un compte sans l'accord de leur mari. La règle visait les femmes mariées, pas toutes les femmes, et des lois de 1942 et 1943 autorisaient déjà un compte « ménager ».
+resume: "C'est exact pour les femmes mariées : la loi du 13 juillet 1965 leur a permis d'ouvrir un compte sans l'accord de leur mari. Les femmes célibataires, veuves ou divorcées pouvaient déjà gérer leur argent."
+chiffres:
+  - valeur: 13 juillet 1965
+    libelle: date de la loi qui permet à chaque époux d'ouvrir un compte sans l'accord de l'autre
+explication: |-
+  Avant 1965, une femme mariée devait en général demander l'accord de son mari pour ouvrir un compte bancaire. La loi du 13 juillet 1965 a changé cette règle. Chaque époux peut depuis se faire ouvrir un compte sans le consentement de l'autre. Le gouvernement l'a rappelé dans une réponse à un député.
+
+  La phrase parle des grands-mères en général. La règle visait les femmes mariées. Les célibataires, les veuves et les divorcées pouvaient gérer leur argent librement, rappelle la Société Générale. La même page précise que la majorité des femmes étaient alors mariées.
+sources:
+  - titre: Réponse à la question écrite n° 9007
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE9007.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Droit des femmes et compte bancaire
+    editeur: Société Générale
+    url: https://particuliers.sg.fr/nos-conseils/comptes-et-cartes/droit-femmes-compte-bancaire
+    type: presse
+    publieLe: 2026-07-22
+    consulteLe: 2026-12-25
+  - titre: Les femmes et l'argent, 60 ans après le droit d'ouvrir un compte bancaire
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/votre-argent/actualites/102844/argent-les-femmes-ont-moins-le-sentiment-de-propriete-que-les-hommes-60-ans-apres-le-droit-ouvrir-un-compte-bancaire
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

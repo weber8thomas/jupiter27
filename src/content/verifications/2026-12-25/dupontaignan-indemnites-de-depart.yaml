@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-12-21-sud-radio-dupontaignan
+sujet: Impôt sur les indemnités de départ
+citation: Ça veut dire que quand ils ont une grosse indemnité pour toute une vie passée dans une entreprise et qu'ils ont compté là-dessus pour partir en retraite et placer l'argent, l'État va leur en piquer 41 % puisqu'ils explosent les plafonds.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Le budget 2027 rend bien imposable la part des indemnités de rupture au-delà de 48 060 €. Mais 41 % n'est qu'une tranche du barème, qui ne touche pas toute la somme : dans un exemple publié, un cadre recevant 150 000 € paierait 30 600 à 38 900 € d'impôt en plus, soit 20 à 26 %."
+resume: La mesure existe dans le budget 2027, pas encore promulgué. Mais l'impôt ne porterait que sur la part au-dessus de 48 060 euros. Et 41 % est une tranche du barème, pas un taux appliqué à toute l'indemnité.
+chiffres:
+  - valeur: 48 060 €
+    libelle: part de l'indemnité de rupture qui resterait exonérée d'impôt sur le revenu
+  - valeur: 41 %
+    libelle: taux de la tranche de revenu entre 84 578 et 181 917 euros par part (barème en vigueur)
+explication: |-
+  Aujourd'hui, les indemnités de licenciement ou de rupture sont en grande partie exonérées d'impôt. Le budget adopté le 18 décembre 2026 fixe un plafond commun de 48 060 euros. La somme au-dessus s'ajouterait au revenu imposable. La mesure viserait aussi les indemnités reçues en 2026. Le Conseil constitutionnel est saisi et la loi n'est pas promulguée.
+
+  Le taux dépend du revenu du foyer. Le barème va de 0 à 45 %, par tranches. Le taux de 41 % ne touche que la part de revenu située au-dessus de 84 577 euros par part. Une grosse indemnité peut faire entrer une partie du revenu dans cette tranche. Le reste est imposé à 30 %, 11 % ou 0 %.
+
+  Un salarié qui choisit lui-même de partir à la retraite paie déjà l'impôt sur toute son indemnité, hors plan social. Le texte ne change rien pour lui.
+sources:
+  - titre: "Budget 2027 : les indemnités de rupture de contrat de travail versées en 2026 rattrapées par l'impôt"
+    editeur: LCP
+    url: https://lcp.fr/actualites/budget-2027-les-indemnites-de-rupture-de-contrat-de-travail-versees-en-2026-rattrapees
+    type: presse
+    publieLe: 2026-12-15
+    consulteLe: 2026-12-25
+  - titre: Barème de l'impôt sur le revenu
+    editeur: Service Public
+    url: https://www.service-public.fr/particuliers/vosdroits/F1419
+    type: primaire
+    publieLe: 2026-11-12
+    consulteLe: 2026-12-25
+  - titre: Indemnités de rupture et plafond de 48 060 euros dans le budget 2027
+    editeur: Salerya
+    url: https://salerya.fr/bulletin/indemnite-rupture-2026-impot-plafond-48060-budget-2027/
+    type: presse
+    publieLe: 2026-12-22
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

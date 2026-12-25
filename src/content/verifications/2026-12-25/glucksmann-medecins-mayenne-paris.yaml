@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-11-26-ici-mayenne-glucksmann
+sujet: Nombre de médecins en Mayenne et à Paris
+citation: quand on habite en Mayenne, il y a 67 médecins pour 100.000 habitants, et quand on habite à Paris, il y en a 240
+pageCitation: https://www.ici.fr/emissions/l-invite-ici-mayenne/presidentielle-2027-raphael-glucksmann-vient-annoncer-un-conseil-des-territoires-en-mayenne-7833840
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: L'écart est réel, mais les deux chiffres ne semblent pas compter la même chose. Selon l'Insee, début 2025, il y a 110 généralistes pour 100 000 habitants en Mayenne et 240 à Paris. Tous médecins confondus, c'est 196 contre 942.
+resume: "L'écart est réel, mais les deux chiffres ne semblent pas compter la même chose. Paris a 240 généralistes pour 100 000 habitants. Sur la même base, la Mayenne en a 110, et non 67. Avec tous les médecins, l'écart est plus grand : 942 contre 196."
+chiffres:
+  - valeur: "110"
+    libelle: généralistes pour 100 000 habitants en Mayenne au 1er janvier 2025 (Insee)
+  - valeur: "240"
+    libelle: généralistes pour 100 000 habitants à Paris au 1er janvier 2025 (Insee)
+  - valeur: 196 contre 942
+    libelle: médecins pour 100 000 habitants, spécialistes compris, en Mayenne et à Paris (Insee)
+explication: |-
+  Le chiffre de 240 est celui des médecins généralistes à Paris, selon l'Insee. La Mayenne en compte 110 pour 100 000 habitants avec le même calcul. Paris en a donc environ deux fois plus.
+
+  Nous n'avons pas retrouvé le chiffre de 67 dans les données récentes. En novembre 2016, un député de la Mayenne citait à l'Assemblée nationale un taux de 67,5 généralistes pour 100 000 habitants. Ce chiffre est proche du nombre de généralistes libéraux, ceux qui ont un cabinet. L'Assurance maladie en compte 56 pour 100 000 habitants en Mayenne en 2025. Mais sur cette base, Paris en a 108, et non 240.
+
+  Si l'on compte tous les médecins, spécialistes compris, l'écart est plus grand : 196 en Mayenne contre 942 à Paris, soit près de cinq fois plus. La Mayenne est bien l'un des départements les moins dotés, selon l'Ordre des médecins.
+sources:
+  - titre: Professionnels de santé au 1er janvier 2025, comparaisons régionales et départementales
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2012677
+    type: primaire
+    publieLe: 2025-09-25
+    consulteLe: 2026-12-25
+  - titre: "Professionnels de santé libéraux : effectif et densité par territoire"
+    editeur: Assurance maladie
+    url: https://data.ameli.fr/explore/dataset/demographie-effectifs-et-les-densites/table/?refine.departement=53
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Toujours plus de médecins mais pas moins d'inégalités d'accès aux soins
+    editeur: Maire-info
+    url: https://www.maire-info.com/sant%C3%A9-publique/toujours-plus-de-medecins-mais-pas-moins-d%27inegalites-d%27acces-aux-soins-article-30664
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Question orale n° 1520 : démographie médicale en Mayenne (14e législature)"
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QOSD1520.pdf
+    type: primaire
+    publieLe: 2016-11-22
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

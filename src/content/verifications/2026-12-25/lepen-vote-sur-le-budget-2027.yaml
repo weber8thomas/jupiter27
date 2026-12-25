@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+sujet: Vote des députés sur le budget 2027
+citation: Le budget a été voté par zéro député. C'est quand même un record, une première historique. Pas un seul député de la minorité présidentielle n'a voté le budget présenté par le gouvernement.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le 4 novembre 2026, l'Assemblée a rejeté la partie recettes du budget 2027 par 458 voix contre, aucune pour et 2 abstentions. Un an plus tôt, le budget 2026 avait reçu une seule voix pour. Ce vote portait sur un texte modifié par les députés, en première lecture, et non sur le budget complet.
+resume: "Le compte est exact : 0 voix pour, 458 contre, le 4 novembre 2026. Une précision : le vote portait sur la partie recettes, que les députés avaient beaucoup modifiée. Ce n'était plus le texte du gouvernement."
+chiffres:
+  - valeur: 0 voix pour
+    libelle: et 458 voix contre la partie recettes du budget 2027, le 4 novembre 2026 (Assemblée nationale)
+  - valeur: 1 voix pour
+    libelle: et 404 voix contre un an plus tôt, sur la partie recettes du budget 2026 (Assemblée nationale)
+explication: |-
+  Le 4 novembre 2026, l'Assemblée a voté sur la première partie du budget 2027, celle des recettes. Aucun député n'a voté pour. Ce rejet a entraîné celui de tout le texte en première lecture.
+
+  Un an plus tôt, un seul député avait voté pour la partie recettes du budget 2026. Le résultat de 2027 est donc encore plus bas. Nous n'avons pas trouvé de vote sur un budget avec moins de voix, et il ne peut pas y en avoir moins que zéro.
+
+  Selon LCP, le texte soumis au vote avait été « profondément revu et corrigé » par les amendements. Les députés ont donc rejeté cette version modifiée, et non le projet de départ du gouvernement.
+sources:
+  - titre: "Scrutin public n° 9759 : première partie du projet de loi de finances pour 2027"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/9759
+    type: primaire
+    publieLe: 2026-11-04
+    consulteLe: 2026-12-25
+  - titre: "Scrutin public n° 4241 : première partie du projet de loi de finances pour 2026"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/4241
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Budget 2027 : l'Assemblée rejette à l'unanimité la partie recettes"
+    editeur: LCP
+    url: https://lcp.fr/actualites/budget-2027-l-assemblee-rejette-a-l-unanimite-la-partie-recettes-le-projet-de-loi-de
+    type: presse
+    publieLe: 2026-11-04
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

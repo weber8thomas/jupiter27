@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-11-27-le-figaro-magazine-lisnard
+sujet: Peine encourue par un mineur
+citation: Il faut réduire l’excuse de minorité, non plus à 50 %, mais à 20 % maximum d’atténuation de la peine
+pageCitation: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: La loi limite bien la peine d'un mineur à la moitié de celle prévue pour un adulte. Dès 16 ans, le juge peut déjà écarter cette règle par une décision motivée. En juin 2025, le Conseil constitutionnel a censuré un texte qui en faisait l'exception pour certains récidivistes. Le passage à 20 % est une proposition.
+resume: Le constat est exact. Aujourd'hui, un mineur ne peut pas être condamné à plus de la moitié de la peine de prison prévue pour un majeur. À partir de 16 ans, le juge peut écarter cette règle à titre exceptionnel.
+chiffres:
+  - valeur: 50 %
+    libelle: "de la peine de prison encourue : le maximum pour un mineur (Code de la justice pénale des mineurs)"
+  - valeur: 16 ans
+    libelle: âge à partir duquel le juge peut écarter la règle, à titre exceptionnel
+explication: |-
+  L'article L. 121-5 du Code de la justice pénale des mineurs fixe la règle. Le tribunal ne peut pas prononcer une peine de prison supérieure à la moitié de la peine encourue. Si la peine prévue est la perpétuité, le maximum est de vingt ans.
+
+  La moitié est un plafond : le juge peut prononcer une peine plus faible. Pour un mineur de plus de 16 ans, il peut aussi écarter cette règle à titre exceptionnel, en expliquant pourquoi.
+
+  En juin 2025, le Conseil constitutionnel a censuré un texte qui durcissait cette règle. La baisse à 20 % est une proposition de David Lisnard. Nous ne la notons pas.
+sources:
+  - titre: Rapport n° 3482 sur la responsabilité pénale des mineurs
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3482.html
+    type: primaire
+    publieLe: 2026-11-18
+    consulteLe: 2026-12-25
+  - titre: Peut-on supprimer l'excuse de minorité en droit pénal ?
+    editeur: Le Club des juristes
+    url: https://www.leclubdesjuristes.com/droit/fusillade-daubagne-peut-on-supprimer-lexcuse-de-minorite-en-droit-penal-17951/
+    type: presse
+    publieLe: 2026-10-21
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

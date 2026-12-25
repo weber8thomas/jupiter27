@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-14-le-grand-continent-retailleau
+sujet: Son texte sur la règle d'or budgétaire
+citation: j'avais d'ailleurs déposé un texte au Sénat en 2010. Mon projet prévoit de reprendre le texte voté par les deux assemblées en 2011
+pageCitation: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Bruno Retailleau a déposé au Sénat, le 28 octobre 2010, une proposition de loi constitutionnelle sur le retour à l'équilibre budgétaire. Le texte de 2011 a bien été voté par les deux assemblées, le 13 juillet 2011, mais jamais soumis au Congrès.
+resume: C'est exact. Bruno Retailleau a déposé au Sénat, le 28 octobre 2010, un texte sur le retour à l'équilibre du budget. Un autre texte, du gouvernement, a été voté par les deux assemblées en 2011.
+chiffres:
+  - valeur: 28 octobre 2010
+    libelle: date de dépôt de sa proposition de loi constitutionnelle au Sénat
+  - valeur: "2011"
+    libelle: vote d'un autre texte, celui du gouvernement, par l'Assemblée et le Sénat
+explication: |-
+  Le site du Sénat garde la trace de cette proposition de loi constitutionnelle. Elle porte le numéro 81 et Bruno Retailleau en est le seul auteur. Elle vise à « garantir un retour vers l'équilibre budgétaire ».
+
+  Le texte voté en 2011 n'est pas le sien. C'est un projet de loi du gouvernement, sous la présidence de Nicolas Sarkozy. L'Assemblée et le Sénat l'ont adopté.
+
+  Ce texte de 2011 n'est pas entré en vigueur. Pour modifier la Constitution, il manquait encore un vote des trois cinquièmes des députés et sénateurs réunis en Congrès, ou un référendum.
+sources:
+  - titre: Proposition de loi constitutionnelle n° 81 visant à garantir un retour vers l'équilibre budgétaire
+    editeur: Sénat
+    url: https://www.senat.fr/leg/ppl10-081.html
+    type: primaire
+    publieLe: 2010-10-28
+    consulteLe: 2026-12-25
+  - titre: "Règle d'or : que prévoit vraiment le texte qu'Emmanuel Macron envisage de faire adopter par le Parlement ?"
+    editeur: LCP - Assemblée nationale
+    url: https://lcp.fr/actualites/regle-d-or-que-prevoit-vraiment-le-texte-qu-emmanuel-macron-envisage-de-faire-adopter
+    type: presse
+    publieLe: 2026-11-23
+    consulteLe: 2026-12-25
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

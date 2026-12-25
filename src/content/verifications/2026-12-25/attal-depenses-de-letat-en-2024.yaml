@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-10-15
+  ou: Lettre aux Français sur les finances publiques
+sujet: Baisse des dépenses de l'État en 2024
+citation: "Et grâce à cette décision, les dépenses de l'État ont baissé cette année-là : une première depuis 15 ans."
+pageCitation: https://doc.parti.re/2026/Lettre-finances-publiques.pdf
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "La baisse est réelle : 11,3 milliards d'euros en 2024. Mais la Cour des comptes l'explique surtout par la fin des aides contre la hausse des prix de l'énergie. Elle y voit la première baisse significative « depuis le début des années 2010 ». Devant les députés, Gabriel Attal avait daté la baisse précédente de 2015."
+resume: Les dépenses de l'État ont bien baissé en 2024, de 11 milliards d'euros. Mais la Cour des comptes l'explique surtout par la fin des aides sur l'énergie. Et en 2025, il datait lui-même la baisse précédente de 2015.
+chiffres:
+  - valeur: "- 11,2 milliards"
+    libelle: d'euros de dépenses de l'État entre 2023 et 2024 (Cour des comptes)
+  - valeur: 17,3 milliards
+    libelle: d'euros de baisse venant de la fin des aides exceptionnelles, surtout sur l'énergie (Cour des comptes)
+  - valeur: + 10,6 milliards
+    libelle: d'euros pour les autres dépenses de l'État en 2024 (Cour des comptes)
+explication: |-
+  La baisse est réelle. Selon la Cour des comptes, les dépenses de l'État sont passées de 454,6 milliards d'euros en 2023 à 443,4 milliards en 2024. Elles ont aussi été inférieures de 9,8 milliards au budget voté.
+
+  Mais la cause principale de la baisse n'est pas l'annulation de 10 milliards de crédits. La Cour cite d'abord la fin des aides contre la hausse des prix de l'énergie : 17,3 milliards. Elle cite ensuite des dépenses plus faibles que prévu, comme les intérêts de la dette : 4,2 milliards. Les autres dépenses ont augmenté de 10,6 milliards. Elle ajoute que la gestion serrée des crédits a en partie limité le dérapage du déficit.
+
+  « Une première depuis 15 ans » est exagéré. La Cour des comptes parle de la première baisse significative « depuis le début des années 2010 ». Le 4 février 2025, devant les députés, Gabriel Attal disait que la dernière baisse remontait à 2015, soit 9 ans plus tôt. La Cour relève bien une baisse de 2,7 milliards en 2015. Mais elle précise qu'à périmètre constant, c'est-à-dire en comparant les mêmes dépenses, elles augmentaient de 0,9 %.
+sources:
+  - titre: "Le budget de l'État en 2024 : résultats et gestion"
+    editeur: Cour des comptes
+    url: https://www.ccomptes.fr/sites/default/files/2025-04/20250416-RBDE-2024.pdf
+    type: primaire
+    publieLe: 2025-04-16
+    consulteLe: 2026-12-25
+  - titre: C'est une première depuis 2015, les dépenses de l'État ont baissé en valeur en 2024
+    editeur: Fondation iFRAP
+    url: https://www.ifrap.org/etat-et-collectivites/cest-une-premiere-depuis-2015-les-depenses-de-letat-ont-baisse-en-valeur-en-2024
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Audition de Gabriel Attal, ancien Premier ministre, par la commission des finances (4 février 2025)
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_fin/l17cion_fin2425078_compte-rendu.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Le budget de l'État en 2015 : résultats et gestion"
+    editeur: Cour des comptes
+    url: https://www.vie-publique.fr/files/rapport/pdf/164000311.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

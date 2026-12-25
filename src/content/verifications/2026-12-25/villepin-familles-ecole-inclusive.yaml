@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-09-01
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Familles concernées par l'école inclusive
+citation: près d'un demi-million de familles qui vivent directement, chaque année, la question de l'école inclusive
+pageCitation: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le chiffre connu compte des élèves, pas des familles : environ 550 000 élèves handicapés en milieu ordinaire à la rentrée 2025, selon une réponse du ministère à un sénateur. L'ordre de grandeur est juste, car une famille peut avoir plusieurs enfants concernés."
+resume: "L'ordre de grandeur est juste. En 2024, 496 800 élèves handicapés étaient scolarisés en milieu ordinaire. Mais ce chiffre compte des élèves, pas des familles : certaines ont plusieurs enfants concernés."
+chiffres:
+  - valeur: 496 800
+    libelle: élèves en situation de handicap scolarisés en milieu ordinaire à la rentrée 2024
+  - valeur: 155 400
+    libelle: élèves en 2006
+explication: |-
+  Le ministère de l'Éducation nationale compte les élèves handicapés, pas leurs familles. À la rentrée 2024, 496 800 étaient scolarisés en milieu ordinaire, c'est-à-dire dans une école, un collège ou un lycée. Ils étaient 155 400 en 2006. Pour la rentrée 2025, le ministère donne 549 729 élèves, dans une réponse à un sénateur.
+
+  Le nombre de familles est un peu plus bas, puisque des frères et sœurs peuvent être concernés. Nous n'avons pas trouvé de source qui le donne. À la rentrée 2024, le total était de 563 400 élèves avec les établissements spécialisés.
+sources:
+  - titre: "Note d’information n° 25.63 : évolution de la scolarité en milieu ordinaire des élèves en situation de handicap"
+    editeur: Ministère de l'Éducation nationale
+    url: https://www.education.gouv.fr/sites/default/files/document/depp-ni-2025-63-230137-0-pdf-474739.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "2006-2024 : comment l'école s'est ouverte aux élèves handicapés"
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/2006-2024-comment-lecole-sest-ouverte-aux-eleves-handicapes
+    type: presse
+    publieLe: 2025-11-06
+    consulteLe: 2026-12-25
+  - titre: "Question écrite n° 06253 : mesures en faveur d'une scolarisation effective des enfants en situation de handicap"
+    editeur: Sénat
+    url: https://www.senat.fr/questions/base/2025/qSEQ251006253.html
+    type: primaire
+    publieLe: 2025-10-02
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

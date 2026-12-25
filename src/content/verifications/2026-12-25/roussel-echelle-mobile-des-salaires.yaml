@@ -5,7 +5,7 @@ interview: 2026-11-08-franceinfo-roussel
 sujet: Fin de l'échelle mobile des salaires
 citation: Avant, il existait un mécanisme dans la loi qui s’appelait l’échelle mobile des salaires, qui a été supprimée à la fin des années 80.
 pageCitation: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/revalorisation-du-smic-fabien-roussel-souhaite-l-augmentation-generalisee-des-salaires_8273774.html
-verdict: faux
+verdict: trompeur
 secondAvis:
   verdict: trompeur
   remarque: L'indexation des salaires sur les prix a bien existé, mais la loi ne la prévoyait que pour le salaire minimum. Pour les autres salaires, elle venait d'accords collectifs, interdits de le faire depuis la fin des années 1950. Elle a pris fin entre 1982 et 1984, et non à la fin des années 1980.

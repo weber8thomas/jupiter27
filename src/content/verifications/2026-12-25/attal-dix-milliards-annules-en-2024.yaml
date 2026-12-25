@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-10-15
+  ou: Lettre aux Français sur les finances publiques
+sujet: Économies décidées début 2024
+citation: "Dès mes premières semaines j'ai pris des décisions difficiles : 10 milliards d'euros d'économies. Cela ne s'était jamais fait."
+pageCitation: https://doc.parti.re/2026/Lettre-finances-publiques.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le décret du 21 février 2024 a bien annulé 10 milliards d'euros de crédits. La Cour des comptes parle d'annulations et de gels de crédits « d'une ampleur inédite » en 2024. La Cour des comptes note que ces mesures n'ont pas donné d'économies durables.
+resume: Un décret du 21 février 2024 a annulé environ 10 milliards d'euros de crédits de l'État. Le président de la commission des finances a parlé d'un record pour une annulation sans nouvelle loi de finances.
+chiffres:
+  - valeur: 10 milliards
+    libelle: d'euros de crédits annulés par le décret du 21 février 2024 (Cour des comptes)
+  - valeur: 6 semaines
+    libelle: entre sa nomination, le 9 janvier 2024, et le décret (notre calcul)
+explication: |-
+  Gabriel Attal est devenu Premier ministre le 9 janvier 2024. Le 21 février, un décret a annulé près de 10 milliards d'euros de crédits de l'État.
+
+  Était-ce inédit ? Devant les députés, le président de la commission des finances, Éric Coquerel, a parlé d'un record : selon lui, il n'y avait jamais eu d'annulation d'un tel montant sans un projet de loi de finances rectificative. La Cour des comptes parle elle aussi d'annulations et de gels de crédits « d'une ampleur inédite » en 2024. Ces sources portent sur les crédits annulés ou bloqués en cours d'année. Elles ne disent pas que l'État n'avait jamais fait 10 milliards d'économies par d'autres moyens.
+
+  Annuler des crédits ne veut pas dire dépenser moins au total. La Cour des comptes juge que les résultats de ces mesures sont « tangibles », mais que ce ne sont pas des économies durables.
+sources:
+  - titre: "Le budget de l'État en 2024 : résultats et gestion"
+    editeur: Cour des comptes
+    url: https://www.ccomptes.fr/sites/default/files/2025-04/20250416-RBDE-2024.pdf
+    type: primaire
+    publieLe: 2025-04-16
+    consulteLe: 2026-12-25
+  - titre: Compte rendu de la commission des finances, audition sur le décret d'annulation de crédits
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/cion_fin/l16cion_fin2324052_compte-rendu.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Suppression de 10 milliards d'euros de crédits : les collectivités frappées à tous les étages"
+    editeur: Maire-info
+    url: https://www.maire-info.com/MDF-article2-28337
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

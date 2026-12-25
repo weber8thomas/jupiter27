@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+prononce:
+  le: 2026-09-19
+  ou: Discours à Yerres
+sujet: Prix de l'électricité en 20 ans
+citation: À la fixation du prix de l’électricité qui a doublé en 20 ans,
+pageCitation: https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Selon Eurostat, un ménage français moyen payait environ 12 centimes le kWh en 2006, taxes comprises, et près de 25 centimes début 2026. Le prix a donc doublé, sans tenir compte de l'inflation. Les taxes et le réseau comptent aussi dans ce prix.
+resume: C'est exact. Selon Eurostat, un ménage français payait 12,2 centimes par kilowattheure fin 2007 et 24,9 centimes début 2026, taxes comprises. Ces montants ne sont pas corrigés de l'inflation.
+chiffres:
+  - valeur: 12,2 centimes
+    libelle: prix du kilowattheure pour les ménages au second semestre 2007, taxes comprises (Eurostat)
+  - valeur: 24,9 centimes
+    libelle: prix du kilowattheure pour les ménages au premier semestre 2026 (Eurostat)
+  - valeur: x 2
+    libelle: entre fin 2007 et début 2026 (notre calcul)
+explication: |-
+  Eurostat, l'office européen de statistiques, suit le prix payé par les ménages, abonnement et taxes compris. Pour une consommation moyenne, il passe de 0,1222 euro par kilowattheure au second semestre 2007 à 0,2485 euro au premier semestre 2026. Cette série commence en 2007, il y a 19 ans.
+
+  Le tarif réglementé d'EDF augmente un peu moins. Selon TotalEnergies, le prix du kilowattheure a monté de 87 % entre 2007 et août 2026, de 0,1061 à 0,1985 euro.
+
+  Le prix a baissé depuis 2024, où il avait atteint 29 centimes. Les autres prix ont aussi augmenté sur la période.
+sources:
+  - titre: Prix de l'électricité pour les ménages, série nrg_pc_204, France
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?geo=FR&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&lang=en
+    type: primaire
+    publieLe: 2026-10-19
+    consulteLe: 2026-12-25
+  - titre: Évolution du prix de l'électricité
+    editeur: TotalEnergies
+    url: https://www.totalenergies.fr/particuliers/electricite/prix-de-l-electricite/evolution-prix-electricite
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

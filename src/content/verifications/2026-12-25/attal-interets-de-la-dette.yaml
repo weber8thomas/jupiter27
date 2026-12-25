@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-10-15
+  ou: Lettre aux Français sur les finances publiques
+sujet: Intérêts de la dette et budget de l'école
+citation: L'année prochaine, nous devrons verser 91 milliards d'euros simplement pour payer les intérêts de notre dette. C'est plus que le budget de notre école !
+pageCitation: https://doc.parti.re/2026/Lettre-finances-publiques.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Les intérêts de la dette sont prévus à 91,2 milliards d'euros en 2027, contre 90,86 milliards pour l'enseignement scolaire, pensions comprises. L'écart est très faible. Le premier chiffre couvre toutes les administrations publiques, le second seulement l'État.
+resume: Le projet de budget 2027 prévoit 91,2 milliards d'euros d'intérêts pour l'ensemble des administrations. L'enseignement scolaire reçoit 90,9 milliards avec les pensions, ou 65,5 milliards sans elles.
+chiffres:
+  - valeur: 91,2 milliards
+    libelle: d'euros d'intérêts en 2027 pour toutes les administrations publiques (Assemblée nationale)
+  - valeur: 90,9 milliards
+    libelle: d'euros pour l'enseignement scolaire en 2027, avec les pensions (Sénat)
+  - valeur: 65,5 milliards
+    libelle: d'euros pour l'enseignement scolaire en 2027, sans les pensions (Sénat)
+  - valeur: 71,9 milliards
+    libelle: d'euros d'intérêts en 2027 pour l'État seul (Sénat)
+explication: |-
+  Le rapport de l'Assemblée nationale sur le projet de budget pour 2027 donne le chiffre : 91,2 milliards d'euros d'intérêts. Il compte toutes les administrations publiques : l'État, la Sécurité sociale et les collectivités.
+
+  L'école coûte 90,9 milliards d'euros au budget de l'État en 2027 si l'on compte les pensions des anciens enseignants, et 65,5 milliards sans elles. Dans les deux cas, les intérêts sont plus élevés. Mais avec les pensions, les deux montants sont presque égaux.
+
+  Une nuance de périmètre : le budget de l'école est celui de l'État seul. Les intérêts payés par l'État seul sont de 71,9 milliards. C'est plus que l'école sans les pensions, et moins que l'école avec les pensions. Tous ces montants sont ceux du projet présenté à l'automne.
+sources:
+  - titre: Rapport général sur le projet de loi de finances pour 2027, tome I
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tI.raw
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Projet de loi de finances pour 2027, mission « Enseignement scolaire » : l'essentiel"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l26-156-314/l26-156-314-syn.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Projet de loi de finances pour 2027, mission « Engagements financiers de l'État »
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l26-156-313/l26-156-3131.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

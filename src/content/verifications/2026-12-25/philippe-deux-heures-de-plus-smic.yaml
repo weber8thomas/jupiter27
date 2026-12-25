@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+prononce:
+  le: 2026-11-20
+  ou: déplacement à Romans-sur-Isère
+sujet: Deux heures de plus par semaine au Smic
+citation: Deux heures de plus par semaine, c'est plus de 1 000 € par an pour un salarié au SMIC
+pageCitation: https://www.edouardphilippe.fr/actualites/a-romans-sur-isere-et-rillieux-la-pape-edouard-philippe-defend-le-travail-et-poursuit-grand-tour
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Au Smic de juin 2026 (12,31 € brut de l'heure), deux heures supplémentaires majorées de 25 % rapportent environ 31 € brut par semaine. Sur 45 semaines travaillées, cela fait près de 1 400 € brut par an, et plus de 1 000 € net.
+resume: Le calcul est juste. Au Smic, deux heures de plus par semaine pendant un an font environ 1 280 euros brut, sans majoration. Avec la majoration de 25 %, cela fait environ 1 600 euros brut.
+chiffres:
+  - valeur: 12,31 €
+    libelle: Smic horaire brut le 20 novembre 2026, passé à 12,51 € le 1er décembre (Service Public)
+  - valeur: 1 280 €
+    libelle: brut par an pour deux heures de plus par semaine pendant 52 semaines, sans majoration (notre calcul)
+  - valeur: 1 600 €
+    libelle: brut par an avec une majoration de 25 % (notre calcul)
+explication: |-
+  Le Smic était de 12,31 euros brut de l'heure le jour de cette phrase. Deux heures par semaine pendant 52 semaines font 104 heures, soit environ 1 280 euros brut. Édouard Philippe propose que ces heures soient payées sans impôt sur le revenu ni cotisations du salarié.
+
+  Une partie de ce gain existe déjà. Aujourd'hui, les heures au-delà de 35 heures sont payées 25 % de plus, ou au moins 10 % de plus si un accord le prévoit. Elles sont exonérées d'impôt sur le revenu jusqu'à 7 500 euros par an. Elles ont aussi une réduction de cotisations, jusqu'à 11,31 %.
+
+  Le gain suppose de travailler ces deux heures toute l'année et d'être payé pour cela.
+sources:
+  - titre: Quelle revalorisation pour le Smic à compter du 1er décembre ?
+    editeur: Service Public
+    url: https://entreprendre.service-public.gouv.fr/actualites/A17008
+    type: primaire
+    publieLe: 2026-11-26
+    consulteLe: 2026-12-25
+  - titre: Durée légale de travail et heures supplémentaires d'un salarié du secteur privé
+    editeur: Service Public
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F2391
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "SMIC : une hausse anticipée de 1,6 % au 1er décembre 2026"
+    editeur: Éditions Tissot
+    url: https://www.editions-tissot.fr/actualite/droit-du-travail/smic
+    type: presse
+    publieLe: 2026-11-26
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

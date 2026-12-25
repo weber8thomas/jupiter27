@@ -1,0 +1,57 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-11-30
+  ou: Article sur son site de campagne
+sujet: Communes aidées par le programme Actee
+citation: Ce programme a bénéficié à 7 800 communes, principalement rurales.
+pageCitation: https://www.delphinebatho.fr/non-a-labandon-ecologique-des-communes/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Elle reprend le chiffre donné par Actee : 7 800 communes accompagnées, essentiellement rurales, soit plus de 22 % des communes françaises. C'est un bilan établi par le programme lui-même."
+resume: "C'est le bilan donné par Actee lui-même : 7 800 communes depuis 2019, soit plus d'une sur cinq, surtout rurales. Une présentation du programme, en 2025, comptait déjà 6 000 communes pour la seule deuxième phase. Nous n'avons pas trouvé de bilan indépendant."
+chiffres:
+  - valeur: 7 800
+    libelle: communes aidées depuis 2019, soit plus de 22 % des communes (Actee, cité par la Banque des Territoires)
+  - valeur: 6 000
+    libelle: communes aidées directement par la seule deuxième phase (Actee, document du Cerema)
+  - valeur: 8 000
+    libelle: "collectivités aidées en six ans, plus de : le mot ne désigne pas que des communes (AMF et FNCCR)"
+explication: |-
+  Actee aide les collectivités à préparer la rénovation de leurs bâtiments : études, conseils, aide au montage des projets. Il est géré par une filiale de la FNCCR, une fédération de collectivités, et financé par les certificats d'économies d'énergie.
+
+  Le chiffre de 7 800 communes, surtout rurales, vient du programme lui-même. Batiweb et la Banque des Territoires le reprennent. Une présentation d'Actee, en juin 2025, en comptait 6 000 pour sa deuxième phase, terminée en 2024. Une troisième phase a suivi.
+
+  Les associations d'élus parlent de plus de 8 000 collectivités, un compte qui n'est pas limité aux communes. Nous n'avons pas trouvé de bilan fait par un organisme indépendant.
+sources:
+  - titre: "Rénovation énergétique : le gouvernement arrête Actee"
+    editeur: Batiweb
+    url: https://www.batiweb.com/actualites/renovation-energetique/renovation-energetique-gouvernement-arret-actee-49525
+    type: presse
+    publieLe: 2026-10-29
+    consulteLe: 2026-12-25
+  - titre: ACTEE, présentation du 17 juin 2025
+    editeur: Cerema
+    url: https://www.cerema.fr/fr/system/files?file=documents%2F2026%2F02%2F02_ctt_cerema_-_1706225_-_actee.pdf
+    type: primaire
+    publieLe: 2025-06-17
+    consulteLe: 2026-12-25
+  - titre: "Rénovation énergétique : l'État exige toujours plus des collectivités, mais leur retire les moyens d'agir !"
+    editeur: AMF, France urbaine, Intercommunalités de France et FNCCR
+    url: https://medias.amf.asso.fr/upload/files/CP%20-%20R%C3%A9novation%20%C3%A9nerg%C3%A9tique%20-%20l'%C3%89tat%20exige%20toujours%20plus%20des%20collectivit%C3%A9s%20mais%20leur%20retire%20les%20moyens%20d'agir.pdf
+    type: primaire
+    publieLe: 2026-11-03
+    consulteLe: 2026-12-25
+  - titre: L'État abandonne la rénovation des écoles et des bâtiments publics, estime Actee
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/letat-abandonne-la-renovation-des-ecoles-et-des-batiments-publics-estime-actee
+    type: presse
+    publieLe: 2026-10-30
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

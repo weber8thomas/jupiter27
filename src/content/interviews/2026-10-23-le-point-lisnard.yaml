@@ -1,0 +1,23 @@
+media: Le Point
+date: 2026-10-23
+invite: David Lisnard
+candidat: lisnard
+url: https://www.unenouvelleenergie.fr/quand-macron-a-parle-pas-un-casseur-na-tremble/
+extraits:
+  - sujet: Croissance et dette
+    passage: Nous sommes les cancres de l’Europe, quasiment en récession, avec une croissance à 0,4 %. […] L’État empruntera 340 milliards d’euros l’année prochaine, après avoir dû emprunter 310 milliards cette année, dont une partie pour combler un déficit de plus de 150 milliards.
+    page: https://www.unenouvelleenergie.fr/quand-macron-a-parle-pas-un-casseur-na-tremble/
+    notes:
+      - mots: une croissance à 0,4 %
+        texte: C'était la prévision de l'Insee pour 2026 en septembre. L'Insee l'a abaissée à 0,2 % en décembre.
+        verification: 2026-12-25/lisnard-croissance-2026
+      - mots: empruntera 340 milliards d’euros l’année prochaine
+        texte: L'Agence France Trésor prévoit bien 340 milliards d'euros en 2027, après 310 milliards en 2026.
+        verification: 2026-12-25/lisnard-emprunts-de-l-etat
+      - mots: un déficit de plus de 150 milliards
+        texte: Le déficit de l'État est estimé à 137 milliards d'euros en 2026 et à 156 milliards en 2027.
+        verification: 2026-12-25/lisnard-emprunts-de-l-etat
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

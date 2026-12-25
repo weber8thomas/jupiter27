@@ -1,0 +1,56 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-11-06
+  ou: Introduction de son programme, L'Avenir en commun
+sujet: Records de chaleur dans le monde
+citation: À l'époque, 2016 avait été l'année la plus chaude jamais enregistrée sur terre. Depuis, le record a été battu en 2020, 2023, 2024 et 2025.
+pageCitation: https://melenchon2027.fr/programme/livre/introduction
+verdict: trompeur
+secondAvis:
+  verdict: faux
+  remarque: Le record a été battu en 2023 puis en 2024. Mais 2025 n'est que la troisième année la plus chaude selon le service européen Copernicus, et 2020 avait seulement égalé 2016. Deux des quatre années citées sont donc de nouveaux records.
+resume: "Le record a bien été battu en 2023, puis en 2024. Mais 2025 n'est pas un record : c'est la deuxième ou la troisième année la plus chaude. Et 2020 était presque à égalité avec 2016."
+chiffres:
+  - valeur: "2024"
+    libelle: année la plus chaude jamais mesurée dans le monde (Copernicus)
+  - valeur: 3e
+    libelle: rang de 2025 selon Copernicus et six des huit séries de données suivies par les Nations unies
+  - valeur: 0,13 °C
+    libelle: écart entre 2025 et le record de 2024 (Copernicus)
+explication: |-
+  Copernicus, le service européen sur le climat, a classé 2023 comme l'année la plus chaude, puis 2024. Ces deux records sont exacts.
+
+  L'année 2025 a été moins chaude que 2024. Copernicus la place au troisième rang, juste derrière 2023. L'Organisation météorologique mondiale a comparé huit séries de données. Six placent 2025 au troisième rang et deux au deuxième. Aucune n'en fait un record.
+
+  Pour 2020, l'écart avec 2016 est trop petit pour trancher, selon l'Organisation météorologique mondiale. La tendance décrite reste juste : les onze années de 2015 à 2025 sont les onze plus chaudes mesurées.
+sources:
+  - titre: "Copernicus: 2025 was the third hottest year on record"
+    editeur: Copernicus
+    url: https://climate.copernicus.eu/copernicus-2025-was-third-hottest-year-record
+    type: primaire
+    publieLe: 2026-01-14
+    consulteLe: 2026-12-25
+  - titre: "Copernicus: 2023 is the hottest year on record"
+    editeur: Copernicus
+    url: https://climate.copernicus.eu/copernicus-2023-hottest-year-record
+    type: primaire
+    publieLe: 2024-01-09
+    consulteLe: 2026-12-25
+  - titre: WMO confirms 2025 was one of warmest years on record
+    editeur: Organisation météorologique mondiale
+    url: https://wmo.int/news/media-centre/wmo-confirms-2025-was-one-of-warmest-years-record
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: 2020 was one of three warmest years on record
+    editeur: Organisation météorologique mondiale
+    url: https://wmo.int/media/news/2020-was-one-of-three-warmest-years-record
+    type: primaire
+    publieLe: 2021-01-14
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

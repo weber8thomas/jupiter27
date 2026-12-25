@@ -6,12 +6,15 @@ candidat: lisnard
 url: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
 extraits:
   - sujet: Niveau scolaire
-    passage: En cinq ans, je veux que la France intègre les dix premiers pays européens, alors qu’elle est aujourd’hui dernière ou avant-dernière selon les différents classements internationaux sur les fondamentaux, notamment les mathématiques, la science et l’expression française.
+    passage: En cinq ans, je veux que la France intègre les dix premiers pays européens, alors qu’elle est aujourd’hui dernière ou avant-dernière selon les différents classements internationaux sur les fondamentaux, notamment les mathématiques, la science et l’expression française. […] La France propose un volume annuel de cours comparable, voire parfois supérieur, à celui d’autres pays, mais le concentre sur trop peu de journées.
     page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
     notes:
       - mots: dernière ou avant-dernière selon les différents classements internationaux
         texte: La France est en bas du classement Timss en CM1. Dans l'enquête Pisa, à 15 ans, elle est dans la moyenne de l'OCDE en mathématiques et en lecture.
         verification: 2026-12-25/lisnard-classements-scolaires
+      - mots: un volume annuel de cours comparable
+        texte: L'école élémentaire compte 864 heures de cours par an, contre 742 en moyenne dans l'Union européenne. Elles sont réparties sur 162 jours.
+        verification: 2026-12-25/lisnard-jours-de-classe
   - sujet: Coût d'un élève
     passage: Aujourd’hui, un élève du primaire coûte presque 10 000 euros en intégrant les bâtiments et les dépenses des collectivités ; la part relevant directement de l’État est plutôt de l’ordre de 6 000 euros. Au collège et au lycée, le coût total serait autour de 12 000 euros.
     page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
@@ -20,7 +23,7 @@ extraits:
         texte: En 2025, la dépense moyenne était de 9 440 euros par élève du premier degré et de 11 780 euros au collège et au lycée.
         verification: 2026-12-25/lisnard-cout-par-eleve
   - sujet: Économies et France Travail
-    passage: En 2028, première année pleine, je vise 4 à 5 % d’économies sur 1 750 milliards d’euros de dépenses publiques, soit environ 80 milliards. […] France Travail compte 54 000 agents pour 7,2 milliards de budget.
+    passage: En 2028, première année pleine, je vise 4 à 5 % d’économies sur 1 750 milliards d’euros de dépenses publiques, soit environ 80 milliards. […] France Travail compte 54 000 agents pour 7,2 milliards de budget. […] environ 500 000 agents quittent chaque année la fonction publique.
     page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
     notes:
       - mots: soit environ 80 milliards
@@ -29,16 +32,29 @@ extraits:
       - mots: 54 000 agents pour 7,2 milliards de budget
         texte: Le budget 2026 de l'opérateur prévoit environ 7,2 milliards d'euros, investissements compris. Les allocations chômage sont comptées à part.
         verification: 2026-12-25/lisnard-moyens-france-travail
+      - mots: environ 500 000 agents quittent chaque année
+        texte: En 2024, 481 600 agents ont quitté la fonction publique civile et 517 100 y sont entrés.
+        verification: 2026-12-25/lisnard-departs-fonction-publique
   - sujet: Immigration de travail
-    passage: "Il faut donc une immigration de travail, surtout qualifiée et strictement contingentée. Aujourd’hui, elle ne représenterait qu’environ 13 % des titres de séjour : 87 % relèveraient d’autres motifs."
+    passage: "Notre priorité doit être de remettre au travail les quelque quatre millions de chômeurs français […] Il faut donc une immigration de travail, surtout qualifiée et strictement contingentée. Aujourd’hui, elle ne représenterait qu’environ 13 % des titres de séjour : 87 % relèveraient d’autres motifs."
     page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
     notes:
+      - mots: quelque quatre millions de chômeurs
+        texte: L'Insee compte 2,6 millions de chômeurs. France Travail compte 4,2 millions d'inscrits sans emploi ou ayant peu travaillé dans le mois.
+        verification: 2026-12-25/lisnard-nombre-de-chomeurs
       - mots: surtout qualifiée et strictement contingentée
         texte: Son programme prévoit des quotas de main-d'œuvre qualifiée et une division par huit du nombre de titres de séjour délivrés.
         point: immigration/immigration-travail
       - mots: environ 13 % des titres de séjour
         texte: C'est la part du motif économique dans les premiers titres de séjour délivrés en 2025, selon l'Insee.
         verification: 2026-12-25/lisnard-titres-de-sejour-travail
+  - sujet: Retrait de la nationalité
+    passage: Le droit permet déjà, pendant une certaine durée après la naturalisation, de retirer la nationalité dans les cas de terrorisme, notamment.
+    page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+    notes:
+      - mots: retirer la nationalité dans les cas de terrorisme
+        texte: La loi le permet pour des faits commis jusqu'à quinze ans après l'acquisition de la nationalité française.
+        verification: 2026-12-25/lisnard-decheance-de-nationalite
 statut: relu
 relecture:
   par: agents IA

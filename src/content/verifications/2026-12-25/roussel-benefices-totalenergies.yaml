@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-08-22
+  ou: Discours à l'université d'été du PCF, à Toulouse
+sujet: Bénéfices de TotalEnergies
+citation: Ils ont fait 10 milliards d'euros de bénéfices pour les seuls six premiers mois de l'année 2026.
+pageCitation: https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: TotalEnergies annonce 11,2 milliards de dollars de bénéfice net au premier semestre 2026. Au taux de change moyen publié par le groupe, cela fait environ 9,6 milliards d’euros, soit 10 milliards en arrondissant. Ce bénéfice est réalisé dans le monde entier, pas seulement en France.
+resume: C'est exact en arrondissant. TotalEnergies a gagné 11,2 milliards de dollars au premier semestre 2026, soit environ 9,6 milliards d'euros.
+chiffres:
+  - valeur: 11,2 milliards
+    libelle: de dollars de bénéfice net au premier semestre 2026 (TotalEnergies)
+  - valeur: 9,6 milliards
+    libelle: d'euros, au taux de change moyen du semestre (calcul à partir des chiffres de TotalEnergies)
+explication: |-
+  TotalEnergies publie ses comptes en dollars. Son bénéfice net du premier semestre 2026 est de 11,2 milliards de dollars, en hausse de 72 % sur un an.
+
+  Le groupe indique un taux de change moyen de 1,1666 dollar pour un euro sur la période. Cela donne environ 9,6 milliards d'euros. Avec l'autre mesure du groupe, le résultat « ajusté », on arrive à 9,8 milliards d'euros.
+
+  Ce bénéfice est réalisé dans le monde entier, pas seulement en France.
+sources:
+  - titre: Résultats du deuxième trimestre et du premier semestre 2026
+    editeur: TotalEnergies
+    url: https://totalenergies.com/system/files/documents/totalenergies_cp-resultats-2t26_2026_fr.pdf
+    type: primaire
+    publieLe: 2026-07-23
+    consulteLe: 2026-12-25
+  - titre: TotalEnergies enregistre 11,2 milliards de dollars de bénéfices sur six mois
+    editeur: Économie Matin
+    url: https://www.economiematin.fr/totalenergies-enregistre-11-2-milliards-dollar
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,39 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-18-le-grand-continent-glucksmann
+sujet: Proportionnelle sous la IVe République
+citation: D'abord, il n'est pas vrai que nous n'ayons jamais connu la proportionnelle. La IVe République l'a connue
+pageCitation: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Sous la IVe République, les députés étaient élus à la proportionnelle, par listes départementales. Des alliances de listes l'ont corrigée à partir de 1951. La proportionnelle a aussi servi aux législatives de 1986.
+resume: C'est exact. Sous la IVe République, les députés étaient élus à la proportionnelle. Une réforme de 1951 en a modifié les effets. La Ve République l'a aussi utilisée une fois, aux législatives de 1986.
+chiffres:
+  - valeur: 1945 à 1958
+    libelle: période où la proportionnelle sert à élire l'Assemblée, selon un rapport du Sénat
+  - valeur: "1986"
+    libelle: seules élections législatives à la proportionnelle sous la Ve République
+explication: |-
+  Un rapport du Sénat de 1985 retrace l'histoire des modes de scrutin. La proportionnelle revient en 1945 pour l'élection de l'Assemblée constituante. Elle est ensuite utilisée pendant toute la IVe République, jusqu'en 1958.
+
+  En 1951, une loi ajoute le système des apparentements : des listes alliées pouvaient gagner tous les sièges d'un département si elles obtenaient ensemble la majorité absolue. Le scrutin était alors moins proportionnel.
+
+  Depuis 1958, les députés sont élus au scrutin majoritaire à deux tours. Il y a eu une exception : les législatives de mars 1986, organisées à la proportionnelle dans chaque département.
+sources:
+  - titre: Rapport n° 301 (1984-1985) sur le projet de loi relatif à l'élection des députés
+    editeur: Sénat
+    url: https://www.senat.fr/rap/1984-1985/i1984_1985_0301.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Adoption de la proportionnelle pour les élections législatives, 3-26 avril 1985
+    editeur: Encyclopædia Universalis
+    url: https://www.universalis.fr/evenement/3-26-avril-1985-adoption-de-la-proportionnelle-pour-les-elections-legislatives/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

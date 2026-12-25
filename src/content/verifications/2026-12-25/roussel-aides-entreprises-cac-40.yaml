@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-12-06
+  ou: Discours à Avion (Pas-de-Calais)
+sujet: Aides et baisses d'impôts des entreprises
+citation: 900 milliards d’euros de cadeaux fiscaux en 10 ans ! C’est-à-dire 100 milliards d’euros versés chaque année aux entreprises du CAC 40.
+pageCitation: https://liberte-actus.fr/politique/vie-politique/article/une-france-courage-une-france-honnete
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Le Sénat a compté 211 milliards d’euros d’aides en 2023 au sens large, 108 milliards au sens strict. Mais ce total concerne toutes les entreprises, pas seulement celles du CAC 40, et comprend des baisses de cotisations, pas seulement de la fiscalité.
+resume: Une somme proche de 100 milliards par an existe, mais elle concerne toutes les entreprises, pas celles du CAC 40. Nous n'avons pas trouvé de source publique pour les 900 milliards.
+chiffres:
+  - valeur: 108 à 211 milliards
+    libelle: euros d'aides à toutes les entreprises en 2023, selon ce que l'on compte (commission d'enquête du Sénat)
+  - valeur: 112 milliards
+    libelle: euros d'aides à toutes les entreprises en 2023 (Haut-commissariat à la stratégie et au plan)
+explication: |-
+  Des organismes publics ont mesuré les aides aux entreprises. Pour 2023, le Sénat trouve 211 milliards d'euros au sens large. Il trouve 108 milliards au sens strict, sans les prêts ni certaines mesures fiscales. Le Haut-commissariat à la stratégie et au plan trouve 112 milliards.
+
+  Ces montants portent sur toutes les entreprises : petites, moyennes et grandes. Ils ne disent pas ce que reçoivent les seuls groupes du CAC 40. Nous n'avons pas trouvé de source publique qui attribue 100 milliards par an à ces 40 groupes.
+
+  Nous n'avons pas trouvé non plus de source publique qui arrive à 900 milliards d'euros en dix ans. Ces aides ne sont pas toutes des mesures fiscales : elles comprennent aussi des subventions, des baisses de cotisations sociales et, au sens large, des prêts.
+sources:
+  - titre: "Les aides aux entreprises : définition, périmètres, cadre de suivi et d'évaluation"
+    editeur: Haut-commissariat à la stratégie et au plan
+    url: https://www.vie-publique.fr/files/rapport/pdf/304110.pdf
+    type: primaire
+    publieLe: 2026-07-17
+    consulteLe: 2026-12-25
+  - titre: "211 milliards d'euros d'aides publiques aux entreprises : sur quoi repose le calcul de la commission d'enquête du Sénat ?"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/211-milliards-deuros-daides-publiques-aux-entreprises-sur-quoi-repose-le-calcul-de-la-commission-denquete-du-senat
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

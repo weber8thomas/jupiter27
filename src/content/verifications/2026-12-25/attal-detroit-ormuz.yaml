@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-09-17
+  ou: Discours de Reims sur l'Europe
+sujet: Pétrole et gaz passant par le détroit d'Ormuz
+citation: Téhéran a fermé le détroit d'Ormuz, par où transite un cinquième du pétrole et du gaz de la planète.
+pageCitation: https://doc.parti.re/2026/Discours_Europe.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: L'Insee confirme la fermeture du détroit et un passage d'environ 20 % du pétrole et du gaz naturel liquéfié mondiaux. Pour le gaz, cette part ne concerne que le gaz liquéfié, transporté par bateau, et non tout le gaz de la planète.
+resume: C'est juste pour le pétrole. Pour le gaz, le cinquième ne concerne que le gaz transporté par bateau, dit gaz naturel liquéfié, et non tout le gaz de la planète.
+chiffres:
+  - valeur: environ 20 %
+    libelle: du pétrole et du gaz naturel liquéfié mondiaux passent par le détroit (Insee)
+  - valeur: 20 millions
+    libelle: de barils de pétrole par jour en 2025 (Agence internationale de l'énergie)
+  - valeur: 19 %
+    libelle: du commerce mondial de gaz naturel liquéfié (Agence internationale de l'énergie)
+explication: |-
+  Le détroit d'Ormuz relie le golfe Persique à l'océan. L'Insee parle de sa « fermeture » à partir de mars 2026, et indique qu'environ 20 % du pétrole et du gaz naturel liquéfié mondiaux y transitent.
+
+  Pour le pétrole, l'Agence internationale de l'énergie compte 20 millions de barils par jour en 2025. C'est environ un cinquième de la consommation mondiale.
+
+  Pour le gaz, la part de 19 % porte sur le gaz naturel liquéfié : du gaz refroidi pour voyager par bateau. Le gaz qui circule par gazoduc ou qui est consommé dans le pays où il est produit n'est pas compté. La part du détroit dans tout le gaz de la planète est donc plus faible.
+sources:
+  - titre: Note de conjoncture, septembre 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/fichier/9050757/ndc-sept-2026.pdf
+    type: primaire
+    publieLe: 2026-09-10
+    consulteLe: 2026-12-25
+  - titre: Fiche sur le détroit d'Ormuz, 2026 (en anglais)
+    editeur: Agence internationale de l'énergie
+    url: https://iea.blob.core.windows.net/assets/c8248eba-8689-46d9-ae4b-b858b59c0f1c/StraitofHormuz2026-Factsheet.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: L'économie mondiale proche de la « zone rouge », selon l'Agence internationale de l'énergie (en anglais)
+    editeur: Khaleej Times
+    url: https://www.khaleejtimes.com/business/energy/global-economy-nears-red-zone-as-hormuz-crisis-drains-oil-buffers-iea
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

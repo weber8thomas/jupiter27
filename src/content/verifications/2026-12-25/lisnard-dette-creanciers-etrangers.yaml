@@ -9,8 +9,10 @@ verdict: plutot_vrai
 secondAvis:
   verdict: plutot_vrai
   remarque: La Banque de France compte 58,4 % de la dette publique de long terme détenue par des non-résidents fin juin 2026. Pour la seule dette négociable de l'État, la part était de 56 % fin 2025. Les non-résidents comprennent aussi des investisseurs de la zone euro.
-resume: "C'est juste, en arrondissant, pour la dette de l'État sur les marchés : 57,5 % était détenue hors de France fin mars 2026. Pour l'ensemble de la dette publique, la part est plus basse : 52,7 % fin 2025."
+resume: "C'est juste, en arrondissant : 58,4 % des titres de dette publique à long terme étaient détenus hors de France fin juin 2026, selon la Banque de France. Pour l'ensemble de la dette publique, le FMI donne une part plus basse : 52,7 % fin 2025."
 chiffres:
+  - valeur: 58,4 %
+    libelle: des titres de dette publique à long terme détenus par des non-résidents, fin juin 2026 (Banque de France)
   - valeur: 57,5 %
     libelle: de la dette négociable de l'État détenue par des non-résidents, fin mars 2026 (Banque de France)
   - valeur: 52,7 %
@@ -18,11 +20,11 @@ chiffres:
   - valeur: 47,5 %
     libelle: de la dette négociable de l'État détenue par des non-résidents, fin 2021 (Banque de France)
 explication: |-
-  David Lisnard ne précise pas de quelle dette il parle. Le chiffre le plus suivi porte sur la dette négociable de l'État, celle qui s'échange sur les marchés. Fin mars 2026, 57,5 % était détenue par des non-résidents, selon la Banque de France. Ce chiffre figure dans un rapport du gouvernement annexé au budget 2027. « Près de 60 % » est donc un arrondi.
+  David Lisnard ne précise pas de quelle dette il parle. La Banque de France suit les titres à long terme de toutes les administrations publiques : 58,4 % étaient détenus par des non-résidents fin juin 2026, contre 55,9 % fin mars.
 
-  Si l'on prend toute la dette publique, avec la Sécurité sociale et les collectivités, la part est plus basse. Le FMI l'estime à 52,7 % fin 2025, selon le même rapport.
+  Un autre chiffre porte sur la dette négociable de l'État, celle qui s'échange sur les marchés. Fin mars 2026, 57,5 % était détenue par des non-résidents, selon un rapport du gouvernement annexé au budget 2027. Si l'on prend toute la dette publique, le FMI donne une part plus basse : 52,7 % fin 2025, selon le même rapport.
 
-  La part détenue hors de France monte depuis 2022. Elle était de 47,5 % fin 2021. Le rapport l'explique par la fin des achats de dette de la Banque centrale européenne, que la Banque de France réalisait en partie.
+  La part de la dette négociable de l'État détenue hors de France monte depuis 2022. Elle était de 47,5 % fin 2021. Le rapport l'explique par la fin des achats de dette de la Banque centrale européenne, que la Banque de France réalisait en partie.
 
   Un non-résident n'est pas forcément un État étranger. Ce sont aussi des banques, des assureurs ou des fonds. Près des trois quarts viennent de la zone euro, selon un rapport du Sénat. Cette vérification porte sur le chiffre, et non sur son effet sur l'indépendance du pays, qui est un avis.
 sources:
@@ -41,6 +43,12 @@ sources:
     url: https://lanote.net/articles/detention-dette-francaise
     type: presse
     publieLe: 2026-08-13
+    consulteLe: 2026-12-25
+  - titre: Émission et détention de titres français, 2e trimestre 2026
+    editeur: Banque de France
+    url: https://www.banque-france.fr/index.php/fr/statistiques/credit/emission-et-detention-de-titres-francais-2026-q2
+    type: primaire
+    publieLe: 2026-10-13
     consulteLe: 2026-12-25
 corrections: []
 statut: relu

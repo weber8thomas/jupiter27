@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-singa-glucksmann
+sujet: Régularisation par le travail et employeur
+citation: Le salarié devra pouvoir présenter sa demande individuellement, sans intervention de l'employeur, ce qui n'est pas le cas aujourd'hui.
+pageCitation: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: trompeur
+  remarque: "C'est déjà possible dans les métiers en tension : Service Public indique que le salarié fait la demande lui-même, sans son employeur. Cette règle, issue de la loi de 2024, est prévue jusqu'au 31 décembre 2026. Pour les autres métiers, un formulaire signé par l'employeur reste demandé."
+resume: "C'est la règle générale : l'employeur doit signer un formulaire. Mais une exception existe depuis la loi de janvier 2024. Dans les métiers qui manquent de bras, le salarié peut faire la demande seul, jusqu'au 31 décembre 2026."
+chiffres:
+  - valeur: 31 décembre 2026
+    libelle: fin prévue de la procédure sans employeur dans les métiers en tension
+  - valeur: 12 mois
+    libelle: de travail sur les 24 derniers mois, exigés pour cette procédure
+explication: |-
+  Pour demander un titre de séjour par le travail, un salarié sans papiers doit en général fournir un formulaire rempli et signé par son employeur. C'est ce qu'indique le site officiel Justice.fr.
+
+  La loi du 26 janvier 2024 a créé une exception pour les métiers en tension, ceux qui ont du mal à recruter. Le salarié y fait lui-même la demande, sans son employeur. Il doit avoir travaillé 12 mois sur les 24 derniers et remplir d'autres conditions. La cour administrative d'appel de Paris a confirmé cette lecture en janvier 2026. La préfecture reste libre d'accepter ou de refuser.
+
+  Cette procédure est prévue jusqu'au 31 décembre 2026.
+sources:
+  - titre: Qu'est-ce que la régularisation d'un étranger par le travail ?
+    editeur: Justice.fr
+    url: https://www.justice.fr/fiche/regularisation-etranger-travail
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Décision n° 25PA03257 du 30 janvier 2026
+    editeur: Cour administrative d'appel de Paris
+    url: https://www.conseil-etat.fr/fr/arianeweb/CAA/decision/2026-01-30/25PA03257
+    type: primaire
+    publieLe: 2026-01-30
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

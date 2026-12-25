@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-10-15
+  ou: Lettre aux Français sur les finances publiques
+sujet: Poids des retraites dans la dépense publique
+citation: S'agissant de notre système de retraite, qui représente un quart de notre dépense publique
+pageCitation: https://doc.parti.re/2026/Lettre-finances-publiques.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le Conseil d'orientation des retraites chiffre les dépenses de retraite à 422 milliards d'euros en 2025, soit 24,3 % des dépenses publiques. C'est bien environ un quart.
+resume: C'est le bon ordre de grandeur. Les retraites ont coûté 422 milliards d'euros en 2025. Cela représente 24,3 % de l'ensemble des dépenses publiques, selon le Conseil d'orientation des retraites.
+chiffres:
+  - valeur: 24,3 %
+    libelle: des dépenses publiques en 2025 (Conseil d'orientation des retraites)
+  - valeur: 422 milliards
+    libelle: d'euros de dépenses de retraite en 2025 (Conseil d'orientation des retraites)
+  - valeur: 14,1 %
+    libelle: de la richesse produite en un an (Conseil d'orientation des retraites)
+explication: |-
+  Le Conseil d'orientation des retraites publie un rapport chaque année. Celui de juin 2026 compte 422 milliards d'euros de dépenses de retraite en 2025. C'est 24,3 % des dépenses publiques, soit presque un quart.
+
+  Ce total comprend les régimes de base et les régimes complémentaires obligatoires, pour les salariés du privé, les agents publics et les indépendants.
+
+  Le même rapport note que cette part est élevée par rapport à d'autres pays. Parmi les pays qu'il suit, la France est deuxième, après l'Italie, pour la part des retraites dans la richesse produite.
+sources:
+  - titre: Rapport annuel 2026, synthèse
+    editeur: Conseil d'orientation des retraites
+    url: https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Retraite des fonctionnaires : le COR rouvre le débat sur l'intégration des primes"
+    editeur: Weka
+    url: https://www.weka.fr/actualite/?p=215567
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

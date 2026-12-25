@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-09-20-sud-radio-dupontaignan
+sujet: Voiture électrique et ZFE
+citation: Qui nous a imposé la voiture électrique ? Qui a imposé les ZFE ? C’est l’Union européenne de Madame von der Leyen.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: L'Union a bien fixé des objectifs de CO2 qui poussent vers la voiture électrique neuve d'ici 2035, que la Commission a proposé d'assouplir. Mais les ZFE ont été rendues obligatoires par des lois françaises de 2019 et 2021. L'Europe impose des limites de pollution de l'air, pas ces zones.
+resume: "Pour les voitures neuves, la règle vient bien de l'Union européenne. Mais l'obligation de créer des zones à faibles émissions (ZFE) vient de deux lois françaises : la loi mobilités et la loi climat."
+chiffres:
+  - valeur: "2035"
+    libelle: date fixée en 2023 par l'Union pour la fin des ventes de voitures neuves à essence ou diesel
+  - valeur: 150 000 habitants
+    libelle: seuil des agglomérations tenues de créer une ZFE, selon la loi climat et résilience
+explication: |-
+  Sur la voiture électrique, un règlement européen de 2023 prévoit la fin des ventes de voitures neuves à essence ou diesel en 2035. Le Parlement européen et les États l'ont adopté. Le 16 décembre 2025, la Commission a proposé de l'assouplir : 90 % d'émissions en moins au lieu de 100 %.
+
+  Les ZFE limitent la circulation des véhicules les plus polluants dans certaines villes. Leur obligation est inscrite dans le droit français. La loi d'orientation des mobilités vise les territoires qui dépassent les seuils de qualité de l'air. La loi climat et résilience vise les agglomérations de plus de 150 000 habitants. L'Union européenne n'est pas étrangère au sujet. L'adoption de cette loi fait partie des objectifs que la France devait remplir pour recevoir des aides européennes du plan de relance. En 2025, une note du Trésor citée par la presse estimait que supprimer les ZFE pourrait coûter à la France plus de 3 milliards d'euros de ces aides.
+
+  Le Parlement français avait voté leur suppression en 2026. Le Conseil constitutionnel a censuré cet article le 21 mai, car il n'avait pas de lien avec le projet de loi de départ. Il ne l'a pas fait au nom du droit européen.
+sources:
+  - titre: Zones à faibles émissions (ZFE)
+    editeur: Ministère de la Transition écologique
+    url: https://www.ecologie.gouv.fr/politiques-publiques/zones-faibles-emissions-zfe
+    type: primaire
+    publieLe: 2026-12-08
+    consulteLe: 2026-12-25
+  - titre: "Voitures thermiques : l'UE cherche la voie d'un équilibre"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/economie-et-social/voitures-thermiques-l-ue-cherche-la-voie-d-un-equilibre-durable-entre-transition-climatique-et-competitivite/
+    type: presse
+    publieLe: 2025-12-17
+    consulteLe: 2026-12-25
+  - titre: "Loi de simplification : les ZFE remises en piste après la décision du Conseil constitutionnel"
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/loi-de-simplification-les-zfe-remises-en-piste-apres-la-decision-du-conseil-constitutionnel
+    type: presse
+    publieLe: 2026-05-22
+    consulteLe: 2026-12-25
+  - titre: Supprimer les zones à faibles émissions pourrait coûter plus de 3 milliards d'euros, selon une note de Bercy
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/supprimer-les-zones-faibles-emissions-pourrait-couter-plus-de-3-milliards-deuros-selon-une-note-de
+    type: presse
+    publieLe: 2025-04-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

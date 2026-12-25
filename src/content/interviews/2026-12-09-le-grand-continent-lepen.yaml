@@ -45,6 +45,16 @@ extraits:
       - mots: Ces quatre pays constituent une minorité de blocage
         texte: "C'est exact s'ils votent dans le même sens : ils réunissent environ 47 % de la population de l'Union, et il en faut plus de 35 %."
         verification: 2026-12-25/lepen-minorite-de-blocage
+  - sujet: Le référendum dans la Constitution
+    passage: La Constitution dispose que la souveraineté s'exerce par les représentants et par le référendum. Il n'est pas écrit « ou », il est écrit « et ». […] Ce sont les élites qui ont décidé, après 2005, de ne quasiment plus jamais y recourir.
+    page: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: la souveraineté s'exerce par les représentants et par le référendum
+        texte: "C'est exact. L'article 3 dit : « par ses représentants et par la voie du référendum »."
+        verification: 2026-12-25/lepen-constitution-et-referendum
+      - mots: après 2005, de ne quasiment plus jamais y recourir
+        texte: Le dernier référendum national date du 29 mai 2005. Depuis, seuls des votes locaux ont eu lieu. Dire qui l'a décidé relève de l'opinion.
+        verification: 2026-12-25/lepen-referendums-depuis-2005
 statut: relu
 relecture:
   par: agents IA

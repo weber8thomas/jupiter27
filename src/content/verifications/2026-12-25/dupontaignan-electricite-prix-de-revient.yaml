@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+prononce:
+  le: 2026-11-19
+  ou: Communiqué sur l'agriculture
+sujet: Prix et coût de l'électricité
+citation: La sortie immédiate du marché européen de l’électricité permet de diviser par deux le prix de l’électricité (elle est vendue aujourd’hui à quatre fois son prix de revient !).
+pageCitation: https://www.dupontaignan.fr/actualite/communique-plan-de-sauvetage-pour-notre-agriculture/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Le rapport de un à quatre compare le coût du nucléaire, environ 60 € par MWh selon le régulateur, au prix final des ménages, près de 255 € en 2025. Or ce prix comprend aussi le réseau, la fourniture et les taxes. En 2026, EDF vendrait son nucléaire environ 66 € par MWh, proche de son coût.
+resume: On trouve bien un rapport de 1 à 4 pour les ménages et les petites entreprises. Mais leur prix comprend aussi le réseau, la vente et des taxes, alors que le coût du nucléaire ne comprend que la production. Pour l'ensemble des entreprises, le rapport est d'environ 2,5.
+chiffres:
+  - valeur: 60,3 €
+    libelle: coût complet du nucléaire par mégawattheure, 2026-2028, en euros de 2026 (CRE)
+  - valeur: 254,6 €
+    libelle: prix moyen par mégawattheure pour les ménages en 2025, toutes taxes comprises
+  - valeur: 252,7 €
+    libelle: prix par mégawattheure pour les entreprises consommant moins de 20 MWh par an, début 2026, hors TVA (Eurostat)
+  - valeur: 148,8 €
+    libelle: prix moyen par mégawattheure pour l'ensemble des entreprises en 2025, hors TVA
+explication: |-
+  La Commission de régulation de l'énergie, la CRE, évalue le coût complet du nucléaire à 60,3 euros par mégawattheure. En 2025, les ménages ont payé 254,6 euros en moyenne. C'est bien environ quatre fois plus.
+
+  Mais ces deux montants ne couvrent pas la même chose. Le prix des ménages comprend le transport de l'électricité, sa distribution, la vente et les taxes. Les taxes en représentent 30 %. Le coût du nucléaire ne comprend que la production. Et une partie de l'électricité vient d'autres sources.
+
+  Le communiqué porte sur l'agriculture et n'indique pas son calcul. Pour l'ensemble des entreprises, le prix moyen était de 148,8 euros hors TVA en 2025, soit environ 2,5 fois le coût du nucléaire. Les plus petites, qui consomment moins de 20 mégawattheures par an, payaient 252,7 euros hors TVA au premier semestre 2026, soit environ quatre fois ce coût. Ces prix comprennent eux aussi le réseau et des taxes. Sortir du marché européen ne supprimerait pas ces dépenses.
+sources:
+  - titre: Prix de l'électricité en France et dans l'Union européenne en 2025
+    editeur: Service des données et études statistiques
+    url: https://www.statistiques.developpement-durable.gouv.fr/prix-de-lelectricite-en-france-et-dans-lunion-europeenne-en-2025
+    type: primaire
+    publieLe: 2026-07-23
+    consulteLe: 2026-12-25
+  - titre: Coûts complets de production du nucléaire existant
+    editeur: CRE
+    url: https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2025/250930_CP_CRE_Couts_complets_nucleaire.pdf
+    type: primaire
+    publieLe: 2025-09-30
+    consulteLe: 2026-12-25
+  - titre: Prix de l'électricité pour les entreprises, série nrg_pc_205, France, moins de 20 MWh
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205?geo=FR&nrg_cons=MWH_LT20&tax=X_VAT&currency=EUR&unit=KWH&lang=en
+    type: primaire
+    publieLe: 2026-10-19
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

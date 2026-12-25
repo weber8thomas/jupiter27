@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-16-acteurs-publics-retailleau
+sujet: Temps gagné avec l'IA au Royaume-Uni
+citation: Au Royaume-Uni, une étude menée sur un échantillon de 20 000 fonctionnaires a montré que les agents dont les tâches étaient les plus exposées pouvaient gagner environ 26 % de temps.
+pageCitation: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: L'essai britannique mené auprès de 20 000 fonctionnaires a mesuré un gain moyen de 26 minutes par jour, et non de 26 % du temps. Ce gain, déclaré par les participants, est une moyenne de tous les utilisateurs, pas des seuls agents les plus exposés.
+resume: L'étude a bien porté sur 20 000 agents. Mais elle trouve un gain moyen de 26 minutes par jour, et non de 26 %. Sur une journée de travail, cela fait autour de 6 %.
+chiffres:
+  - valeur: 26 minutes
+    libelle: gagnées par jour en moyenne, selon les agents interrogés (gouvernement britannique)
+  - valeur: environ 6 %
+    libelle: d'une journée de 7 h 30 (notre calcul)
+  - valeur: 17 %
+    libelle: des participants disent ne pas avoir gagné de temps
+explication: |-
+  Le gouvernement britannique a testé un assistant d'intelligence artificielle auprès de 20 000 agents, du 30 septembre au 31 décembre 2024. Les participants ont dit gagner 26 minutes par jour en moyenne. Le gouvernement compare ce gain à près de deux semaines par an.
+
+  Ces 26 minutes sont une moyenne pour l'ensemble des participants. Elles ne portent pas sur les seuls agents les plus exposés à l'IA. Les résultats sont proches d'un grade et d'un métier à l'autre.
+
+  Ce temps a été déclaré par les agents eux-mêmes dans un questionnaire. Il n'a pas été mesuré.
+sources:
+  - titre: "Microsoft 365 Copilot Experiment: Cross-Government Findings Report"
+    editeur: Gouvernement britannique (Government Digital Service)
+    url: https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html
+    type: primaire
+    publieLe: 2025-06-02
+    consulteLe: 2026-12-25
+  - titre: What will UK government workers do with an extra 26 minutes a day?
+    editeur: The Register
+    url: https://www.theregister.com/2025/06/03/uk_government_study_ai_time_savings
+    type: presse
+    publieLe: 2025-06-03
+    consulteLe: 2026-12-25
+  - titre: Landmark government trial shows AI could save civil servants nearly 2 weeks a year
+    editeur: Gouvernement britannique
+    url: https://www.gov.uk/government/news/landmark-government-trial-shows-ai-could-save-civil-servants-nearly-2-weeks-a-year
+    type: primaire
+    publieLe: 2025-06-02
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

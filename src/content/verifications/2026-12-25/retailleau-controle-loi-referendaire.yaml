@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-14-le-grand-continent-retailleau
+sujet: Contrôle des lois votées par référendum
+citation: Le Conseil constitutionnel a refusé de contrôler la conformité à la Constitution d'une loi référendaire, et ce à juste titre. […] Cela a été confirmé en 2014, à l'occasion d'une QPC.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum en 1962. Il l'a redit le 25 avril 2014, dans une question prioritaire de constitutionnalité sur la Nouvelle-Calédonie.
+resume: C'est exact. En 1962, le Conseil constitutionnel s'est déclaré incompétent pour contrôler une loi adoptée par référendum. Il a redit la même chose le 25 avril 2014.
+chiffres:
+  - valeur: "1962"
+    libelle: "première décision : le Conseil se dit incompétent (6 novembre 1962)"
+  - valeur: "2014"
+    libelle: décision qui confirme cette règle (25 avril 2014)
+explication: |-
+  En 1962, les Français ont voté par référendum l'élection du président au suffrage universel direct. Le président du Sénat a demandé au Conseil constitutionnel de contrôler cette loi. Le Conseil a répondu qu'il n'en avait pas la compétence, car la loi venait directement du peuple.
+
+  En 2014, il a été saisi d'une question prioritaire de constitutionnalité (QPC). Elle permet de contester une loi déjà en vigueur. La question visait une loi sur la Nouvelle-Calédonie, adoptée par référendum en 1988. Le Conseil a donné la même réponse.
+
+  Une exception existe avant le vote. Pour un référendum d'initiative partagée, la Constitution prévoit que le Conseil contrôle la proposition de loi avant qu'elle soit soumise au peuple.
+sources:
+  - titre: Décision n° 2014-392 QPC du 25 avril 2014
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2014/2014392QPC.htm
+    type: primaire
+    publieLe: 2014-04-25
+    consulteLe: 2026-12-25
+  - titre: Décision n° 62-20 DC du 6 novembre 1962
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm
+    type: primaire
+    publieLe: 1962-11-06
+    consulteLe: 2026-12-25
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: CC, n° 62-20 DC, 6 novembre 1962, loi relative à l'élection du président de la République
+    editeur: Revue générale du droit
+    url: https://www.revuegeneraledudroit.eu/blog/decisions/cc-n-62-20-dc-6-novembre-1962-loi-relative-a-lelection-du-president-de-la-republique-au-suffrage-universel-direct-adoptee-par-le-referendum-du-28-octobre-1962
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

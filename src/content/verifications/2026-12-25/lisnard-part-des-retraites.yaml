@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+prononce:
+  le: 2026-11-16
+  ou: Tribune dans Le Figaro
+sujet: Part des retraites dans la dépense publique
+citation: Les retraites représentent 24,4 % de la dépense publique et 13,9 % du PIB.
+pageCitation: https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Ces deux chiffres sont ceux de 2024, publiés par le Conseil d'orientation des retraites en juin 2025. Son rapport de juin 2026 les actualise pour 2025 : 24,3 % de la dépense publique et 14,1 % du PIB. L'écart est faible."
+resume: "Ces chiffres sont exacts pour 2024. Le Conseil d'orientation des retraites a publié en juin 2026 ceux de 2025, très proches : 24,3 % de la dépense publique et 14,1 % du PIB."
+chiffres:
+  - valeur: 24,4 %
+    libelle: de la dépense publique en 2024 (COR, juin 2025)
+  - valeur: 13,9 %
+    libelle: du PIB en 2024 (COR, juin 2025)
+  - valeur: 24,3 %
+    libelle: de la dépense publique en 2025 (COR, juin 2026)
+  - valeur: 14,1 %
+    libelle: du PIB en 2025 (COR, juin 2026)
+explication: |-
+  Le Conseil d'orientation des retraites (COR) publie ces parts chaque année. Pour 2024, il compte 407 milliards d'euros de dépenses de retraite. Cela représente 13,9 % du PIB et 24,4 % des dépenses publiques. Ce sont les deux chiffres cités.
+
+  Depuis juin 2026, le COR donne les chiffres de 2025 : 422 milliards d'euros, soit 14,1 % du PIB et 24,3 % des dépenses publiques. La tribune, publiée en novembre 2026, utilise donc l'année précédente sans le dire. L'écart est faible.
+sources:
+  - titre: Synthèse du rapport annuel de juin 2025
+    editeur: COR
+    url: https://www.cor-retraites.fr/sites/default/files/2025-06/Synth%C3%A8se_Def_.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Synthèse du rapport annuel de juin 2026
+    editeur: COR
+    url: https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Compte rendu de la réunion du COR de juin 2025
+    editeur: FSU
+    url: https://fsu12.fsu.fr/retraites-gare-a-laccord-de-derniere-minute/compterenducorreunionjuin2025
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

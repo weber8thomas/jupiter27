@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-18-le-grand-continent-glucksmann
+sujet: Réacteurs nucléaires construits après 1973
+citation: Après le choc pétrolier de 1973, l'État stratège décide d'une grande transition énergétique. Le plan de construction de 55 réacteurs civils
+pageCitation: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le plan Messmer de mars 1974 répond bien au choc pétrolier, et une cinquantaine de réacteurs ont suivi. Mais il prévoyait d'abord 16 réacteurs, dont quatre en option ; les autres ont été décidés ensuite. Le parc a atteint 58 réacteurs, dont quelques-uns lancés avant 1974.
+resume: L'ordre de grandeur est bon. Le programme lancé en 1974 a conduit à environ 52 réacteurs, construits par étapes. Le plan de départ en prévoyait 16. Six autres réacteurs du même type avaient été lancés avant le choc pétrolier.
+chiffres:
+  - valeur: "52"
+    libelle: réacteurs du parc lancés à partir de 1974, sans l'EPR de Flamanville (notre calcul)
+  - valeur: "16"
+    libelle: réacteurs prévus par le plan Messmer en mars 1974 (Annales des Mines)
+  - valeur: "58"
+    libelle: réacteurs en service avant la fermeture de Fessenheim, en 2020
+explication: |-
+  Le plan est décidé en mars 1974, quelques mois après le choc pétrolier. Selon un article des Annales des Mines, il prévoit 16 réacteurs identiques de 900 mégawatts. Dix autres sont programmés en 1976, puis viennent des modèles plus puissants.
+
+  La France a compté 58 réacteurs de ce type en service. Six avaient été lancés entre 1970 et 1973, à Fessenheim et au Bugey, donc avant le choc pétrolier. Il en reste 52 pour le programme lancé à partir de 1974 (notre calcul).
+
+  Le chiffre de 55 est donc proche de la réalité. Mais ce total est le résultat de plusieurs décisions successives, et non d'un seul plan.
+sources:
+  - titre: "EDF et la production nucléaire : les clés d'une réussite industrielle, février 2007"
+    editeur: Annales des Mines
+    url: https://www.annales.org/ri/2007/ri-fevrier-2007/dupraz.pdf
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Les installations nucléaires en France
+    editeur: Ministère de la Transition écologique
+    url: https://www.ecologie.gouv.fr/politiques-publiques/installations-nucleaires-france
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Centrales nucléaires en France : combien de réacteurs, où et quelle production ?"
+    editeur: Connaissance des énergies
+    url: https://www.connaissancedesenergies.org/fiche-pedagogique/parc-nucleaire-francais
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Production, archives du Journal de l'année 1974
+    editeur: Larousse
+    url: https://www.larousse.fr/archives/journaux_annee/1974/47/production
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

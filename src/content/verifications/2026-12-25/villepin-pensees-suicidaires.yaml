@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: Pensées suicidaires chez les adolescentes
+citation: près de 30 % des jeunes filles de 15 ans ont aujourd’hui des pensées suicidaires
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Santé publique France mesure 27 % chez les filles de seconde en 2024, sur les douze derniers mois. Pour l'ensemble des lycéennes, la part est de 25 %, en baisse après 31 % en 2022.
+resume: C'est proche. En 2024, 27,0 % des filles de seconde disaient avoir eu des pensées suicidaires dans l'année. Pour toutes les lycéennes, c'est 24,9 %. Le taux était de 30,9 % en 2022.
+chiffres:
+  - valeur: 27,0 %
+    libelle: des filles de seconde ont eu des pensées suicidaires dans l'année, en 2024 (Santé publique France)
+  - valeur: 24,9 %
+    libelle: de toutes les lycéennes en 2024, contre 30,9 % en 2022 et 24,2 % en 2018
+  - valeur: 14,5 %
+    libelle: des lycéens garçons en 2024
+explication: |-
+  Santé publique France a publié en juin 2026 les résultats d'une grande enquête faite en 2024 dans les collèges et les lycées. La question sur les pensées suicidaires n'est posée qu'au lycée. Elle porte sur les douze derniers mois.
+
+  L'enquête ne donne pas de chiffre pour les filles de 15 ans. La classe la plus proche est la seconde : 27,0 % des filles y répondent oui. Pour l'ensemble des lycéennes, c'est 24,9 %. Le chiffre de 30 % est donc un arrondi un peu haut.
+
+  La part des lycéennes concernées a baissé de 6 points entre 2022 et 2024. Elle reste plus élevée que chez les garçons (14,5 %). En cas de besoin, le 3114 est le numéro national de prévention du suicide, gratuit et ouvert jour et nuit.
+sources:
+  - titre: La santé mentale et le bien-être des collégiens et lycéens en France hexagonale. Résultats de l’enquête EnCLASS 2024
+    editeur: Santé publique France
+    url: https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00006678.pdf
+    type: primaire
+    publieLe: 2026-06-02
+    consulteLe: 2026-12-25
+  - titre: "Santé mentale des ados : des souffrances persistantes, surtout chez les filles"
+    editeur: Vidal
+    url: https://www.vidal.fr/actualites/37873-sante-mentale-des-ados-des-souffrances-persistantes-surtout-chez-les-filles.html
+    type: presse
+    publieLe: 2026-06-03
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

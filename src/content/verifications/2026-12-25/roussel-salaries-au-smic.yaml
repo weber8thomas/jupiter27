@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-08-22
+  ou: Discours à l'université d'été du PCF, à Toulouse
+sujet: Part des salariés au Smic
+citation: 17 % de travailleurs au SMIC en 2024, contre 12 % en 2017
+pageCitation: https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: La part de salariés du privé au Smic a bien augmenté, mais les chiffres sont décalés. Selon le ministère du Travail, elle était de 10,6 % en 2017 et de 14,6 % en janvier 2024. Le niveau de 17,3 % date de janvier 2023 ; la part est redescendue à 12,4 % en novembre 2024.
+resume: La part était de 14,6 % en 2024 et de 10,6 % en 2017. Le chiffre de 17,3 % correspond à 2023. La hausse depuis 2017 est réelle.
+chiffres:
+  - valeur: 14,6 %
+    libelle: des salariés du privé au Smic au 1er janvier 2024 (Insee, d'après la Dares)
+  - valeur: 17,3 %
+    libelle: au 1er janvier 2023, le niveau le plus haut depuis trente ans (Insee, d'après la Dares)
+  - valeur: 10,6 %
+    libelle: au 1er janvier 2017 (Insee, d'après la Dares)
+explication: |-
+  Chaque année, la Dares, le service statistique du ministère du Travail, compte les salariés concernés par la hausse du Smic. L'Insee publie toute la série. Elle porte sur le privé, hors agriculture.
+
+  Au 1er janvier 2024, 14,6 % des salariés étaient concernés, et non 17 %. En 2017, ils étaient 10,6 %, et non 12 %. Le chiffre de 17,3 % existe, mais c'est celui de janvier 2023, quand les prix montaient vite.
+
+  Il est exact que la part a augmenté entre 2017 et 2024 : 4 points de plus. Elle a ensuite baissé, à 12,4 % au 1er novembre 2024.
+sources:
+  - titre: Salaire minimum de croissance, Emploi, chômage, revenus du travail, édition 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8733087
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Moins de salariés touchés par l'augmentation du Smic en 2024
+    editeur: 24matins
+    url: https://www.24matins.fr/moins-de-salaries-touches-par-laugmentation-du-smic-en-2024-1382627
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

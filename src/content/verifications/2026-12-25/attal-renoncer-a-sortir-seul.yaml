@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-12-02
+  ou: Livret « Prenons un temps d'avance »
+sujet: Renoncer à sortir seul de chez soi
+citation: UN FRANÇAIS SUR 5 RENONCE À SORTIR SEUL DE CHEZ LUI PAR PEUR Et c'est près d'une femme sur trois.
+pageCitation: https://doc.parti.re/2026/Un%20temps%20d'avance.pdf
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'enquête du ministère de l'Intérieur indique qu'en 2025, il arrive à 22 % des personnes interrogées de renoncer à sortir à cause d'un sentiment d'insécurité. En 2024, c'était 21 % de la population et 31 % des femmes.
+resume: C'est ce que mesure l'enquête officielle. 22 % des personnes interrogées en 2025 disent qu'il leur arrive de renoncer à sortir seules. En 2024, c'était le cas de 31 % des femmes et de 10 % des hommes.
+chiffres:
+  - valeur: 22 %
+    libelle: des personnes interrogées en 2025 disent qu'il leur arrive de renoncer à sortir (ministère de l'Intérieur)
+  - valeur: 31 %
+    libelle: des femmes en 2024 (enquête du ministère de l'Intérieur, publiée par l'Insee)
+  - valeur: 10 %
+    libelle: des hommes en 2024 (même enquête)
+explication: |-
+  Le service statistique du ministère de l'Intérieur interroge chaque année un grand nombre d'habitants sur la sécurité. Dans l'édition 2025, 22 % des personnes disent qu'il leur arrive de renoncer à sortir de chez elles à cause d'un sentiment d'insécurité. C'est un peu plus d'une personne sur cinq.
+
+  Le détail par sexe que nous avons pu lire porte sur 2024. Cette année-là, 31 % des femmes disaient renoncer parfois à sortir seules, contre 10 % des hommes.
+
+  Une précision : l'enquête demande si cela « arrive ». Elle ne dit pas que ces personnes ne sortent jamais seules.
+sources:
+  - titre: Insécurité, victimation
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8612552
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Un sentiment d'insécurité qui continue de progresser, non sans raison, observe le SSMSI
+    editeur: Banque des territoires
+    url: https://www.banquedesterritoires.fr/un-sentiment-dinsecurite-qui-continue-de-progresser-non-sans-raison-observe-le-ssmsi
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

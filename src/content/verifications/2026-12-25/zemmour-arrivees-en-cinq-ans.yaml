@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-02
+  ou: Message sur Telegram
+sujet: Arrivées d'étrangers en cinq ans
+citation: 2 millions de personnes, autant qu'Emmanuel Macron en a laissé entrer en 5 ans
+pageCitation: https://t.me/s/EricZemmourOfficiel/8174
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: L'Insee compte environ 2,15 millions d'entrées de 2020 à 2024. Mais ce total inclut des Français qui reviennent et ne retire pas les départs. En ne comptant que les premiers titres de séjour, on arrive à 1,78 million de 2021 à 2025, ou 1,65 million sans les Britanniques.
+resume: L'ordre de grandeur est proche. L'État a donné 1,78 million de premiers titres de séjour de 2021 à 2025. L'Insee compte 1,56 million d'entrées d'immigrés de 2020 à 2024, et 2,15 millions avec les personnes nées françaises ou en France.
+chiffres:
+  - valeur: 1,78 million
+    libelle: de premiers titres de séjour de 2021 à 2025, notre calcul (ministère de l'Intérieur)
+  - valeur: 1,56 million
+    libelle: d'entrées d'immigrés de 2020 à 2024, notre calcul (Insee)
+  - valeur: 2,15 millions
+    libelle: d'entrées au total de 2020 à 2024, personnes nées françaises ou en France comprises, notre calcul (Insee)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 2 décembre 2026. Il ne dit pas quelles années ni quelles personnes il compte. Nous avons donc regardé deux mesures.
+
+  Le ministère de l'Intérieur compte les premiers titres de séjour donnés aux étrangers venus de pays hors de l'Union européenne. Le total est de 1,78 million de 2021 à 2025, selon notre calcul. L'année 2021 comprend environ 100 000 titres donnés à des Britanniques à cause du Brexit : beaucoup vivaient déjà en France. Un titre peut aussi être donné à une personne arrivée plus tôt.
+
+  L'Insee compte les entrées d'immigrés, Européens compris. Le total est d'environ 1,56 million de 2020 à 2024, selon notre calcul. En ajoutant les entrées de personnes nées françaises ou nées en France, on arrive à 2,15 millions. L'année 2020 est marquée par la crise sanitaire. Aucun de ces totaux ne retire les départs. Ils ne comptent pas non plus toutes les personnes en situation irrégulière.
+sources:
+  - titre: Les étrangers en France 2025, rapport au Parlement
+    editeur: Ministère de l'Intérieur
+    url: https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Flux migratoires, Insee Première n° 2107
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8998082
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

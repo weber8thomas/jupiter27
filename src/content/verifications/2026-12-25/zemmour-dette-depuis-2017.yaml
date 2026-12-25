@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-19
+  ou: Message sur Telegram
+sujet: Dette publique depuis 2017
+citation: "Au début du mandat d'Emmanuel Macron, la dette de la France était de 2 281 milliards d'euros. L'Insee vient de publier le chiffre de fin septembre : 3 631 milliards, soit 119,6 % de notre richesse nationale."
+pageCitation: https://t.me/s/EricZemmourOfficiel/8259
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: La dette atteignait 2 281 milliards d'euros fin juin 2017 selon les données révisées d'Eurostat. L'Insee l'estime à 3 631 milliards fin septembre 2026, soit 119,6 % du PIB.
+resume: Les chiffres sont exacts, selon l'Insee. La dette publique était de 2 281 milliards d'euros mi-2017. Elle est de 3 631 milliards fin septembre 2026, soit 119,6 % du PIB.
+chiffres:
+  - valeur: 3 631 milliards
+    libelle: d'euros de dette publique fin septembre 2026 (Insee, cité par Public Sénat)
+  - valeur: 2 281 milliards
+    libelle: d'euros de dette publique fin juin 2017 (Insee)
+  - valeur: 119,6 %
+    libelle: du PIB fin septembre 2026, contre 101,2 % fin juin 2017 (Insee)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 19 décembre 2026. Il compare la dette publique à deux dates, en milliards d'euros.
+
+  Dans la série de l'Insee, la dette publique était de 2 281,3 milliards d'euros à la fin du deuxième trimestre 2017. Emmanuel Macron est devenu président en mai 2017. La dette représentait alors 101,2 % du PIB, c'est-à-dire de la richesse produite en un an.
+
+  Fin septembre 2026, elle atteint 3 631,2 milliards, soit 119,6 % du PIB. La hausse est donc d'environ 1 350 milliards d'euros, selon notre calcul. Ces montants ne tiennent pas compte de la hausse des prix. Le chiffre de 2017 a été révisé depuis : la première publication donnait 2 231,7 milliards.
+sources:
+  - titre: À la fin du deuxième trimestre 2026, le ratio de dette publique s'établit à 119,0 % du PIB
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9053525
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La dette publique de la France explose à 119,6 % du PIB au troisième trimestre
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/la-dette-publique-de-la-france-explose-a-1196-du-pib-au-troisieme-trimestre
+    type: presse
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+  - titre: À la fin du deuxième trimestre 2017, la dette publique s'établit à 99,2 % du PIB
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/3129002
+    type: primaire
+    publieLe: 2017-09-29
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-valeurs-actuelles-lisnard
+sujet: Attente pour une place en IME
+citation: L’État ignore lui-même le nombre exact d’enfants sans solution, mais l’Igas [Inspection générale des affaires sociales, NDLR] confirme que plusieurs dizaines de milliers d’entre eux patientent pour intégrer l’une des 75 700 places existantes. Et le délai moyen d’attente atteint vingt et un mois.
+pageCitation: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le rapport de l'Igas compte 75 700 places en 2022 et juge « plus vraisemblable » que plusieurs dizaines de milliers d'enfants attendent. C'est une estimation, faute de listes fiables. Les 21 mois d'attente sont une moyenne sur un échantillon d'établissements, avec des écarts d'un mois à cinq ans.
+resume: Les chiffres viennent bien d'un rapport de l'Igas. Faute de données fiables, l'Igas présente les « dizaines de milliers » d'enfants en attente comme l'hypothèse la plus vraisemblable. Les 21 mois sont une moyenne tirée d'une enquête.
+chiffres:
+  - valeur: 75 700
+    libelle: places en institut médico-éducatif en 2022 (Igas)
+  - valeur: 21 mois
+    libelle: d'attente en moyenne dans les établissements qui ont répondu à l'enquête de l'Igas
+  - valeur: 60 enfants
+    libelle: en attente par établissement en moyenne, selon la même enquête
+explication: |-
+  Les instituts médico-éducatifs (IME) accueillent des enfants handicapés. L'Inspection générale des affaires sociales (Igas) leur a consacré un rapport en 2025. Elle compte 75 700 places en 2022.
+
+  L'Igas écrit que les données manquent pour estimer avec fiabilité le nombre d'enfants en attente. Selon elle, ils seraient au moins plusieurs milliers, et « plus vraisemblablement plusieurs dizaines de milliers ». Le ministère de l'Éducation nationale avançait 11 000 enfants en 2022.
+
+  Le délai moyen de 21 mois vient de l'enquête menée par l'Igas auprès des établissements. Il varie d'un mois à cinq ans.
+sources:
+  - titre: Les instituts médico-éducatifs au défi de la transformation de l'offre
+    editeur: Igas
+    url: https://www.vie-publique.fr/files/rapport/pdf/302173.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Synthèse du rapport Igas sur les IME
+    editeur: Fédération hospitalière de France
+    url: https://www.fhf.fr/sites/default/files/2026-03/Synth%C3%A8seFHF-RapportIGAS-IME_f%C3%A9v2026.pdf
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+prononce:
+  le: 2026-11-16
+  ou: Tribune dans Le Figaro
+sujet: Montant de la dépense publique en 2025
+citation: La dépense publique a dépassé 1 700 milliards d’euros en 2025, dont environ 950 milliards pour la santé et la protection sociale. Les retraites mobilisent à elles seules plus de 420 milliards par an.
+pageCitation: https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: L'Insee compte 1 714 milliards d'euros de dépense publique en 2025, et le Conseil d'orientation des retraites 422 milliards pour les retraites. Santé et protection sociale atteignent 983 milliards en 2025, un peu plus que les 950 cités, proches du niveau de 2024 (954). Le détail de 2025 est paru après la tribune.
+resume: "Le total et les retraites sont exacts : 1 714 milliards d'euros de dépense publique et 422 milliards pour les retraites en 2025. Pour la santé et la protection sociale, l'Insee compte 983 milliards, un peu plus que les 950 cités."
+chiffres:
+  - valeur: 1 714 milliards
+    libelle: d'euros de dépense publique en 2025 (Insee)
+  - valeur: 983 milliards
+    libelle: d'euros pour la protection sociale et la santé en 2025 (notre calcul, données Insee)
+  - valeur: 422 milliards
+    libelle: d'euros de dépenses de retraite en 2025 (COR)
+explication: |-
+  L'Insee compte 1 714,1 milliards d'euros de dépenses publiques en 2025, soit 41,4 milliards de plus qu'en 2024.
+
+  La protection sociale représente 715 milliards d'euros et la santé 268 milliards. La somme est de 983 milliards. Le chiffre de 950 milliards est donc un peu trop bas. Mais l'Insee a publié ce détail le 2 décembre 2026, après la tribune.
+
+  Les dépenses de retraite atteignent 422 milliards d'euros en 2025, selon le Conseil d'orientation des retraites (COR). Elles font partie de la protection sociale : il ne faut pas les ajouter aux 983 milliards.
+sources:
+  - titre: Le compte des administrations publiques en 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8956575
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Les dépenses publiques par fonction en 2025, Insee Première n° 2140
+    editeur: Insee
+    url: https://insee.fr/fr/statistiques/9164148
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Synthèse du rapport annuel de juin 2026
+    editeur: COR
+    url: https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-01
+  ou: Message sur Telegram
+sujet: Sondage Ifop sur l'immigration
+citation: 79 % des Français veulent que l'État maîtrise l'immigration, 61 % la fin du droit du sol, 67 % l'expulsion de tous les clandestins, 71 % pour ne plus renouveler le titre de séjour d'un étranger qui menace l'ordre public (Ifop).
+pageCitation: https://t.me/s/EricZemmourOfficiel/8167
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Les quatre chiffres figurent dans un sondage Ifop de septembre 2026 auprès de 3 002 personnes. Il a été commandé par l'Observatoire de l'immigration et de la démographie. La question à 61 % portait aussi sur la fin de la nationalité par mariage.
+resume: Les quatre chiffres sont exacts. Ils viennent de l'Ifop, dans un sondage de septembre 2026. Les questions étaient plus précises. Celle à 79 % portait sur une révision de la Constitution.
+chiffres:
+  - valeur: 79 %
+    libelle: pour réviser la Constitution afin que l'État contrôle les entrées légales (Ifop)
+  - valeur: 71 %
+    libelle: pour ne plus renouveler le titre des étrangers menaçant l'ordre public (Ifop)
+  - valeur: 67 %
+    libelle: pour l'expulsion systématique des étrangers en situation irrégulière (Ifop)
+  - valeur: 61 %
+    libelle: pour supprimer le droit du sol et l'acquisition de la nationalité par le mariage (Ifop)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 1er décembre 2026. Il cite un sondage de l'Ifop.
+
+  L'institut a interrogé 3 002 adultes en ligne, du 15 au 20 septembre 2026. Les quatre chiffres cités sont exacts. Les personnes opposées sont 24 % pour l'expulsion systématique et 26 % pour la fin du droit du sol.
+
+  Les questions étaient plus précises que la phrase. Les 79 % portent sur une révision de la Constitution pour contrôler les entrées légales. Les 61 % portent à la fois sur la fin du droit du sol et sur la fin de la nationalité par le mariage. Le sondage a été commandé par l'Observatoire de l'immigration et de la démographie, une association.
+sources:
+  - titre: Le regard des Français sur les lois encadrant l'immigration
+    editeur: Ifop
+    url: https://www.ifopgroup.com/article/le-regard-des-francais-sur-les-lois-encadrant-limmigration/
+    type: primaire
+    publieLe: 2026-11-26
+    consulteLe: 2026-12-25
+  - titre: De l'asile à la nationalité, les 140 propositions de l'Observatoire de l'immigration pour 2027
+    editeur: Fdesouche
+    url: https://www.fdesouche.com/2026/11/27/immigration-140-propositions-oid-livre-blanc-presidentielle-2027/
+    type: presse
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

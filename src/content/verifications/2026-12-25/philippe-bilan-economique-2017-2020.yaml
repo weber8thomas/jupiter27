@@ -1,0 +1,68 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+prononce:
+  le: 2026-07-05
+  ou: meeting à l'Adidas Arena, à Paris
+sujet: Bilan économique de 2017 à 2020
+citation: à l'issue de ces trois ans, je crois que j'ai fait en sorte que l'Etat soit conduit à bon port. Avec un déficit en baisse et nettement en baisse, une dette stabilisée et légèrement en baisse, un chômage en baisse, un nombre d'apprentis en hausse et nettement en hausse. Avec des créations d'entreprises en hausse.
+pageCitation: https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: De 2017 à 2019, le déficit passe de 3,4 à 2,4 % du PIB et la dette de 98,8 à 98,2 %. Le chômage baisse, l'apprentissage et les créations d'entreprises montent. Mais à son départ, en juillet 2020, le Covid avait porté la dette à 113 % du PIB, et le déficit de 2020 a atteint 8,9 %.
+resume: "C'est juste de 2017 à fin 2019 : déficit, dette et chômage baissent, apprentis et créations d'entreprises augmentent. En 2020, année du Covid et de son départ, le déficit monte à 8,9 % du PIB et la dette à 114,9 %."
+chiffres:
+  - valeur: 3,4 % puis 2,4 %
+    libelle: "du PIB : déficit public en 2017, puis en 2019. Il atteint 8,9 % en 2020 (Insee)"
+  - valeur: 98,8 % puis 98,2 %
+    libelle: "du PIB : dette publique fin 2017, puis fin 2019. Elle atteint 114,9 % fin 2020 (Insee)"
+  - valeur: 9,4 % puis 8,5 %
+    libelle: taux de chômage moyen en 2017, puis en 2019 (Insee)
+  - valeur: 429 900 puis 478 800
+    libelle: apprentis fin 2017, puis fin 2019 (notre calcul, données Insee)
+explication: |-
+  Édouard Philippe a été Premier ministre de mai 2017 à juillet 2020. Entre 2017 et 2019, toutes les évolutions qu'il cite vont dans le sens qu'il indique. Le déficit passe de 3,4 % à 2,4 % du PIB. Il avait même un peu remonté entre 2018 et 2019. La dette recule de 98,8 % à 98,2 % du PIB.
+
+  Le chômage passe de 9,4 % en 2017 à 8,5 % en 2019, puis 8,1 % en 2020. Les créations d'entreprises passent d'environ 591 000 en 2017 à 815 300 en 2019. Le nombre d'apprentis augmente surtout en 2019, puis davantage en 2020 avec de nouvelles aides.
+
+  L'année 2020 change le résultat pour les comptes publics. Avec le Covid, le déficit atteint 8,9 % du PIB et la dette 114,9 %. Ces chiffres portent sur l'année entière, alors qu'il a quitté son poste en juillet.
+sources:
+  - titre: Dette et déficit publics au sens de Maastricht en 2025, tableaux 3.101 et 3.106
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8988843
+    type: primaire
+    publieLe: 2026-08-28
+    consulteLe: 2026-12-25
+  - titre: Évolution du chômage
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8733053
+    type: primaire
+    publieLe: 2026-07-02
+    consulteLe: 2026-12-25
+  - titre: Apprentis en formation
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8305506
+    type: primaire
+    publieLe: 2025-02-12
+    consulteLe: 2026-12-25
+  - titre: Les créations d'entreprises en 2018, Insee Première n° 1734
+    editeur: Insee
+    url: https://insee.fr/fr/statistiques/fichier/version-html/3703745/ip1734.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Un nouveau record de créations d'entreprises en 2020 malgré la crise sanitaire, Insee Première n° 1837
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/5016913
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Les chiffres de l'apprentissage en 2020
+    editeur: Ministère du Travail
+    url: https://www.info.gouv.fr/upload/media/default/0001/01/2021_02_chiffres-apprentissage-2020.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

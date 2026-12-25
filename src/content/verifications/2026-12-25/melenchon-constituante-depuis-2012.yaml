@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+interview: 2026-12-21-le-grand-continent-melenchon
+sujet: Constituante dans ses programmes
+citation: Car les gens savent que nous voulons convoquer une Constituante. C'est dans notre programme depuis la présidentielle de 2012 !
+pageCitation: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Son programme de 2012, avec le Front de gauche, demandait déjà l'élection d'une assemblée constituante pour créer une VIe République. La proposition figure aussi dans son programme de 2017.
+resume: C'est exact. Son document de campagne de 2012 proposait déjà d'élire une Assemblée constituante. La proposition a été reprise en 2017, puis dans un texte déposé par ses députés en 2021.
+chiffres:
+  - valeur: "2012"
+    libelle: première présidentielle où il propose l'élection d'une Assemblée constituante
+explication: |-
+  Le document de campagne de Jean-Luc Mélenchon pour la présidentielle de 2012 demande d'élire une « assemblée constituante pour faire naître la 6e République ». Une Assemblée constituante est une assemblée chargée d'écrire une nouvelle Constitution.
+
+  Le projet revient en 2017. Politis écrit alors qu'il le portait dès 2012 dans son programme « L'humain d'abord ». En décembre 2021, des députés insoumis, dont Jean-Luc Mélenchon, déposent une proposition de loi. Elle rappelle que leur mouvement propose cette Constituante depuis 2017.
+sources:
+  - titre: Proposition de loi constitutionnelle n° 4751
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/15/textes/l15b4751_proposition-loi.pdf
+    type: primaire
+    publieLe: 2021-12-01
+    consulteLe: 2026-12-25
+  - titre: Document de campagne de Jean-Luc Mélenchon, présidentielle de 2012
+    editeur: France Politique
+    url: https://www.france-politique.fr/doc/PR-2012/2012-Melenchon.pdf
+    type: candidat
+    consulteLe: 2026-12-25
+  - titre: Pas si facile de passer en 6e
+    editeur: Politis
+    url: https://www.politis.fr/articles/2017/04/pas-si-facile-de-passer-en-6e-36718/
+    type: presse
+    publieLe: 2017-04-19
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

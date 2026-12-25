@@ -1,0 +1,37 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-12-11-le-grand-continent-philippe
+sujet: Ordonnances par référendum en 1962
+citation: la loi d'habilitation référendaire, qui permettrait au gouvernement de légiférer par ordonnances sur habilitation directe du peuple. Le Général l'a fait en 1962 sur le fondement de l'article 11, mais dans le cadre particulier de la décolonisation.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: La loi adoptée par référendum le 8 avril 1962 autorisait des ordonnances pour appliquer les accords d'Évian sur l'Algérie. Ce pouvoir était confié au président de la République. Le Conseil d'État a annulé l'une de ces ordonnances en octobre 1962, car elle dépassait l'habilitation.
+resume: C'est exact. Le référendum du 8 avril 1962 a autorisé le général de Gaulle à prendre des ordonnances pour appliquer les accords d'Évian, qui mettaient fin à la guerre d'Algérie.
+chiffres:
+  - valeur: 8 avril 1962
+    libelle: date du référendum qui a autorisé le Président à prendre des ordonnances (Conseil d'État)
+explication: |-
+  Le 8 avril 1962, les Français ont approuvé par référendum les accords d'Évian. La loi votée ce jour-là autorisait aussi le président de la République à prendre des ordonnances pour appliquer ces accords.
+
+  L'autorisation était donnée au Président, et non au gouvernement. Elle ne valait que pour l'application de ces accords. Édouard Philippe précise lui-même que le cadre était particulier.
+
+  Le Conseil d'État a annulé l'une de ces ordonnances le 19 octobre 1962. Elle créait une Cour militaire de justice. Selon le Conseil d'État, elle portait une atteinte trop grave aux principes du droit pénal.
+sources:
+  - titre: Conseil d'État, 19 octobre 1962, Canal, Robin et Godot
+    editeur: Conseil d'État
+    url: https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-19-octobre-1962-canal-robin-et-godot
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Loi n° 62-421 du 13 avril 1962, texte
+    editeur: Digithèque MJP, université de Perpignan
+    url: https://mjp.univ-perp.fr/france/loi62-421.htm
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

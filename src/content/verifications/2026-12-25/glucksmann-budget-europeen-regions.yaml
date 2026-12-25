@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-sauvons-l-europe-glucksmann
+sujet: Les régions dans le budget européen 2028-2034
+citation: la proposition de la Commission pour 2028-2034, qui fondrait la cohésion et la PAC dans vingt-sept plans nationaux, sans enveloppe garantie pour chaque région
+pageCitation: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+verdict: plutot_vrai
+secondAvis:
+  verdict: vrai
+  remarque: La Commission propose bien 27 plans nationaux et régionaux réunissant notamment cohésion et PAC. Un minimum de 218 milliards d'euros est prévu pour l'ensemble des régions les moins développées, mais pas une enveloppe pour chaque région.
+resume: C'est bien le contenu de la proposition de juillet 2025. Elle prévoit quand même un montant minimal pour les régions les moins développées. Depuis novembre 2025, la Commission propose aussi de limiter les baisses pour les autres régions.
+chiffres:
+  - valeur: "27"
+    libelle: plans nationaux, à la place d'environ 540 programmes (Sénat)
+  - valeur: 194,7 milliards d'euros
+    libelle: minimum prévu pour l'ensemble des régions les moins développées (Sénat, euros constants)
+  - valeur: 25 %
+    libelle: baisse maximale proposée pour les autres régions en novembre 2025, avec des exceptions (Sénat)
+explication: |-
+  La politique de cohésion aide les régions, et la PAC aide les agriculteurs. La Commission européenne propose de les réunir dans un plan par pays, soit 27 plans. Un rapport du Sénat d'avril 2026 le confirme.
+
+  Ce rapport précise que la proposition de départ garantit un montant minimal pour les régions les moins développées, prises ensemble. Il n'y a pas de garantie pour les autres régions. Les aides au revenu des agriculteurs ont, elles, un montant protégé.
+
+  En novembre 2025, la Commission a proposé un ajustement. Un pays ne pourrait pas baisser de plus de 25 % les fonds de ses autres régions, sauf s'il le justifie. Le Sénat juge que ces changements ne lèvent pas le flou sur le rôle des régions.
+sources:
+  - titre: Rapport d'information n° 532 (2025-2026) sur le budget européen 2028-2034
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r25-532/r25-5321.pdf
+    type: primaire
+    publieLe: 2026-04-09
+    consulteLe: 2026-12-25
+  - titre: "CFP 2028-2034 : Ursula von der Leyen renverse la table"
+    editeur: Banque des Territoires
+    url: https://banquedesterritoires.fr/cfp-2028-2034-ursula-von-der-leyen-renverse-la-table
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

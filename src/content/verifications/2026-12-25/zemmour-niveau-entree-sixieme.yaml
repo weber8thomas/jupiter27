@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+prononce:
+  le: 2026-12-03
+  ou: Message sur Telegram
+sujet: Niveau en français à l'entrée en sixième
+citation: La moitié des enfants qui entrent en sixième ne savent pas lire et écrire correctement.
+pageCitation: https://t.me/s/EricZemmourOfficiel/8187
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: À l'entrée en sixième en 2026, 42,1 % des élèves ont un niveau satisfaisant en compréhension de l'écrit, et autant en orthographe, selon le ministère. Les autres sont jugés fragiles ou en besoin, ce qui ne veut pas dire qu'ils ne savent pas lire.
+resume: Plus de la moitié des élèves n'atteignent pas le niveau jugé satisfaisant en lecture et en orthographe. Mais la plupart sont classés « fragiles ». Les plus en difficulté sont 14 % en lecture et 19 % en orthographe.
+chiffres:
+  - valeur: 57,9 %
+    libelle: sous le niveau satisfaisant en compréhension de l'écrit, notre calcul (ministère de l'Éducation nationale)
+  - valeur: 57,9 %
+    libelle: sous le niveau satisfaisant en orthographe, notre calcul (ministère de l'Éducation nationale)
+  - valeur: 13,7 %
+    libelle: dans le groupe le plus en difficulté en compréhension de l'écrit (même source)
+  - valeur: 18,9 %
+    libelle: dans le groupe le plus en difficulté en orthographe (même source)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 3 décembre 2026. Le ministère évalue tous les élèves à la rentrée de sixième.
+
+  En septembre 2026, 42,1 % des élèves ont un niveau satisfaisant en compréhension de l'écrit. La part est la même en orthographe. Les autres, soit 57,9 %, sont en dessous. C'est un peu plus que la moitié.
+
+  Le ministère sépare ces élèves en deux groupes. En compréhension de l'écrit, 44,1 % sont « fragiles » et 13,7 % sont « à besoins », le groupe le plus en difficulté. En orthographe, c'est 39,0 % et 18,9 %. Pour le ministère, les acquis des élèves « fragiles » « doivent être renforcés ». Sur l'ensemble du français, 28,7 % des élèves sont dans les groupes les plus faibles, contre 31,7 % en 2017.
+sources:
+  - titre: Évaluations de début de sixième 2026, document de travail n° 2026-E24
+    editeur: Ministère de l'Éducation nationale
+    url: https://www.education.gouv.fr/sites/default/files/document/-valuations-nationales-de-d-but-de-sixi-me-523281.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Évaluations nationales 2026 : des résultats stables en 6e, mais des difficultés qui s'accentuent au collège et au lycée"
+    editeur: L'Étudiant
+    url: https://www.letudiant.fr/college/evaluations-nationales-2026-des-resultats-stables-en-6e-mais-des-difficultes-qui-s-accentuent-au-college.html
+    type: presse
+    publieLe: 2026-11-18
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

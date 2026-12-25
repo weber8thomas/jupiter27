@@ -1,0 +1,57 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+prononce:
+  le: 2026-12-04
+  ou: Débat sur BFMTV
+sujet: Récession et dette de la France
+citation: aujourd'hui on est en récession, on a 3 600 milliards de dettes
+pageCitation: https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "La dette publique atteint 3 631 milliards d'euros fin septembre 2026. Le PIB a reculé de 0,2 % au troisième trimestre, après un très léger recul au deuxième, arrondi à 0,0 % par l'Insee : c'est une récession dite technique, de faible ampleur."
+resume: C'est exact. Le PIB a reculé de 0,2 % au troisième trimestre 2026, après une très légère baisse au deuxième. L'Insee parle de récession « technique ». La dette publique était de 3 596 milliards d'euros fin juin.
+chiffres:
+  - valeur: 3 596 milliards d'euros
+    libelle: de dette publique fin juin 2026, dernier chiffre connu le jour du débat (Insee)
+  - valeur: "- 0,2 %"
+    libelle: évolution du PIB au troisième trimestre 2026 (Insee)
+  - valeur: 3 631 milliards d'euros
+    libelle: de dette publique fin septembre 2026, chiffre publié après le débat (Insee)
+explication: |-
+  On parle de récession quand le produit intérieur brut (PIB) baisse deux trimestres de suite. Le PIB est la richesse produite dans le pays. Il est passé de 664,4 à 664,2 milliards d'euros au deuxième trimestre 2026, puis à 662,6 milliards au troisième. Une responsable de l'Insee a dit fin novembre que, « techniquement », la France est en récession.
+
+  La baisse du deuxième trimestre est si faible qu'elle s'affiche à 0,0 % une fois arrondie.
+
+  La dette publique était de 3 596 milliards d'euros fin juin. Elle est passée à 3 631 milliards fin septembre. Cette vérification porte sur ces deux chiffres. Elle ne porte pas sur l'effet de la baisse de l'impôt sur les sociétés, qui était le sujet de l'échange.
+sources:
+  - titre: Au troisième trimestre 2026, le PIB recule, Informations rapides n° 292
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9165918
+    type: primaire
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+  - titre: Dette trimestrielle de Maastricht des administrations publiques
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2830301
+    type: primaire
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+  - titre: Dette trimestrielle des administrations publiques, deuxième trimestre 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9053525
+    type: primaire
+    publieLe: 2026-09-29
+    consulteLe: 2026-12-25
+  - titre: La France est entrée en récession
+    editeur: La Libre
+    url: https://www.lalibre.be/dernieres-depeches/2026/11/27/la-france-est-entree-en-recession-VPIGBUNOZBDZZP72UO2NEJCTZQ/
+    type: presse
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+interview: 2026-11-12-franceinfo-attal
+sujet: Salaire des enseignants par rapport au smic
+citation: Je crois qu'il y a une trentaine d'années, un enseignant gagnait l'équivalent de 2,6 fois le smic. Aujourd'hui, il gagne l'équivalent de 1,9 fois le smic.
+pageCitation: https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-nos-services-publics-nous-avons-verifie-des-declarations-des-huit-candidats-a-la-presidentielle_8259722.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Un rapport du Sénat donne ces chiffres pour un professeur certifié après 15 ans de carrière : 2,6 fois le smic en 1990, 1,9 fois en 2020. Le niveau varie selon le métier et l'ancienneté : un professeur des écoles débutant était à 1,5 fois le smic en 2020. La baisse touche tous les profils."
+resume: "Ces chiffres existent. Ils valent pour un professeur certifié avec 15 ans de carrière : 2,6 smic en 1990 et 1,9 smic en 2020. Le niveau change selon le métier et l'ancienneté, mais la baisse est générale."
+chiffres:
+  - valeur: 2,6 smic
+    libelle: salaire brut d'un professeur certifié avec 15 ans de carrière en 1990 (Sénat)
+  - valeur: 1,9 smic
+    libelle: pour le même professeur en 2020 (Sénat)
+  - valeur: 1,9 puis 1,6 smic
+    libelle: pour un professeur certifié débutant, en 1990 puis en 2020 (Sénat)
+explication: |-
+  Les deux chiffres viennent d'un tableau du Sénat, établi avec les données du ministère de l'Éducation nationale. Il compare le salaire brut des enseignants au smic brut. Pour un professeur certifié de collège ou de lycée avec 15 ans de carrière, le rapport passe de 2,6 en 1990 à 1,9 en 2020.
+
+  La phrase parle d'« un enseignant » en général. Or le niveau varie. Un professeur des écoles avec 15 ans de carrière est passé de 2,5 à 1,8 smic. Un professeur certifié débutant est passé de 1,9 à 1,6 smic. La baisse se retrouve à chaque étape de la carrière.
+
+  « Aujourd'hui » correspond ici à 2020. Le tableau ne tient pas compte des hausses de salaire et de smic décidées depuis. Il ne compte pas non plus les primes.
+sources:
+  - titre: "Projet de loi de finances pour 2023, enseignement scolaire : les rémunérations des enseignants"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l22-115-314/l22-115-3143.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Vrai ou faux. Nos services publics : nous avons vérifié des déclarations des huit candidats"
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-nos-services-publics-nous-avons-verifie-des-declarations-des-huit-candidats-a-la-presidentielle_8259722.html
+    type: verification
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

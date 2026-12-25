@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Température de l'année 2026
+citation: On a vécu l'année 2026 qui est en train de s'achever la plus chaude de tous les temps
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: plutot_vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Pour la France, Météo-France classe 2026 année la plus chaude depuis le début des mesures en 1900, avec 15,0 °C de moyenne estimée. Pour le monde, le classement n'est pas encore arrêté : Copernicus donne environ 75 % de chances que 2026 égale ou dépasse 2024."
+resume: C'est juste pour la France, depuis le début des mesures en 1900. Météo-France estime la température moyenne de 2026 à 15,0 °C, un record. « De tous les temps » va plus loin que ces mesures. Pour le monde, le classement de 2026 n'est pas encore connu.
+chiffres:
+  - valeur: 15,0 °C
+    libelle: de température moyenne en France en 2026, estimation provisoire (Météo-France)
+  - valeur: + 2,0 °C
+    libelle: par rapport à la normale 1991-2020 (Météo-France)
+  - valeur: "1900"
+    libelle: début des mesures utilisées pour ce classement (Météo-France)
+explication: |-
+  Météo-France a publié son bilan avant la fin de l'année. La température moyenne de 2026 est estimée à 15,0 °C, soit 2 °C de plus que la normale. C'est la valeur la plus haute depuis le début des mesures, en 1900. L'ancien record datait de 2022.
+
+  Ce classement porte sur la France et remonte à 1900. Il ne dit rien des siècles d'avant. Le chiffre reste une estimation tant que l'année n'est pas finie.
+
+  Pour le monde entier, le record date de 2024. Dans son bulletin sur novembre 2026, le service européen Copernicus estime à environ 75 % la probabilité que 2026 l'égale ou le dépasse.
+sources:
+  - titre: 2026, année la plus chaude jamais enregistrée en France
+    editeur: Météo-France
+    url: https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Température inédite, sécheresse extrême, incendies généralisés : Météo-France dresse le bilan climatique de l'année 2026"
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/environnement/crise-climatique/temperature-inedite-secheresse-extreme-incendies-generalises-meteo-france-dresse-le-bilan-climatique-de-l-annee-2026_8312478.html
+    type: presse
+    publieLe: 2026-12-03
+    consulteLe: 2026-12-25
+  - titre: Surface air temperature for November 2026
+    editeur: Copernicus
+    url: https://climate.copernicus.eu/surface-air-temperature-november-2026
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

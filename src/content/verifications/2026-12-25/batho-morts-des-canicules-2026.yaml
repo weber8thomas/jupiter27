@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Nombre de morts liées aux canicules de 2026
+citation: nous avons vécu au cours de l'année 2026 des événements climatiques extrêmes qui ont fait plus de 8 000 morts dans notre pays
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Santé publique France compte au moins 5 764, 1 243 et 817 décès en excès pendant les trois canicules de l'été. Avec 95 en mai, le total est d'environ 7 900. Ce bilan est provisoire et couvre toutes les causes : le lien avec la chaleur n'est pas encore établi pour chaque décès."
+resume: L'ordre de grandeur est juste. Les estimations publiées donnent 7 919 morts de plus que la normale pendant les canicules de 2026. C'est un peu moins de 8 000. Ce bilan est provisoire et compte les décès de toutes causes.
+chiffres:
+  - valeur: 7 919
+    libelle: décès en excès pendant les quatre épisodes de chaleur de 2026 (Le Quotidien du Médecin)
+  - valeur: 5 764
+    libelle: décès en excès du 17 juin au 2 juillet, l'épisode le plus meurtrier (Santé publique France)
+  - valeur: "817"
+    libelle: décès en excès du 27 juillet au 20 août (Santé publique France)
+explication: |-
+  Santé publique France compare le nombre de décès pendant les canicules au nombre attendu sans canicule. L'agence compte au moins 5 764 décès en excès du 17 juin au 2 juillet, 1 243 en juillet et 817 du 27 juillet au 20 août. Le Quotidien du Médecin y ajoute 95 décès lors d'un épisode en mai. Le total est de 7 919.
+
+  Ces chiffres comptent tous les décès au-dessus de la normale, quelle que soit la cause. Ce ne sont pas des décès attribués un par un à la chaleur. L'agence précise que ces estimations ne sont pas définitives. Nous n'avons pas trouvé de total plus récent.
+sources:
+  - titre: Canicule et santé. Point mortalité, période du 3 au 22 juillet 2026
+    editeur: Santé publique France
+    url: https://invs.santepubliquefrance.fr/sites/default/files/2026-08/bullnat_canicule_mortalite_20260819.pdf
+    type: primaire
+    publieLe: 2026-08-19
+    consulteLe: 2026-12-25
+  - titre: "Canicule : près de 8 000 décès en excès entre le 17 juin et le 20 août"
+    editeur: Le Quotidien du Médecin
+    url: https://www.lequotidiendumedecin.fr/actu-medicale/sante-publique/canicule-pres-de-8000-deces-en-exces-entre-le-17-juin-et-le-20-aout
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Canicule et santé. Point mortalité, période du 27 juillet au 20 août 2026
+    editeur: Santé publique France
+    url: https://www.santepubliquefrance.fr/sites/default/files/2026-09/bullnat_canicule_mortalite_20260916.pdf
+    type: primaire
+    publieLe: 2026-09-16
+    consulteLe: 2026-12-25
+  - titre: 5 764 décès en excès en France durant la période de canicule du 17 juin au 2 juillet
+    editeur: Santé publique France
+    url: https://www.santepubliquefrance.fr/presse/5-764-deces-en-exces-en-france-durant-la-periode-de-canicule-du-17-juin-au-2-juillet
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

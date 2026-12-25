@@ -1,0 +1,52 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-11-12
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Soutien à un traité sur les armes autonomes
+citation: 130 États sont favorables à un traité.
+pageCitation: https://lafrancehumaniste.fr/articles/conference-de-la-paix.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "La coalition d'associations Stop Killer Robots compte 130 pays favorables à un texte international contraignant, en août 2026. C'est un décompte militant : Human Rights Watch relève que 76 États soutiennent l'ouverture de négociations."
+resume: "C'est le compte de Stop Killer Robots, une coalition d'associations : 130 pays soutiennent un texte international contraignant. Ils sont plus de 70 à se dire prêts à le négocier."
+chiffres:
+  - valeur: "130"
+    libelle: pays favorables à un texte contraignant sur les armes autonomes, en août 2026 (Stop Killer Robots)
+  - valeur: Plus de 70
+    libelle: pays prêts à ouvrir la négociation, selon la même coalition
+explication: |-
+  Les armes autonomes choisissent et attaquent une cible sans nouvelle intervention humaine. Stop Killer Robots, une coalition d'associations qui demande un traité, tient le compte des pays favorables. En août 2026, elle en comptait 130. La presse internationale reprend ce chiffre. Ce n'est pas un décompte officiel de l'ONU.
+
+  Soutenir l'idée d'un traité n'est pas la même chose que vouloir le négocier tout de suite. Un peu plus de 70 pays s'y disaient prêts. À Genève, fin novembre 2026, les pays réunis ont décidé d'« élaborer » un texte dans les deux ans. Le mot « négocier » n'a pas été retenu.
+sources:
+  - titre: Launching negotiations in 2026 for new law on autonomous weapons
+    editeur: Stop Killer Robots
+    url: https://stopkillerrobots.org/wp-content/uploads/2026/08/EN_SKR_LaunchingNegotiations2026_August2026.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: US Will Say ‘No’ To Global Ban on Killer Robots
+    editeur: Newsweek
+    url: https://www.newsweek.com/us-expected-to-block-killer-robot-treaty-talks-12722369
+    type: presse
+    publieLe: 2026-11-16
+    consulteLe: 2026-12-25
+  - titre: Nations agree to ‘elaborate’ on rules for AI-run ‘killer robots’ by 2028
+    editeur: Al Jazeera
+    url: https://aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit
+    type: presse
+    publieLe: 2026-11-21
+    consulteLe: 2026-12-25
+  - titre: UN Talks on Killer Robots End with Calls for Negotiations Growing
+    editeur: Human Rights Watch
+    url: https://www.hrw.org/news/2026/09/07/un-talks-on-killer-robots-end-with-calls-for-negotiations-growing
+    type: presse
+    publieLe: 2026-09-07
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

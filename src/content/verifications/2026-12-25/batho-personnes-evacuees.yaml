@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Personnes évacuées pendant l'été 2026
+citation: des événements climatiques extrêmes […] qui ont conduit à l'évacuation de plus de 200 000 personnes
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le seul incendie parti de Saumos, en Gironde, le 22 juillet 2026 a imposé l'évacuation de plus de 220 000 personnes, selon Météo-France. La presse donne le même ordre de grandeur.
+resume: C'est exact. L'incendie de Gironde, en juillet 2026, a conduit à évacuer plus de 220 000 personnes, selon Météo-France. Le bilan final de la préfecture est proche de 224 000, sur toute la durée du feu.
+chiffres:
+  - valeur: 220 000
+    libelle: personnes évacuées, au moins, pendant l'incendie de Gironde (Météo-France)
+  - valeur: 224 000
+    libelle: personnes environ selon le bilan final de la préfecture, dans 23 communes (Notre-planete.info)
+  - valeur: 42 000 hectares
+    libelle: de végétation brûlés, environ (Météo-France)
+explication: |-
+  Le feu est parti de Saumos, en Gironde, le 22 juillet 2026. Météo-France indique qu'il a imposé l'évacuation de plus de 220 000 personnes. Le bilan de la préfecture, repris par le site Notre-planete.info, est de près de 224 000 personnes dans 23 communes.
+
+  Ce total porte sur toute la durée de l'incendie. Il ne dit pas combien de personnes étaient hors de chez elles au même moment. Il ne compte que la Gironde.
+sources:
+  - titre: 2026, année la plus chaude jamais enregistrée en France
+    editeur: Météo-France
+    url: https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Incendies de juillet 2026 en Gironde : le plus vaste feu de forêt en France depuis 1949"
+    editeur: Notre-planete.info
+    url: https://www.notre-planete.info/actualites/506-feux-foret-incendie-Gironde-juillet-2026
+    type: presse
+    publieLe: 2026-08-01
+    consulteLe: 2026-12-25
+  - titre: "Incendies : près de 220.000 personnes évacuées en Gironde, annonce le ministère de l'Intérieur"
+    editeur: CNews
+    url: https://www.cnews.fr/france/2026-07-26/incendies-pres-de-220000-personnes-evacuees-en-gironde-annonce-le-ministere-de
+    type: presse
+    publieLe: 2026-07-26
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

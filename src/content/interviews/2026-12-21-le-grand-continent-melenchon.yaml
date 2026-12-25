@@ -32,6 +32,23 @@ extraits:
       - mots: jusqu'en 1959, il était interdit de déposer un brevet sur un vaccin
         texte: "C'est exact pour le vaccin lui-même : la loi de 1844 excluait les remèdes des brevets. Un procédé de fabrication pouvait, lui, être breveté."
         verification: 2026-12-25/melenchon-brevets-sur-les-vaccins
+  - sujet: Convoquer une Constituante
+    passage: Car les gens savent que nous voulons convoquer une Constituante. C'est dans notre programme depuis la présidentielle de 2012 ! […] les gens votent majoritairement « non » au traité constitutionnel européen et finalement on le leur impose en 2008 sous un autre nom.
+    page: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: dans notre programme depuis la présidentielle de 2012
+        texte: C'est exact. Son document de campagne de 2012 proposait déjà d'élire une Assemblée constituante pour écrire une nouvelle Constitution.
+        verification: 2026-12-25/melenchon-constituante-depuis-2012
+      - mots: on le leur impose en 2008 sous un autre nom
+        texte: Le « non » a obtenu 54,67 % en 2005. Le Parlement a autorisé en 2008 la ratification du traité de Lisbonne, qui reprend de nombreuses dispositions du texte rejeté sans être identique.
+        verification: 2026-12-25/melenchon-referendum-2005-et-lisbonne
+  - sujet: Changer de Constitution
+    passage: Nous avons changé cinq fois de Constitution. Nous n'avons pas la même tradition que les États-Unis qui ont réformé leur Constitution mais ne l'ont jamais changée.
+    page: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: Nous avons changé cinq fois de Constitution
+        texte: Une quinzaine de Constitutions se sont succédé depuis 1791. Le chiffre de cinq correspond au nombre de Républiques.
+        verification: 2026-12-25/melenchon-nombre-de-constitutions
 statut: relu
 relecture:
   par: agents IA

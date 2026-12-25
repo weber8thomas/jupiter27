@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-10-08-france-2-philippe
+sujet: Titres de séjour avant 2010
+citation: réduire très sensiblement le nombre de titres de séjour délivrés chaque année pour des étrangers qui veulent s'installer en France […] il faut qu'on revienne dans l'épure de ce qui existait avant 2010, c'est-à-dire largement inférieur à 200.000
+pageCitation: https://lcp.fr/actualites/edouard-philippe-veut-diviser-par-deux-l-immigration-legale-et-propose-un-moratoire-sur
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "La France a délivré environ 171 000 premiers titres de séjour en 2007 et 189 000 en 2008, contre 384 000 en 2025. Le total était donc bien sous 200 000, mais pas toujours largement : Eurostat compte environ 200 600 titres en 2009."
+resume: "De 2005 à 2008, la France délivrait moins de 200 000 premiers titres de séjour par an. Mais l'écart est souvent faible : environ 187 000 en 2005, 188 700 en 2008. Eurostat en compte 200 600 en 2009."
+chiffres:
+  - valeur: 171 222
+    libelle: titres délivrés en 2007 aux ressortissants de pays hors Union européenne (ministère de l'Immigration)
+  - valeur: 188 723
+    libelle: premiers titres de séjour en 2008 (Eurostat)
+  - valeur: 200 649
+    libelle: premiers titres de séjour en 2009 (Eurostat)
+  - valeur: 377 462
+    libelle: premiers titres de séjour en 2025 (Eurostat)
+explication: |-
+  Un premier titre de séjour est donné à un étranger qui vient d'un pays hors de l'Union européenne. Les sources officielles comptent environ 187 000 titres en 2005, 171 000 en 2007 et 189 000 en 2008. Ces nombres sont sous 200 000. Le mot « largement » convient surtout à 2007.
+
+  Pour 2009, Eurostat donne 200 649 titres, soit un peu plus de 200 000. Les façons de compter ont changé avec le temps. Les chiffres du ministère et ceux d'Eurostat ne sont donc pas tout à fait comparables.
+
+  En 2025, Eurostat compte 377 462 premiers titres. La moitié de ce nombre fait environ 189 000. C'est proche du niveau de 2008.
+sources:
+  - titre: First permits by reason, length of validity and citizenship (migr_resfirst), France
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_resfirst?format=JSON&lang=en&geo=FR&reason=TOTAL&citizen=TOTAL&duration=TOTAL&unit=PER
+    type: primaire
+    publieLe: 2026-11-23
+    consulteLe: 2026-12-25
+  - titre: Révision de la politique gouvernementale en matière d'immigration, réponse du ministère
+    editeur: Sénat
+    url: https://www.senat.fr/questions/base/2008/qSEQ080203298.html
+    type: primaire
+    publieLe: 2009-04-30
+    consulteLe: 2026-12-25
+  - titre: Projet de loi relatif à la maîtrise de l'immigration, à l'intégration et à l'asile, rapport n° 470
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l06-470/l06-4701.html
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

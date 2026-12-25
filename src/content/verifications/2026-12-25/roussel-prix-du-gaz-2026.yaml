@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+prononce:
+  le: 2026-08-22
+  ou: Discours à l'université d'été du PCF, à Toulouse
+sujet: Prix du gaz à l'été 2026
+citation: c'est une nouvelle hausse du gaz de 5 % en septembre, après une hausse de 7 % en juillet
+pageCitation: https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le prix repère du gaz a augmenté de 7,4 % en juillet 2026, puis de 5,6 % en septembre, selon la Commission de régulation de l’énergie (CRE). Entre les deux, il avait un peu baissé en août. Ce prix sert de référence et ne s’applique pas à tous les contrats.
+resume: Le prix repère du gaz a augmenté de 7,4 % en juillet et de 5,6 % en septembre 2026. Il avait un peu baissé en août, de 0,8 %.
+chiffres:
+  - valeur: +7,4 %
+    libelle: hausse du prix repère du gaz au 1er juillet 2026, taxes comprises (Commission de régulation de l'énergie)
+  - valeur: +5,6 %
+    libelle: hausse du prix repère au 1er septembre 2026, taxes comprises (Hellowatt)
+  - valeur: -0,8 %
+    libelle: baisse du prix repère en août 2026 (Hellowatt)
+explication: |-
+  La Commission de régulation de l'énergie publie chaque mois un prix repère du gaz pour les ménages. Il a augmenté de 7,4 % au 1er juillet 2026, puis de 5,6 % au 1er septembre. Les chiffres cités sont donc un peu plus bas que les vrais.
+
+  Entre les deux, le prix repère avait baissé de 0,8 % en août.
+
+  Ce prix sert de référence. La hausse exacte dépend du contrat et de la consommation de chaque ménage.
+sources:
+  - titre: Le prix repère de vente de gaz augmente de 7,4 % au 1er juillet 2026
+    editeur: Commission de régulation de l'énergie
+    url: https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2026/260610_CP_CRE_PRVG_juillet_2026.pdf
+    type: primaire
+    publieLe: 2026-06-10
+    consulteLe: 2026-12-25
+  - titre: Le prix du gaz augmentera de 5,6 % au 1er septembre 2026
+    editeur: Hellowatt
+    url: https://www.hellowatt.fr/blog/publication-officielle-prix-gaz-septembre-2026/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+prononce:
+  le: 2026-11-22
+  ou: Communiqué sur son site de campagne
+sujet: Contrôle européen des promotions en ligne
+citation: Une étude récente de la Commission européenne a prouvé que la part des promotions bidon était de 30 %.
+pageCitation: https://www.delphinebatho.fr/interdire-le-black-friday-et-ses-arnaques/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le chiffre de 30 % vient bien d'un contrôle publié par la Commission européenne en mars 2026. Mais il compte les commerces, pas les promotions : sur 314 sites contrôlés, 30 % affichaient des remises de manière incorrecte."
+resume: Le chiffre de 30 % est bien celui de la Commission européenne. Mais il compte des vendeurs, pas des promotions. Sur 314 sites de vente contrôlés, 30 % affichaient des réductions de façon incorrecte. La part de fausses promotions n'est pas donnée.
+chiffres:
+  - valeur: 30 %
+    libelle: des sites de vente contrôlés affichaient des réductions de façon incorrecte (Commission européenne)
+  - valeur: "314"
+    libelle: commerçants en ligne contrôlés dans toute l'opération (Commission européenne)
+explication: |-
+  La Commission a publié ces résultats le 26 mars 2026. Des autorités de plusieurs pays, dont la France, ont contrôlé 314 commerçants en ligne pendant le Black Friday et le Cyber Monday. Parmi eux, 30 % affichaient mal leurs réductions.
+
+  La règle européenne est simple : une réduction doit être calculée sur le prix le plus bas des 30 derniers jours. Un vendeur compté dans ces 30 % ne l'a pas respectée. Cela ne veut pas dire que toutes ses promotions étaient fausses.
+
+  Delphine Batho n'est pas la seule à le dire ainsi. En avril 2026, Que Choisir écrivait que la Commission avait « estimé à 30 % la part des promotions bidon ». Le texte de la Commission, lui, compte des commerces.
+
+  Le contrôle porte sur des sites de plusieurs pays d'Europe. Il ne donne pas de chiffre pour la France seule.
+sources:
+  - titre: Une opération de contrôle de l'UE révèle des pratiques commerciales trompeuses en ligne
+    editeur: Commission européenne
+    url: https://commission.europa.eu/news-and-media/news/eu-check-reveals-misleading-sales-practices-online-2026-03-26_fr
+    type: primaire
+    publieLe: 2026-03-26
+    consulteLe: 2026-12-25
+  - titre: "Black Friday : les techniques des commerçants en ligne pour tromper le consommateur"
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/votre-argent/actualites/108122/black-friday-les-techniques-des-commercants-en-ligne-pour-tromper-le-consommateur
+    type: presse
+    publieLe: 2026-03-26
+    consulteLe: 2026-12-25
+  - titre: "Black Friday : une promotion sur trois est fausse"
+    editeur: Que Choisir
+    url: https://www.quechoisir.org/actualite-black-friday-une-promotion-sur-trois-est-fausse-n175366/
+    type: presse
+    publieLe: 2026-04-03
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-09-01
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Part des jeunes qui obtiennent le bac
+citation: la massification de l’enseignement secondaire qui a permis de passer de 5% d’une classe d’âge au bac à 80%
+pageCitation: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'Institut national d'études démographiques situe la part de bacheliers dans une génération autour de 5 % en 1950. L'Insee la mesure à 79 % en 2024.
+resume: C'est exact. En 1951, 5,3 % d'une génération obtenait le bac. En 2025, c'est 80,1 %. Le total d'aujourd'hui comprend les bacs technologiques et professionnels, qui n'existaient pas en 1951.
+chiffres:
+  - valeur: 80,1 %
+    libelle: d'une génération a obtenu le bac en 2025 (ministère de l'Éducation nationale)
+  - valeur: 5,3 %
+    libelle: d'une génération en 1951 (même source)
+  - valeur: 43,3 %
+    libelle: d'une génération a obtenu un bac général en 2025
+explication: |-
+  Le ministère de l'Éducation nationale publie la part de chaque génération qui obtient le bac. Elle était de 5,3 % en 1951, puis de 20,1 % en 1970 et de 29,4 % en 1985. Elle a atteint 80,1 % en 2025.
+
+  Le bac a aussi changé. Le bac technologique est arrivé à la fin des années 1960, le bac professionnel dans les années 1980. En 2025, 43,3 % d'une génération a obtenu un bac général.
+sources:
+  - titre: "Tableaux statistiques : rétrospective du baccalauréat"
+    editeur: Ministère de l'Éducation nationale
+    url: https://www.education.gouv.fr/sites/default/files/document/Tableaux%20statistiques-244614.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Note d’information n° 26.05 : résultats définitifs du baccalauréat 2025"
+    editeur: Ministère de l'Éducation nationale
+    url: https://www.education.gouv.fr/sites/default/files/document/Education%20nationale_DEPP_NI%2026-05-Bac.pdf-479534.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: L'accès au bac stagne, les inégalités entre catégories sociales persistent
+    editeur: Observatoire des inégalités
+    url: https://www.inegalites.fr/acces-bac-inegalites-sociales
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

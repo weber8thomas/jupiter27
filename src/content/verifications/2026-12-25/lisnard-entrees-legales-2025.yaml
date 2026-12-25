@@ -1,0 +1,68 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-11-27-le-figaro-magazine-lisnard
+sujet: Titres de séjour et asile en 2025
+citation: L’année dernière, entre les titres de séjour supplémentaires, 380 000, et les droits d’asile, on a accepté légalement plus de 500 000 personnes en France. Une fois et demie la population de la Corse.
+pageCitation: https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/
+verdict: trompeur
+secondAvis:
+  verdict: faux
+  remarque: Le ministère de l'Intérieur compte 384 230 premiers titres de séjour et 78 782 protections accordées en 2025. Même additionnés, ils donnent environ 463 000, pas plus de 500 000. Et l'addition compte des personnes deux fois, car les réfugiés reçoivent eux aussi un titre de séjour, déjà inclus dans le premier chiffre.
+resume: Les 384 000 premiers titres de séjour sont exacts. Mais ils comprennent déjà les réfugiés. Pour dépasser 500 000, il faut ajouter les demandes d'asile, dont une partie est refusée.
+chiffres:
+  - valeur: 384 230
+    libelle: premiers titres de séjour délivrés en 2025, chiffre provisoire (ministère de l'Intérieur)
+  - valeur: 89 230
+    libelle: de ces titres vont à des réfugiés et à des personnes protégées (notre calcul, même source)
+  - valeur: 116 400
+    libelle: premières demandes d'asile déposées en France en 2025 (Eurostat)
+  - valeur: 72 930
+    libelle: protections accordées en France en 2025 (Eurostat)
+explication: |-
+  En 2025, la France a délivré 384 230 premiers titres de séjour, selon le ministère de l'Intérieur. Ce total inclut 54 230 titres pour des réfugiés et apatrides et 35 000 pour des personnes sous protection subsidiaire. Ajouter l'asile revient donc à compter une partie des personnes deux fois.
+
+  Le total ne dépasse 500 000 que si l'on ajoute les 116 400 premières demandes d'asile. Or une demande n'est pas un accord. En 2025, environ une procédure sur deux a abouti à une protection, selon l'Insee.
+
+  Un premier titre n'est pas non plus toujours une arrivée. Il peut aller à une personne qui vit déjà en France. L'Insee estime que 313 000 immigrés sont entrés en France en 2024, Européens compris. La Corse compte 365 600 habitants.
+sources:
+  - titre: Les étrangers en France, rapport au Parlement 2025
+    editeur: Ministère de l'Intérieur
+    url: https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Premières demandes d'asile dans l'Union européenne en 2025
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-2
+    type: primaire
+    publieLe: 2026-03-25
+    consulteLe: 2026-12-25
+  - titre: Protections accordées dans l'Union européenne en 2025
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260424-1
+    type: primaire
+    publieLe: 2026-04-24
+    consulteLe: 2026-12-25
+  - titre: Immigration, intégration et discriminations
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8996938
+    type: primaire
+    publieLe: 2026-10-15
+    consulteLe: 2026-12-25
+  - titre: "Immigration : les « 500 000 entrées » mélangent quatre réalités"
+    editeur: La Clé Publique
+    url: https://laclepublique.fr/national/articles/2026/2026-09-02-immigration-chiffres-bardella/
+    type: presse
+    publieLe: 2026-09-02
+    consulteLe: 2026-12-25
+  - titre: Insee Analyses Corse n° 67
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8973577
+    type: primaire
+    publieLe: 2026-04-16
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

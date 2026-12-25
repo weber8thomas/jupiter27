@@ -29,6 +29,13 @@ extraits:
       - mots: diviser par deux l'immigration légale
         texte: Son programme prévoit des quotas pour l'immigration de travail, avec ce même objectif.
         point: immigration/immigration-travail
+  - sujet: Titres de séjour
+    passage: réduire très sensiblement le nombre de titres de séjour délivrés chaque année pour des étrangers qui veulent s'installer en France […] il faut qu'on revienne dans l'épure de ce qui existait avant 2010, c'est-à-dire largement inférieur à 200.000
+    page: https://lcp.fr/actualites/edouard-philippe-veut-diviser-par-deux-l-immigration-legale-et-propose-un-moratoire-sur
+    notes:
+      - mots: ce qui existait avant 2010, c'est-à-dire largement inférieur à 200.000
+        texte: La France a délivré environ 187 000 premiers titres en 2005, 188 700 en 2008 et 200 600 en 2009. En 2025, il y en a eu 377 500.
+        verification: 2026-12-25/philippe-titres-de-sejour-avant-2010
 statut: relu
 relecture:
   par: agents IA

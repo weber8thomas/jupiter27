@@ -1,0 +1,52 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-08-27-afp-philippe
+sujet: Coût des arrêts de travail depuis 2019
+citation: L'évolution actuelle des arrêts de travail liés à la maladie, c'est, en valeur, une augmentation de presque 40% entre 2019 et 2025
+pageCitation: https://lcp.fr/actualites/chomage-edouard-philippe-veut-abaisser-la-duree-d-indemnisation-a-douze-mois-maximum
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Selon la Drees, les indemnités journalières sont passées de 12,6 milliards d'euros en 2019 à 17,4 en 2024, soit 38 % de plus. Le Sénat donne 17,8 milliards pour 2025. L'ordre de grandeur est bon, mais ces totaux incluent les accidents du travail.
+resume: La forte hausse est réelle, et même un peu plus élevée. Le gouvernement parle de 45 % entre 2019 et 2025, accidents du travail compris. Pour la maladie seule, la hausse est d'environ 38 % entre 2019 et 2024.
+chiffres:
+  - valeur: + 45 %
+    libelle: de dépenses pour les arrêts de travail entre 2019 et 2025 (gouvernement, cité par les Éditions Tissot)
+  - valeur: 8,8 milliards
+    libelle: d'euros versés pour les arrêts maladie en 2019 (Drees)
+  - valeur: 12,1 milliards
+    libelle: d'euros versés pour les arrêts maladie en 2024 (Drees)
+explication: |-
+  La Sécurité sociale verse des indemnités journalières aux salariés en arrêt. La Drees, le service statistique du ministère de la Santé, compte 8,8 milliards d'euros pour la maladie en 2019 et 12,1 milliards en 2024. Cela fait une hausse d'environ 38 % en cinq ans.
+
+  Les dépenses ont encore augmenté en 2025. Le gouvernement donne une hausse de 45 % entre 2019 et 2025, en comptant les accidents du travail et les maladies professionnelles. Le chiffre de « presque 40 % » est donc un peu bas.
+
+  Cette hausse est en euros. Elle vient en partie de la hausse des salaires, car les indemnités en dépendent. Le nombre d'arrêts, lui, a augmenté de 10 % entre 2019 et 2024, selon le gouvernement.
+sources:
+  - titre: Les indemnités journalières, fiche 25 des Dépenses de santé
+    editeur: Drees
+    url: https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/CNS%20-%20Fiche%2025%20-%20Les%20indemnit%C3%A9s%20journali%C3%A8res.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Les indemnités journalières, fiche 27 des Dépenses de santé
+    editeur: Drees
+    url: https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2023-11/Fiche%2027%20-%20Les%20indemnit%C3%A9s%20journali%C3%A8res.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Lutte contre la hausse des arrêts de travail : le plan du Gouvernement"
+    editeur: Éditions Tissot
+    url: https://www.editions-tissot.fr/actualite/sante-securite/lutte-contre-la-hausse-des-arrets-de-travail-le-plan-du-gouvernement
+    type: presse
+    publieLe: 2026-04-13
+    consulteLe: 2026-12-25
+  - titre: Projet de loi portant approbation des comptes de la sécurité sociale de l'année 2025, avis n° 747
+    editeur: Sénat
+    url: https://www.senat.fr/rap/a25-747/a25-7476.html
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

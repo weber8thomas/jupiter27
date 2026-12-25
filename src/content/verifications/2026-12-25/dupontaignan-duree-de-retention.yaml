@@ -1,0 +1,67 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+prononce:
+  le: 2026-09-19
+  ou: Discours à Yerres
+sujet: Durée de rétention des étrangers sous OQTF
+citation: Incarcérer les OQTF aussi longtemps que leur pays d’origine ne les reprend pas ? La jurisprudence de la Cour de Justice de l’Union européenne (CJUE) ne le permet pas.
+pageCitation: https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le droit européen interdit une rétention sans limite de durée, et la Cour de justice l'a rappelé en mars 2026. Mais le plafond de 18 mois vient d'abord de la directive de 2008, que la Cour applique. Un règlement publié en octobre 2026 le portera à 24 mois, avec 6 mois de plus dans certains cas. Il permettra d'aller au-delà pour les personnes qui présentent un risque pour la sécurité.
+resume: Le droit européen interdit bien une rétention sans limite. Le plafond est de 18 mois. Il est fixé par une directive, que la Cour de justice applique. La loi française prévoit des durées plus courtes.
+chiffres:
+  - valeur: 18 mois
+    libelle: durée maximale de rétention fixée par la directive européenne « retour »
+  - valeur: 90 jours
+    libelle: durée maximale en France dans le cas général
+  - valeur: 210 jours
+    libelle: durée maximale en France pour certains condamnés, dont ceux pour terrorisme
+explication: |-
+  Une personne sous obligation de quitter le territoire (OQTF) peut être placée en centre de rétention avant son départ. La directive européenne « retour » limite cette durée à 6 mois. Elle peut être prolongée de 12 mois, notamment si le pays d'origine tarde à fournir les documents. Le maximum est donc de 18 mois. Le 5 mars 2026, la Cour de justice a précisé que toutes les périodes de rétention doivent être additionnées.
+
+  La France pourrait aller plus loin qu'aujourd'hui sans enfreindre ce plafond. Sa loi fixe 90 jours dans le cas général, et jusqu'à 210 jours pour certains condamnés. En 2011, le Conseil constitutionnel a refusé une durée de 18 mois : la limite vient donc aussi du droit français.
+
+  Un nouveau règlement européen a été publié le 15 octobre 2026, après ce discours. Il porte la durée maximale à 24 mois, avec 6 mois de plus dans certains cas. Il permet d'aller au-delà pour les personnes qui présentent un risque pour la sécurité. Ces règles sur la durée s'appliqueront en octobre 2027.
+sources:
+  - titre: Retour des personnes en séjour irrégulier, communiqué n° 29/26, affaire C-150/24
+    editeur: Cour de justice de l'Union européenne
+    url: https://curia.europa.eu/site/upload/docs/application/pdf/2026-03/cp260029fr.pdf
+    type: primaire
+    publieLe: 2026-03-05
+    consulteLe: 2026-12-25
+  - titre: Rapport n° 1640 sur la rétention administrative
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1640_rapport-fond.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Loi Philippine : le Conseil constitutionnel valide l'allongement de la rétention"
+    editeur: LCP
+    url: https://www.lcp.fr/actualites/loi-philippine-le-conseil-constitutionnel-valide-l-allongement-de-la-retention
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Règlement sur les retours : vote du Parlement européen"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/institutions/avec-le-reglement-sur-les-retours-le-parlement-europeen-valide-un-durcissement-majeur-de-la-politique-migratoire-de-l-union-europeenne/
+    type: presse
+    publieLe: 2026-06-17
+    consulteLe: 2026-12-25
+  - titre: Règlement établissant un système commun de retour, texte adopté (PE-CONS 40/26)
+    editeur: Conseil de l'Union européenne
+    url: https://data.consilium.europa.eu/doc/document/PE-40-2026-INIT/fr/pdf
+    type: primaire
+    publieLe: 2026-09-16
+    consulteLe: 2026-12-25
+  - titre: "Règlement « Retour » : quels sont les limites et les enjeux ?"
+    editeur: France terre d'asile
+    url: https://www.france-terre-asile.org/dossier/reglement-retour-enjeux-et-limites/
+    type: presse
+    publieLe: 2026-10-07
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

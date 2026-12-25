@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-09-12-fete-de-l-humanite-roussel
+sujet: Prix des fruits et légumes
+citation: Et le prix des fruits et légumes ? Depuis la guerre en Ukraine, eux ont augmenté de 20 à 50 %.
+pageCitation: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Selon les indices de l’Insee, les prix ont augmenté d’environ 21 % pour les fruits et 25 % pour les légumes entre février 2022 et août 2026. Une hausse proche de 50 % ne concerne que certains produits, comme les légumes à feuilles.
+resume: Entre février 2022 et août 2026, les prix ont augmenté de 21 % pour les fruits et de 25 % pour les légumes. Une hausse proche de 50 % existe, mais seulement pour certains légumes.
+chiffres:
+  - valeur: +21 %
+    libelle: hausse du prix des fruits entre février 2022 et août 2026 (calcul à partir des indices de l'Insee)
+  - valeur: +25 %
+    libelle: hausse du prix des légumes sur la même période (calcul à partir des indices de l'Insee)
+  - valeur: +50 %
+    libelle: hausse des légumes à feuilles ou à tiges entre août 2021 et août 2026 (calcul à partir des indices de l'Insee)
+explication: |-
+  La guerre en Ukraine a commencé en février 2022. Entre ce mois et août 2026, l'indice des prix de l'Insee passe de 85,3 à 103,4 pour les fruits, soit 21 % de hausse. Pour les légumes, il passe de 84,0 à 105,0, soit 25 %.
+
+  Certains légumes ont augmenté davantage. Leur prix change beaucoup selon la saison : il faut donc comparer le même mois. Entre août 2021 et août 2026, les légumes à feuilles ou à tiges, comme les salades, ont augmenté d'environ 50 %. C'est aussi le cas des légumes à fruits, comme les tomates.
+
+  Le bas de la fourchette correspond donc à l'ensemble des fruits et légumes. Le haut ne vaut que pour certains produits.
+sources:
+  - titre: "Indices des prix à la consommation : fruits et légumes, France"
+    editeur: Insee
+    url: https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/011814956+011815033+011815038+011815047?startPeriod=2021-08
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Les prix des légumes frais ont doublé en dix ans
+    editeur: La France Agricole
+    url: https://www.lafranceagricole.fr/fruits-et-legumes/article/901589/le-prix-des-legumes-frais-a-double-en-dix-ans
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-09-20-sud-radio-dupontaignan
+sujet: Argent public pour les éoliennes
+citation: La France donne 12 milliards pour mettre des éoliennes qui coûtent une fortune.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Les 12,3 milliards d'euros correspondent à toutes les charges de service public de l'énergie en 2026 : solaire, biométhane, outre-mer, etc. Selon la Commission de régulation de l'énergie, l'éolien en représente environ 2,1 milliards, sur terre et en mer."
+resume: "Le soutien public à l'éolien est évalué à 2,1 milliards d'euros en 2026. Les 12 milliards correspondent à toutes les charges de service public de l'énergie : solaire, biométhane, outre-mer et autres."
+chiffres:
+  - valeur: 2,1 milliards
+    libelle: d'euros de soutien à l'éolien en 2026, sur terre et en mer (notre calcul, données CRE)
+  - valeur: 2,7 milliards
+    libelle: d'euros prévus pour l'éolien en 2027 (notre calcul, données CRE)
+  - valeur: 12,3 milliards
+    libelle: d'euros pour toutes les charges de service public de l'énergie en 2026
+explication: |-
+  La Commission de régulation de l'énergie, la CRE, calcule chaque année ces dépenses. Pour 2026, elle compte 1 157 millions d'euros pour l'éolien sur terre et 966 millions pour l'éolien en mer. Le total est de 2,1 milliards.
+
+  Le montant de 12,3 milliards existe : c'est le total des charges de service public de l'énergie en 2026. Il comprend aussi le solaire, le gaz d'origine agricole et l'électricité des îles et de la Guyane. L'éolien en représente environ un sixième.
+
+  La CRE prévoit 2,7 milliards pour l'éolien en 2027.
+sources:
+  - titre: "Délibération n° 2026-149, annexe 1 : charges prévisionnelles 2027"
+    editeur: CRE
+    url: https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260715_2026-149_CSPE_2026-2027_annexe_1.pdf
+    type: primaire
+    publieLe: 2026-07-15
+    consulteLe: 2026-12-25
+  - titre: Charges de service public de l'énergie 2026 et 2027, communiqué
+    editeur: CRE
+    url: https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2026/260720_CP_CSPE.pdf
+    type: primaire
+    publieLe: 2026-07-20
+    consulteLe: 2026-12-25
+  - titre: Vers une hausse de 11 % du coût du soutien public aux énergies renouvelables en 2027
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/vers-une-hausse-de-11-du-cout-du-soutien-public-aux-energies-renouvelables-en-2027
+    type: presse
+    publieLe: 2026-07-23
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

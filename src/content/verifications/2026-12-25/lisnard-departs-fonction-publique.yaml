@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-valeurs-actuelles-lisnard
+sujet: Départs de la fonction publique
+citation: environ 500 000 agents quittent chaque année la fonction publique.
+pageCitation: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le rapport annuel sur la fonction publique compte 481 600 départs en 2024, hors militaires, contre 468 100 en 2023. L'ordre de grandeur est bon, un peu arrondi vers le haut. Ces départs ne sont pas tous des retraites : beaucoup sont des fins de contrat, et 517 100 agents sont entrés la même année."
+resume: C'est le bon ordre de grandeur. En 2024, 481 600 agents ont quitté la fonction publique civile. Plus de la moitié étaient des contractuels. La même année, 517 100 agents y sont entrés.
+chiffres:
+  - valeur: 481 600
+    libelle: agents sortis de la fonction publique civile en 2024 (DGAFP)
+  - valeur: 517 100
+    libelle: agents entrés dans la fonction publique civile en 2024 (DGAFP)
+  - valeur: 54 %
+    libelle: des sorties concernent des contractuels (DGAFP)
+explication: |-
+  La direction générale de l'administration et de la fonction publique (DGAFP) compte 481 600 départs en 2024, contre 468 100 en 2023. Ce chiffre ne comprend ni les militaires ni les contrats aidés. Il s'arrondit à 500 000.
+
+  Tous ces départs ne sont pas des retraites. Les contractuels représentent 54 % des sorties et les fonctionnaires 36 %. L'âge moyen des personnes qui partent est de 43 ans.
+
+  Les entrées restent plus nombreuses que les sorties : 517 100 agents sont arrivés en 2024.
+sources:
+  - titre: Les flux de personnels dans la fonction publique, édition 2026
+    editeur: DGAFP
+    url: https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/2026/ra_2026_entrants-sortants.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Le recrutement de contractuels ralentit dans la fonction publique de l'État
+    editeur: Acteurs publics
+    url: https://acteurspublics.fr/articles/le-recrutement-de-contractuels-ralentit-dans-la-fonction-publique-de-letat/
+    type: presse
+    publieLe: 2026-10-16
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

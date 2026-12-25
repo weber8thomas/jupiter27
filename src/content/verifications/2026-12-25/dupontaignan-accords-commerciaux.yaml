@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+prononce:
+  le: 2026-01-14
+  ou: Voeux à la presse, Paris
+sujet: Vote sur les accords commerciaux européens
+citation: Le piège du traité de Lisbonne, qui avait été à l’origine de mon départ de l’UMP et de la fondation de Debout la France comme parti indépendant, s’est refermé sur notre pays. La fin du droit de veto et le passage à la majorité pour l’adoption des accords commerciaux a marginalisé notre pays.
+pageCitation: https://www.debout-la-france.fr/actualite/voeux-a-la-presse-de-nicolas-dupont-aignan-%c2%b7-mercredi-14-janvier-2026/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: La France a bien été mise en minorité sur le Mercosur le 9 janvier 2026. Mais le vote à la majorité qualifiée sur les accords commerciaux figurait déjà à l'article 133 du traité, avant Lisbonne. Lisbonne l'a élargi, notamment aux investissements étrangers ; l'unanimité reste requise dans certains cas, comme la culture ou une partie des services.
+resume: "Ces accords s'adoptent bien à la majorité, et la France a été mise en minorité sur le Mercosur en janvier 2026. Mais cette règle ne vient pas du traité de Lisbonne : pour les marchandises, elle est prévue depuis le traité de Rome de 1957. Lisbonne l'a étendue."
+chiffres:
+  - valeur: "1957"
+    libelle: le traité de Rome prévoit déjà la majorité qualifiée pour les accords commerciaux, après une période de transition
+  - valeur: 5 États
+    libelle: dont la France ont voté contre l'accord avec le Mercosur en janvier 2026
+explication: |-
+  Il est vrai qu'un pays seul ne peut pas bloquer la plupart des accords commerciaux. En janvier 2026, la France, l'Autriche, la Hongrie, l'Irlande et la Pologne ont voté contre l'accord avec le Mercosur. Il a été approuvé à la majorité qualifiée.
+
+  Mais M. Dupont-Aignan relie la fin du droit de veto au traité de Lisbonne. Or la règle est plus ancienne. Le traité de Rome de 1957, dans ses articles 113 et 114, prévoyait déjà la majorité qualifiée pour les accords commerciaux, une fois passée la période de transition.
+
+  Le traité de Lisbonne, en vigueur depuis 2009, a élargi la liste des sujets concernés, par exemple aux investissements étrangers directs. Il garde l'unanimité dans certains cas, comme la culture, la santé ou l'éducation quand ces services sont menacés.
+sources:
+  - titre: Traités consolidés après le traité de Lisbonne, rapport d'information n° 439
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/13/pdf/rap-info/i0439.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Traité de Rome du 25 mars 1957, troisième partie
+    editeur: Université de Perpignan
+    url: https://mjp.univ-perp.fr/europe/1957rome3.htm
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Résultat du vote sur les accords avec le Mercosur (CM 1113/26, en anglais)
+    editeur: Conseil de l'Union européenne
+    url: https://data.consilium.europa.eu/doc/document/CM-1113-2026-INIT/en/pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

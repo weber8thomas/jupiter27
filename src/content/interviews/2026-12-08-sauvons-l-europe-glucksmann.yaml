@@ -5,22 +5,46 @@ candidat: glucksmann
 url: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
 extraits:
   - sujet: Votes à l'unanimité en Europe
-    passage: "Mais nous pouvons commencer dès aujourd'hui, sans attendre une révision des traités : passer à la majorité qualifiée sur les sanctions grâce aux clauses passerelles, pour qu'aucun État ne puisse bloquer seul le soutien à l'Ukraine."
+    passage: "Mais nous pouvons commencer dès aujourd'hui, sans attendre une révision des traités : passer à la majorité qualifiée sur les sanctions grâce aux clauses passerelles, pour qu'aucun État ne puisse bloquer seul le soutien à l'Ukraine. […] les coopérations renforcées comme cela a été le cas pour le prêt de 90 milliards à l'Ukraine"
     page: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
     notes:
       - mots: passer à la majorité qualifiée sur les sanctions
         texte: Aujourd'hui, un seul État peut bloquer ces décisions. Dans un entretien au Grand Continent, il propose de supprimer ce droit de veto.
         point: europe-defense/traites-europeens
+      - mots: le prêt de 90 milliards à l'Ukraine
+        texte: Ce prêt a été adopté par 24 pays sur 27, sans la Hongrie, la Slovaquie et la Tchéquie.
+        verification: 2026-12-25/glucksmann-pret-ukraine-cooperation
   - sujet: Santé mentale et réseaux sociaux
-    passage: Et il y a aussi la santé mentale. Il faut s'arrêter une minute et se rendre compte que plus de 20 % des 15-25 ans présentent des troubles anxieux ou dépressifs. […] J'ai voté pour fixer à 16 ans l'âge d'accès aux réseaux sociaux.
+    passage: Et il y a aussi la santé mentale. Il faut s'arrêter une minute et se rendre compte que plus de 20 % des 15-25 ans présentent des troubles anxieux ou dépressifs. Que la France a trois fois moins de lits pour adolescents et jeunes adultes que l'Allemagne. […] J'ai voté pour fixer à 16 ans l'âge d'accès aux réseaux sociaux.
     page: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
     notes:
       - mots: plus de 20 % des 15-25 ans présentent des troubles anxieux ou dépressifs
         texte: Une enquête de 2025 par questionnaire trouve une dépression chez 19 % des 15-17 ans, 27 % des 18-21 ans et 28 % des 22-25 ans.
         verification: 2026-12-25/glucksmann-sante-mentale-des-jeunes
+      - mots: trois fois moins de lits pour adolescents et jeunes adultes que l'Allemagne
+        texte: La France a 22 lits pour 100 000 enfants et adolescents, selon la Drees, ou 16 selon une étude de 2017. Cette étude en compte 64 en Allemagne. Les jeunes adultes ne sont pas comptés.
+        verification: 2026-12-25/glucksmann-lits-pedopsychiatrie
       - mots: fixer à 16 ans l'âge d'accès aux réseaux sociaux
-        texte: Le projet de son parti, présenté en juin 2025, prévoit une interdiction avant 15 ans.
+        texte: Il a voté pour cette résolution en novembre 2025. Elle n'est pas obligatoire. Le projet de son parti, présenté en juin 2025, prévoit une interdiction avant 15 ans.
         point: societe-numerique/reseaux-sociaux-mineurs
+        verification: 2026-12-25/glucksmann-vote-reseaux-sociaux-16-ans
+  - sujet: Argent européen et régions
+    passage: une Union de l'épargne et de l'investissement pour que les 300 milliards d'euros qui partent chaque année à l'étranger financent enfin nos propres transitions, nos emplois et nos industries […] nous nous battons contre la proposition de la Commission pour 2028-2034, qui fondrait la cohésion et la PAC dans vingt-sept plans nationaux, sans enveloppe garantie pour chaque région.
+    page: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+    notes:
+      - mots: les 300 milliards d'euros qui partent chaque année à l'étranger
+        texte: C'est l'estimation reprise par l'Assemblée nationale et le Sénat pour l'épargne européenne. Une grande part va aux États-Unis.
+        verification: 2026-12-25/glucksmann-epargne-europeenne
+      - mots: sans enveloppe garantie pour chaque région
+        texte: La proposition garantit un montant pour l'ensemble des régions les moins développées, mais pas pour chaque région.
+        verification: 2026-12-25/glucksmann-budget-europeen-regions
+  - sujet: Les jeunes et le logement
+    passage: On a demandé aux jeunes de payer la dette, la facture climatique et un loyer qui avale la moitié de leur salaire
+    page: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+    notes:
+      - mots: un loyer qui avale la moitié de leur salaire
+        texte: Les ménages de moins de 30 ans consacrent en moyenne 25,7 % de leur revenu au logement en 2024, hors étudiants. À Paris, la moitié des locataires du privé de cet âge dépensent plus de 51 % pour le loyer, avant aides.
+        verification: 2026-12-25/glucksmann-loyer-des-jeunes
 statut: relu
 relecture:
   par: agents IA

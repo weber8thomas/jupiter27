@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-10-02
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Élèves et personnels blessés dans les lycées
+citation: Plus de cent élèves et personnels ont été blessés depuis le début du mouvement.
+pageCitation: https://lafrancehumaniste.fr/articles/prenons-au-serieux-ce-que-dit-la-jeunesse-de-france.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le ministère de l'Éducation nationale comptait déjà 119 élèves et personnels blessés fin septembre. Le bilan annoncé le 2 octobre était plus élevé : 170 élèves et 65 personnels."
+resume: C'est exact. Le 30 septembre 2026, le ministre de l'Éducation nationale comptait 119 élèves et personnels blessés. Le bilan a augmenté ensuite.
+chiffres:
+  - valeur: "119"
+    libelle: élèves et personnels blessés au 30 septembre 2026, dont 34 personnels
+  - valeur: "304"
+    libelle: "au 7 octobre : 215 élèves et 89 personnels (notre calcul, chiffres du ministre de l'Intérieur)"
+explication: |-
+  Le mouvement de blocage des lycées a commencé fin septembre 2026. Le soir du 30 septembre, le ministre de l'Éducation nationale a annoncé 119 blessés parmi les élèves et les personnels, dont 34 personnels.
+
+  Le chiffre était plus élevé dès le 2 octobre, jour de la chronique : 170 élèves et 65 personnels. Le 7 octobre, le ministre de l'Intérieur a donné un nouveau bilan devant les députés : 215 élèves et 89 personnels. Il a aussi compté 761 policiers et gendarmes blessés. Selon lui, la plupart des blessures d'élèves étaient accidentelles.
+sources:
+  - titre: Compte rendu n° 2 de la commission des lois, audition du ministre de l'Intérieur, 7 octobre 2026
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2627002_compte-rendu.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Blocage des lycées : 625 interpellations et 119 blessés depuis le début de la contestation"
+    editeur: Euronews
+    url: https://fr.euronews.com/2026/09/30/blocage-des-lycees-625-interpellations-et-119-blesses-depuis-le-debut-de-la-contestation
+    type: presse
+    publieLe: 2026-09-30
+    consulteLe: 2026-12-25
+  - titre: "Blocus lycéens : 564 établissements perturbés, le gouvernement cherche une sortie de crise"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/blocus-lyceens-564-etablissements-perturbes-le-gouvernement-cherche-une-sortie-de-crise
+    type: presse
+    publieLe: 2026-10-02
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

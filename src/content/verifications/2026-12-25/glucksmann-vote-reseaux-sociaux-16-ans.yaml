@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-sauvons-l-europe-glucksmann
+sujet: Son vote sur l'âge d'accès aux réseaux sociaux
+citation: J'ai voté pour fixer à 16 ans l'âge d'accès aux réseaux sociaux.
+pageCitation: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Il a bien voté pour la résolution du Parlement européen du 26 novembre 2025. Ce texte n'a pas force de loi : il demande un âge minimum de 16 ans, avec un accès possible dès 13 ans si les parents sont d'accord."
+resume: "Il a bien voté pour ce texte, le 26 novembre 2025, au Parlement européen. Mais c'est une résolution : elle demande une règle, sans la créer. Et le texte permet l'accès dès 13 ans avec l'accord des parents."
+chiffres:
+  - valeur: 26 novembre 2025
+    libelle: date du vote au Parlement européen
+  - valeur: 483 voix pour
+    libelle: Raphaël Glucksmann a voté pour (relevé du scrutin)
+  - valeur: 13 à 16 ans
+    libelle: accès possible avec l'accord des parents, selon la résolution
+explication: |-
+  Le Parlement européen a adopté ce texte par 483 voix pour. Le relevé du scrutin montre que Raphaël Glucksmann a voté pour.
+
+  La résolution demande un âge minimum de 16 ans dans toute l'Union européenne. Entre 13 et 16 ans, l'accès resterait possible avec l'accord des parents. Avant 13 ans, il serait interdit.
+
+  Une résolution exprime la position du Parlement. Elle ne crée pas de règle obligatoire. Pour cela, il faut une loi européenne, que la Commission doit d'abord proposer.
+sources:
+  - titre: Protection des mineurs en ligne, résumé de la résolution du 26 novembre 2025
+    editeur: Parlement européen
+    url: https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1874426
+    type: primaire
+    publieLe: 2025-11-26
+    consulteLe: 2026-12-25
+  - titre: Protection of minors online, vote par député
+    editeur: HowTheyVote.eu
+    url: https://howtheyvote.eu/votes/181520
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Le Parlement européen soutient l'âge minimal de 16 ans pour accéder aux réseaux sociaux
+    editeur: Next
+    url: https://next.ink/brief_article/le-parlement-europeen-soutient-lage-minimal-de-16-ans-pour-acceder-aux-reseaux-sociaux/
+    type: presse
+    publieLe: 2025-11-27
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

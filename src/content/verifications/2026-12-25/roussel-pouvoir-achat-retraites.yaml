@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-09-12-fete-de-l-humanite-roussel
+sujet: Pouvoir d'achat des retraités
+citation: Quant aux retraités, ils le savent, ils ont perdu près de 10 % de pouvoir d'achat.
+pageCitation: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "La perte existe, mais elle est en moyenne deux fois plus faible : selon le ministère de la Santé (Drees), les personnes à la retraite avant 2014 ont perdu 5 % de pouvoir d’achat sur leur pension nette entre fin 2014 et fin 2024. Les pensions ont ensuite regagné 0,9 % en 2025."
+resume: Une perte de 8 à 11 % existe pour d'anciens cadres du privé, depuis leur départ à la retraite. Pour les anciens non-cadres du privé, elle est de 5 à 6 %.
+chiffres:
+  - valeur: -5,0 à -6,2 %
+    libelle: pouvoir d'achat d'un retraité non-cadre du privé, entre son départ et 2026, selon la génération (COR)
+  - valeur: -7,8 à -10,8 %
+    libelle: pouvoir d'achat d'un retraité cadre du privé, entre son départ et 2026, selon la génération (COR)
+  - valeur: -5,0 %
+    libelle: pension nette des personnes parties à la retraite avant 2014, entre fin 2014 et fin 2024 (Drees)
+explication: |-
+  Le Conseil d'orientation des retraites (COR) suit des retraités types du secteur privé, depuis leur départ. Pour un non-cadre, la perte de pouvoir d'achat va de 5,0 % à 6,2 % selon l'année de naissance. Pour un cadre, elle va de 7,8 % à 10,8 %.
+
+  La Drees, le service statistique du ministère de la Santé, a une autre mesure. Les personnes parties à la retraite avant 2014 ont perdu 5,0 % sur leur pension nette entre fin 2014 et fin 2024.
+
+  La perte est donc réelle pour ces retraités. Mais un chiffre proche de 10 % correspond à d'anciens cadres du privé, pas à l'ensemble des retraités. Fabien Roussel ne précise ni la période ni les retraités concernés.
+sources:
+  - titre: Rapport annuel de juin 2026, partie 3, chapitre 2
+    editeur: Conseil d'orientation des retraites
+    url: https://www.cor-retraites.fr/sites/default/files/2026-06/RA_Part3_Chap2.pdf
+    type: primaire
+    publieLe: 2026-06-11
+    consulteLe: 2026-12-25
+  - titre: Les retraités déjà en place ont gagné 0,9 % de pouvoir d'achat en 2025
+    editeur: Mediaterranee
+    url: https://www.mediaterranee.com/1522026-les-retraites-deja-en-place-ont-gagne-09-de-pouvoir-dachat-en-2025.html
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-09-20-sud-radio-dupontaignan
+sujet: Fraude aux cartes Vitale
+citation: La France accepte qu’il y ait 20 milliards de fausses cartes Vitale.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: Aucun chiffre officiel ne va dans ce sens, même en lisant « 20 milliards d'euros ». Toute la fraude sociale est estimée à 14 milliards d'euros en 2025, dont 52 % liés au travail dissimulé. Le gouvernement écrit qu'il n'y a plus de carte Vitale en trop depuis avril 2024.
+resume: Ce montant est contredit par les sources officielles. Le gouvernement écrit que les cartes en trop ont toutes été supprimées depuis avril 2024. Un rapport d'inspection de 2023, qu'il cite, juge la fraude à la carte Vitale résiduelle.
+chiffres:
+  - valeur: "0"
+    libelle: carte Vitale en trop depuis avril 2024, tous régimes confondus, selon le gouvernement
+  - valeur: 2,2 millions
+    libelle: de cartes en trop en 2018
+  - valeur: 117 à 139 millions
+    libelle: "d'euros : perte estimée par le Sénat en 2019 pour les numéros de Sécurité sociale obtenus par fraude"
+explication: |-
+  En 2018, il y avait 2,2 millions de cartes Vitale de plus que d'assurés. Le gouvernement a répondu en juin 2025 à un député sur ce sujet. Il écrit que ces cartes ne prouvaient pas une fraude. Une carte ne donne aucun remboursement si les droits de la personne sont fermés. Depuis avril 2024, il n'y a plus de carte en trop.
+
+  Un rapport de deux inspections de l'État, en 2023, classe la fraude à l'identité par la carte Vitale comme « résiduelle » parmi les fraudes des assurés.
+
+  Des montants de plusieurs milliards circulent depuis 2019. Ils partaient du nombre de numéros de Sécurité sociale. Le Sénat avait estimé la perte liée aux numéros obtenus par fraude entre 117 et 139 millions d'euros.
+sources:
+  - titre: Réponse à la question écrite n° 3638, carte Vitale
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3638.pdf
+    type: primaire
+    publieLe: 2025-06-10
+    consulteLe: 2026-12-25
+  - titre: "Fraude à la carte vitale : info ou intox ?"
+    editeur: Allo Docteurs
+    url: https://www.allodocteurs.fr/se-soigner-droits-et-demarches-securite-sociale-assurance-maladie-fraude-a-la-carte-vitale-info-ou-intox-27947.html
+    type: presse
+    publieLe: 2019-10-03
+    consulteLe: 2026-12-25
+  - titre: La fraude sociale estimée à 14 milliards d'euros en 2025
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/actu/107071/batiment-restauration-transports-la-fraude-sociale-estimee-a-14-milliards-euros-en-2025
+    type: presse
+    publieLe: 2026-01-13
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

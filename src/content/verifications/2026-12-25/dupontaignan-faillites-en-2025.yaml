@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+prononce:
+  le: 2026-01-14
+  ou: Voeux à la presse, Paris
+sujet: Nombre de faillites en 2025
+citation: le record de faillites en 2025
+pageCitation: https://www.debout-la-france.fr/actualite/voeux-a-la-presse-de-nicolas-dupont-aignan-%c2%b7-mercredi-14-janvier-2026/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: La Banque de France compte environ 68 600 défaillances d'entreprises en 2025, un nouveau record, en hausse d'environ 3,5 % sur un an. Le cabinet Altares arrive au même constat, avec près de 70 000 procédures.
+resume: C'est exact. Près de 68 500 entreprises ont fait défaut en 2025. La Banque de France parle d'un niveau record. Le nombre a encore augmenté en 2026.
+chiffres:
+  - valeur: 68 502
+    libelle: défaillances d'entreprises en 2025 (Insee et Banque de France, données révisées)
+  - valeur: + 3,5 %
+    libelle: sur un an en 2025, selon le premier compte de la Banque de France
+  - valeur: 70 766
+    libelle: défaillances sur les 12 mois finis en août 2026
+explication: |-
+  La Banque de France compte les entreprises placées en redressement ou en liquidation judiciaire. En février 2026, elle en a annoncé 68 564 pour 2025. C'est un record. Le compte révisé, repris par l'Insee, est de 68 502.
+
+  Une défaillance n'est pas toujours une fermeture : une entreprise en redressement peut continuer son activité.
+
+  Au 14 janvier 2026, date de ces voeux, le total de l'année n'était pas encore publié.
+sources:
+  - titre: Défaillances d'entreprises, données mensuelles de 2000 à 2026
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2015359
+    type: primaire
+    publieLe: 2026-11-10
+    consulteLe: 2026-12-25
+  - titre: Les défaillances d'entreprises à un niveau record en 2025, selon la Banque de France
+    editeur: Boursorama / AFP
+    url: https://www.boursorama.com/actualite-economique/actualites/les-defaillances-d-entreprises-a-un-niveau-record-en-2025-selon-la-banque-de-france-cc95245034b13c5572820f6ec1e5c402
+    type: presse
+    publieLe: 2026-02-06
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+prononce:
+  le: 2026-07-05
+  ou: meeting à l'Adidas Arena, à Paris
+sujet: Lien entre le parquet et le gouvernement
+citation: il y a 20 ans, on a décidé de couper le lien entre le parquet, qui poursuit les criminels au nom de la société, et le gouvernement, qui est responsable devant le Parlement
+pageCitation: https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Il parle des instructions du ministre dans les affaires individuelles. Elles ont bien été interdites, mais par la loi du 25 juillet 2013, soit il y a 13 ans et non 20. Le lien n'est pas entièrement coupé : le ministre garde les instructions générales et une autorité hiérarchique sur le parquet."
+resume: "Le ministre ne peut plus donner d'ordre dans une affaire précise. Mais la loi qui l'interdit date de juillet 2013, soit 13 ans et non 20. Et un lien demeure : le ministre fixe des consignes générales et reçoit des informations."
+chiffres:
+  - valeur: 25 juillet 2013
+    libelle: date de la loi qui interdit au ministre les instructions dans les affaires individuelles (Assemblée nationale)
+  - valeur: 8 858
+    libelle: dossiers suivis par le ministère de la Justice en décembre 2017 (réponse ministérielle)
+explication: |-
+  Le parquet regroupe les procureurs, qui décident de poursuivre ou non. Dans ce discours, Édouard Philippe propose que le ministre de la Justice puisse de nouveau leur donner des instructions écrites dans une affaire précise.
+
+  Ce pouvoir a été supprimé par la loi du 25 juillet 2013, et non il y a 20 ans. Avant cette loi, certains ministres avaient choisi de ne plus l'utiliser. C'était le cas sous le gouvernement de Lionel Jospin, de 1997 à 2002, selon un rapport de l'Assemblée nationale. Les gouvernements suivants ont abandonné cette pratique, selon ce même rapport.
+
+  La loi de 2013 n'a pas mis fin à tout lien. Le ministre peut toujours donner des instructions générales. Les procureurs lui transmettent aussi des informations sur certaines affaires : 8 858 dossiers étaient suivis fin 2017.
+sources:
+  - titre: Réponse à la question écrite n° 5141 sur la loi du 25 juillet 2013
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE5141.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport n° 1230 sur le projet de loi relatif aux attributions du garde des Sceaux
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/14/pdf/rapports/r1230.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport n° 753 sur les attributions du garde des Sceaux et des magistrats du ministère public
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l12-753/l12-753_mono.html
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

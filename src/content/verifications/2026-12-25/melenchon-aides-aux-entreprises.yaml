@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+prononce:
+  le: 2026-11-07
+  ou: Discours au Bourget
+sujet: Aides publiques aux entreprises
+citation: 210 milliards d'aides aux actionnaires sans aucune contrepartie et même pas un merci pour ceux qui ont travaillé à les produire
+pageCitation: https://institutmontaigne.org/expressions/paroles-de-candidats-au-bourget-jean-luc-melenchon-et-la-defense-des-causes-communes
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Le Sénat a bien chiffré 211 milliards d'euros d'aides en 2023, dans son estimation la plus large. Mais elles vont aux entreprises, pas aux actionnaires, et comprennent surtout des baisses de cotisations et d'impôts. Le Sénat juge les contreparties trop rares, sans dire qu'il n'y en a aucune.
+resume: "Le montant est proche d'un chiffre du Sénat : au moins 211 milliards d'euros en 2023. Mais ces aides vont aux entreprises, pas directement aux actionnaires. Et certaines sont déjà soumises à des contreparties, selon le même rapport."
+chiffres:
+  - valeur: 211 milliards €
+    libelle: d'aides aux entreprises en 2023, au sens large, selon la commission d'enquête du Sénat
+  - valeur: 108 milliards €
+    libelle: pour la même année, dans un périmètre plus étroit, selon la même commission
+  - valeur: 166 milliards €
+    libelle: d'aides en 2024, selon le ministère de l'Économie (octobre 2026)
+explication: |-
+  Une commission d'enquête du Sénat a estimé les aides publiques aux entreprises à au moins 211 milliards d'euros en 2023. Ce total comprend des subventions, des baisses d'impôts, des baisses de cotisations et des prêts. Avec un périmètre plus étroit, elle arrive à 108 milliards. En octobre 2026, le ministère de l'Économie a compté 166 milliards pour 2024.
+
+  Ces sommes sont versées ou accordées aux entreprises. Elles peuvent profiter ensuite aux actionnaires, mais aussi à l'emploi, aux salaires ou à l'investissement. Le rapport du Sénat ne parle pas de 211 milliards donnés aux actionnaires.
+
+  L'expression « sans aucune contrepartie » va trop loin. Le Sénat cite des aides avec contreparties : des clauses contre les délocalisations, ou l'interdiction de verser des dividendes pour les prêts garantis par l'État. Mais le débat existe. Le Haut-Commissariat à la stratégie et au plan définit une aide comme un avantage accordé « sans contrepartie équivalente ».
+sources:
+  - titre: "Commission d'enquête sur les aides publiques aux grandes entreprises : synthèse du rapport n° 808"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r24-808-1/r24-808-1-syn.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Les aides aux entreprises : définition, périmètres et cadre de suivi et d'évaluation"
+    editeur: Haut-Commissariat à la stratégie et au plan
+    url: https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-07-16%20-%20Rapport%20Aides%20aux%20entreprises/HCSP-2026-RAPPORT-AIDES-ENTREPRISES.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Les collectivités dans le halo des aides aux entreprises
+    editeur: Localtis, Banque des Territoires
+    url: https://www.banquedesterritoires.fr/les-collectivites-dans-le-halo-des-aides-aux-entreprises
+    type: presse
+    publieLe: 2026-10-13
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

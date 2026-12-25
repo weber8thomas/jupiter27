@@ -1,0 +1,52 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-12-03-france-2-roussel
+sujet: Vote du RN sur l'impôt sur la fortune
+citation: Ils votent contre le rétablissement de l'ISF.
+pageCitation: https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le 16 octobre 2026, 37 députés RN ont voté contre un amendement rétablissant un ISF renforcé, et aucun pour. Le RN avait déjà voté contre un texte de ce type en octobre 2025. Il avait en revanche voté ce jour-là pour un impôt sur la « fortune improductive ».
+resume: C'est exact. Le 16 octobre 2026, les 29 députés RN présents au vote ont voté contre le retour de l'ISF. Le RN proposait à la place son propre impôt sur la fortune financière.
+chiffres:
+  - valeur: 29 contre
+    libelle: votes des députés RN sur le retour de l'ISF, le 16 octobre 2026 (Assemblée nationale)
+  - valeur: 30 contre 53
+    libelle: voix pour et voix contre sur cet amendement, qui a été rejeté (Assemblée nationale)
+explication: |-
+  Le 16 octobre 2026, un amendement au budget 2027 proposait de rétablir l'impôt de solidarité sur la fortune. Il a été rejeté par 53 voix contre 30. Les 29 députés du Rassemblement national présents au vote ont tous voté contre.
+
+  Le même jour, ils ont aussi voté contre un impôt sur la fortune tenant compte du climat, proposé par une députée écologiste (37 voix contre).
+
+  Le RN défend un autre impôt. Ses 31 députés présents au vote ont voté pour remplacer l'impôt actuel sur la fortune immobilière par un impôt sur la fortune financière. Cet amendement a été rejeté lui aussi.
+sources:
+  - titre: Scrutin public n° 8870 sur l'amendement n° 1079 au projet de loi de finances pour 2027
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/8870
+    type: primaire
+    publieLe: 2026-10-16
+    consulteLe: 2026-12-25
+  - titre: Scrutin public n° 8864 sur l'amendement n° 666 au projet de loi de finances pour 2027
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/8864
+    type: primaire
+    publieLe: 2026-10-16
+    consulteLe: 2026-12-25
+  - titre: Scrutin public n° 8858 sur l'amendement n° 54 au projet de loi de finances pour 2027
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/scrutins/8858
+    type: primaire
+    publieLe: 2026-10-16
+    consulteLe: 2026-12-25
+  - titre: "Vote n° 8870 : rétablir l'impôt de solidarité sur la fortune"
+    editeur: Datan
+    url: https://datan.fr/votes/legislature-17/vote_8870
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

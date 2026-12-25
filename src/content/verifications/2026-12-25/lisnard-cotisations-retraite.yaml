@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+prononce:
+  le: 2026-11-16
+  ou: Tribune dans Le Figaro
+sujet: Cotisations retraite, privé et État
+citation: dans le privé, les cotisations atteignent environ 28 % du salaire brut, parts salariale et patronale cumulées, avant allégements. Pour ses fonctionnaires civils, l’État verse une contribution employeur supérieure à 80 % du traitement indiciaire brut
+pageCitation: https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le Conseil d'orientation des retraites donne 27,9 % pour un salarié non-cadre du privé sous le plafond, parts salariale et patronale réunies. Pour ses fonctionnaires civils, l'État verse 82,28 % depuis janvier 2026. Ce taux sert aussi à équilibrer le régime : il ne se compare pas directement à celui du privé."
+resume: C'est exact. Un salarié non-cadre du privé et son employeur versent 27,9 % du salaire brut pour la retraite. Pour ses fonctionnaires civils, l'État verse une contribution égale à 82,28 % du traitement brut en 2026.
+chiffres:
+  - valeur: 27,9 %
+    libelle: du salaire brut pour un non-cadre du privé sous le plafond de la Sécurité sociale en 2025 (COR)
+  - valeur: 82,28 %
+    libelle: "du traitement brut : contribution de l'État employeur pour ses agents civils en 2026 (Assemblée nationale)"
+  - valeur: 11,10 %
+    libelle: "du traitement brut : part payée par le fonctionnaire (Assemblée nationale)"
+explication: |-
+  Dans le privé, le Conseil d'orientation des retraites (COR) calcule un taux de 27,9 % pour un salarié non-cadre qui gagne moins que le plafond de la Sécurité sociale. Il additionne la retraite de base et la complémentaire, parts du salarié et de l'employeur comprises.
+
+  Pour les fonctionnaires civils de l'État, la contribution de l'employeur est passée à 82,28 % le 1er janvier 2026. Elle était de 78,28 % en 2025. L'agent verse en plus 11,10 %.
+
+  Les deux taux ne se comparent pas directement. Celui de l'État est fixé chaque année pour équilibrer les comptes du régime. Il s'applique au traitement de base, dit indiciaire.
+sources:
+  - titre: Rapport annuel de juin 2026, partie 3, chapitre 1
+    editeur: COR
+    url: https://www.cor-retraites.fr/sites/default/files/2026-06/RA_Part3_Chap1.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport d'information n° 3066
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B3066.html
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

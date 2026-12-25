@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-12-08
+  ou: Réponses écrites au questionnaire de l'association SINGA
+sujet: Obligations de quitter le territoire en 2024
+citation: Sur environ 130 000 OQTF prononcées en 2024, environ 15 000 ont été exécutées, soit à peu près une sur dix
+pageCitation: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-dominique-de-villepin-au-questionnaire-singa/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Une note de la commission des lois de l'Assemblée nationale donne les mêmes chiffres : de l'ordre de 15 000 OQTF exécutées sur 130 000 prononcées en 2024, soit environ une sur dix."
+resume: "C'est exact. Une note de l'Assemblée nationale de juin 2025 donne ces chiffres. Elle précise que ce taux, pris seul, est trompeur : la France prononce beaucoup plus de ces mesures que ses voisins."
+chiffres:
+  - valeur: Environ 1 sur 10
+    libelle: obligation de quitter le territoire exécutée en 2024 (Assemblée nationale)
+  - valeur: 15 000 sur 130 000
+    libelle: ordre de grandeur des mesures exécutées et prononcées en 2024
+  - valeur: + 39 %
+    libelle: mesures exécutées en 2024 par rapport à 2023
+explication: |-
+  Une OQTF est une décision du préfet qui oblige un étranger à quitter la France. La commission des lois de l'Assemblée nationale a fait le point en juin 2025 : environ 15 000 ont été exécutées sur les 130 000 prononcées en 2024. Dominique de Villepin attribue ces chiffres au Sénat. Nous les avons trouvés dans cette note de l'Assemblée.
+
+  La même note juge ce taux « trompeur ». La loi française impose de délivrer une OQTF en cas de séjour irrégulier, même quand le départ est peu probable. L'Allemagne en prononce environ 60 000 par an et l'Espagne 50 000.
+
+  En 2024, la France a exécuté 39 % de mesures de plus qu'en 2023. En 2025, le taux est resté proche : 10,9 %.
+sources:
+  - titre: Les résultats de la politique d'éloignement des personnes sous obligation de quitter le territoire français (OQTF)
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/documents/cion_lois/l17n813203444_document
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Immigration law enforcement in the EU: 2024 figures"
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20250522-1
+    type: primaire
+    publieLe: 2025-05-22
+    consulteLe: 2026-12-25
+  - titre: "Immigration irrégulière : combien de personnes quittent réellement l'UE après un ordre de départ ?"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/societe/immigration-irreguliere-combien-de-personnes-quittent-reellement-l-ue-apres-un-ordre-de-depart/
+    type: presse
+    publieLe: 2026-10-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

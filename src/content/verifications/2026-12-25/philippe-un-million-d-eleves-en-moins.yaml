@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-08-24-le-figaro-philippe
+sujet: Baisse du nombre d'élèves
+citation: Avec près d'un million d'élèves en moins, nous avons les moyens de continuer à réduire les effectifs dans les classes là où c'est nécessaire et de mieux rémunérer les professeurs sans dégrader les finances publiques
+pageCitation: https://lcp.fr/actualites/presidentielle-salaires-des-enseignants-sanctions-pour-les-parents-ce-que-propose
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le ministère de l'Éducation prévoit 161 600 élèves de moins dès la rentrée 2026 et 1,68 million de moins d'ici 2035. Un million en moins au début des années 2030 est donc cohérent. Que cela suffise à la fois à réduire les classes et à mieux payer les professeurs dépend de choix budgétaires non chiffrés ici.
+resume: C'est ce que prévoit le ministère sur cinq ans. Les écoles, collèges et lycées perdraient environ 940 000 élèves entre 2026 et 2031. C'est une prévision, pas une baisse déjà constatée.
+chiffres:
+  - valeur: "- 940 000"
+    libelle: élèves entre les rentrées 2026 et 2031, selon le scénario central (notre calcul, données Depp)
+  - valeur: "- 1,7 million"
+    libelle: d'élèves entre 2025 et 2035, selon le même scénario (Depp)
+explication: |-
+  La Depp, le service statistique du ministère de l'Éducation nationale, a publié ses prévisions en avril 2026. Entre les rentrées 2026 et 2031, les écoles perdraient environ 567 000 élèves, et les collèges et lycées environ 370 000. Le total est proche d'un million.
+
+  Édouard Philippe ne donne pas de période dans cette phrase. Le 5 juillet 2026, il parlait d'un million d'élèves « dans les 5 années qui viennent ». Sur dix ans, la baisse prévue est de 1,7 million.
+
+  La cause est la baisse des naissances. Notre vérification porte sur le nombre d'élèves. Elle ne dit pas si cette baisse suffirait à payer les mesures qu'il propose.
+sources:
+  - titre: Projections d'effectifs d'élèves dans les premier et second degrés à horizon 2035, document de travail n° 2026-E08
+    editeur: Ministère de l'Éducation nationale (Depp)
+    url: https://www.education.gouv.fr/sites/default/files/document/projections-d-effectifs-d-l-ves-dans-les-premier-et-second-degr-s-horizon-2035-515642.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Projections d'effectifs d'élèves à horizon 2035, note d'information n° 26-09
+    editeur: Ministère de l'Éducation nationale (Depp)
+    url: https://www.education.gouv.fr/sites/default/files/document/education-nationale-depp-ni-2026-09-pdf-508061.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Présentation des projections démographiques de la Depp, 21 avril 2026
+    editeur: Snalc
+    url: https://snalc.fr/wp-content/uploads/20260421-Presentation-DEPP_projection_demographie.pdf
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

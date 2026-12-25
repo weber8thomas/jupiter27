@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-12-13
+  ou: Discours à Bouéni (Mayotte)
+sujet: Niveau de richesse de Mayotte en Europe
+citation: comme l'a dit Raffaele Fitto, le vice-président exécutif de la Commission européenne, lors de sa visite à Mamoudzou en avril 2025, « Mayotte est le territoire le plus pauvre de l'Union européenne ».
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-a
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Sur le fond, Eurostat place Mayotte au dernier rang des régions de l'Union pour la richesse produite par habitant : 29 % de la moyenne européenne en 2023 et 30 % en 2024, à prix comparables. La visite de Raffaele Fitto en avril 2025 est confirmée, mais nous n'avons pas retrouvé sa phrase exacte."
+resume: "Le fond est exact : Mayotte a le produit intérieur brut par habitant le plus bas de toutes les régions de l'Union : 30 % de la moyenne en 2024. La visite de Raffaele Fitto en avril 2025 a bien eu lieu, mais nous n'avons pas retrouvé sa phrase exacte."
+chiffres:
+  - valeur: 30 %
+    libelle: "de la moyenne de l'Union : le PIB par habitant de Mayotte en 2024, à prix comparables (Eurostat)"
+  - valeur: 41 %
+    libelle: pour la Guyane, deuxième région la plus basse de l'Union en 2024 (Eurostat)
+explication: |-
+  Eurostat compare le produit intérieur brut par habitant des régions, en tenant compte des prix. En 2024, Mayotte est à 30 % de la moyenne de l'Union. C'est le niveau le plus bas des régions de l'Union. Mayotte était déjà dernière en 2021, 2022 et 2023.
+
+  Le produit intérieur brut mesure la richesse produite. Il ne dit pas directement combien gagnent les habitants.
+
+  Raffaele Fitto s'est rendu à Mayotte en avril 2025, après le cyclone Chido. Nous avons cherché la phrase citée dans la presse et n'avons pas trouvé de source qui la donne mot pour mot.
+sources:
+  - titre: PIB par habitant des régions, en standards de pouvoir d'achat (tableau nama_10r_2gdp)
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?format=JSON&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2021
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: À Mayotte, l'économie de la mer et du tourisme attend un salut européen
+    editeur: Mayotte Hebdo
+    url: https://www.mayottehebdo.com/actualite/economie/a-mayotte-leconomie-de-la-mer-et-du-tourisme-attend-un-salut-europeen/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

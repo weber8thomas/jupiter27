@@ -1,0 +1,37 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-12-11-le-grand-continent-philippe
+sujet: Article 49.3 et révision de 2008
+citation: Je sais bien que le 49.3 a une image peu populaire, et que la révision constitutionnelle de 2008 en a limité l'usage.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Depuis la révision de juillet 2008, l'article 49 alinéa 3 est réservé aux budgets de l'État et de la Sécurité sociale, plus un seul autre texte par session. Avant, il pouvait servir sur n'importe quel texte.
+resume: C'est exact sur la révision. Depuis 2008, le 49.3 est réservé aux budgets de l'État et de la Sécurité sociale, plus un seul autre texte par session. Avant, il n'y avait pas de limite.
+chiffres:
+  - valeur: "1"
+    libelle: seul autre texte par session, en plus des budgets de l'État et de la Sécurité sociale (Constitution, article 49)
+explication: |-
+  L'article 49.3 permet au Premier ministre de faire adopter un texte sans vote des députés, sauf si une motion de censure est votée.
+
+  La révision du 23 juillet 2008 a limité cet outil. Il reste possible pour les projets de budget de l'État et de la Sécurité sociale. Pour les autres textes, le gouvernement ne peut l'utiliser que pour un seul par session. Avant 2008, selon l'Assemblée nationale, il pouvait y recourir autant de fois qu'il le voulait.
+
+  La limite porte sur le nombre de textes, pas sur le nombre d'utilisations. Le même texte peut donner lieu à plusieurs 49.3. L'Assemblée nationale en compte 23 pendant la législature 2022-2024. Notre vérification porte sur la révision de 2008, pas sur la popularité de l'article.
+sources:
+  - titre: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Fiche de synthèse n° 64 : La mise en cause de la responsabilité du Gouvernement"
+    editeur: Assemblée nationale
+    url: https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/role-et-pouvoirs-de-l-assemblee-nationale/les-fonctions-de-l-assemblee-nationale/les-fonctions-de-controle-et-l-information-des-deputes/la-mise-en-cause-de-la-responsabilite-du-gouvernement
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

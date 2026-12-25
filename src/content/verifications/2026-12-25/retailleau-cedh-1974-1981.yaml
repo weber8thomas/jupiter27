@@ -22,7 +22,7 @@ explication: |-
 
   En 1974, la France n'a pas accepté les recours des particuliers. Elle l'a fait le 2 octobre 1981, selon un autre rapport du Sénat. François Mitterrand était président depuis mai 1981. Le ministère des Affaires étrangères donne les mêmes années.
 
-  Dans la même phrase, Bruno Retailleau dit que le général de Gaulle n'avait pas voulu ratifier ce texte. La Convention n'a en effet pas été ratifiée sous sa présidence. En novembre 1964, son ministre de la Justice, Jean Foyer, a refusé devant l'Assemblée de s'engager à la ratifier, selon une étude du juriste Alain Pellet parue en 1974. La juriste Anne-Marie Le Pourhiet rapporte que le général de Gaulle a lui-même écarté la ratification en Conseil des ministres. L'étude de 1974 signale toutefois un témoignage selon lequel il aurait ensuite été convaincu que ratifier était possible. Le rapport du Sénat de 1995 cite aussi, pour expliquer le retard, la crise de mai 1958, la guerre d'Algérie et des obstacles juridiques.
+  Dans la même phrase, Bruno Retailleau dit que le général de Gaulle n'avait pas voulu ratifier ce texte. La Convention n'a en effet pas été ratifiée sous sa présidence. Le 17 novembre 1964, son ministre de la Justice, Jean Foyer, a refusé devant l'Assemblée de s'engager à la ratifier, selon le compte rendu de la séance. La juriste Anne-Marie Le Pourhiet rapporte que le général de Gaulle a lui-même écarté la ratification en Conseil des ministres. Le rapport du Sénat de 1995 cite aussi, pour expliquer le retard, la crise de mai 1958, la guerre d'Algérie et des obstacles juridiques.
 sources:
   - titre: Rapport n° 22 (1995-1996) sur le protocole n° 11 à la Convention européenne des droits de l'homme
     editeur: Sénat
@@ -39,16 +39,17 @@ sources:
     url: https://www.diplomatie.gouv.fr/en/the-ministry-in-action/action-for-peace-and-respect-for-human-rights/commitment-to-international-justice/france-and-the-european-court-of-human-rights
     type: primaire
     consulteLe: 2026-12-25
-  - titre: La ratification par la France de la Convention européenne des droits de l'homme
-    editeur: Alain Pellet, Revue du droit public
-    url: https://www.alainpellet.eu/_files/ugd/90698f_d0221c2b62954044bcbf4fa8b5dc5658.pdf
-    type: presse
-    consulteLe: 2026-12-25
   - titre: "De l'État légal à l'empire des droits : comment la hiérarchie s'est inversée"
     editeur: Fondation Res Publica
     url: https://fondation-res-publica.org/2018/12/14/de-letat-legal-a-lempire-des-droits-comment-la-hierarchie-sest-inversee/
     type: presse
     publieLe: 2018-12-14
+    consulteLe: 2026-12-25
+  - titre: Compte rendu intégral de la séance du 17 novembre 1964
+    editeur: Assemblée nationale (Journal officiel)
+    url: https://archives.assemblee-nationale.fr/2/cri/1964-1965-ordinaire1/057.pdf
+    type: primaire
+    publieLe: 1964-11-18
     consulteLe: 2026-12-25
 corrections: []
 statut: relu

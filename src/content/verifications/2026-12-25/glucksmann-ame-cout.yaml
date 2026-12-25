@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-singa-glucksmann
+sujet: Coût de l'aide médicale d'État
+citation: l'AME représente seulement 0,5 % de la branche maladie de la Sécurité sociale
+pageCitation: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "L'AME a coûté 1,465 milliard d'euros en 2025, pour 262,6 milliards de dépenses de la branche maladie, selon le Sénat : cela fait environ 0,56 %. L'ordre de grandeur est bon, mais l'AME est payée par l'État, pas par la Sécurité sociale."
+resume: "L'ordre de grandeur est bon : l'AME a coûté 1,465 milliard d'euros en 2025, soit 0,56 % des 262,6 milliards de dépenses de la branche maladie. Mais elle n'en fait pas partie : c'est l'État qui la paie, avec son propre budget."
+chiffres:
+  - valeur: 1,465 milliard d'euros
+    libelle: de dépenses d'AME en 2025 (Sénat)
+  - valeur: 262,6 milliards d'euros
+    libelle: de dépenses de la branche maladie en 2025 (Sénat)
+  - valeur: 0,56 %
+    libelle: dépenses d'AME comparées à celles de la branche maladie en 2025 (notre calcul)
+explication: |-
+  L'aide médicale d'État (AME) a coûté 1,465 milliard d'euros en 2025, selon un rapport du Sénat de novembre 2026. La même année, la branche maladie de la Sécurité sociale a dépensé 262,6 milliards d'euros. Le rapport est de 0,56 %, un peu plus que le chiffre cité.
+
+  Une précision compte : l'AME n'est pas une dépense de la Sécurité sociale. Elle est inscrite dans le budget de l'État, qui rembourse l'Assurance maladie. Le chiffre sert donc à comparer deux montants.
+
+  L'État ne prévoit pas assez d'argent pour tout rembourser. Pour 2025, il avait inscrit 1,208 milliard d'euros dans son budget, soit moins que la dépense réelle. La différence devient une dette envers la Sécurité sociale.
+sources:
+  - titre: Rapport d'information n° 841 (2024-2025), synthèse
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r24-841/r24-841-syn.pdf
+    type: primaire
+    publieLe: 2025-07-09
+    consulteLe: 2026-12-25
+  - titre: "La branche maladie : un Ondam respecté en 2025 mais une trajectoire qui reste à infléchir"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/a25-747/a25-7476.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Projet de loi de finances pour 2026, rapport sur la mission Santé
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b1996-tiii-a40_rapport-fond.pdf
+    type: primaire
+    publieLe: 2025-10-23
+    consulteLe: 2026-12-25
+  - titre: "Projet de loi de finances pour 2027 : Santé, rapport général n° 156 (2026-2027), annexe 28"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l26-156-328/l26-156-328_mono.html
+    type: primaire
+    publieLe: 2026-11-19
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

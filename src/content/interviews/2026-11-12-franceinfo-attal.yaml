@@ -1,0 +1,21 @@
+media: franceinfo
+emission: Nos services publics
+date: 2026-11-12
+invite: Gabriel Attal
+candidat: attal
+url: https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-nos-services-publics-nous-avons-verifie-des-declarations-des-huit-candidats-a-la-presidentielle_8259722.html
+extraits:
+  - sujet: Salaire des enseignants
+    passage: La réalité, c'est qu'il y a une forme de smicardisation du métier d'enseignant […] Je crois qu'il y a une trentaine d'années, un enseignant gagnait l'équivalent de 2,6 fois le smic. Aujourd'hui, il gagne l'équivalent de 1,9 fois le smic.
+    page: https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-nos-services-publics-nous-avons-verifie-des-declarations-des-huit-candidats-a-la-presidentielle_8259722.html
+    notes:
+      - mots: une forme de smicardisation du métier d'enseignant
+        texte: Son programme prévoit 200 euros nets de plus par mois pour les enseignants dès 2027, et jusqu'à 500 euros en milieu de carrière.
+        point: education/salaire-des-enseignants
+      - mots: un enseignant gagnait l'équivalent de 2,6 fois le smic
+        texte: Ce chiffre est celui d'un professeur certifié avec 15 ans de carrière, en 1990. Le même professeur gagnait 1,9 smic en 2020.
+        verification: 2026-12-25/attal-salaire-enseignants-smic
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

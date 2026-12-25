@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-12-13
+  ou: Discours à Bouéni (Mayotte)
+sujet: Contribution de la France au budget de l'Union
+citation: La France verse aujourd'hui 26 milliards d'euros par an à l'Union européenne.
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-a
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "26 milliards d'euros est la moyenne annuelle de la contribution française sur le budget européen 2021-2027. Pour la seule année 2026, le montant est un peu plus élevé : 28,4 milliards prévus, ramenés à 27,9 milliards. C'est un montant brut : la France reçoit aussi des fonds européens."
+resume: "26 milliards d'euros, c'est la moyenne par an depuis 2021, selon le Sénat. En 2026, le montant est plus élevé : environ 28 milliards. La France reçoit aussi des fonds de l'Union, ce que la phrase ne dit pas."
+chiffres:
+  - valeur: 26 milliards
+    libelle: d'euros par an en moyenne dans le budget européen 2021-2027 (Sénat)
+  - valeur: 28,1 milliards
+    libelle: d'euros prévus pour 2026, contre 23,0 milliards en 2025 (Sénat)
+  - valeur: 9,5 milliards
+    libelle: "d'euros : ce que la France a versé de plus qu'elle n'a reçu en 2025 (Sénat)"
+explication: |-
+  Le Sénat donne une moyenne de 26 milliards d'euros par an pour la période 2021-2027. Le montant change beaucoup d'une année à l'autre : 23,0 milliards en 2025, puis 28,1 milliards prévus en 2026. Le projet de budget prévoit 30,9 milliards en 2027.
+
+  Le mot « aujourd'hui » est donc approximatif : la somme de 2026 est supérieure de 2 milliards au chiffre cité.
+
+  C'est un montant brut. La France reçoit aussi de l'argent de l'Union, surtout pour l'agriculture. En 2025, elle a versé 9,5 milliards d'euros de plus qu'elle n'a reçu.
+sources:
+  - titre: "Projet de loi de finances pour 2027 : affaires européennes, rapport n° 156"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l26-156-22/l26-156-221.pdf
+    type: primaire
+    publieLe: 2026-11-19
+    consulteLe: 2026-12-25
+  - titre: "Budget 2027 : la facture européenne continue de gonfler"
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/budget-2027-la-facture-europeenne-continue-de-gonfler
+    type: presse
+    publieLe: 2026-10-15
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

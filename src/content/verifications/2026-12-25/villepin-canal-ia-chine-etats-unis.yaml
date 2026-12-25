@@ -1,0 +1,56 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-11-12
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Canal entre Washington et Pékin sur l'IA
+citation: Washington et Pékin ont ouvert un canal bilatéral sur ces incidents.
+pageCitation: https://lafrancehumaniste.fr/articles/conference-de-la-paix.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Fin septembre 2026, la Maison Blanche a annoncé un accord entre les deux pays pour créer un canal de communication sur les incidents d'IA. L'accord existe, mais nous n'avons pas trouvé de confirmation que le canal fonctionnait déjà le 12 novembre.
+resume: L'accord existe. Fin septembre 2026, les États-Unis et la Chine ont décidé de créer un canal de communication sur les incidents d'IA. Mais ses détails étaient encore en discussion en novembre.
+chiffres:
+  - valeur: Septembre 2026
+    libelle: accord entre les deux pays pour créer un canal de communication sur les incidents d'IA
+explication: |-
+  Le président chinois a été reçu à Washington fin septembre 2026. La Maison-Blanche a ensuite annoncé que les deux pays avaient convenu d'établir un canal bilatéral de communication pour les incidents liés à l'IA. Le ministère chinois des Affaires étrangères l'a aussi annoncé.
+
+  En octobre, des réunions de travail se tenaient encore pour en fixer les détails. Le 10 novembre, le secrétaire américain au Trésor a rappelé que les deux pays étaient d'accord pour établir un canal direct d'alerte sur les incidents graves. Mi-novembre, l'agence AFP écrivait que les deux présidents allaient tenter de faire avancer l'idée. Nous n'avons pas trouvé de source montrant que le canal fonctionnait déjà le 12 novembre, jour de la chronique.
+sources:
+  - titre: "Fact sheet: President Donald J. Trump advances a fair and reciprocal relationship with China"
+    editeur: Maison-Blanche
+    url: https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: China, US to open AI ‘communication channel’ after summit, White House says
+    editeur: Al Jazeera
+    url: https://aljazeera.com/news/2026/9/26/china-us-to-open-ai-communication-channel-after-summit-white-house-says
+    type: presse
+    publieLe: 2026-09-26
+    consulteLe: 2026-12-25
+  - titre: What to expect from US-China AI safety talks
+    editeur: AFP, dans The Standard (Kenya)
+    url: https://www.standardmedia.co.ke/business/asia/article/2001562434/what-to-expect-from-us-china-ai-safety-talks
+    type: presse
+    publieLe: 2026-11-17
+    consulteLe: 2026-12-25
+  - titre: US and China race to shape AI agenda ahead of Xi-Trump talks in Shenzhen, sources say
+    editeur: South China Morning Post, dans The Star
+    url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/23/us-and-china-race-to-shape-ai-agenda-ahead-of-xi-trump-talks-in-shenzhen-sources-say
+    type: presse
+    publieLe: 2026-10-23
+    consulteLe: 2026-12-25
+  - titre: US and China should stay clear-eyed on AI cooperation and competition, Bessent says
+    editeur: bdnews24
+    url: https://bdnews24.com/business/g9qi3hmnxm
+    type: presse
+    publieLe: 2026-11-11
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

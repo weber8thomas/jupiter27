@@ -1,0 +1,31 @@
+media: Le Journal du dimanche
+date: 2026-09-12
+invite: Bruno Retailleau
+candidat: retailleau
+url: https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/
+extraits:
+  - sujet: Barème kilométrique
+    passage: "Sur l'énergie, je demande dès maintenant une mesure de justice pour ceux qui ont absolument besoin de leur voiture pour travailler : il faut réévaluer le barème kilométrique car il est gelé depuis trois ans."
+    page: https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/
+    notes:
+      - mots: il est gelé depuis trois ans
+        texte: La dernière hausse date de 2023. Le barème n'a pas changé en 2024, 2025 et 2026.
+        verification: 2026-12-25/retailleau-bareme-kilometrique
+  - sujet: Budget et Parlement
+    passage: "sous la Ve République, il n'y a pas de contre-budget au Parlement : l'article 40 de la Constitution nous impose un cadre extrêmement contraint."
+    page: https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/
+    notes:
+      - mots: l'article 40 de la Constitution nous impose un cadre extrêmement contraint
+        texte: Cet article interdit aux parlementaires de proposer une nouvelle dépense publique ou une baisse des ressources publiques.
+        verification: 2026-12-25/retailleau-article-40-et-budget
+  - sujet: Entrisme islamiste
+    passage: j'ai fait voter au Sénat une proposition de loi pour doter l'État de nouvelles armes contre l'entrisme islamiste.
+    page: https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/
+    notes:
+      - mots: j'ai fait voter au Sénat une proposition de loi
+        texte: Le Sénat a adopté ce texte en première lecture le 5 mai 2026. L'Assemblée nationale doit encore le voter.
+        verification: 2026-12-25/retailleau-loi-entrisme-islamiste
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

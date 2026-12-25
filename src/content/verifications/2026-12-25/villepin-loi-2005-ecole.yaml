@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-09-01
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Loi de 2005 sur le handicap et école
+citation: la loi d’égalité des droits et des chances de 2005 qui garantissait à chaque enfant en situation de handicap le droit d'être scolarisé dans une école ordinaire, proche de son domicile
+pageCitation: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: La loi du 11 février 2005 prévoit l'inscription de l'enfant handicapé dans l'école la plus proche de son domicile, qui devient son établissement de référence. Il peut toutefois être scolarisé ailleurs selon ses besoins.
+resume: C'est exact. La loi du 11 février 2005 dit que tout enfant handicapé est inscrit dans l'école la plus proche de son domicile. Il peut être scolarisé ailleurs si ses besoins le demandent.
+chiffres:
+  - valeur: "2005"
+    libelle: année de la loi qui inscrit chaque enfant handicapé dans l'école la plus proche de chez lui
+explication: |-
+  L'article 19 de la loi du 11 février 2005 dit : « Tout enfant, tout adolescent présentant un handicap ou un trouble invalidant de la santé est inscrit dans l'école […] le plus proche de son domicile, qui constitue son établissement de référence. »
+
+  L'inscription dans cette école n'oblige pas à y suivre tous les cours. Selon les besoins de l'enfant et en lien avec sa famille, il peut aller dans une autre école ou dans un établissement spécialisé.
+sources:
+  - titre: Rapport d'information n° 1856 sur l'instruction des enfants en situation de handicap
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/rapports/dde/l16b1856_rapport-information.pdf
+    type: primaire
+    publieLe: 2023-11-14
+    consulteLe: 2026-12-25
+  - titre: Réponse à la question écrite n° 39339 sur la scolarisation des enfants handicapés
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE39339.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Que signifie l'école pour tous ?
+    editeur: Mon Parcours Handicap
+    url: https://www.monparcourshandicap.gouv.fr/scolarite/que-signifie-lecole-pour-tous
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-12-21-sud-radio-dupontaignan
+sujet: Récession de l'économie française
+citation: Le pays est en train de crever, le budget 2027 fait souffrir les Français, on est en récession.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Selon l'Insee, le PIB a reculé de 0,2 % au troisième trimestre 2026, après un très léger recul au deuxième, arrondi à 0,0 % : cela correspond à la définition courante d'une récession. Nuance : l'Insee prévoit un rebond au quatrième trimestre et une croissance de 0,2 % sur l'année."
+resume: Sur la récession, c'est exact. Selon l'Insee, le PIB a baissé de 0,2 % au troisième trimestre 2026, après un très léger recul au deuxième. Deux baisses de suite, c'est la définition courante d'une récession.
+chiffres:
+  - valeur: "- 0,2 %"
+    libelle: évolution du PIB au troisième trimestre 2026 (Insee)
+  - valeur: 662,6 milliards
+    libelle: d'euros de PIB au troisième trimestre 2026, contre 665,7 milliards fin 2025
+explication: |-
+  On parle de récession technique quand le PIB baisse deux trimestres de suite. L'Insee a publié ses résultats détaillés le 27 novembre 2026. Le PIB passe de 664,4 milliards d'euros au premier trimestre à 664,2 au deuxième, puis à 662,6 au troisième.
+
+  La baisse du deuxième trimestre est très faible : l'Insee l'arrondit à 0,0 %. Une responsable de l'institut a dit que « techniquement, on peut dire qu'on est en récession ».
+
+  Les chiffres du quatrième trimestre ne sont pas encore connus. L'Insee prévoit une hausse de 0,3 %.
+sources:
+  - titre: Au troisième trimestre 2026, le PIB recule, Informations rapides n° 292
+    editeur: Insee
+    url: https://insee.fr/fr/statistiques/9165918
+    type: primaire
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+  - titre: La France est entrée en récession
+    editeur: La Libre / AFP
+    url: https://www.lalibre.be/dernieres-depeches/2026/11/27/la-france-est-entree-en-recession-VPIGBUNOZBDZZP72UO2NEJCTZQ/
+    type: presse
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+  - titre: L'Insee prévoit une morosité persistante de l'économie française début 2027
+    editeur: MoneyVox
+    url: https://www.moneyvox.fr/votre-argent/actualites/111755/insee-prevoit-une-morosite-persistante-de-economie-francaise-debut-2027
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

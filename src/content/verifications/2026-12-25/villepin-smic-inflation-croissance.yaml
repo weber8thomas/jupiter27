@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-11-05-france-2-villepin
+sujet: Smic, inflation et croissance
+citation: Il y a bien sûr le SMIC qui suit l'inflation et qui, malheureusement, ne suit pas toujours la croissance
+pageCitation: https://www.franceinfo.fr/politique/les-propos-qu-il-tient-sont-une-incitation-au-racisme-assure-dominique-de-villepin-apres-les-paroles-d-edouard-philippe-sur-les-francais-issus-de-l-immigration_8268926.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: La loi indexe le Smic sur les prix, plus la moitié du gain de pouvoir d'achat du salaire horaire des ouvriers et employés. La croissance n'entre pas directement dans la formule.
+resume: C'est exact. La loi fait suivre au Smic la hausse des prix. De 2017 à 2025, il a gagné 1,9 % une fois l'inflation retirée, contre environ 6 % pour la richesse produite par habitant.
+chiffres:
+  - valeur: + 1,9 %
+    libelle: pour le Smic horaire entre 2017 et 2025, inflation retirée
+  - valeur: + 6 %
+    libelle: environ pour la richesse produite par habitant (PIB) sur la même période, inflation retirée
+explication: |-
+  Le Smic augmente automatiquement avec les prix. Il suit aussi la moitié des gains de pouvoir d'achat du salaire horaire moyen des ouvriers et des employés. Il n'est pas lié directement à la croissance.
+
+  Un rapport de l'Assemblée nationale d'octobre 2026, fait par un député de La France insoumise, compare les deux. Entre 2017 et 2025, la richesse produite par habitant a augmenté d'environ 6 % une fois l'inflation retirée. Le Smic horaire a gagné 1,9 %.
+
+  Le gouvernement peut décider d'une hausse plus forte, appelée « coup de pouce ». Le dernier date de juillet 2012, avec 0,6 %.
+sources:
+  - titre: Rapport n° 3350 sur la proposition de loi visant l'augmentation des salaires et des pensions
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3350.pdf
+    type: primaire
+    publieLe: 2026-10-19
+    consulteLe: 2026-12-25
+  - titre: "Augmentation du Smic : une revalorisation de 1,18 % est attendue au 1er janvier 2026"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/augmentation-du-smic-une-revalorisation-de-118-est-attendue-au-1er-janvier-2026
+    type: presse
+    publieLe: 2025-12-17
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

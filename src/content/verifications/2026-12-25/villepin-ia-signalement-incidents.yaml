@@ -1,0 +1,52 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+prononce:
+  le: 2026-11-12
+  ou: Chronique publiée sur le site de La France humaniste
+sujet: Déclaration des incidents graves en IA
+citation: Sur les risques de sécurité, le plancher, c’est un mécanisme international de signalement des incidents. Aucune industrie à risque ne fonctionne sans déclaration obligatoire des incidents. C’est vrai dans tous les secteurs critiques, de l’aviation à l’industrie pharmaceutique et au nucléaire civil. L’IA de frontière reste la seule exception.
+pageCitation: https://lafrancehumaniste.fr/articles/conference-de-la-paix.html
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Il n'existe pas d'obligation mondiale, mais l'IA de frontière n'est pas sans règle. Depuis août 2025, la loi européenne oblige les fournisseurs des modèles les plus puissants à signaler les incidents graves. La Californie impose aussi un signalement, sous 15 jours en général.
+resume: Il n'existe pas d'obligation mondiale. Mais l'Union européenne impose déjà de signaler les incidents graves des modèles d'IA les plus puissants, depuis août 2025. La Californie le fait aussi depuis janvier 2026.
+chiffres:
+  - valeur: Août 2025
+    libelle: début de l'obligation européenne de signaler les incidents graves des modèles d'IA à risque systémique
+  - valeur: 15 jours
+    libelle: délai pour déclarer un incident critique dans la loi votée en Californie en 2025
+explication: |-
+  L'IA de frontière désigne les modèles les plus puissants. Dans l'Union européenne, l'article 55 du règlement sur l'IA vise ces modèles. Leurs fournisseurs doivent signaler sans tarder les incidents graves au Bureau de l'IA de la Commission européenne. Cette règle s'applique depuis le 2 août 2025.
+
+  La Californie, où sont installées plusieurs grandes entreprises d'IA, a voté une loi en 2025. Depuis le 1er janvier 2026, elle oblige à déclarer les incidents critiques dans les quinze jours.
+
+  Ces règles ne couvrent pas le monde entier. Dominique de Villepin parle dans ce passage d'un mécanisme international, qui n'existe pas encore. Mais sa phrase laisse penser qu'aucune déclaration n'est obligatoire dans ce secteur, ce qui n'est pas le cas en Europe.
+sources:
+  - titre: "Article 55 : obligations des fournisseurs de modèles d'IA à usage général présentant un risque systémique"
+    editeur: Commission européenne
+    url: https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Article 55: Obligations for Providers of General-Purpose AI Models with Systemic Risk"
+    editeur: Future of Life Institute
+    url: https://artificialintelligenceact.eu/article/55/
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: California Just Passed the First U.S. Frontier AI Law. Here's What It Does.
+    editeur: Carnegie Endowment for International Peace
+    url: https://carnegieendowment.org/emissary/2025/10/california-sb-53-frontier-ai-law-what-it-does
+    type: presse
+    publieLe: 2025-10-16
+    consulteLe: 2026-12-25
+  - titre: California SB 53 Imposes Transparency in Frontier AI
+    editeur: The National Law Review
+    url: https://natlawreview.com/article/californias-sb-53-understanding-obligations-effect-now-and-2027
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

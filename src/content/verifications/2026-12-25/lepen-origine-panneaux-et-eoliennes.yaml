@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+prononce:
+  le: 2026-03-25
+  ou: Assemblée nationale
+sujet: Origine des panneaux solaires et des éoliennes
+citation: Depuis vingt-cinq ans, nous subventionnons abondamment des panneaux solaires et des éoliennes massivement importés de Chine.
+pageCitation: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mercredi-25-mars-2026
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "C'est juste pour les panneaux solaires, qui viennent surtout de Chine selon la Commission de régulation de l'énergie. Ce n'est pas le cas des éoliennes : dans les appels d'offres pour l'éolien terrestre depuis 2021, plus de 96 % de la puissance retenue repose sur des turbines de fabricants européens."
+resume: "C'est juste pour les panneaux solaires, qui viennent surtout d'Asie et d'abord de Chine. Ce n'est pas le cas des éoliennes : dans les projets aidés depuis 2021, plus de 96 % de la puissance vient de fabricants européens."
+chiffres:
+  - valeur: Plus de 96 %
+    libelle: de la puissance éolienne terrestre aidée vient de fabricants européens (CRE, projets retenus depuis 2021)
+  - valeur: 88 %
+    libelle: de la puissance solaire au sol aidée vient de fabricants asiatiques, surtout chinois (CRE)
+  - valeur: 89 %
+    libelle: de la puissance solaire sur bâtiment aidée vient de fabricants asiatiques (CRE)
+explication: |-
+  La Commission de régulation de l'énergie (CRE) étudie les projets aidés par l'État. Son bilan de janvier 2026 porte sur les projets retenus depuis 2021. Pour le solaire, les fabricants asiatiques fournissent 88 % à 89 % de la puissance. La CRE écrit que les panneaux devraient « massivement provenir de Chine ».
+
+  Pour les éoliennes terrestres, c'est l'inverse. Plus de 96 % de la puissance vient de fabricants européens. Les deux premiers sont Vestas, une entreprise danoise, et Nordex, une entreprise allemande.
+
+  Ces chiffres ont deux limites. Ils ne couvrent pas les vingt-cinq ans cités. Et ils portent sur le fabricant de l'éolienne, pas sur l'origine de chaque pièce, qui peut venir de Chine.
+sources:
+  - titre: Bilan des appels d'offres PPE2, rapport n° 2026-01
+    editeur: Commission de régulation de l'énergie
+    url: https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2026/Rapport_Maj_BILAN_AO_2025.pdf
+    type: primaire
+    publieLe: 2026-01-15
+    consulteLe: 2026-12-25
+  - titre: "Éolien européen, solaire asiatique : le vrai bilan des aides d'État"
+    editeur: Les Énergies Renouvelables
+    url: https://www.les-energies-renouvelables.eu/article/actualites/energies/eolien-europeen-solaire-asiatique-le-vrai-bilan-des-aides-detat-913/
+    type: presse
+    publieLe: 2026-06-22
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

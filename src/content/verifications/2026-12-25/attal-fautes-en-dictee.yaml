@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+prononce:
+  le: 2026-12-02
+  ou: Livret « Prenons un temps d'avance »
+sujet: Fautes d'orthographe des élèves de CM2
+citation: Depuis 1987, le nombre de fautes que font les élèves de CM2 à la même dictée a doublé.
+pageCitation: https://doc.parti.re/2026/Un%20temps%20d'avance.pdf
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Selon le ministère de l'Éducation nationale, les élèves de CM2 faisaient en moyenne 10,7 erreurs en 1987 et 19,4 en 2021 à la même dictée. C'est 1,8 fois plus, donc presque le double. La dernière mesure trouvée date de 2021.
+resume: Le nombre de fautes a presque doublé. À la même dictée, les élèves de CM2 faisaient 10,7 erreurs en moyenne en 1987 et 19,4 en 2021. C'est 1,8 fois plus.
+chiffres:
+  - valeur: 19,4
+    libelle: erreurs en moyenne par élève de CM2 en 2021 (ministère de l'Éducation nationale)
+  - valeur: 10,7
+    libelle: erreurs en moyenne à la même dictée en 1987 (ministère de l'Éducation nationale)
+  - valeur: x 1,8
+    libelle: entre 1987 et 2021 (notre calcul)
+explication: |-
+  Le service statistique du ministère de l'Éducation nationale a donné la même dictée à des élèves de CM2 en 1987, 2007, 2015 et 2021. Le nombre moyen d'erreurs est passé de 10,7 à 14,7, puis 18 et enfin 19,4.
+
+  Entre 1987 et 2021, il a donc été multiplié par 1,8. C'est un peu moins qu'un doublement.
+
+  Deux précisions. La dernière mesure que nous avons trouvée date de 2021. Et la hausse ralentit : elle est plus faible entre 2015 et 2021 qu'entre 2007 et 2015.
+sources:
+  - titre: Évaluation des acquis des élèves en orthographe en CM2
+    editeur: Institut des hautes études de l'éducation et de la formation
+    url: https://www.ih2ef.gouv.fr/evaluation-des-acquis-des-eleves-en-orthographe-en-cm2
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Les élèves font de plus en plus de fautes d'orthographe, mais lesquelles ?
+    editeur: Slate
+    url: https://www.slate.fr/story/237794/orthographe-dictee-fautes-eleves-deux-fois-plus-parents-accords-verbe-conjugaison-niveau-social-francais-difficile
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

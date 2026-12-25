@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-10-29-agra-presse-batho
+sujet: Rang de l'agriculture française en Europe
+citation: nous sommes la première nation agricole d'Europe
+pageCitation: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "En valeur de production, la France est première de l'Union européenne en 2025 : 93 milliards d'euros, devant l'Allemagne, à 78,5 milliards, selon Eurostat. Un rapport du Sénat prévient qu'elle pourrait perdre ce rang dès 2029."
+resume: C'est exact si l'on compare la valeur de ce que produit l'agriculture. La France est première de l'Union européenne en 2025, avec 93 milliards d'euros, devant l'Allemagne, l'Italie et l'Espagne.
+chiffres:
+  - valeur: 93 milliards d'euros
+    libelle: de production agricole en France en 2025 (Eurostat, cité par Économie Matin)
+  - valeur: 78,5 milliards d'euros
+    libelle: en Allemagne, deuxième du classement (Eurostat, cité par Économie Matin)
+  - valeur: 17,9 %
+    libelle: de la production agricole de l'Union européenne venait de France en 2022 (Insee)
+explication: |-
+  Eurostat, l'office statistique européen, a publié les chiffres de 2025 le 12 novembre 2026. La production agricole de la France vaut 93,0 milliards d'euros. Viennent ensuite l'Allemagne avec 78,5 milliards, l'Italie avec 74,3 milliards et l'Espagne avec 71,8 milliards. L'Insee donnait déjà la France première pour 2022.
+
+  Ce classement porte sur les 27 pays de l'Union européenne. Il mesure la valeur des produits agricoles, avant de retirer ce que coûte la production. Les pertes de l'été 2026 n'y figurent pas encore.
+sources:
+  - titre: Poids économique de l'agriculture et de l'agroalimentaire en France
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/7728839?sommaire=7728903
+    type: primaire
+    publieLe: 2024-02-27
+    consulteLe: 2026-12-25
+  - titre: "Agriculture européenne : 558,7 milliards d'euros de production en 2025, un record selon Eurostat"
+    editeur: Économie Matin
+    url: https://www.economiematin.fr/agriculture-europeenne-production-5587-milliards-eurostat-2026-11-12-1410
+    type: presse
+    publieLe: 2026-11-12
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

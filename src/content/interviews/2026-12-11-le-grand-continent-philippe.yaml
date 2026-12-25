@@ -6,9 +6,12 @@ candidat: philippe
 url: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
 extraits:
   - sujet: Article 49.3
-    passage: mon expérience, c'est qu'en un peu plus de trois ans, je l'ai utilisé une seule fois, pour faire avancer l'adoption d'un texte qui avait fait l'objet d'une discussion très longue et d'une tentative très claire de ralentissement, voire d'obstruction. […] Le 49.3 peut être utilisé de cette manière, à condition de ne pas l'être trop souvent.
+    passage: Je sais bien que le 49.3 a une image peu populaire, et que la révision constitutionnelle de 2008 en a limité l'usage. […] mon expérience, c'est qu'en un peu plus de trois ans, je l'ai utilisé une seule fois, pour faire avancer l'adoption d'un texte qui avait fait l'objet d'une discussion très longue et d'une tentative très claire de ralentissement, voire d'obstruction. […] Le 49.3 peut être utilisé de cette manière, à condition de ne pas l'être trop souvent.
     page: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
     notes:
+      - mots: la révision constitutionnelle de 2008 en a limité l'usage
+        texte: C'est exact. Hors budgets, le gouvernement ne peut plus utiliser le 49.3 que pour un seul texte par session.
+        verification: 2026-12-25/philippe-49-3-revision-2008
       - mots: je l'ai utilisé une seule fois
         texte: C'est exact. Son gouvernement a utilisé le 49.3 une fois, le 29 février 2020, sur la réforme des retraites.
         verification: 2026-12-24/philippe-usage-du-49-3
@@ -36,6 +39,13 @@ extraits:
       - mots: diminuer le déficit de 2017 à 2018, de 2018 à 2019 et de 2019 à 2020
         texte: Selon l'Insee, le déficit passe de 3,4 % du PIB en 2017 à 2,3 % en 2018, puis 2,4 % en 2019. En 2020, année du Covid, il atteint 8,9 %.
         verification: 2026-12-25/philippe-deficit-2017-2020
+  - sujet: Ordonnances par référendum
+    passage: la loi d'habilitation référendaire, qui permettrait au gouvernement de légiférer par ordonnances sur habilitation directe du peuple. Le Général l'a fait en 1962 sur le fondement de l'article 11, mais dans le cadre particulier de la décolonisation.
+    page: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: Le Général l'a fait en 1962
+        texte: C'est exact. Le référendum du 8 avril 1962 autorisait le Président à prendre des ordonnances pour appliquer les accords d'Évian.
+        verification: 2026-12-25/philippe-ordonnances-1962
 statut: relu
 relecture:
   par: agents IA

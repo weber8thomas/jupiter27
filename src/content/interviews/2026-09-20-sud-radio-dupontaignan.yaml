@@ -19,6 +19,9 @@ extraits:
     passage: "Je supprime les certificats d’économie d’énergie inventés par une directive européenne : 15 centimes. Je supprime la TVA sur la taxe. Vous savez qu’on est un des seuls pays au monde à taxer une taxe. Quinze centimes, cela fait 30 centimes. Et je supprime les accises de 20 centimes : 50 centimes, pour arriver au niveau de l’Espagne."
     page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
     notes:
+      - mots: inventés par une directive européenne
+        texte: Ces certificats ont été créés par une loi française du 13 juillet 2005. Le montant de 15 centimes est proche des estimations du secteur pétrolier.
+        verification: 2026-12-25/dupontaignan-certificats-denergie
       - mots: on est un des seuls pays au monde à taxer une taxe
         texte: La règle vient d'une directive européenne. Elle s'applique dans les 27 pays de l'Union.
         verification: 2026-12-25/dupontaignan-tva-sur-les-taxes
@@ -32,6 +35,26 @@ extraits:
       - mots: Faisons-en un pays neutre
         texte: C'est sa position sur l'entrée de l'Ukraine dans l'Union européenne. Il veut aussi que la France en sorte.
         point: europe-defense/elargissement-union
+  - sujet: Voiture électrique et ZFE
+    passage: Qui nous a imposé la voiture électrique ? Qui a imposé les ZFE ? C’est l’Union européenne de Madame von der Leyen.
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+    notes:
+      - mots: Qui a imposé les ZFE
+        texte: L'obligation de créer des zones à faibles émissions vient de deux lois françaises. La règle sur les voitures neuves vient bien de l'Union européenne.
+        verification: 2026-12-25/dupontaignan-voiture-electrique-et-zfe
+  - sujet: Dépenses publiques
+    passage: La France vient de donner 5 milliards de plus à l’Union européenne. […] La France accepte qu’il y ait 20 milliards de fausses cartes Vitale. La France donne 12 milliards pour mettre des éoliennes qui coûtent une fortune.
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+    notes:
+      - mots: 5 milliards de plus à l’Union européenne
+        texte: La contribution de la France passe de 23 milliards d'euros en 2025 à 28,4 milliards en 2026.
+        verification: 2026-12-25/dupontaignan-contribution-europeenne
+      - mots: 20 milliards de fausses cartes Vitale
+        texte: Selon le gouvernement, il n'y a plus de carte Vitale en trop depuis avril 2024. Un rapport d'inspection de 2023 juge la fraude à la carte Vitale résiduelle.
+        verification: 2026-12-25/dupontaignan-fausses-cartes-vitale
+      - mots: 12 milliards pour mettre des éoliennes
+        texte: Le soutien à l'éolien est évalué à 2,1 milliards d'euros en 2026. Les 12 milliards sont le total des charges de service public de l'énergie.
+        verification: 2026-12-25/dupontaignan-cout-des-eoliennes
 statut: relu
 relecture:
   par: agents IA

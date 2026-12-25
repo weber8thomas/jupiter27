@@ -1,0 +1,45 @@
+media: SINGA
+emission: Questionnaire aux candidats
+date: 2026-12-08
+invite: Raphaël Glucksmann
+candidat: glucksmann
+url: https://wearesinga.org/blog/presidentielle-2027-les-reponses-de-raphael-glucksmann-au-questionnaire-singa/
+extraits:
+  - sujet: Régularisation par le travail
+    passage: Je propose une disposition légale permettant la régularisation des travailleurs sans papier […] Le salarié devra pouvoir présenter sa demande individuellement, sans intervention de l'employeur, ce qui n'est pas le cas aujourd'hui.
+    page: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+    notes:
+      - mots: la régularisation des travailleurs sans papier
+        texte: Son programme reprend une proposition de loi des députés socialistes, qui demande six mois de travail en deux ans. Dans cette réponse, il écrit « depuis un an », suivi d'un point d'interrogation.
+        point: immigration/immigration-travail
+      - mots: sans intervention de l'employeur, ce qui n'est pas le cas aujourd'hui
+        texte: L'employeur doit en général signer la demande. Une exception existe jusqu'au 31 décembre 2026 dans les métiers qui manquent de bras.
+        verification: 2026-12-25/glucksmann-regularisation-sans-employeur
+  - sujet: Loi immigration de 2024
+    passage: Si de nombreuses dispositions ont déjà été censurées par le Conseil Constitutionnel, l'ensemble de la loi du 26 janvier 2024 sera réinterrogé et réévalué.
+    page: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+    notes:
+      - mots: de nombreuses dispositions ont déjà été censurées par le Conseil Constitutionnel
+        texte: Le Conseil a censuré 35 articles sur 86, en totalité ou en partie, dont 32 pour une raison de procédure.
+        verification: 2026-12-25/glucksmann-loi-immigration-censure
+  - sujet: Aide médicale d'État
+    passage: La théorie selon laquelle l'AME engendrerait un appel d'air vers la France est une fable qu'aucune étude sérieuse ne vient confirmer. Par ailleurs, contrairement aux mythes véhiculés, l'AME représente seulement 0,5 % de la branche maladie de la Sécurité sociale
+    page: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+    notes:
+      - mots: qu'aucune étude sérieuse ne vient confirmer
+        texte: Un rapport officiel de décembre 2023 conclut que l'AME n'apparaît pas comme un facteur d'attractivité. Un autre, en 2019, jugeait que la couverture santé y participait « sans doute ». Aucun ne démontre un appel d'air.
+        verification: 2026-12-25/glucksmann-ame-appel-d-air
+      - mots: seulement 0,5 % de la branche maladie de la Sécurité sociale
+        texte: L'AME a coûté 1,465 milliard d'euros en 2025, soit 0,56 % des dépenses de cette branche. C'est l'État qui la paie, et non la Sécurité sociale.
+        verification: 2026-12-25/glucksmann-ame-cout
+  - sujet: Pacte européen sur l'asile
+    passage: J'ai voté contre le Pacte en avril 2024 car il ne constitue pas une véritable politique européenne commune
+    page: https://api.wearesinga.org/wp-content/uploads/Raphael-Glucksmann-Questionnaire-SINGA-2027-%E2%80%93-Reponses-et-notation.pdf
+    notes:
+      - mots: J'ai voté contre le Pacte en avril 2024
+        texte: Le 10 avril 2024, il a voté contre sept des dix textes, dont le texte central, et pour les trois autres. La majorité de son groupe a voté pour le texte central. Le pacte a été adopté.
+        verification: 2026-12-25/glucksmann-vote-pacte-asile
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25
