@@ -67,6 +67,17 @@ describe('positions et thèmes', () => {
   });
 });
 
+describe('conflits et polémiques', () => {
+  const polemique = { titre: 'x', date: '2018', faits: 'f', critiques: 'c', reponse: 'r', sources: [presse, autrePresse], statut: 'a_relire' as const };
+  it('demande deux éditeurs et la réponse de la personne', () => {
+    ok(schemaCandidat.safeParse(candidat({ polemiques: [polemique] })));
+    refuse(schemaCandidat.safeParse(candidat({ polemiques: [{ ...polemique, sources: [presse, presse] }] })), /deux éditeurs/);
+    refuse(schemaCandidat.safeParse(candidat({ polemiques: [{ ...polemique, sources: [presse, { ...autrePresse, type: 'candidat' }] }] })), /deux éditeurs/);
+    const { reponse: _, ...sansReponse } = polemique;
+    refuse(schemaCandidat.safeParse(candidat({ polemiques: [sansReponse as typeof polemique] })));
+  });
+});
+
 describe('affaires judiciaires', () => {
   const affaire = { titre: 'Affaire témoin', statutJuridique: 'relaxe' as const, resume: 'Relaxe prononcée.', sources: [primaire], controleLe: '2027-01-05', statut: 'a_relire' as const };
   it('exige un statut juridique', () => {

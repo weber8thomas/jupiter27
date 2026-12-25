@@ -254,6 +254,103 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Ratification du traité de Lisbonne (ensemble du projet de loi)
+    date: 2008-02-07
+    chambre: senat
+    vote: contre
+    scrutin: https://www.senat.fr/scrutin-public/2007/scr2007-85.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Révision de la Constitution de 2008, modernisation des institutions (ensemble du texte, deuxième lecture au Sénat)
+    date: 2008-07-16
+    chambre: senat
+    vote: contre
+    scrutin: https://www.senat.fr/scrutin-public/2007/scr2007-142.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Réforme des retraites de 2010 (ensemble du texte de la commission mixte paritaire)
+    date: 2010-10-26
+    chambre: senat
+    vote: pour
+    scrutin: https://www.senat.fr/scrutin-public/2010/scr2010-89.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: "Mariage des couples de même sexe : article 1er, qui ouvre le mariage à ces couples (première lecture)"
+    date: 2013-04-09
+    chambre: senat
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.senat.fr/scrutin-public/2012/scr2012-148.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi relatif au renseignement (ensemble du texte, première lecture)
+    date: 2015-06-09
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2014/scr2014-200.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Loi Travail (ensemble du texte tel que modifié par le Sénat, première lecture)
+    date: 2016-06-28
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2015/scr2015-404.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi « séparatisme », respect des principes de la République (ensemble du texte, première lecture)
+    date: 2021-04-12
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2020/scr2020-112.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: "Bioéthique, dont la PMA : motion pour rejeter le texte sans l'examiner (question préalable, nouvelle lecture)"
+    date: 2021-06-24
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2020/scr2020-136.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi climat et résilience (ensemble du texte tel que modifié par le Sénat, première lecture)
+    date: 2021-06-29
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2020/scr2020-148.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: "Passe sanitaire : loi relative à la gestion de la crise sanitaire (texte de la commission mixte paritaire, amendé par le Gouvernement)"
+    date: 2021-07-25
+    chambre: senat
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://www.senat.fr/scrutin-public/2020/scr2020-170.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi de financement rectificative de la sécurité sociale pour 2023, qui porte la réforme des retraites (texte de la commission mixte paritaire)
     date: 2023-03-16
     chambre: senat
@@ -305,6 +402,37 @@ votes:
       par: agents IA
       le: 2026-12-24
 changements:
+  - sujet: Appartenance partisane
+    avant:
+      annee: 1994
+      position: Il adhère au Mouvement pour la France, le parti fondé par Philippe de Villiers.
+      source:
+        titre: "Bruno Retailleau : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-bruno-retailleau
+        type: presse
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2012
+      position: Il adhère à l'UMP, devenue ensuite Les Républicains.
+      source:
+        titre: 'PORTRAIT. Présidence des Républicains : Bruno Retailleau, le souverainiste qui veut rompre avec "la droite du passé"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/les-republicains/primaire-de-la-droite/presidence-des-republicains-bruno-retailleau-le-souverainiste-qui-veut-rompre-avec-la-droite-du-passe_5510565.html
+        type: presse
+        publieLe: 2022-12-03
+        consulteLe: 2026-12-25
+    explication: Sud Radio situe la rupture avec le MPF dans des dissensions politiques croissantes avec Philippe de Villiers.
+    sourceExplication:
+      titre: "Bruno Retailleau : biographie et CV politique"
+      editeur: Sud Radio
+      url: https://www.sudradio.fr/la-biographie-et-le-cv-de-bruno-retailleau
+      type: presse
+      consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - sujet: Participation de LR à un gouvernement avec le camp présidentiel
     avant:
       annee: 2022
@@ -525,3 +653,522 @@ portrait:
 relecture:
   par: agents IA
   le: 2026-12-25
+conflits:
+  - titre: Rupture avec Philippe de Villiers et départ du Mouvement pour la France
+    date: 2009-2010
+    avec: Philippe de Villiers
+    resume: "Bruno Retailleau a longtemps été le second de Philippe de Villiers, au Puy du Fou puis au Mouvement pour la France (MPF). Selon franceinfo, la relation se rompt en 2009 : François Fillon, Premier ministre, veut le nommer secrétaire d'Etat et Philippe de Villiers s'y oppose fermement. Fin 2009, Bruno Retailleau est exclu du Puy du Fou. Il quitte le MPF en 2010. Sud Radio parle de dissensions politiques croissantes entre les deux hommes."
+    sources:
+      - titre: 'PORTRAIT. Présidence des Républicains : Bruno Retailleau, le souverainiste qui veut rompre avec "la droite du passé"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/les-republicains/primaire-de-la-droite/presidence-des-republicains-bruno-retailleau-le-souverainiste-qui-veut-rompre-avec-la-droite-du-passe_5510565.html
+        type: presse
+        publieLe: 2022-12-03
+        consulteLe: 2026-12-25
+      - titre: "Bruno Retailleau : biographie et CV politique"
+        editeur: Sud Radio
+        url: https://www.sudradio.fr/la-biographie-et-le-cv-de-bruno-retailleau
+        type: presse
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Maintien de la candidature de François Fillon
+    date: Mars 2017
+    avec: Des élus de la droite favorables à un autre candidat ou critiques de ce maintien
+    resume: "Visé par une enquête, François Fillon maintient sa candidature à la présidentielle, alors qu'une partie de la droite envisage un remplaçant. Bruno Retailleau, président des sénateurs LR, le soutient et affirme : « Il n'y a pas de plan B ». Après le refus d'Alain Juppé d'être candidat, il répète qu'il n'y a jamais eu de plan B. En septembre 2017, Public Sénat rapporte que des sénateurs LR lui reprochent d'avoir poussé François Fillon jusqu'au bout à rester candidat."
+    suite: En septembre 2017, il est réélu sans concurrent à la présidence du groupe LR du Sénat.
+    sources:
+      - titre: "Présidentielle 2017 dans le rétro : La semaine « horribilis » de François Fillon"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/presidentielle-2017-dans-le-retro-la-semaine-horribilis-de-francois-fillon-197043
+        type: presse
+        publieLe: 2022-03-05
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle : la fin du suspense chez les Républicains"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/les-republicains/presidentielle-la-fin-du-suspense-chez-les-republicains_2085357.html
+        type: presse
+        publieLe: 2017-03-07
+        consulteLe: 2026-12-25
+      - titre: Réélu à la tête du groupe LR, Retailleau « ne sera pas candidat » face à Wauquiez
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/reelu-a-la-tete-du-groupe-lr-retailleau-ne-sera-pas-candidat-face-a-wauquiez-77818
+        type: presse
+        publieLe: 2017-09-27
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Duel avec Éric Ciotti pour la présidence des Républicains
+    date: Décembre 2022
+    avec: Éric Ciotti
+    resume: "Bruno Retailleau et Éric Ciotti se disputent la présidence de LR. Bruno Retailleau se présente comme « le candidat de la rupture » avec le passé du parti. Public Sénat relève des lignes très proches sur l'immigration, la sécurité et les sujets de société. Une différence porte sur 2027 : Éric Ciotti voit en Laurent Wauquiez le candidat naturel, tandis que Bruno Retailleau préfère trancher après les européennes de 2024. Éric Ciotti l'emporte le 11 décembre avec 53,7 % des voix, contre 46,3 %."
+    sources:
+      - titre: 'PORTRAIT. Présidence des Républicains : Bruno Retailleau, le souverainiste qui veut rompre avec "la droite du passé"'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/les-republicains/primaire-de-la-droite/presidence-des-republicains-bruno-retailleau-le-souverainiste-qui-veut-rompre-avec-la-droite-du-passe_5510565.html
+        type: presse
+        publieLe: 2022-12-03
+        consulteLe: 2026-12-25
+      - titre: "Les Républicains : Eric Ciotti élu président du parti avec 53,7% des voix face à Bruno Retailleau"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/les-republicains/les-republicains-eric-ciotti-elu-president-du-parti-avec-53-7-des-voix-face-a-bruno-retailleau_5538672.html
+        type: presse
+        publieLe: 2022-12-11
+        consulteLe: 2026-12-25
+      - titre: Éric Ciotti, nouveau président de LR, promet « une droite de l'ordre, du travail, de l'autorité, de l'identité »
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/eric-ciotti-devient-le-nouveau-president-de-lr-230511
+        type: presse
+        publieLe: 2022-12-11
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rupture avec Éric Ciotti sur l'alliance avec le Rassemblement national
+    date: 11 juin 2024
+    avec: Éric Ciotti
+    resume: Après la dissolution, Éric Ciotti, président de LR, annonce vouloir une alliance avec le Rassemblement national pour les législatives. Il la justifie par la nécessité d'une force face à « l'impuissance du macronisme » et au « danger des insoumis ». Bruno Retailleau, président des sénateurs LR, refuse cet accord. Il dénonce une « double faute sur le fond et dans la manière », accuse Éric Ciotti d'avoir menti à son parti et défend une ligne d'indépendance. Il indique que les sénateurs LR l'ont suivi à l'unanimité.
+    sources:
+      - titre: "Accord Ciotti/RN : « Il nous a menti » pour « des petits calculs personnels », accuse Bruno Retailleau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/accord-ciotti-rn-il-nous-a-menti-pour-des-petits-calculs-personnels-accuse-bruno-retailleau
+        type: presse
+        publieLe: 2024-06-11
+        consulteLe: 2026-12-25
+      - titre: "Alliance avec le RN : avalanche de critiques après la déclaration d'Éric Ciotti, qui apparaît isolé au sein de LR"
+        editeur: LCP
+        url: https://lcp.fr/actualites/alliance-avec-le-rn-avalanche-de-critiques-apres-la-declaration-d-eric-ciotti-qui
+        type: presse
+        publieLe: 2024-06-11
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rivalité avec Laurent Wauquiez
+    date: 2025-2026
+    avec: Laurent Wauquiez
+    resume: "En 2025, les deux hommes s'affrontent pour la présidence de LR. Laurent Wauquiez reproche à Bruno Retailleau de diluer la droite dans le macronisme en restant au gouvernement. Bruno Retailleau répond qu'il n'est « toujours pas macroniste » et l'emporte avec 74,3 % des voix. En avril 2026, Laurent Wauquiez annonce un vote blanc sur le mode de désignation du candidat, qu'il juge être un « choix de dupes ». Bruno Retailleau réplique : « Personne n'est dupe avec son comportement. »"
+    sources:
+      - titre: "Présidence des Républicains : Bruno Retailleau s'impose largement face à Laurent Wauquiez"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidence-des-republicains-bruno-retailleau-s-impose-largement-face-a-laurent-wauquiez
+        type: presse
+        publieLe: 2025-05-18
+        consulteLe: 2026-12-25
+      - titre: "Présidence de LR : Bruno Retailleau élu avec 74,31% des voix"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidence-de-lr-bruno-retailleau-elu-avec-7431-des-voix
+        type: presse
+        publieLe: 2025-05-18
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle : « Plus Laurent Wauquiez pourra m'embêter, plus il le fera », constate Bruno Retailleau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-plus-laurent-wauquiez-pourra-membeter-plus-il-le-fera-constate-bruno-retailleau
+        type: presse
+        publieLe: 2026-04-15
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Passe d'armes avec le camp présidentiel sur le macronisme
+    date: Juillet 2025
+    avec: Emmanuel Macron, Renaissance et plusieurs ministres
+    resume: Ministre de l'Intérieur, Bruno Retailleau déclare à Valeurs actuelles que le macronisme « s'achèvera avec Emmanuel Macron » et que sa présence au gouvernement n'est pas une adhésion à ce courant. Élisabeth Borne répond que le macronisme est une idéologie et un parti, et dénonce une division de la coalition. Renaissance juge ces propos inacceptables. Selon franceinfo, des participants au conseil des ministres décrivent un échange glacial avec le chef de l'Etat. Bruno Retailleau maintient ses propos.
+    suite: Il reste alors au gouvernement, en disant y être entré pour « éviter le pire ».
+    sources:
+      - titre: "Critique du macronisme : les propos de Bruno Retailleau bousculent le socle gouvernemental"
+        editeur: LCP
+        url: https://lcp.fr/actualites/critique-du-macronisme-les-propos-de-bruno-retailleau-bousculent-le-socle-gouvernemental
+        type: presse
+        publieLe: 2025-07-23
+        consulteLe: 2026-12-25
+      - titre: La tension monte entre Bruno Retailleau et Emmanuel Macron
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/bruno-retailleau/la-tension-monte-entre-bruno-retailleau-et-emmanuel-macron_7396087.html
+        type: presse
+        publieLe: 2025-07-24
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Sortie du gouvernement et rupture de la coalition
+    date: 5 au 12 octobre 2025
+    avec: Sébastien Lecornu et les ministres LR restés au gouvernement
+    resume: "Reconduit à l'Intérieur, Bruno Retailleau écrit le 5 octobre : « La composition du gouvernement ne reflète pas la rupture promise. » LR conteste notamment le poids des macronistes et le retour de Bruno Le Maire. Sébastien Lecornu démissionne le lendemain, en mettant en cause des « intérêts partisans ». Renommé, il forme un gouvernement auquel LR refuse de participer, malgré des députés favorables au maintien. Des membres de LR y entrent quand même."
+    suite: Le bureau politique de LR annonce que ces ministres ne peuvent plus se réclamer du parti. Laurent Nuñez remplace Bruno Retailleau à l'Intérieur.
+    sources:
+      - titre: 'RECIT FRANCEINFO. "Ils ont voulu faire un coup pour avoir plus" : comment Les Républicains ont poussé Sébastien Lecornu à démissionner'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/recit-franceinfo-ils-ont-voulu-faire-un-coup-pour-avoir-plus-comment-les-republicains-ont-pousse-sebastien-lecornu-a-demissionner_7535203.html
+        type: presse
+        publieLe: 2025-10-06
+        consulteLe: 2026-12-25
+      - titre: "Gouvernement Lecornu II : Farandou et Nuñez font leur entrée dans une équipe renouvelée, les ministres LR menacés d'exclusion par leur parti"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/gouvernement-lecornu-ii-farandou-et-nunez-font-leur-entree-dans-une-equipe-renouvelee-les-ministres-lr-menaces-dexclusion-par-leur-parti
+        type: presse
+        publieLe: 2025-10-12
+        consulteLe: 2026-12-25
+      - titre: "\"Ça a été d'une grande violence\" : Les Républicains se déchirent autour de leur non-participation au gouvernement de Sébastien Lecornu"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/ca-a-ete-d-une-grande-violence-les-republicains-actent-dans-la-douleur-et-la-division-leur-non-participation-au-gouvernement-de-sebastien-lecornu_7546222.html
+        type: presse
+        publieLe: 2025-10-11
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Départ de David Lisnard des Républicains
+    date: 25 mars 2026
+    avec: David Lisnard
+    resume: David Lisnard, maire de Cannes et candidat à la présidentielle, quitte LR. Il réclame une grande primaire ouverte à droite et qualifie de « vote truqué » le choix proposé aux adhérents, qui inclut la désignation directe de Bruno Retailleau. Il reproche aussi à la direction un manque de lisibilité et de cohérence. L'entourage de Bruno Retailleau répond que ce départ était attendu. Le sénateur LR Roger Karoutchi juge l'accusation inadmissible et rappelle que ce choix applique les statuts.
+    suite: Le 26 novembre 2026, huit députés LR annoncent leur soutien à David Lisnard.
+    sources:
+      - titre: Huit députés des Républicains annoncent leur soutien à David Lisnard plutôt que Bruno Retailleau pour la présidentielle 2027
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html
+        type: presse
+        publieLe: 2026-11-26
+        consulteLe: 2026-12-25
+      - titre: David Lisnard quitte LR et dénonce un vote 'truqué' au sein du parti pour la présidentielle
+        editeur: LCP
+        url: https://lcp.fr/actualites/david-lisnard-quitte-lr-et-denonce-un-vote-truque-au-sein-du-parti-pour-la
+        type: presse
+        publieLe: 2026-03-25
+        consulteLe: 2026-12-25
+      - titre: "David Lisnard quitte LR : « Parler de vote truqué est inadmissible », tance Roger Karoutchi"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/david-lisnard-quitte-lr-parler-de-vote-truque-est-inadmissible-tance-roger-karoutchi
+        type: presse
+        publieLe: 2026-03-25
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Propos à une sénatrice pendant le débat sur le mariage pour tous
+    date: 11 avril 2013
+    faits: "Au Sénat, pendant l'examen du projet de loi sur le mariage des couples de même sexe, Bruno Retailleau dit à la sénatrice écologiste Esther Benbassa : « Madame Benbassa, nous n’avons pas la même couleur politique, ni d’autres couleurs non plus, d'ailleurs […], mais nous pouvons au moins nous écouter, nous entendre, au-delà de ces couleurs, variées. »"
+    critiques: Le président socialiste de la commission des lois, Jean-Pierre Sueur, s'élève contre ces propos et rappelle l'article 1er de la Constitution. Le président du groupe écologiste, Jean-Vincent Placé, les juge « extrêmement graves » et demande des excuses. Esther Benbassa répond que la couleur des gens ne doit pas entrer en considération dans l'hémicycle.
+    reponse: "Il dit avoir « simplement visé la différence de couleurs politique et vestimentaire » et ajoute : « Si vraiment il y avait une ambiguïté, je la lève tout de suite ! » Il affirme qu'aucun de ses actes ni de ses propos ne vise la dignité d'un être humain. Il dénonce aussi des propos déplacés pour leur donner un autre sens."
+    sources:
+      - titre: "Mariage pour tous : un sénateur s'en prend à \"la couleur\" d'une sénatrice"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/mariage/mariage-et-homoparentalite/mariage-pour-tous-un-senateur-s-en-prend-a-la-couleur-d-une-senatrice_301587.html
+        type: presse
+        publieLe: 2013-04-11
+        consulteLe: 2026-12-25
+      - titre: Compte rendu intégral de la séance du 11 avril 2013
+        editeur: Sénat
+        url: https://www.senat.fr/seances/s201304/s20130411/s20130411_mono.html
+        type: primaire
+        publieLe: 2013-04-11
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur les « origines ethniques » après les émeutes de 2023
+    date: 5 juillet 2023
+    faits: "Interrogé sur franceinfo sur les émeutes qui ont suivi la mort de Nahel, Bruno Retailleau, président des sénateurs LR, les relie à l'immigration. Il déclare : « Certes, ce sont des Français, mais ce sont des Français par leur identité » et « Malheureusement pour la deuxième, la troisième génération, il y a comme une sorte de régression vers les origines ethniques »."
+    critiques: A gauche, Elsa Faucillon (PCF) parle d'une « thèse racialiste » et Mathilde Panot (LFI) de racisme. Au sein de LR, Aurélien Pradié dit ne pas accepter ces propos.
+    reponse: "Il maintient « chacun de [ses] termes » : « Je ne regrette rien du tout, je n'enlève rien du tout ». Il dit avoir visé des jeunes issus de l'immigration qui s'éloignent du modèle républicain et répond qu'être Français n'a rien à voir avec la couleur de peau."
+    sources:
+      - titre: "VIDEO. Violences urbaines : \"Bien sûr que si\", il y a un \"lien\" avec \"l'immigration\", assure le chef de file des Républicains au Sénat, Bruno Retailleau"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/faits-divers/adolescent-tue-par-un-policier-a-nanterre/video-violences-urbaines-bien-sur-que-si-il-y-a-un-lien-avec-l-immigration-assure-le-chef-de-file-des-republicains-au-senat-bruno-retailleau_5931779.html
+        type: presse
+        publieLe: 2023-07-05
+        consulteLe: 2026-12-25
+      - titre: "Violences urbaines : Bruno Retailleau « ne regrette rien du tout » et maintient ses mots"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/societe/violences-urbaines-bruno-retailleau-ne-regrette-rien-du-tout-et-maintient-ses-mots
+        type: presse
+        publieLe: 2023-07-05
+        consulteLe: 2026-12-25
+      - titre: "Profil des émeutiers : « Aurélien Pradié est un apôtre du déni », tacle Bruno Retailleau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/profil-des-emeutiers-aurelien-pradie-est-un-apotre-du-deni-tacle-bruno-retailleau
+        type: presse
+        publieLe: 2023-07-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur l'Etat de droit
+    date: Septembre 2024
+    faits: "Une semaine après sa nomination à l'Intérieur, Bruno Retailleau déclare au Journal du dimanche : « L'Etat de droit, ça n'est pas intangible, ni sacré ». Il ajoute que sa source est « la démocratie, c'est le peuple souverain »."
+    critiques: Des responsables de gauche et du camp présidentiel s'en inquiètent. La présidente de l'Assemblée, Yaël Braun-Pivet, rappelle que l'Etat de droit protège la démocratie. Le Syndicat de la magistrature et la Ligue des droits de l'homme critiquent aussi ces propos.
+    reponse: Le 1er octobre, il regrette de « faux débats » et écrit qu'il ne peut y avoir de démocratie sans Etat de droit. Il ajoute que le droit ne protège pas suffisamment les Français et que les textes doivent alors évoluer « dans le plein respect des institutions ».
+    sources:
+      - titre: "\"L'Etat de droit, ça n'est pas intangible, ni sacré\" : pourquoi les propos du ministre de l'Intérieur, Bruno Retailleau, font polémique"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/gouvernement-de-michel-barnier/l-etat-de-droit-ca-n-est-pas-intangible-ni-sacre-pourquoi-les-propos-du-ministre-de-l-interieur-bruno-retailleau-font-polemique_6810349.html
+        type: presse
+        publieLe: 2024-09-30
+        consulteLe: 2026-12-25
+      - titre: Bruno Retailleau regrette de "faux débats" au sujet de ses propos sur l'Etat de droit
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/bruno-retailleau-regrette-de-faux-debats-au-sujet-de-ses-propos-sur-l-etat-de-droit-fondement-de-notre-republique_6811960.html
+        type: presse
+        publieLe: 2024-10-01
+        consulteLe: 2026-12-25
+      - titre: "Etat de droit : les propos polémiques de Bruno Retailleau inquiètent, mais ne surprennent pas au Sénat"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/etat-de-droit-les-propos-polemiques-de-bruno-retailleau-inquietent-mais-ne-surprennent-pas-au-senat
+        type: presse
+        publieLe: 2024-09-30
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur l'immigration qui « n'est pas une chance »
+    date: Septembre et octobre 2024
+    faits: En septembre 2024, peu après sa nomination au ministère de l'Intérieur, Bruno Retailleau déclare sur LCI que « l'immigration n'est pas une chance ». Il se dit favorable à un référendum sur l'immigration.
+    critiques: Laurent Marcangeli, président du groupe Horizons à l'Assemblée, répond que l'immigration « est aussi une chance pour la France » et que de telles formules peinent des gens. Patrick Kanner, chef des sénateurs socialistes, lui demande « de reprendre son sang-froid ».
+    reponse: "Interpellé sur cette phrase par le député Roland Lescure en commission des lois, le 2 octobre 2024, il répond : « l’immigration actuelle, hors de contrôle, ne constitue pas une chance – j’assume cette position ». Il ajoute : « Je n’ai jamais prôné l’immigration zéro » et dit que la France a besoin d'une migration économique. Il reprend la formule en février 2026, en annonçant sa candidature : « Dire la vérité, c’est dire que l’immigration n’est pas une chance. »"
+    sources:
+      - titre: "Immigration : « Il faut faire attention à ce que l'on dit sur ce sujet-là », s'agace Laurent Marcangeli après les propos de Bruno Retailleau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/immigration-il-faut-faire-attention-a-ce-que-lon-dit-sur-ce-sujet-la-sagace-laurent-marcangeli-apres-les-propos-de-bruno-retailleau
+        type: presse
+        publieLe: 2024-10-04
+        consulteLe: 2026-12-25
+      - titre: 'Immigration : "Une déconnexion des élites de gauche", lance Jonas Haddad, conseiller régional LR'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/immigration/immigration-une-deconnexion-des-elites-de-gauche-lance-jonas-haddad-conseiller-regional-lr_6810214.html
+        type: presse
+        publieLe: 2024-09-30
+        consulteLe: 2026-12-25
+      - titre: "« Je serai le Président de l'ordre, de la justice et de la fierté française » : Bruno Retailleau se déclare candidat à la présidentielle de 2027"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/je-suis-pret-bruno-retailleau-se-declare-candidat-a-lelection-presidentielle-2027
+        type: presse
+        publieLe: 2026-02-12
+        consulteLe: 2026-12-25
+      - titre: "Commission des lois, compte rendu n° 2 : audition de M. Bruno Retailleau, ministre de l'Intérieur"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2425002_compte-rendu.pdf
+        type: primaire
+        publieLe: 2024-10-02
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Réaction au meurtre d'Aboubakar Cissé dans une mosquée du Gard
+    date: Avril à juin 2025
+    faits: Le 25 avril 2025, Aboubakar Cissé est tué dans une mosquée de La Grand-Combe. Bruno Retailleau, ministre de l'Intérieur et des Cultes, se rend dans le Gard et annonce le 27 avril une protection renforcée des mosquées.
+    critiques: SOS Racisme et La France insoumise jugent sa réaction tardive ou insuffisante. Jean-Luc Mélenchon et Manuel Bompard l'accusent d'alimenter un climat hostile aux musulmans. L'avocat de la famille lui reproche d'avoir qualifié la victime de personne en situation irrégulière.
+    reponse: "Il affirme que les Insoumis « instrumentalisent ce crime » et que Jean-Luc Mélenchon « fait du communautarisme ». À l'Assemblée, le 29 avril, il dit avoir fait une déclaration dès le vendredi et rejette le reproche d'avoir refusé de recevoir la famille : « c'est absolument faux ! » Le 2 juin, sa rencontre avec la famille est annoncée pour le 4 juin."
+    sources:
+      - titre: "Meurtre dans une mosquée du Gard : Manuel Bompard dénonce « la manière qu'a Bruno Retailleau d'alimenter une forme d'obsession contre les musulmans »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/meurtre-dans-une-mosquee-du-gard-manuel-bompard-denonce-la-maniere-que-bruno-retailleau-a-dalimenter-une-forme-dobsession-contre-les-musulmans
+        type: presse
+        publieLe: 2025-04-28
+        consulteLe: 2026-12-25
+      - titre: 'Meurtre dans une mosquée du Gard : "Je me demande si M. Retailleau avait piscine", réagit le président de SOS Racisme'
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/faits-divers/meurtres/meurtre-dans-une-mosquee-du-gard-je-me-demande-si-m-retailleau-avait-piscine-reagit-le-president-de-sos-racisme_7213761.html
+        type: presse
+        publieLe: 2025-04-27
+        consulteLe: 2026-12-25
+      - titre: "Meurtre d'Aboubakar Cissé dans une mosquée : Bruno Retailleau recevra mercredi la famille et des membres du Haut conseil des Maliens"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/faits-divers/assassinat-dans-une-mosquee-du-gard/meurtre-d-aboubakar-cisse-dans-une-mosquee-bruno-retailleau-recevra-mercredi-la-famille-et-des-membres-du-haut-conseil-des-maliens_7287693.html
+        type: presse
+        publieLe: 2025-06-02
+        consulteLe: 2026-12-25
+      - titre: "Meurtre dans une mosquée du Gard : Bruno Retailleau annonce une sécurité renforcée autour des lieux de culte musulmans"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/faits-divers/meurtre-dans-une-mosquee-du-gard-bruno-retailleau-annonce-une-securite-renforcee-autour-des-lieux-de-culte-musulmans_7214199.html
+        type: presse
+        publieLe: 2025-04-27
+        consulteLe: 2026-12-25
+      - titre: "Question au Gouvernement n° 606 : Assassinat d'Aboubakar Cissé"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG606.pdf
+        type: primaire
+        publieLe: 2025-04-30
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Consigne de vote dans une législative partielle du Tarn-et-Garonne
+    date: 7 octobre 2025
+    faits: "Au second tour, un candidat UDR soutenu par le RN affronte une candidate socialiste. Bruno Retailleau, ministre démissionnaire et président de LR, demande sur Europe 1 et CNews « pas une voix pour la gauche », sans appeler à faire barrage au candidat UDR. Il ajoute : « Les électeurs se détermineront »."
+    critiques: Patrick Kanner, président des sénateurs socialistes, juge la position « indigne » car elle met au même niveau les deux candidats. Olivier Faure (PS) dénonce une fusion entamée entre la droite et l'extrême droite.
+    reponse: Nous n'avons pas trouvé de réponse publique de sa part.
+    sources:
+      - titre: "Législative partielle : « C'est l'union des droites » : les socialistes dénoncent l'appel de Bruno Retailleau à « ne pas voter pour la gauche » dans le Tarn-et-Garonne"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislative-partielle-cest-lunion-des-droites-les-socialistes-denoncent-lappel-de-bruno-retailleau-a-ne-pas-voter-pour-la-gauche-dans-le-tarn-et-garonne
+        type: presse
+        publieLe: 2025-10-07
+        consulteLe: 2026-12-25
+      - titre: Dans le Tarn-et-Garonne, une élection législative partielle fait office de nouveau test pour le front républicain
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/dans-le-tarn-et-garonne-une-election-legislative-partielle-fait-office-de-nouveau-test-pour-le-front-republicain_7547743.html
+        type: presse
+        publieLe: 2025-10-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+decisions:
+  - titre: Le département de la Vendée soutient un projet d'éoliennes en mer
+    date: Printemps 2011
+    fonction: Président du conseil général de la Vendée
+    detail: "Le conseil général vote son soutien à un projet d'éoliennes en mer entre les îles d'Yeu et de Noirmoutier. En 2010, sous son prédécesseur Philippe de Villiers, il avait voté une motion contre ce projet. Bruno Retailleau explique alors : « Après l'accident de la centrale japonaise de Fukushima on ne peut plus raisonner comme avant. »"
+    sources:
+      - titre: La Vendée dit finalement oui aux éoliennes
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/environnement/la-vendee-dit-finalement-oui-aux-eoliennes_1656903.html
+        type: presse
+        consulteLe: 2026-12-25
+      - titre: "Question écrite n° 109158 de François de Rugy : énergie éolienne"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE109158.pdf
+        type: primaire
+        publieLe: 2011-05-24
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Circulaire aux préfets sur les éloignements d'étrangers
+    date: 29 octobre 2024
+    fonction: Ministre de l'Intérieur
+    detail: Il demande aux préfets des « résultats ». La circulaire leur demande d'« amplifier » et de « systématiser » les éloignements d'étrangers pouvant menacer l'ordre public, de renforcer les services des étrangers et de rendre compte chaque mois.
+    resultat: "Bilan du ministère pour 2025 : 15 569 éloignements forcés, en hausse de 21 %. Il porte sur toute l'année, y compris des mois après son départ, et n'isole pas l'effet de cette circulaire."
+    sources:
+      - titre: Bruno Retailleau envoie une circulaire aux préfets pour une "reprise de contrôle" de l'immigration
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/immigration/le-ministre-de-l-interieur-envoie-une-circulaire-aux-prefets-pour-une-reprise-de-controle-de-l-immigration_6867728.html
+        type: presse
+        publieLe: 2024-10-30
+        consulteLe: 2026-12-25
+      - titre: "Immigration : titres de séjour en nette hausse et régularisations en baisse sur l’année 2025"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/societe/immigration-titres-de-sejour-en-nette-hausse-et-regularisations-en-baisse-sur-lannee-2025
+        type: presse
+        publieLe: 2026-01-27
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Nouvelle circulaire sur la régularisation des étrangers sans papiers
+    date: 23 janvier 2025
+    fonction: Ministre de l'Intérieur
+    detail: "Elle remplace la circulaire Valls de 2012 sur la régularisation exceptionnelle. La durée de présence en France prise en compte passe de cinq à sept ans. La maîtrise du français devient un critère central. Les préfets sont invités à assortir les refus d'une obligation de quitter le territoire. Bruno Retailleau déclare : « Bien sûr que c'est une circulaire de fermeté, je l'assume totalement. »"
+    resultat: En 2025, 28 610 étrangers ont été régularisés, soit 10,1 % de moins qu'en 2024. Un responsable des statistiques du ministère cite « l'impact de la circulaire Retailleau ».
+    sources:
+      - titre: "Immigration : ce qui va changer avec la nouvelle « circulaire de fermeté » de Bruno Retailleau"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/societe/immigration-ce-qui-va-changer-avec-la-nouvelle-circulaire-de-fermete-de-bruno-retailleau
+        type: presse
+        publieLe: 2025-01-24
+        consulteLe: 2026-12-25
+      - titre: "Immigration : titres de séjour en nette hausse et régularisations en baisse sur l’année 2025"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/societe/immigration-titres-de-sejour-en-nette-hausse-et-regularisations-en-baisse-sur-lannee-2025
+        type: presse
+        publieLe: 2026-01-27
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Dissolution de la Jeune Garde et de Lyon Populaire
+    date: 12 juin 2025
+    fonction: Ministre de l'Intérieur
+    detail: "Sur sa proposition, le conseil des ministres prononce la dissolution de deux groupements de fait : « La Jeune Garde » et « Lyon Populaire »."
+    resultat: La Jeune Garde a contesté la mesure. Le 30 avril 2026, le Conseil d'Etat a rejeté son recours.
+    sources:
+      - titre: Compte rendu du Conseil des ministres du 12 juin 2025
+        editeur: Élysée
+        url: https://www.elysee.fr/emmanuel-macron/2025/06/12/compte-rendu-du-conseil-des-ministres-du-12-juin-2025
+        type: primaire
+        publieLe: 2025-06-12
+        consulteLe: 2026-12-25
+      - titre: Le Conseil d'Etat confirme la dissolution de La Jeune Garde
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/le-conseil-detat-confirme-la-dissolution-de-la-jeune-garde
+        type: presse
+        publieLe: 2026-04-30
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Loi contre le narcotrafic, qu'il défend au Parlement
+    date: Février à juin 2025
+    fonction: Ministre de l'Intérieur
+    detail: La proposition de loi vient des sénateurs Jérôme Durain et Étienne Blanc. Bruno Retailleau la défend pour le Gouvernement, avec le ministre de la Justice Gérald Darmanin. La loi crée un parquet national anticriminalité organisée, refond le régime des repentis et prévoit de nouvelles mesures administratives contre les points de vente de drogue.
+    resultat: La loi est promulguée le 13 juin 2025, après une censure partielle du Conseil constitutionnel.
+    sources:
+      - titre: "Narcotrafic : que contient la proposition de loi adoptée définitivement par le Sénat ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/narcotrafic-que-contient-la-proposition-de-loi-en-passe-detre-adoptee-definitivement
+        type: presse
+        publieLe: 2025-04-28
+        consulteLe: 2026-12-25
+      - titre: Proposition de loi visant à sortir la France du piège du narcotrafic
+        editeur: Sénat
+        url: https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-sortir-la-france-du-piege-du-narcotrafic.html
+        type: primaire
+        consulteLe: 2026-12-25
+      - titre: "Narcotrafic : le Sénat adopte la proposition de loi à l'unanimité"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/parlementaire/narcotrafic-le-senat-adopte-la-proposition-de-loi-a-lunanimite-0
+        type: presse
+        publieLe: 2025-02-04
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Allongement de la rétention de certains étrangers, censuré en 2025
+    date: Été 2025
+    fonction: Ministre de l'Intérieur
+    detail: Il défend une proposition de loi de la sénatrice LR Jacqueline Eustache-Brinio. Elle porte de 90 à 210 jours la durée maximale de rétention d'étrangers condamnés pour des faits graves et jugés dangereux. Le Parlement l'adopte en juillet 2025.
+    resultat: Le 7 août 2025, le Conseil constitutionnel censure cet allongement, qu'il juge disproportionné. En juillet 2026, il valide une nouvelle loi, portée par le député Renaissance Charles Rodwell, qui fixe à 210 jours la durée maximale pour certains étrangers condamnés.
+    sources:
+      - titre: Le Conseil constitutionnel retoque l'allongement de la rétention des étrangers jugés dangereux, "un camouflet" pour Bruno Retailleau
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/bruno-retailleau/le-conseil-constitutionnel-retoque-l-allongement-de-la-retention-des-etrangers-juges-dangereux-un-camouflet-pour-bruno-retailleau_7424089.html
+        type: presse
+        publieLe: 2025-08-08
+        consulteLe: 2026-12-25
+      - titre: L'allongement de la rétention des étrangers jugés dangereux censuré par le Conseil constitutionnel
+        editeur: LCP
+        url: https://lcp.fr/actualites/l-allongement-de-la-retention-des-etrangers-juges-dangereux-censure-par-le-conseil
+        type: presse
+        publieLe: 2025-08-07
+        consulteLe: 2026-12-25
+      - titre: Le Conseil constitutionnel valide l'allongement de la rétention d'étrangers jugés dangereux
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/le-conseil-constitutionnel-valide-lallongement-de-la-retention-detrangers-juges-dangereux
+        type: presse
+        publieLe: 2026-07-24
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

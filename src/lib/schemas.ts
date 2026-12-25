@@ -100,7 +100,7 @@ export const schemaPosition = z
 /* ---------- Candidats ---------- */
 
 /** Les listes d'une fiche dont chaque élément se relit séparément. */
-export const LISTES_FICHE = ['parcours', 'votes', 'changements', 'affaires', 'resultats', 'patrimoine', 'equipe', 'textes'] as const;
+export const LISTES_FICHE = ['parcours', 'decisions', 'votes', 'changements', 'conflits', 'polemiques', 'affaires', 'resultats', 'patrimoine', 'equipe', 'textes'] as const;
 
 export const STATUTS_JURIDIQUES = [
   'enquete_en_cours',
@@ -139,6 +139,63 @@ const fait = z
   .strictObject({ titre: texte(140), detail: texte(600).optional(), date: texte(40).optional(), sources: z.array(schemaSource).min(1), ...relisible })
   .superRefine((f, ctx) => verifierRelecture(f, ctx));
 
+/** Une décision prise dans une fonction exécutive : ministre, maire, président de région ou de département. */
+const schemaDecision = z
+  .strictObject({
+    titre: texte(140),
+    date: texte(40),
+    /** La fonction occupée à ce moment-là. */
+    fonction: texte(120),
+    detail: texte(600),
+    /** Ce que la décision a donné, d'après un bilan publié. Absent si aucun bilan n'a été trouvé. */
+    resultat: texte(400).optional(),
+    sources: z.array(schemaSource).min(1),
+    ...relisible,
+  })
+  .superRefine((d, ctx) => verifierRelecture(d, ctx));
+
+/** Deux médias différents, ou un document officiel et un média : ces textes parlent aussi d'autres personnes. */
+function verifierDeuxEditeurs(sources: Source[], ctx: Contexte) {
+  if (editeurs(sources.filter((s) => s.type !== 'candidat')).size < 2) ctx.addIssue({ code: 'custom', message: 'il faut deux éditeurs différents, sans compter la personne elle-même', path: ['sources'] });
+}
+
+/** Un désaccord politique public : départ d'un parti, rivalité, exclusion, alliance rompue. */
+const schemaConflit = z
+  .strictObject({
+    titre: texte(140),
+    date: texte(40),
+    /** Avec qui : une personne, un parti ou un gouvernement. */
+    avec: texte(120),
+    resume: texte(700),
+    /** Où en est ce désaccord, si une source le dit. */
+    suite: texte(300).optional(),
+    sources: z.array(schemaSource).min(2),
+    ...relisible,
+  })
+  .superRefine((c, ctx) => {
+    verifierRelecture(c, ctx);
+    verifierDeuxEditeurs(c.sources, ctx);
+  });
+
+/** Des propos ou des actes publics contestés, sans procédure judiciaire. Celles-ci vont dans `affaires`. */
+const schemaPolemique = z
+  .strictObject({
+    titre: texte(140),
+    date: texte(40),
+    /** Ce qui a été dit ou fait, avec les mots exacts entre guillemets. */
+    faits: texte(600),
+    /** Qui a critiqué, et pourquoi. */
+    critiques: texte(400),
+    /** Ce que la personne a répondu, ou la mention qu'aucune réponse n'a été trouvée. */
+    reponse: texte(500),
+    sources: z.array(schemaSource).min(2),
+    ...relisible,
+  })
+  .superRefine((p, ctx) => {
+    verifierRelecture(p, ctx);
+    verifierDeuxEditeurs(p.sources, ctx);
+  });
+
 export const schemaCandidat = z
   .strictObject({
     prenom: texte(60),
@@ -168,6 +225,7 @@ export const schemaCandidat = z
       .strictObject({ fichier: texte(200), auteurPhoto: texte(120), licence: texte(60), urlPhoto: adresse, methode: z.enum(['script', 'ia']) })
       .optional(),
     parcours: z.array(fait).default([]),
+    decisions: z.array(schemaDecision).default([]),
     votes: z
       .array(
         z
@@ -202,6 +260,8 @@ export const schemaCandidat = z
           }),
       )
       .default([]),
+    conflits: z.array(schemaConflit).default([]),
+    polemiques: z.array(schemaPolemique).default([]),
     affaires: z.array(schemaAffaire).default([]),
     resultats: z
       .array(

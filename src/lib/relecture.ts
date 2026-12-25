@@ -36,8 +36,9 @@ export interface Decision {
 }
 export type Decisions = ReadonlyMap<string, Decision>;
 
-/** Une erreur sur une affaire judiciaire ferait le plus de tort : il faut deux agents d'accord. */
-const accordsRequis = (liste?: Liste) => (liste === 'affaires' ? 2 : 1);
+/** Une erreur sur une affaire judiciaire ou une polémique ferait le plus de tort : il faut deux agents d'accord. */
+const SENSIBLES: readonly (Liste | undefined)[] = ['affaires', 'polemiques'];
+export const accordsRequis = (liste?: Liste) => (SENSIBLES.includes(liste) ? 2 : 1);
 const accepte = (d: Decision | undefined, liste?: Liste) => d !== undefined && !d.objection && d.accords >= accordsRequis(liste);
 
 export const SIGNATURE = 'agents IA';
@@ -144,8 +145,8 @@ export function appliquer(fichiers: Fichier[], decisions: Decisions, le: string,
       const listes = Object.fromEntries(LISTES_FICHE.map((l) => [l, elements(f, l).flatMap((e) => valide(f, e, l) ?? [])]));
       // La fiche dit qu'une rubrique est incomplète, au lieu de laisser croire qu'il n'y a rien.
       const avant = (brut['incomplet'] ?? []) as Liste[];
-      // Pas pour les affaires : dire « il en manque une » sous un seul nom ferait peser un soupçon. Toutes les fiches portent le même avertissement.
-      const incomplet = LISTES_FICHE.filter((l) => l !== 'affaires' && (avant.includes(l) || listes[l]!.length < elements(f, l).length));
+      // Pas pour les affaires ni les polémiques : dire « il en manque une » sous un seul nom ferait peser un soupçon. Toutes les fiches portent le même avertissement.
+      const incomplet = LISTES_FICHE.filter((l) => !SENSIBLES.includes(l) && (avant.includes(l) || listes[l]!.length < elements(f, l).length));
       return [{ ...f, donnees: { ...v, ...listes, ...(incomplet.length && { incomplet }) } }];
     }
     if (f.collection === 'interviews' && attend(f, `candidats/${brut['candidat']}`)) return [];

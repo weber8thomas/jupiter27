@@ -107,24 +107,31 @@ parcours:
       par: agents IA
       le: 2026-12-24
   - titre: Départ du Parti socialiste et création du Parti de gauche
-    detail: Il quitte le Parti socialiste après le congrès de Reims. Le Parti de gauche est fondé officiellement au début de 2009.
+    detail: Il quitte le Parti socialiste juste avant le congrès de Reims et annonce la création du Parti de gauche avec Marc Dolez. Le meeting fondateur a lieu le 29 novembre 2008.
     date: Novembre 2008
     sources:
-      - titre: Jean-Luc Mélenchon
-        editeur: Larousse
-        url: https://www.larousse.fr/encyclopedie/personnage/wd/185944
+      - titre: Mélenchon rejoint les communistes
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon-rejoint-les-communistes_246045.html
         type: presse
-        consulteLe: 2026-12-24
+        publieLe: 2008-11-27
+        consulteLe: 2026-12-25
+      - titre: Jean-Luc Mélenchon, héraut clivant de la gauche anti-Hollande
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/jean-luc-melenchon-heraut-clivant-de-la-gauche-anti-hollande-58790
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-25
       - titre: "Jean-Luc Mélenchon quitte l'Assemblée : retour sur trente ans de mandats parlementaires"
         editeur: Public Sénat
-        url: https://publicsenat.fr/actualites/non-classe/jean-luc-melenchon-quitte-l-assemblee-retour-sur-trente-ans-de-mandats
+        url: https://www.publicsenat.fr/actualites/non-classe/jean-luc-melenchon-quitte-l-assemblee-retour-sur-trente-ans-de-mandats
         type: presse
         publieLe: 2022-05-13
-        consulteLe: 2026-12-24
+        consulteLe: 2026-12-25
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-25
   - titre: Député européen
     detail: Il est tête de liste dans la circonscription Sud-Ouest. Il est réélu en 2014 et siège jusqu'en 2017.
     date: "2009"
@@ -248,6 +255,46 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Projet de loi relatif au secteur de l'énergie (première lecture)
+    date: 2006-10-25
+    chambre: senat
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.senat.fr/scrutin-public/2006/scr2006-40.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi autorisant la ratification du traité de Lisbonne
+    date: 2008-02-07
+    chambre: senat
+    vote: contre
+    voteDuGroupe: partage
+    scrutin: https://www.senat.fr/scrutin-public/2007/scr2007-85.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi constitutionnelle de modernisation des institutions de la Ve République (deuxième lecture)
+    date: 2008-07-16
+    chambre: senat
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.senat.fr/scrutin-public/2007/scr2007-142.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - texte: Projet de loi portant rénovation de la démocratie sociale et réforme du temps de travail (première lecture)
+    date: 2008-07-22
+    chambre: senat
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.senat.fr/scrutin-public/2007/scr2007-147.html
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi renforçant la sécurité intérieure et la lutte contre le terrorisme (première lecture)
     date: 2017-10-03
     chambre: assemblee
@@ -258,6 +305,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Projet de loi ratifiant les ordonnances sur le renforcement du dialogue social, dites ordonnances travail (première lecture)
+    date: 2017-11-28
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/314
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)
     date: 2018-04-22
     chambre: assemblee
@@ -268,6 +325,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Projet de loi pour un nouveau pacte ferroviaire (texte de la commission mixte paritaire)
+    date: 2018-06-13
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/942
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi autorisant la ratification de l'accord économique et commercial entre l'Union européenne et le Canada (CETA)
     date: 2019-07-23
     chambre: assemblee
@@ -278,6 +345,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Proposition de loi relative à la sécurité globale (première lecture)
+    date: 2020-11-24
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3254
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - texte: Projet de loi confortant le respect des principes de la République (première lecture)
     date: 2021-02-16
     chambre: assemblee
@@ -308,6 +385,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Projet de loi relatif à la gestion de la crise sanitaire, qui étend le passe sanitaire (texte de la commission mixte paritaire)
+    date: 2021-07-25
+    chambre: assemblee
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://www.assemblee-nationale.fr/dyn/15/scrutins/3949
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
 changements:
   - sujet: Le traité de Maastricht
     avant:
@@ -333,6 +420,31 @@ changements:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - sujet: L'alliance avec le Parti socialiste aux élections législatives
+    avant:
+      annee: 2017
+      position: Après la présidentielle, il refuse une alliance avec le PS aux législatives.
+      source:
+        titre: "Législatives 2022 : la revanche de Jean-Luc Mélenchon sur le Parti socialiste"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon/legislatives-2022-la-revanche-de-jean-luc-melenchon-sur-le-parti-socialiste_5120419.html
+        type: presse
+        publieLe: 2022-05-05
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2022
+      position: Il devient le chef de file d'une gauche unie pour les législatives, avec le PS.
+      source:
+        titre: "Législatives 2022 : la revanche de Jean-Luc Mélenchon sur le Parti socialiste"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon/legislatives-2022-la-revanche-de-jean-luc-melenchon-sur-le-parti-socialiste_5120419.html
+        type: presse
+        publieLe: 2022-05-05
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
   - sujet: Être candidat à l'élection présidentielle de 2027
     avant:
       annee: 2024
@@ -359,6 +471,72 @@ changements:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - sujet: Le port du voile
+    avant:
+      annee: 2010
+      position: Il qualifie le voile de « signe de soumission patriarcale ».
+      source:
+        titre: "\"J'ai changé d'avis\": Jean-Luc Mélenchon regrette aujourd'hui ses anciennes positions sur le port du voile"
+        editeur: LCP
+        url: https://lcp.fr/index.php/actualites/j-ai-change-d-avis-jean-luc-melenchon-regrette-aujourd-hui-ses-anciennes-positions-sur
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2026
+      position: Il dit avoir commis une « erreur terrible » en s'y opposant.
+      source:
+        titre: "\"J'ai changé d'avis\": Jean-Luc Mélenchon regrette aujourd'hui ses anciennes positions sur le port du voile"
+        editeur: LCP
+        url: https://lcp.fr/index.php/actualites/j-ai-change-d-avis-jean-luc-melenchon-regrette-aujourd-hui-ses-anciennes-positions-sur
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-25
+    explication: "Il explique avoir discuté avec des femmes voilées ou non : « j'ai été convaincu et j'ai changé d'avis »."
+    sourceExplication:
+      titre: "\"J'ai changé d'avis\": Jean-Luc Mélenchon regrette aujourd'hui ses anciennes positions sur le port du voile"
+      editeur: LCP
+      url: https://lcp.fr/index.php/actualites/j-ai-change-d-avis-jean-luc-melenchon-regrette-aujourd-hui-ses-anciennes-positions-sur
+      type: presse
+      publieLe: 2026-09-03
+      consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - sujet: L'emploi du mot « islamophobie »
+    avant:
+      annee: 2015
+      position: "Il déclare : « Je conteste le terme d'islamophobie quoique je le comprenne. » Il défend le droit de ne pas aimer une religion."
+      source:
+        titre: Pourquoi la manifestation organisée aujourd'hui contre l'islamophobie divise-t-elle la gauche ?
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/societe/religion/religion-laicite/pourquoi-la-manifestation-contre-l-islamophobie-prevue-le-10-novembre-divise-t-elle-la-gauche_3691323.html
+        type: presse
+        publieLe: 2019-11-07
+        consulteLe: 2026-12-25
+    apres:
+      annee: 2026
+      position: "Il déclare en meeting à Perpignan : « Nous combattons l'islamophobie, nous combattons le racisme antijuif »."
+      source:
+        titre: Jean-Luc Mélenchon se défend d'être antisémite après la polémique sur sa prononciation du nom Epstein et affirme que "cet homme-là n'avait aucune religion"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-se-defend-d-etre-antisemite-apres-la-polemique-sur-sa-prononciation-du-nom-epstein-et-affirme-que-cet-homme-la-n-avait-aucune-religion_7839044.html
+        type: presse
+        publieLe: 2026-03-01
+        consulteLe: 2026-12-25
+    explication: En novembre 2019, il signe une tribune qui appelle à manifester pour « dire stop à l'islamophobie ». Raquel Garrido, alors à La France insoumise, explique que le mot peut aussi être compris « comme l’expression d’un racisme et c’est ce sens-là que nous retenons en ce moment ».
+    sourceExplication:
+      titre: Pourquoi la manifestation organisée aujourd'hui contre l'islamophobie divise-t-elle la gauche ?
+      editeur: franceinfo
+      url: https://www.franceinfo.fr/societe/religion/religion-laicite/pourquoi-la-manifestation-contre-l-islamophobie-prevue-le-10-novembre-divise-t-elle-la-gauche_3691323.html
+      type: presse
+      publieLe: 2019-11-07
+      consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
 affaires:
   - titre: Assistants parlementaires européens
     statutJuridique: enquete_close
@@ -611,3 +789,446 @@ relecture:
   par: agents IA
   le: 2026-12-25
 patrimoine: []
+conflits:
+  - titre: "Référendum de 2005 : il fait campagne pour le non contre la ligne du Parti socialiste"
+    date: "2005"
+    avec: La direction du Parti socialiste, menée par François Hollande
+    resume: Le Parti socialiste, après un vote interne, défend le oui au traité constitutionnel européen. Son premier secrétaire, François Hollande, est partisan de ce choix. Sénateur socialiste, Jean-Luc Mélenchon s'oppose au traité, comme d'autres responsables du parti, dont Laurent Fabius et Henri Emmanuelli. Le 29 mai 2005, le non l'emporte avec 54,67 %.
+    suite: Selon franceinfo, le parti n'a pas prononcé de sanction. Selon Public Sénat, cette opposition amorce sa rupture avec le Parti socialiste.
+    sources:
+      - titre: Les partisans du "non" au référendum de 2005 en force dans le gouvernement Ayrault
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/les-partisans-du-non-au-referendum-de-2005-en-force-dans-le-gouvernement-ayrault_266751.html
+        type: presse
+        publieLe: 2012-05-17
+        consulteLe: 2026-12-25
+      - titre: 20 ans après, la plaie encore vive du référendum sur la Constitution européenne
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/20-ans-apres-la-plaie-encore-vive-du-referendum-sur-la-constitution-europeenne
+        type: presse
+        publieLe: 2025-05-29
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Départ du Parti socialiste
+    date: Novembre 2008
+    avec: Le Parti socialiste
+    resume: "En novembre 2008, juste avant le congrès du PS, il quitte le parti et fonde le Parti de gauche avec Marc Dolez. Au Sénat, il quitte le groupe socialiste. Il cite des votes où il n'était pas d'accord avec ce groupe, notamment sur le traité de Lisbonne et le plan de sauvetage bancaire. En 2009, il reproche au PS de soutenir le libéralisme et refuse toute alliance avec lui, tout en disant : « ce n'est pas notre ennemi, c'est la droite notre adversaire ». Nous n'avons pas trouvé de réponse de la direction du PS."
+    suite: Le Parti de gauche fait liste commune avec le Parti communiste aux élections européennes de 2009.
+    sources:
+      - titre: Mélenchon rejoint les communistes
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon-rejoint-les-communistes_246045.html
+        type: presse
+        publieLe: 2008-11-27
+        consulteLe: 2026-12-25
+      - titre: Alors que le PS semble sortir de son atonie, il se voit déborder sur sa gauche par de nouvelles forces
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/france/alors-que-le-ps-semble-sortir-de-son-atonie-il-se-voit-deborder-sur-sa-gauche-par-de-nouvelles-forces_220479.html
+        type: presse
+        publieLe: 2009-02-02
+        consulteLe: 2026-12-25
+      - titre: Jean-Luc Mélenchon, héraut clivant de la gauche anti-Hollande
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/jean-luc-melenchon-heraut-clivant-de-la-gauche-anti-hollande-58790
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Opposition à François Hollande
+    date: 2012-2017
+    avec: François Hollande
+    resume: "Candidat contre lui en 2012, Jean-Luc Mélenchon s'oppose ensuite à sa politique. En 2016, il refuse une primaire à laquelle François Hollande participerait : « je le combats depuis 2012 ». En avril 2017, le président met en garde contre « un péril face aux simplifications, face aux falsifications », des propos visant le candidat insoumis. Le porte-parole de celui-ci, Alexis Corbière, les juge « grossier et caricatural » et impute le « péril » au bilan de François Hollande."
+    sources:
+      - titre: "\"Primaire des gauches\" incluant Hollande : Mélenchon refuse d'y participer"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/primaire-des-gauches-incluant-hollande-melenchon-refuse-d-y-participer_1264033.html
+        type: presse
+        publieLe: 2016-01-11
+        consulteLe: 2026-12-25
+      - titre: Jean-Luc Mélenchon, héraut clivant de la gauche anti-Hollande
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/jean-luc-melenchon-heraut-clivant-de-la-gauche-anti-hollande-58790
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-25
+      - titre: "Hollande met en garde contre Mélenchon : « Il sort de sa boîte pour nous injurier » répond Alexis Corbière"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/article/politique/hollande-met-en-garde-contre-melenchon-et-defend-le-renouvellement-58684
+        type: presse
+        publieLe: 2017-04-12
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Candidatures concurrentes avec le Parti communiste
+    date: 2022-2026
+    avec: Fabien Roussel et le Parti communiste français
+    resume: "Le PCF avait soutenu sa candidature en 2012 et 2017. En 2022 puis en 2026, il présente Fabien Roussel, qui défend l'autonomie de son parti. Des Insoumis estiment que sa candidature de 2022 a privé Jean-Luc Mélenchon du second tour. L'entourage de Fabien Roussel répond qu'il faut plutôt regarder l'abstention. En 2026, Jean-Luc Mélenchon demande : « Qu'ai-je fait depuis qui me vaille un tel opprobre, autant de critiques ? »"
+    suite: Le 6 septembre 2026, les adhérents communistes confirment la candidature de Fabien Roussel avec 72,06 % des voix.
+    sources:
+      - titre: "Présidentielle: Fabien Roussel bientôt candidat, malgré les attaques de LFI"
+        editeur: LCP
+        url: https://lcp.fr/actualites/presidentielle-fabien-roussel-bientot-candidat-malgre-les-attaques-de-lfi-440943
+        type: presse
+        publieLe: 2026-09-03
+        consulteLe: 2026-12-25
+      - titre: "Présidentielle : la candidature du communiste Fabien Roussel, une épine dans le pied de Jean-Luc Mélenchon ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/presidentielle-la-candidature-du-communiste-fabien-roussel-une-epine-dans-le-pied-de-jean-luc-melenchon
+        type: presse
+        publieLe: 2026-09-07
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Crise de l'alliance de gauche (Nupes) après le 7 octobre 2023
+    date: Octobre 2023
+    avec: Olivier Faure et le Parti socialiste
+    resume: Après le refus de Jean-Luc Mélenchon et de son entourage de qualifier le Hamas de « terroriste », le PS vote dans la nuit du 17 au 18 octobre un « moratoire » sur sa participation aux travaux de la Nupes, à 54,15 %. Il dénonce « la conflictualisation permanente » de Jean-Luc Mélenchon. LFI répond qu'elle ne minimise pas les attaques et préfère le terme de « crimes de guerre », en référence au droit international. Le 17 octobre, avant ce vote, Jean-Luc Mélenchon écrit « Olivier Faure rompt la Nupes » et parle d'un divorce « pour fait personnel à mon sujet à propos d'Israël (et de la) Palestine ».
+    suite: Le Parti communiste avait voté le 15 octobre une résolution constatant l'« impasse » de la Nupes.
+    sources:
+      - titre: "Nupes : Olivier Faure estime que Jean-Luc Mélenchon ne peut plus \"être celui qui incarne la gauche et l'écologie\""
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/ps/conflit-israel-hamas-olivier-faure-souhaite-un-moratoire-sur-la-participation-du-ps-aux-travaux-de-l-intergroupe-de-la-nupes-dans-l-attente-d-une-clarification-de-lfi_6127161.html
+        type: presse
+        publieLe: 2023-10-17
+        consulteLe: 2026-12-25
+      - titre: Le Parti socialiste vote un "moratoire" sur sa participation à la Nupes
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/nupes/le-parti-socialiste-vote-un-moratoire-sur-sa-participation-a-la-nupes_6129051.html
+        type: presse
+        publieLe: 2023-10-18
+        consulteLe: 2026-12-25
+      - titre: "Nupes : que veut dire le « moratoire » décidé par le PS ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/nupes-que-veut-dire-le-moratoire-decide-par-le-ps
+        type: presse
+        publieLe: 2023-10-18
+        consulteLe: 2026-12-25
+      - titre: "Législatives 2024 : sur quoi reposent les accusations d'antisémitisme qui visent La France insoumise ?"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/legislatives-2024-sur-quoi-reposent-les-accusations-d-antisemitisme-qui-visent-la-france-insoumise_6611463.html
+        type: presse
+        publieLe: 2024-06-21
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Députés sortants non réinvestis en 2024
+    date: Juin 2024
+    avec: Alexis Corbière, Raquel Garrido, Danielle Simonnet et d'autres députés
+    resume: LFI n'accorde pas l'investiture à plusieurs députés sortants qui avaient critiqué sa ligne ou son fonctionnement. Les trois élus cités dénoncent une « purge » et les « méthodes de Jean-Luc Mélenchon ». Celui-ci répond que « les investitures à vie n'existent pas » et invoque la promesse d'ouvrir les candidatures à des militants syndicaux et associatifs.
+    suite: Alexis Corbière, Raquel Garrido, Danielle Simonnet et Hendrik Davi maintiennent leur candidature. Au premier tour, les candidates investies par LFI sont devancées par Alexis Corbière et Danielle Simonnet. Raquel Garrido, elle, est devancée par le candidat investi par LFI.
+    sources:
+      - titre: "Législatives 2024 : investitures sur fond de règlements de comptes et de divisions à La France insoumise"
+        editeur: LCP
+        url: https://lcp.fr/actualites/legislatives-2024-investitures-sur-fond-de-reglements-de-comptes-et-de-divisions-a-la
+        type: presse
+        publieLe: 2024-06-15
+        consulteLe: 2026-12-25
+      - titre: "Législatives 2024 : « Se faire discret, mais régner quand même », la stratégie ambiguë de Jean-Luc Mélenchon"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/legislatives-2024-se-faire-discret-mais-regner-quand-meme-la-strategie-ambigue-de-jean-luc-melenchon
+        type: presse
+        publieLe: 2024-06-17
+        consulteLe: 2026-12-25
+      - titre: "Législatives 2024 : Garrido, Corbière et Simonnet estiment que l'heure est venue de \"passer à l'après Mélenchon\""
+        editeur: LCP
+        url: https://lcp.fr/actualites/legislatives-2024-garrido-corbiere-et-simonnet-estiment-que-l-heure-est-venue-de-passer
+        type: presse
+        publieLe: 2024-07-01
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Rupture avec François Ruffin
+    date: Juillet 2024
+    avec: François Ruffin
+    resume: "Le 4 juillet 2024, entre les deux tours des législatives, le député de la Somme annonce qu'il ne siégera plus avec le groupe LFI. Il invoque des désaccords « profonds sur la démocratie » et qualifie Jean-Luc Mélenchon de « boulet ». Il lui reproche ensuite de ne s'adresser qu'aux quartiers populaires et aux jeunes. Le 14 septembre, Jean-Luc Mélenchon maintient sa ligne : « Nous nous occupons de la jeunesse des quartiers populaires, de la population qui travaille »."
+    sources:
+      - titre: "Législatives 2024 : François Ruffin affirme qu'il ne siègera pas avec le groupe LFI à l'Assemblée s'il est réélu"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives/legislatives-2024-francois-ruffin-affirme-qu-il-ne-siegera-pas-avec-le-groupe-lfi-a-l-assemblee-s-il-est-reelu_6645210.html
+        type: presse
+        publieLe: 2024-07-04
+        consulteLe: 2026-12-25
+      - titre: "Législatives 2024 : entre François Ruffin et La France insoumise, un divorce sur fond de rupture avec Jean-Luc Mélenchon"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/legislatives-2024-entre-francois-ruffin-et-la-france-insoumise-un-divorce-sur-fond-de-rupture-avec-jean-luc-melenchon_6645375.html
+        type: presse
+        publieLe: 2024-07-04
+        consulteLe: 2026-12-25
+      - titre: "Nouveau Front populaire : à la Fête de l'Huma, les tensions entre François Ruffin et Jean-Luc Mélenchon se cristallisent"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon/nouveau-front-populaire-a-la-fete-de-l-huma-les-tensions-entre-francois-ruffin-et-jean-luc-melenchon-se-cristallisent_6783202.html
+        type: presse
+        publieLe: 2024-09-15
+        consulteLe: 2026-12-25
+      - titre: "François Ruffin et les Insoumis : de l'indépendance à la prise de distance"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/francois-ruffin-et-les-insoumis-de-lindependance-a-la-prise-de-distance
+        type: presse
+        publieLe: 2024-06-18
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Désaccord avec Raphaël Glucksmann après les incidents du 1er mai 2024
+    date: Mai 2024
+    avec: Raphaël Glucksmann
+    resume: Pendant la campagne européenne, Raphaël Glucksmann, tête de liste PS-Place publique, est empêché de défiler à Saint-Étienne le 1er mai. Il met en cause La France insoumise. Les Jeunes communistes de la Loire reconnaissent avoir « contribué à cette action, comme d'autres organisations ». Un ancien suppléant d'une candidate insoumise aux législatives dit y avoir participé. La députée Mathilde Panot répond que les Insoumis « ne sont responsables de rien ». Jean-Luc Mélenchon dit « désapprouver totalement cette expulsion », mais reproche à Raphaël Glucksmann d'en profiter pour accuser les Insoumis.
+    sources:
+      - titre: "Raphaël Glucksmann empêché de manifester à Saint-Étienne pour le 1er-Mai : condamnation à gauche, indignation à droite"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/decouverte/1er-mai/raphael-glucksmann-empeche-de-manifester-a-saint-etienne-pour-le-1er-mai-condamnation-a-gauche-indignation-a-droite_6519152.html
+        type: presse
+        publieLe: 2024-05-01
+        consulteLe: 2026-12-25
+      - titre: "Raphaël Glucksmann empêché de manifester : \"On ne va pas rester 25 ans sur un incident qu'il monte lui-même en épingle\", s'agace Mathilde Panot"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/la-france-insoumise/raphael-glucksmann-pris-a-partie-a-saint-etienne-une-man-uvre-politicienne-denonce-mathilde-panot_6520559.html
+        type: presse
+        publieLe: 2024-05-02
+        consulteLe: 2026-12-25
+      - titre: "Raphaël Glucksmann évincé d'une manifestation du 1er mai : « C'est un spectacle désastreux pour la gauche et pour la démocratie »"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/raphael-glucksmann-evince-dune-manifestation-du-1er-mai-cest-un-spectacle-desastreux-pour-la-gauche-et-pour-la-democratie
+        type: presse
+        publieLe: 2024-05-03
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+polemiques:
+  - titre: Propos sur l'intervention russe en Syrie
+    date: 2015-2016
+    faits: "En octobre 2015, sur Public Sénat, il juge que la Russie parvient « avec un certain succès à bombarder Daesh » et met en doute des informations d'ONG. En février 2016, sur France 2, il répond « oui » à la question de savoir s'il est favorable à ce que Vladimir Poutine fait en Syrie : « Je pense qu'il va régler le problème »."
+    critiques: En 2017, le candidat socialiste Benoît Hamon dénonce une « zone grise » entretenue sur la Russie et Bachar al-Assad. En 2024, Raphaël Glucksmann met en cause ceux qui, selon lui, ont tout fait pour excuser les crimes du régime syrien.
+    reponse: Il soutient que les frappes russes visaient Daech. En décembre 2024, il se dit réjoui de la chute du régime et juge « faux » de dire qu'il a été conciliant avec Bachar al-Assad.
+    sources:
+      - titre: Archive. Quand Jean-Luc Mélenchon justifiait les bombardements sur les rebelles syriens
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/archive-quand-jean-luc-melenchon-justifiait-les-bombardements-sur-les-rebelles-syriens
+        type: presse
+        publieLe: 2024-12-10
+        consulteLe: 2026-12-25
+      - titre: Mélenchon "félicite" Poutine pour ce que fait la Russie en Syrie
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/video-melenchon-felicite-poutine-pource-que-fait-la-russie-en-syrie_1324879.html
+        type: presse
+        publieLe: 2016-02-21
+        consulteLe: 2026-12-25
+      - titre: Hamon attaque "l'imposture" Macron et "l'indulgence" de Mélenchon à l'égard de Poutine et Al-Assad
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/elections/presidentielle/distance-benoit-hamon-attaque-l-imposture-macron-et-l-indulgence-de-melenchon-a-l-egard-de-poutine-et-assad_2147173.html
+        type: presse
+        publieLe: 2017-04-15
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur le Crif après la défaite de Jeremy Corbyn
+    date: Décembre 2019
+    faits: Dans un billet de blog sur la défaite électorale du travailliste britannique Jeremy Corbyn, il écrit refuser la « génuflexion devant les ukases arrogants des communautaristes du CRIF ».
+    critiques: Le Conseil représentatif des institutions juives de France dénonce des propos « inspirés d'une rhétorique vichyste du complot juif ». Le ministre de l'Intérieur, Christophe Castaner, les juge « choquants et inappropriés ».
+    reponse: "Son entourage explique qu'il voulait dire qu'il ne se laisserait « pas influencer par des lobbys quels qu'ils soient, financiers ou communautaristes ». Sur BFMTV, quelques jours plus tard, il conteste toute accusation d'antisémitisme : « Il y en a ras-le-bol d'utiliser cet argument pour disqualifier ». Il accuse le Crif de mener « une bataille politique » contre LFI."
+    sources:
+      - titre: Mélenchon s'en prend au Crif en commentant la défaite du Labour britannique
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/melenchon-s-en-prend-au-crif-en-commentant-la-defaite-du-labour-britannique-148373
+        type: presse
+        publieLe: 2019-12-13
+        consulteLe: 2026-12-25
+      - titre: Le Crif dénonce les "propos inadmissibles" de Jean-Luc Mélenchon à son endroit
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon/le-crif-denonce-les-propos-inadmissibles-de-jean-luc-melenchon-a-son-endroit_3745805.html
+        type: presse
+        publieLe: 2019-12-15
+        consulteLe: 2026-12-25
+      - titre: Mélenchon dénonce des accusations d'antisémitisme "insupportables"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/non-classe/melenchon-denonce-des-accusations-d-antisemitisme-insupportables-148645
+        type: presse
+        publieLe: 2019-12-22
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Message sur la visite de Yaël Braun-Pivet en Israël
+    date: 22 octobre 2023
+    faits: "Il écrit sur X : « Voici la France. Pendant ce temps Madame Braun-Pivet campe à Tel Aviv pour encourager le massacre. Pas au nom du peuple français ! » La présidente de l'Assemblée nationale est alors en visite en Israël."
+    critiques: Yaël Braun-Pivet estime que le mot « camper » n'a pas été choisi par hasard, qu'il renvoie aux camps de concentration et que ce message la met en danger. La vice-présidente socialiste de l'Assemblée, Valérie Rabault, juge ces accusations « abjectes ».
+    reponse: Il dénonce une « absurde police des mots », destinée selon lui à détourner l'attention de la « grave faute politique » de Yaël Braun-Pivet.
+    sources:
+      - titre: 'Déplacement en Israël : Yaël Braun-Pivet accuse Jean-Luc Mélenchon de lui mettre une "nouvelle cible dans le dos"'
+        editeur: LCP
+        url: https://lcp.fr/actualites/deplacement-en-israel-yael-braun-pivet-accuse-jean-luc-melenchon-de-lui-mettre-une
+        type: presse
+        publieLe: 2023-10-23
+        consulteLe: 2026-12-25
+      - titre: "Guerre entre le Hamas et Israël : \"C'est une nouvelle cible qu'on me met dans le dos\", réagit Yaël Braun-Pivet après les propos de Jean-Luc Mélenchon"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/monde/proche-orient/israel-palestine/guerre-entre-le-hamas-et-israel-c-est-une-nouvelle-cible-qu-on-me-met-dans-le-dos-reagit-yael-braun-pivet-apres-les-propos-de-jean-luc-melenchon_6139539.html
+        type: presse
+        publieLe: 2023-10-23
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur la prononciation des noms d'Epstein et de Glucksmann
+    date: 26 février au 2 mars 2026
+    faits: "En meeting à Lyon, il ironise sur la prononciation du nom de Jeffrey Epstein : « Ah, je voulais dire 'Epstine', pardon ! Ça fait plus russe ». À Perpignan, le 1er mars, il dit : « Monsieur Gluckman, Glucksmann pardon..., après j'en ai pour des heures »."
+    critiques: Le président du Crif, Yonathan Arfi, dénonce un « délire complotiste aux vrais relents antisémites ». Le ministre de l'Intérieur, Laurent Nuñez, l'accuse de jouer « sur l'ambiguïté ». À gauche, Olivier Faure, Fabien Roussel et Marine Tondelier condamnent aussi ses propos. Raphaël Glucksmann le compare à Jean-Marie Le Pen.
+    reponse: "Il dit avoir ironisé sur la volonté de « russifier » l'affaire et juge la réaction « consternante ». À Perpignan, il déclare : « Je ne suis pas antisémite ». Le 2 mars, il écrit sur X avoir « déformé par erreur beaucoup de noms » dans ce discours et avoir rectifié aussitôt celui de Raphaël Glucksmann. Il ajoute : « J'en suis le premier désolé, pensant à ceux que cela blesse. »"
+    sources:
+      - titre: "\"Vous direz 'Epstine' au lieu d''Epstein'\" : Jean-Luc Mélenchon, accusé de toutes parts d'antisémitisme, dénonce une polémique \"consternante\""
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon/accuse-d-antisemitisme-apres-ses-propos-sur-la-prononciation-du-nom-de-jeffrey-epstein-jean-luc-melenchon-denonce-une-polemique-consternante_7833296.html
+        type: presse
+        publieLe: 2026-02-27
+        consulteLe: 2026-12-25
+      - titre: "« Epstine » : Jean-Luc Mélenchon a-t-il enterré la perspective d'une gauche unie ?"
+        editeur: Public Sénat
+        url: https://www.publicsenat.fr/actualites/politique/epstine-jean-luc-melenchon-a-t-il-enterre-la-perspective-dune-gauche-unie
+        type: presse
+        publieLe: 2026-02-27
+        consulteLe: 2026-12-25
+      - titre: Jean-Luc Mélenchon ironise sur la prononciation du nom de Raphaël Glucksmann, qui le compare à Jean-Marie Le Pen
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-ironise-sur-la-prononciation-du-nom-de-raphael-glucksmann-qui-le-compare-a-jean-marie-le-pen_7839131.html
+        type: presse
+        publieLe: 2026-03-01
+        consulteLe: 2026-12-25
+      - titre: Jean-Luc Mélenchon se défend d'être antisémite après la polémique sur sa prononciation du nom Epstein et affirme que "cet homme-là n'avait aucune religion"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-se-defend-d-etre-antisemite-apres-la-polemique-sur-sa-prononciation-du-nom-epstein-et-affirme-que-cet-homme-la-n-avait-aucune-religion_7839044.html
+        type: presse
+        publieLe: 2026-03-01
+        consulteLe: 2026-12-25
+      - titre: Jean Luc Mélenchon se dit "désolé" d'avoir "déformé par erreur" le nom de l'eurodéputé Raphaël Glucksmann, comme ceux d'autres personnalités
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/la-france-insoumise/jean-luc-melenchon-se-dit-desole-d-avoir-deforme-par-erreur-le-nom-de-l-eurodepute-raphael-glucksmann-comme-ceux-d-autres-personnalites_7840526.html
+        type: presse
+        publieLe: 2026-03-02
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Propos sur une consultation de la population du Donbass
+    date: 7 novembre 2026
+    faits: "En meeting au Bourget, après avoir condamné l'invasion russe, il refuse des concessions territoriales sans que les populations soient consultées : « La population du Donbass a le droit de savoir si elle veut être ukrainienne ou russe. »"
+    critiques: Le ministre des Affaires étrangères, Jean-Noël Barrot, l'accuse de s'être fait « le porte-parole du Kremlin ». Le porte-parole de la diplomatie ukrainienne répond que les Ukrainiens ont tranché en 1991. Raphaël Glucksmann juge qu'il a « validé la propagande de Poutine ».
+    reponse: Il dénonce un « bobard », juge ses propos déformés et estime sa proposition plus protectrice du droit des peuples que les plans de Donald Trump et des Européens de décembre 2025.
+    sources:
+      - titre: "\"C'est au peuple de décider ce qu'il veut\" : on vous résume la polémique suscitée par les propos de Jean-Luc Mélenchon sur l'Ukraine"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/c-est-au-peuple-de-decider-lui-meme-ce-qu-il-veut-on-vous-resume-la-polemique-suscitee-par-les-propos-de-jean-luc-melenchon-sur-l-ukraine_8276072.html
+        type: presse
+        publieLe: 2026-11-10
+        consulteLe: 2026-12-25
+      - titre: Accusé de se faire le "porte-parole du Kremlin", Jean-Luc Mélenchon réplique sur l'Ukraine
+        editeur: LCP
+        url: https://lcp.fr/actualites/accuse-de-se-faire-le-porte-parole-du-kremlin-jean-luc-melenchon-replique-sur-l-ukraine
+        type: presse
+        publieLe: 2026-11-10
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+decisions:
+  - titre: Deux heures par semaine pour suivre chaque lycéen professionnel en stage
+    date: 26 juin 2000
+    fonction: Ministre délégué à l'Enseignement professionnel
+    detail: Une circulaire prévoit que chaque élève en stage en entreprise bénéficie de deux heures hebdomadaires de suivi par un enseignant, dans la limite de trois semaines. Le projet de budget 2001 finance cette mesure avec des heures supplémentaires. Devant une commission du Sénat, le 8 novembre 2000, il cite la prise en compte de ce suivi dans le service des enseignants parmi les mesures prises en leur faveur.
+    sources:
+      - titre: "Projet de loi de finances pour 2001 : enseignement technique (avis n° 93, 2000-2001)"
+        editeur: Sénat
+        url: https://www.senat.fr/rap/a00-093-6/a00-093-6_mono.html
+        type: primaire
+        publieLe: 2000-11-23
+        consulteLe: 2026-12-25
+      - titre: "Commission des affaires culturelles : audition de M. Jean-Luc Mélenchon, ministre délégué à l'enseignement professionnel (8 novembre 2000)"
+        editeur: Sénat
+        url: https://www.senat.fr/commission/cult/cult001113.html
+        type: primaire
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Suspension de la fermeture des classes technologiques de 4e et de 3e en lycée professionnel
+    date: "2000"
+    fonction: Ministre délégué à l'Enseignement professionnel
+    detail: Devant la commission des affaires culturelles du Sénat, il indique avoir décidé de suspendre la fermeture de ces classes dans les lycées et engagé leur rénovation. Il estime que leur suppression avait été une erreur.
+    sources:
+      - titre: "Projet de loi de finances pour 2001 : enseignement technique (avis n° 93, 2000-2001)"
+        editeur: Sénat
+        url: https://www.senat.fr/rap/a00-093-6/a00-093-6_mono.html
+        type: primaire
+        publieLe: 2000-11-23
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Expérimentation d'un entretien d'orientation à 15 ans
+    date: 2000-2001
+    fonction: Ministre délégué à l'Enseignement professionnel
+    detail: Il propose à des élèves de 15 ans un « entretien de plan de carrière » avec des adultes référents, dans des académies volontaires. En novembre 2001, il indique que l'expérience sera étendue à 18 académies et au lycée.
+    resultat: Selon l'avis du Sénat de novembre 2001, les élèves concernés se sont sentis valorisés et certaines familles se sont montrées réticentes. L'avis juge l'expérience positive, mais dit qu'il est trop tôt pour mesurer ses effets sur l'orientation.
+    sources:
+      - titre: "Projet de loi de finances pour 2001 : enseignement technique (avis n° 93, 2000-2001)"
+        editeur: Sénat
+        url: https://www.senat.fr/rap/a00-093-6/a00-093-6_mono.html
+        type: primaire
+        publieLe: 2000-11-23
+        consulteLe: 2026-12-25
+      - titre: "Projet de loi de finances pour 2002 : enseignement technique (avis n° 88, 2001-2002)"
+        editeur: Sénat
+        url: https://www.senat.fr/rap/a01-088-6/a01-088-6_mono.html
+        type: primaire
+        publieLe: 2001-11-22
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25
+  - titre: Création du label « lycée des métiers »
+    date: 17 décembre 2001
+    fonction: Ministre délégué à l'Enseignement professionnel
+    detail: Une circulaire fixe les critères de ce label, attribué pour cinq ans. Il distingue des lycées qui regroupent des formations autour d'un même secteur, du CAP au BTS et au-delà, et qui accueillent élèves, apprentis et adultes.
+    resultat: Selon un avis du Sénat de novembre 2002, une première liste de 64 lycées des métiers a été publiée en mars 2002 et une seconde de 54 était en attente. L'avis note que le label n'apporte a priori aucun moyen supplémentaire.
+    sources:
+      - titre: "Projet de loi de finances pour 2002 : enseignement technique (avis n° 88, 2001-2002)"
+        editeur: Sénat
+        url: https://www.senat.fr/rap/a01-088-6/a01-088-6_mono.html
+        type: primaire
+        publieLe: 2001-11-22
+        consulteLe: 2026-12-25
+      - titre: "Projet de loi de finances pour 2003 : enseignement technologique et professionnel (avis n° 69, 2002-2003)"
+        editeur: Sénat
+        url: https://www.senat.fr/rap/a02-069-6/a02-069-6_mono.html
+        type: primaire
+        publieLe: 2002-11-21
+        consulteLe: 2026-12-25
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-25

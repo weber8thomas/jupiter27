@@ -111,6 +111,15 @@ describe('relecture', () => {
     expect(affaires(ok('"A"', '"x"'), ok('"x"'), avis([cle('"x"'), 'corriger']))).toBe(0);
     expect(() => dire(ok('"x"', '"x"'))).toThrow(/deux avis/);
   });
+  it('demande aussi deux accords pour une polémique, sans signaler celle qui est écartée', () => {
+    const fiche = fichier('candidats', 'a', { nom: 'A', statut: 'a_relire', polemiques: [{ titre: 'p', statut: 'a_relire' }], conflits: [{ titre: 'c', statut: 'a_relire' }] });
+    const [base, , p] = [...decouper([fiche])].sort((x, y) => (x.liste ?? '').localeCompare(y.liste ?? ''));
+    const un = avis([base!.cle, 'ok'], [p!.cle, 'ok']);
+    const sortie = (...a: string[]) => appliquer([fiche], dire(...a), '2027-01-06').fichiers[0]!.donnees as { polemiques: unknown[]; incomplet?: string[] };
+    expect(sortie(un).polemiques).toHaveLength(0);
+    expect(sortie(un).incomplet).toEqual(['conflits']);
+    expect(sortie(un, avis([p!.cle, 'ok'])).polemiques).toHaveLength(1);
+  });
   it('retient une réponse acceptée tant que sa question ou sa fiche ne l’est pas', () => {
     const r = appliquer(tout, dire(ok('Santé', 'oui')), '2027-01-06');
     expect(r.fichiers.map((f) => f.collection)).toEqual(['themes']);

@@ -37,12 +37,16 @@ const total = themes.length * 6;
 const attendues = programme.flatMap((t) => t.points).filter((p) => !p.relue).length;
 const incomplet = (liste: (typeof LISTES_FICHE)[number]) => c.incomplet.includes(liste);
 const ATTENTE = 'Cette rubrique est incomplète : une information reste à vérifier.';
+const EN_COURS = 'Rien à afficher pour l’instant : nous n’avons pas fini cette recherche pour tous les candidats.';
 
 const RUBRIQUES = [
   ['programme', 'Programme'],
   ['parcours', 'Parcours et partis'],
+  ['decisions', 'Décisions au pouvoir'],
   ['votes', 'Votes clés'],
   ['changements', 'Changements de position'],
+  ['conflits', 'Conflits et ruptures'],
+  ['polemiques', 'Polémiques'],
   ['justice', 'Affaires judiciaires'],
   ['scores', 'Résultats électoraux'],
   ['patrimoine', 'Patrimoine et intérêts'],
@@ -161,6 +165,24 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
         ))
       }
 
+      <section id="decisions" class="flex flex-col gap-6">
+        <h2 class={H2}>Décisions au pouvoir</h2>
+        {incomplet('decisions') ? <p>{ATTENTE}</p> : c.decisions.length === 0 && <p>{EN_COURS}</p>}
+        {
+          c.decisions.map((x) => (
+            <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
+              <div class="flex flex-col gap-0.5">
+                <h3 class="text-[1.35rem] leading-snug font-semibold">{typo(x.titre)}</h3>
+                <p class="text-encre-douce text-base">{typo(`${x.date}. ${x.fonction}`)}</p>
+              </div>
+              <p>{typo(x.detail)}</p>
+              {x.resultat && <p><strong>Ce que cela a donné :</strong> {typo(x.resultat)}</p>}
+              <ul class="flex flex-col gap-1">{x.sources.map((s) => <li><Source source={s} /></li>)}</ul>
+            </article>
+          ))
+        }
+      </section>
+
       <section id="votes" class="flex flex-col gap-6">
         <h2 class={H2}>Votes clés</h2>
         {incomplet('votes') && <p>{ATTENTE}</p>}
@@ -206,6 +228,45 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
                   {typo(x.explication)} {x.sourceExplication && <Source source={x.sourceExplication} bref />}
                 </p>
               )}
+            </article>
+          ))
+        }
+      </section>
+
+      <section id="conflits" class="flex flex-col gap-6">
+        <h2 class={H2}>Conflits et ruptures</h2>
+        {incomplet('conflits') ? <p>{ATTENTE}</p> : c.conflits.length === 0 && <p>{EN_COURS}</p>}
+        {
+          c.conflits.map((x) => (
+            <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
+              <div class="flex flex-col gap-0.5">
+                <h3 class="text-[1.35rem] leading-snug font-semibold">{typo(x.titre)}</h3>
+                <p class="text-encre-douce text-base">{typo(`${x.date}. Avec : ${x.avec}`)}</p>
+              </div>
+              <p>{typo(x.resume)}</p>
+              {x.suite && <p><strong>Depuis :</strong> {typo(x.suite)}</p>}
+              <ul class="flex flex-col gap-1">{x.sources.map((s) => <li><Source source={s} /></li>)}</ul>
+            </article>
+          ))
+        }
+      </section>
+
+      <section id="polemiques" class="flex flex-col gap-6">
+        <h2 class={H2}>Polémiques</h2>
+        {/* Le même texte sur toutes les fiches, comme pour les affaires. */}
+        {c.polemiques.length === 0 && <p>{EN_COURS}</p>}
+        <p>Pour chaque candidat, nous affichons des propos ou des actes publics contestés, confirmés par deux éditeurs, avec la réponse de la personne. Cette liste peut être incomplète.</p>
+        {
+          c.polemiques.map((x) => (
+            <article class="border-filet flex flex-col gap-3 border-b-2 pb-6">
+              <div class="flex flex-col gap-0.5">
+                <h3 class="text-[1.35rem] leading-snug font-semibold">{typo(x.titre)}</h3>
+                <p class="text-encre-douce text-base">{typo(x.date)}</p>
+              </div>
+              <p>{typo(x.faits)}</p>
+              <p><strong>Les critiques :</strong> {typo(x.critiques)}</p>
+              <p><strong>Sa réponse :</strong> {typo(x.reponse)}</p>
+              <ul class="flex flex-col gap-1">{x.sources.map((s) => <li><Source source={s} /></li>)}</ul>
             </article>
           ))
         }
