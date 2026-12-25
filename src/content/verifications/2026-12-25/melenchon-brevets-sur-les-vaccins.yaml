@@ -1,0 +1,52 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+interview: 2026-12-21-le-grand-continent-melenchon
+sujet: Brevets sur les vaccins
+citation: En France, jusqu'en 1959, il était interdit de déposer un brevet sur un vaccin.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "La loi de 1844 excluait les médicaments des brevets, jusqu'à la création d'un brevet spécial par l'ordonnance du 4 février 1959. L'interdiction visait le produit : des brevets sur des procédés de fabrication étaient possibles."
+resume: C'est exact pour le vaccin lui-même. La loi de 1844 excluait tous les remèdes des brevets, et une ordonnance de février 1959 a changé la règle. Un procédé de fabrication pouvait, lui, être breveté.
+chiffres:
+  - valeur: "1844"
+    libelle: loi qui exclut des brevets les « remèdes de toute espèce »
+  - valeur: "1959"
+    libelle: ordonnance du 4 février, qui crée un brevet spécial de médicament
+explication: |-
+  Jean-Luc Mélenchon parle des vaccins à propos de la levée des brevets, qu'il dit avoir demandée pendant le Covid.
+
+  La loi du 5 juillet 1844 sur les brevets dit que « les compositions pharmaceutiques ou remèdes de toute espèce » ne peuvent pas être brevetés. Elle ne nomme pas les vaccins, mais la règle s'y appliquait. Le sociologue Maurice Cassier y voit l'explication probable de l'absence de brevet sur le vaccin de Pasteur contre la maladie du charbon.
+
+  L'ordonnance du 4 février 1959 revient sur ce principe. Elle crée un brevet spécial de médicament et soumet les vaccins aux mêmes règles que les autres médicaments.
+
+  Une précision : l'interdiction portait sur le produit. Un procédé de fabrication pouvait être breveté, comme le rappelle le texte de présentation de l'ordonnance.
+sources:
+  - titre: Loi du 5 juillet 1844 sur les brevets d'invention (article 3)
+    editeur: Bibliothèque nationale de France (Gallica)
+    url: https://www.sedlex.fr/wp-content/uploads/2014/10/loi-du-5-juillet-1844.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "La Propriété industrielle, avril 1960 : ordonnance n° 59-250 du 4 février 1959"
+    editeur: Organisation mondiale de la propriété intellectuelle
+    url: https://www.wipo.int/edocs/pubdocs/fr/intproperty/120/wipo_pub_120_1960_04.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: « L'industrie pharmaceutique française s'est construite sur le principe de la copie »
+    editeur: Le Quotidien du Médecin
+    url: https://gynecologie-obstetrique.lequotidiendumedecin.fr/actu-medicale/medicament/lindustrie-pharmaceutique-francaise-sest-construite-sur-le-principe-de-la-copie
+    type: presse
+    publieLe: 2023-06-22
+    consulteLe: 2026-12-25
+  - titre: Appropriation and commercialization of the Pasteur anthrax vaccine (Maurice Cassier)
+    editeur: Studies in History and Philosophy of Biological and Biomedical Sciences
+    url: https://sites.ualberta.ca/~dcl3/Ref_2007-Aug-17/commercialization%20AND%20health%20policy%20OR%20forecasting%20etc/commercialzation_history_Pasteur+anthrax+vaccine.pdf
+    type: verification
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

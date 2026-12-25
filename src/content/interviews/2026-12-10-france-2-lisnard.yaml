@@ -8,7 +8,22 @@ video:
   plateforme: youtube
   id: pyY5BPgxbXA
   integrable: true
+extraits:
+  - sujet: Code du travail
+    passage: Le Code du travail protège surtout le chômage. […] Aujourd’hui, le Code du travail est incompréhensible
+    page: https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html
+    notes:
+      - mots: Le Code du travail protège surtout le chômage
+        texte: Il propose de limiter le droit du travail aux principes généraux et de laisser plus de place aux accords d'entreprise.
+        point: travail/code-travail
+  - sujet: Guerre en Ukraine
+    passage: La question de l'envoi de troupes combattantes en Ukraine ne se pose pas aujourd'hui. […] On ne doit pas devenir cobelligérant. Il faut trouver d'autres voies.
+    page: https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html
+    notes:
+      - mots: l'envoi de troupes combattantes en Ukraine
+        texte: Il défend la poursuite du soutien militaire à l'Ukraine.
+        point: europe-defense/soutien-ukraine
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

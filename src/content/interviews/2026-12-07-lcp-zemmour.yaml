@@ -8,7 +8,15 @@ video:
   plateforme: youtube
   id: KvWqB0xieQ0
   integrable: true
+extraits:
+  - sujet: Audiovisuel public
+    passage: la privatisation totale du service public […] plus que jamais, une machine de propagande de la gauche
+    page: https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee
+    notes:
+      - mots: la privatisation totale du service public
+        texte: "C'est sa réponse sur ce point : privatiser tout l'audiovisuel public. Il veut aussi supprimer l'Arcom, l'autorité qui contrôle les médias audiovisuels."
+        point: societe-numerique/audiovisuel-public
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

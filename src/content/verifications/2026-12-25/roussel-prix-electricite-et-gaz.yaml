@@ -1,0 +1,57 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-09-12-fete-de-l-humanite-roussel
+sujet: Prix de l'électricité et du gaz en dix ans
+citation: La hausse des factures continue. Elle s'ajoute au prix de l'électricité qui a augmenté. […] de 50 % en dix ans. Elle s'ajoute au prix du gaz qui, lui, a augmenté de 100 %
+pageCitation: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Selon Eurostat, entre début 2016 et début 2026, le prix du kWh payé par un ménage moyen a augmenté de 47 % pour l'électricité et de 107 % pour le gaz, taxes comprises. Les ordres de grandeur sont justes. Le prix de l'électricité baisse toutefois depuis 2025.
+resume: C'est juste, en arrondissant. Entre début 2016 et début 2026, le prix du kilowattheure payé par les ménages a augmenté d'environ 47 % pour l'électricité et 107 % pour le gaz.
+chiffres:
+  - valeur: + 47 %
+    libelle: sur le prix de l'électricité pour les ménages, début 2016 à début 2026 (notre calcul, données Eurostat)
+  - valeur: + 107 %
+    libelle: sur le prix du gaz pour les ménages, début 2016 à début 2026 (notre calcul, données Eurostat)
+  - valeur: "- 2,8 %"
+    libelle: sur le prix de l'électricité pour les ménages, début 2026 par rapport à fin 2025 (ministère, Sdes)
+explication: |-
+  Eurostat publie le prix du kilowattheure payé par les ménages, taxes comprises. Pour une consommation moyenne d'électricité en France, il passe de 16,85 centimes au premier semestre 2016 à 24,85 centimes au premier semestre 2026. La hausse est de 47 %.
+
+  Pour le gaz, il passe de 6,50 à 13,47 centimes. La hausse est de 107 %. Le site Comparons l'énergie arrive au même résultat pour le gaz avec les données du ministère : 107,2 %. Les 50 % et 100 % cités sont donc des arrondis, l'un un peu au-dessus, l'autre un peu en dessous.
+
+  Ces hausses sont calculées sans retirer l'inflation générale. Elles portent sur le prix du kilowattheure, et non sur le montant des factures, qui dépend aussi de la quantité consommée.
+
+  Les prix ont baissé récemment. Au premier semestre 2026, l'électricité a reculé de 2,8 % et le gaz de 6 % par rapport au semestre précédent, selon le ministère. Le prix de l'électricité avait atteint son plus haut niveau au second semestre 2024.
+sources:
+  - titre: Prix de l'électricité pour les ménages, premiers semestres 2016 et 2026 (nrg_pc_204)
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=FR&currency=EUR&tax=I_TAX&unit=KWH&time=2016-S1&time=2026-S1
+    type: primaire
+    publieLe: 2026-10-19
+    consulteLe: 2026-12-25
+  - titre: Prix du gaz pour les ménages, premiers semestres 2016 et 2026 (nrg_pc_202)
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_202?format=JSON&geo=FR&currency=EUR&tax=I_TAX&unit=KWH&time=2016-S1&time=2026-S1
+    type: primaire
+    publieLe: 2026-10-19
+    consulteLe: 2026-12-25
+  - titre: Prix du gaz et de l'électricité au premier semestre 2026
+    editeur: Ministère chargé de l'énergie (Sdes)
+    url: https://www.statistiques.developpement-durable.gouv.fr/prix-du-gaz-et-de-lelectricite-au-premier-semestre-2026
+    type: primaire
+    publieLe: 2026-12-04
+    consulteLe: 2026-12-25
+  - titre: Évolution du prix du gaz naturel sur 10 ans
+    editeur: Comparons l'énergie
+    url: https://www.comparonslenergie.com/prix/evolution-prix-gaz/
+    type: presse
+    publieLe: 2026-12-08
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

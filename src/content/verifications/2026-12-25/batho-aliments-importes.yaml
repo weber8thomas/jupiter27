@@ -1,0 +1,61 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Aliments importés en vingt ans
+citation: la part de produits alimentaires importés en France a doublé au cours des 20 dernières années
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Elle transforme un montant en part. Ce sont les importations alimentaires, en valeur, qui ont été multipliées par deux entre 2000 et 2023, hausse des prix comprise. La France importe environ 20 % de son alimentation, et nous n'avons pas trouvé de donnée officielle montrant que cette part a doublé.
+resume: Ce qui a doublé, c'est le montant des importations, en euros. Nous n'avons trouvé aucune source officielle qui montre un doublement de leur part dans l'alimentation. Cette part est estimée à 20 % ou à 40 % selon la méthode.
+chiffres:
+  - valeur: 28 à 62 Md€
+    libelle: montant des importations, de 2000 à 2021 (Sénat, 2022)
+  - valeur: 20 %
+    libelle: environ, part des importations dans l'alimentation en France (haut-commissariat au Plan, cité par franceinfo)
+  - valeur: 40 %
+    libelle: d'importations dans la consommation d'aliments, de boissons et de tabac en 2015, achats des producteurs à l'étranger compris (Insee)
+  - valeur: 13 à 34 %
+    libelle: part importée dans la consommation de volaille, de 2000 à 2019 (Sénat, 2019)
+explication: |-
+  Selon un rapport du Sénat de 2022, les importations agricoles et alimentaires sont passées de 28 milliards d'euros en 2000 à 62 milliards en 2021. Elles ont donc plus que doublé en valeur. Ce montant dépend aussi des prix, pas seulement des quantités.
+
+  Delphine Batho parle de la « part » de produits importés. C'est une autre mesure : ce que les importations représentent dans tout ce que l'on mange. Franceinfo a retrouvé une estimation du haut-commissariat au Plan : environ 20 %. Un rapport du Sénat de 2019 donne le même ordre de grandeur.
+
+  L'Insee arrive à un chiffre plus élevé avec une autre méthode : 40 % en 2015 pour les aliments, les boissons et le tabac. Il compte aussi ce que les producteurs français achètent à l'étranger pour fabriquer leurs produits.
+
+  Nous n'avons pas trouvé de source officielle qui suive cette part sur vingt ans et montre un doublement.
+
+  Pour certains produits, la part a bien plus que doublé. Pour la volaille, elle est passée de 13 % en 2000 à 34 % selon le rapport de 2019. Mais nous n'avons rien trouvé de tel pour toute l'alimentation.
+sources:
+  - titre: Cinq plans pour reconstruire la souveraineté économique, rapport d'information n° 755
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r21-755/r21-7556.html
+    type: primaire
+    publieLe: 2022-07-06
+    consulteLe: 2026-12-25
+  - titre: "La France, un champion agricole mondial : pour combien de temps encore ?, rapport d'information n° 528"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r18-528/r18-5289.html
+    type: primaire
+    publieLe: 2019-05-28
+    consulteLe: 2026-12-25
+  - titre: Vrai ou faux. Les affirmations des agriculteurs sur les importations sont-elles correctes ?
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/replay-jt/france-2/20-heures/vrai-ou-faux-les-affirmations-des-agriculteurs-sur-les-importations-sont-elles-correctes_6324246.html
+    type: presse
+    publieLe: 2024-01-24
+    consulteLe: 2026-12-25
+  - titre: "Le « made in France » : 81 % de la consommation totale des ménages, mais 36 % seulement de celle des biens manufacturés"
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/4166056
+    type: primaire
+    publieLe: 2019-06-05
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

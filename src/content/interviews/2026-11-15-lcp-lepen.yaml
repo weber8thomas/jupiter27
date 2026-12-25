@@ -8,7 +8,28 @@ video:
   plateforme: youtube
   id: FNviqw2z17A
   integrable: true
+extraits:
+  - sujet: La double nationalité
+    passage: J'ai laissé penser à ceux qui avaient la double nationalité que je nourrissais à leur égard une forme de suspicion dans l'amour ou l'investissement
+    page: https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel
+    notes:
+      - mots: ceux qui avaient la double nationalité
+        texte: En 2017, elle proposait de supprimer la double nationalité pour les personnes originaires de pays hors d'Europe. Elle a abandonné cette idée pour l'élection de 2022.
+        sources:
+          - titre: "Présidentielle : quelles différences entre le programme de Marine Le Pen de 2017 et celui de 2022 ?"
+            editeur: CNews
+            url: https://www.cnews.fr/france/2022-04-20/presidentielle-quelles-differences-entre-le-programme-de-marine-le-pen-de-2017-et
+            type: presse
+            publieLe: 2022-04-20
+            consulteLe: 2026-12-25
+  - sujet: Le mariage pour tous
+    passage: Non, clairement j'ai changé […] Pour l'instant le mariage pour tous n'a pas entraîné cet accès vers la GPA
+    page: https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel
+    notes:
+      - mots: cet accès vers la GPA
+        texte: La GPA est la gestation pour autrui. Elle y reste opposée.
+        point: societe-numerique/gpa
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

@@ -1,0 +1,31 @@
+media: RCI Martinique
+emission: Journal de 13 heures
+date: 2026-12-13
+invite: Jean-Luc Mélenchon
+candidat: melenchon
+url: https://rci.fm/martinique/infos/Politique/Loctroi-de-mer-est-la-moins-chere-des-surtaxes-Jean-Luc-Melenchon-refuse-sa
+extraits:
+  - sujet: La vie chère
+    passage: L'octroi de mer, ce n'est rien par rapport à l'accumulation de surmarges tout le long de la distribution. Cela commence au port de départ, avec une première commission. Il y en a une deuxième au port d'arrivée.
+    page: https://rci.fm/martinique/infos/Politique/Loctroi-de-mer-est-la-moins-chere-des-surtaxes-Jean-Luc-Melenchon-refuse-sa
+    notes:
+      - mots: l'accumulation de surmarges tout le long de la distribution
+        texte: Son plan pour les outre-mer, publié le 11 décembre 2026, prévoit de bloquer et d'encadrer les prix des produits de première nécessité.
+        sources:
+          - titre: La France insoumise publie son plan pour faire des dits Outre-mer les avant-postes du progrès humain
+            editeur: Site de campagne de Jean-Luc Mélenchon
+            url: https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain/
+            type: candidat
+            publieLe: 2026-12-11
+            consulteLe: 2026-12-25
+  - sujet: Les sargasses
+    passage: Je voudrais savoir pourquoi on donne plus d'argent pour les algues vertes en Bretagne que pour les sargasses ici en Martinique. Avec moi, c'est terminé.
+    page: https://rci.fm/martinique/infos/Politique/Loctroi-de-mer-est-la-moins-chere-des-surtaxes-Jean-Luc-Melenchon-refuse-sa
+    notes:
+      - mots: plus d'argent pour les algues vertes en Bretagne que pour les sargasses ici en Martinique
+        texte: "Les budgets publiés vont dans ce sens : 128,6 millions d'euros prévus sur six ans en Bretagne, 36 millions sur quatre ans pour l'ensemble des territoires touchés par les sargasses."
+        verification: 2026-12-25/melenchon-algues-vertes-et-sargasses
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

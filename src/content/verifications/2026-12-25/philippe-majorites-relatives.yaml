@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-12-11-le-grand-continent-philippe
+sujet: Majorité à l'Assemblée
+citation: Il n'y a que deux cas où la majorité absolue a manqué, et ce sont deux élections marquées par la réélection d'un président sortant, sans engagements programmatiques très clairs.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Aux législatives qui ont suivi une présidentielle, le camp du président n'a manqué la majorité absolue que deux fois : en 1988 (275 sièges socialistes) et en 2022. François Mitterrand et Emmanuel Macron venaient d'être réélus. Les législatives de 2024, après une dissolution, n'entrent pas dans ce cas. Le jugement sur leurs programmes est une opinion."
+resume: C'est exact pour les élections législatives qui suivent une présidentielle. La majorité absolue a manqué en 1988, après la réélection de François Mitterrand, et en 2022, après celle d'Emmanuel Macron.
+chiffres:
+  - valeur: "2"
+    libelle: "législatives après une présidentielle sans majorité absolue : 1988 et 2022"
+  - valeur: "13"
+    libelle: sièges manquants en 1988, selon François Mitterrand
+  - valeur: "246"
+    libelle: députés du camp présidentiel en 2022, pour une majorité absolue à 289 (LCP)
+explication: |-
+  Édouard Philippe parle des élections législatives organisées juste après une présidentielle. La majorité absolue, c'est plus de la moitié des députés.
+
+  En juin 1988, François Mitterrand vient d'être réélu. Il constate à la télévision qu'il manque 13 sièges à son camp. En juin 2022, Emmanuel Macron vient lui aussi d'être réélu. Son camp obtient 246 députés, alors qu'il en faut 289. Avant ce vote de 2022, Public Sénat ne citait qu'un précédent : 1988.
+
+  En 2024, aucun camp n'a eu la majorité absolue non plus. Mais ces législatives suivaient une dissolution, pas une présidentielle.
+
+  La fin de la phrase, sur les engagements pris pendant ces deux campagnes, est une appréciation. Nous ne la vérifions pas.
+sources:
+  - titre: Allocution radiotélévisée de François Mitterrand sur le résultat des élections législatives de 1988
+    editeur: Élysée
+    url: https://www.elysee.fr/francois-mitterrand/1988/06/14/allocution-radiotelevisee-de-m-francois-mitterrand-president-de-la-republique-sur-le-resultat-des-elections-legislatives-de-1988-la-reconduction-de-m-michel-rocard-au-poste-de-premier-ministre-et-les-projets-daction-du-gouvernement-paris-mardi-14
+    type: primaire
+    publieLe: 1988-06-14
+    consulteLe: 2026-12-25
+  - titre: "Législatives 2022 : Ensemble loin de la majorité absolue, le RN crée la surprise, la Nupes fait une percée"
+    editeur: LCP - Assemblée nationale
+    url: https://lcp.fr/actualites/legislatives-2022-ensemble-loin-de-la-majorite-absolue-nupes-et-rn-confirment-leur
+    type: presse
+    publieLe: 2022-06-19
+    consulteLe: 2026-12-25
+  - titre: "Législatives : le mode d'emploi d'une majorité relative qui donne des sueurs froides aux marcheurs"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/legislatives-le-mode-d-emploi-d-une-majorite-relative-qui-donne-des-sueurs
+    type: presse
+    publieLe: 2022-06-14
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

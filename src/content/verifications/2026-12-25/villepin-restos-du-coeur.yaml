@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: Âge aux Restos du Cœur
+citation: près d'une personne sur deux accueillie aux Restos du cœur en France a moins de 25 ans
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Les Restos du Cœur indiquent que 50 % des personnes accueillies ont moins de 25 ans, d'après le rapport 2024-2025 de leur observatoire. Ce chiffre vient de l'association elle-même et compte aussi les enfants des familles aidées.
+resume: C'est exact. Selon les Restos du Cœur, la moitié des personnes accueillies ont moins de 25 ans. L'association donnait déjà ce chiffre un an plus tôt.
+chiffres:
+  - valeur: 50 %
+    libelle: des personnes accueillies ont moins de 25 ans (Restos du Cœur, 2026)
+  - valeur: 40 %
+    libelle: des personnes accueillies sont mineures (Restos du Cœur, 2026)
+explication: |-
+  Ce chiffre vient de l'association elle-même. Il porte sur les personnes qu'elle accueille.
+
+  En novembre 2026, au lancement de leur 42e campagne d'hiver, les Restos du Cœur indiquent que la moitié des personnes accueillies ont moins de 25 ans. Parmi l'ensemble des personnes accueillies, 40 % sont mineures et 14 % ont moins de 5 ans. En novembre 2025, l'association donnait déjà la part de 50 %.
+
+  Ces jeunes ne viennent donc pas tous seuls : beaucoup sont des enfants aidés avec leur famille. Le chiffre ne dit pas l'âge de toutes les personnes pauvres en France.
+sources:
+  - titre: Les Restos du Cœur lancent leur 42e campagne
+    editeur: Les Restos du Cœur
+    url: https://presse.restosducoeur.org/actualites/les-restos-du-coeur-lancent-leur-42e-campagne-dc4fc-f88ce.html
+    type: primaire
+    publieLe: 2026-11-16
+    consulteLe: 2026-12-25
+  - titre: Les Restos du Cœur lancent leur 41e campagne, communiqué de presse
+    editeur: Les Restos du Cœur
+    url: https://presse.restosducoeur.org/download-pdf/691dfe7282655ca76a0685b0
+    type: primaire
+    publieLe: 2025-11-12
+    consulteLe: 2026-12-25
+  - titre: "Restos du Cœur : une 41e campagne marquée par la précarité des jeunes et la détresse psychologique"
+    editeur: 24matins
+    url: https://www.24matins.fr/restos-du-coeur-une-41e-campagne-marquee-par-la-precarite-des-jeunes-et-la-detresse-psychologique-1398619
+    type: presse
+    publieLe: 2025-11-18
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,47 @@
+media: Acteurs publics
+date: 2026-12-16
+invite: Bruno Retailleau
+candidat: retailleau
+url: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+extraits:
+  - sujet: Retraites et salaires publics
+    passage: "Nous devons regarder les grands postes de la dépense publique : les retraites, qui représentent un quart de la dépense publique totale, et, pour l'État, la masse salariale, qui en représente environ le tiers. […] Les 400 000 postes que j'envisage de supprimer concernent les trois fonctions publiques."
+    page: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+    notes:
+      - mots: les retraites, qui représentent un quart de la dépense publique totale
+        texte: Les retraites font 24,3 % des dépenses publiques en 2025.
+        verification: 2026-12-25/retailleau-retraites-et-masse-salariale
+      - mots: la masse salariale, qui en représente environ le tiers
+        texte: Les dépenses de personnel font 35,4 % du budget général de l'État en 2025, pensions des anciens agents comprises.
+        verification: 2026-12-25/retailleau-retraites-et-masse-salariale
+      - mots: Les 400 000 postes que j'envisage de supprimer
+        texte: Son programme prévoit de ne pas remplacer 400 000 départs à la retraite d'agents publics en cinq ans.
+        point: impots-dette/depenses-publiques
+  - sujet: Agents publics et IA
+    passage: Les trois grandes inspections générales de l'État ont par ailleurs estimé qu'environ 1,13 million de postes d'agents publics étaient exposés à l'intelligence artificielle, dont 700 000 très fortement.
+    page: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+    notes:
+      - mots: environ 1,13 million de postes d'agents publics étaient exposés à l'intelligence artificielle, dont 700 000 très fortement
+        texte: Ces chiffres sont dans le rapport de 2026. Il mesure une exposition possible, et non des gains de temps ou des postes en moins.
+        verification: 2026-12-25/retailleau-agents-publics-et-ia
+  - sujet: Temps de travail
+    passage: "Troisième levier : j'augmente le temps de travail de 16 heures, au-delà des 1 607 heures annuelles, pour atteindre 1 623 heures, comme je le fais dans le secteur privé. Ces heures seront payées."
+    page: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+    notes:
+      - mots: pour atteindre 1 623 heures
+        texte: Cela fait deux jours de travail de plus par an. La mesure est dans son programme.
+        point: travail/duree-travail
+  - sujet: Tentatives d'homicide
+    passage: En dix ans, les tentatives d'homicide ont doublé et concernent de plus en plus de mineurs.
+    page: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+    notes:
+      - mots: les tentatives d'homicide ont doublé
+        texte: Le nombre de victimes a doublé entre 2016 et 2025, selon le ministère de l'Intérieur.
+        verification: 2026-12-25/retailleau-tentatives-d-homicide
+      - mots: concernent de plus en plus de mineurs
+        texte: 464 mineurs ont été mis en cause en 2025, contre 207 en 2016. Leur part parmi les mis en cause est restée stable, autour de 12 %.
+        verification: 2026-12-25/retailleau-tentatives-d-homicide
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

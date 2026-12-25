@@ -1,0 +1,61 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+interview: 2026-11-19-france-2-attal
+sujet: Chômage et pauvreté
+citation: Le chômage a reculé, mais la pauvreté n'a pas reculé, parce qu'il y a plus de gens qui travaillent mais qui ne vivent pas de leur travail
+pageCitation: https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le chômage est passé de 9,4 % en 2017 à 7,7 % en 2025, mais il remonte depuis un an (8,2 % à l'été 2026). La pauvreté a même augmenté : 15,4 % en 2023 et 2024, un record depuis 1996. L'OFCE confirme le paradoxe des travailleurs pauvres, mais cite aussi la hausse du seuil de pauvreté et des aides moins efficaces."
+resume: De 2017 à 2024, le chômage est passé de 9,4 % à 7,4 % et la pauvreté de 13,8 % à 15,4 %. La pauvreté a aussi augmenté chez les personnes en emploi depuis 2021. Mais le chômage remonte depuis 2025.
+chiffres:
+  - valeur: 9,4 % à 7,4 %
+    libelle: taux de chômage entre 2017 et 2024 (Insee)
+  - valeur: 13,8 % à 15,4 %
+    libelle: taux de pauvreté entre 2017 et 2024 (Insee)
+  - valeur: 7,4 % à 8,5 %
+    libelle: taux de pauvreté des personnes en emploi entre 2021 et 2024 (Insee)
+explication: |-
+  Gabriel Attal ne précise pas la période. Nous avons comparé depuis 2017, début du premier mandat d'Emmanuel Macron.
+
+  Le chômage a reculé de 9,4 % en 2017 à 7,4 % en 2024. Dans le même temps, la pauvreté n'a pas baissé : elle est passée de 13,8 % à 15,4 % de la population. L'Insee compte comme pauvre une personne dont le niveau de vie est inférieur à 60 % du niveau de vie médian.
+
+  La pauvreté a augmenté aussi chez les personnes qui travaillent. Elles étaient 7,4 % à être pauvres en 2021, et 8,5 % en 2024. Nous partons de 2021 parce que l'Insee a changé sa méthode de calcul en 2020. Avec l'ancienne méthode, le taux était de 8,2 % en 2017 : les deux chiffres ne se comparent pas directement. En 2024, cela représente 2,3 millions de personnes. Ce n'est qu'une partie de l'explication : la plupart des personnes pauvres sont des enfants, des retraités, des chômeurs ou d'autres personnes sans emploi.
+
+  Une précision sur le chômage : il remonte. Il était de 8,2 % au troisième trimestre 2026, soit 0,4 point de plus en un an. Il reste plus bas qu'en 2017.
+sources:
+  - titre: Niveau de vie et pauvreté en 2024, Insee Première n° 2117
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9019316
+    type: primaire
+    publieLe: 2026-07-09
+    consulteLe: 2026-12-25
+  - titre: Pauvreté selon le statut d'activité et le seuil, données annuelles de 1996 à 2024
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/3565856
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: L'essentiel sur... le chômage
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/4805248
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Au troisième trimestre 2026, le taux de chômage s'établit à 8,2 %
+    editeur: Insee
+    url: https://insee.fr/fr/statistiques/9118603
+    type: primaire
+    publieLe: 2026-11-10
+    consulteLe: 2026-12-25
+  - titre: Comment évolue la pauvreté en France ?
+    editeur: Observatoire des inégalités
+    url: https://www.inegalites.fr/600-000-pauvres-de-plus-en-dix-ans
+    type: presse
+    publieLe: 2026-12-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

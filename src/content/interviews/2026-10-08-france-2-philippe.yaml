@@ -1,0 +1,35 @@
+media: France 2
+emission: L'Heure de vérité
+date: 2026-10-08
+invite: Édouard Philippe
+candidat: philippe
+url: https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html
+extraits:
+  - sujet: Retraites
+    passage: Si on veut équilibrer le système des retraites et si on veut préparer la retraite de ceux qui travaillent aujourd'hui, […] on doit équilibrer le système en travaillant un peu plus longtemps et en mettant en place un système de capitalisation
+    page: https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html
+    notes:
+      - mots: en travaillant un peu plus longtemps
+        texte: Son programme porte peu à peu l'âge de départ à 65 ans, en moins de dix ans.
+        point: retraites/age-depart
+      - mots: un système de capitalisation
+        texte: Son programme étend à tous les salariés une épargne retraite collective.
+        point: retraites/capitalisation
+  - sujet: Dépenses publiques
+    passage: consacrer 50% de l'effort sur la plus grande masse de la dépense publique, c'est-à-dire les dépenses sociales.
+    page: https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html
+    notes:
+      - mots: 50% de l'effort
+        texte: Son programme prévoit près de 150 milliards d'euros d'économies, dont la moitié sur les dépenses sociales.
+        point: impots-dette/depenses-publiques
+  - sujet: Immigration légale
+    passage: On doit diviser par deux l'immigration légale, mais cela ne veut pas dire la ramener à zéro
+    page: https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html
+    notes:
+      - mots: diviser par deux l'immigration légale
+        texte: Son programme prévoit des quotas pour l'immigration de travail, avec ce même objectif.
+        point: immigration/immigration-travail
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

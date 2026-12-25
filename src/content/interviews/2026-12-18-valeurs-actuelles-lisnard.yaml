@@ -1,0 +1,45 @@
+media: Valeurs actuelles
+emission: Grand entretien
+date: 2026-12-18
+invite: David Lisnard
+candidat: lisnard
+url: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+extraits:
+  - sujet: Niveau scolaire
+    passage: En cinq ans, je veux que la France intègre les dix premiers pays européens, alors qu’elle est aujourd’hui dernière ou avant-dernière selon les différents classements internationaux sur les fondamentaux, notamment les mathématiques, la science et l’expression française.
+    page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+    notes:
+      - mots: dernière ou avant-dernière selon les différents classements internationaux
+        texte: La France est en bas du classement Timss en CM1. Dans l'enquête Pisa, à 15 ans, elle est dans la moyenne de l'OCDE en mathématiques et en lecture.
+        verification: 2026-12-25/lisnard-classements-scolaires
+  - sujet: Coût d'un élève
+    passage: Aujourd’hui, un élève du primaire coûte presque 10 000 euros en intégrant les bâtiments et les dépenses des collectivités ; la part relevant directement de l’État est plutôt de l’ordre de 6 000 euros. Au collège et au lycée, le coût total serait autour de 12 000 euros.
+    page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+    notes:
+      - mots: un élève du primaire coûte presque 10 000 euros
+        texte: En 2025, la dépense moyenne était de 9 440 euros par élève du premier degré et de 11 780 euros au collège et au lycée.
+        verification: 2026-12-25/lisnard-cout-par-eleve
+  - sujet: Économies et France Travail
+    passage: En 2028, première année pleine, je vise 4 à 5 % d’économies sur 1 750 milliards d’euros de dépenses publiques, soit environ 80 milliards. […] France Travail compte 54 000 agents pour 7,2 milliards de budget.
+    page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+    notes:
+      - mots: soit environ 80 milliards
+        texte: Son programme prévoit 80 milliards d'euros d'économies la première année, puis au moins 200 milliards par an à la fin du quinquennat.
+        point: impots-dette/depenses-publiques
+      - mots: 54 000 agents pour 7,2 milliards de budget
+        texte: Le budget 2026 de l'opérateur prévoit environ 7,2 milliards d'euros, investissements compris. Les allocations chômage sont comptées à part.
+        verification: 2026-12-25/lisnard-moyens-france-travail
+  - sujet: Immigration de travail
+    passage: "Il faut donc une immigration de travail, surtout qualifiée et strictement contingentée. Aujourd’hui, elle ne représenterait qu’environ 13 % des titres de séjour : 87 % relèveraient d’autres motifs."
+    page: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+    notes:
+      - mots: surtout qualifiée et strictement contingentée
+        texte: Son programme prévoit des quotas de main-d'œuvre qualifiée et une division par huit du nombre de titres de séjour délivrés.
+        point: immigration/immigration-travail
+      - mots: environ 13 % des titres de séjour
+        texte: C'est la part du motif économique dans les premiers titres de séjour délivrés en 2025, selon l'Insee.
+        verification: 2026-12-25/lisnard-titres-de-sejour-travail
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

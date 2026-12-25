@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: Part de l'héritage
+citation: dans les années 1960, l'héritage ne représentait que 35 % de la richesse d'un individu ; aujourd'hui, c'est 60 %.
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Le Conseil d'analyse économique donne bien ces chiffres : la fortune héritée représente environ 60 % du patrimoine total, contre 35 % auparavant. Mais le point de départ est le début des années 1970, pas les années 1960, et c'est une moyenne nationale, pas la richesse de chacun. Un article de la Revue de l'OFCE appelle à la prudence sur ces estimations."
+resume: Les deux chiffres viennent d'une note du Conseil d'analyse économique de 2021. Mais les 35 % portent sur le début des années 1970, pas sur les années 1960. Il s'agit d'estimations, discutées par un chercheur.
+chiffres:
+  - valeur: 60 %
+    libelle: du patrimoine total vient de l'héritage (Conseil d'analyse économique, 2021)
+  - valeur: 35 %
+    libelle: du patrimoine total au début des années 1970 (Conseil d'analyse économique, 2021)
+explication: |-
+  Dominique de Villepin compare la place de l'héritage dans la richesse, dans les années 1960 et aujourd'hui.
+
+  Le Conseil d'analyse économique, rattaché au Premier ministre, a publié une note sur ce sujet en décembre 2021. Selon elle, la fortune héritée représente 60 % du patrimoine total, contre 35 % en moyenne au début des années 1970. La hausse et les deux chiffres sont donc bien ceux de la note. La période citée n'est pas la même.
+
+  Ces chiffres décrivent le patrimoine de tout le pays, c'est-à-dire l'ensemble des biens. Ils ne disent pas la part de l'héritage pour chaque personne : elle varie beaucoup de l'une à l'autre.
+
+  Aucune statistique publique ne mesure directement cette part. L'économiste François Geerolf a réexaminé les calculs. Il place le chiffre de 60 % tout en haut des estimations possibles, sans dire que le poids de l'héritage n'a pas augmenté.
+sources:
+  - titre: Repenser l'héritage, note n° 69
+    editeur: Conseil d'analyse économique
+    url: https://cae-eco.fr/static/pdf/cae-note069.pdf
+    type: primaire
+    publieLe: 2021-12-21
+    consulteLe: 2026-12-25
+  - titre: "La part du patrimoine hérité en France : réexamen des estimations fondées sur les flux"
+    editeur: François Geerolf
+    url: https://fgeerolf.com/patrimoine-herite.html
+    type: verification
+    consulteLe: 2026-12-25
+  - titre: Dominique de Villepin veut supprimer des droits de succession
+    editeur: Quartz
+    url: https://fr.qz.com/dominique-villepin-propose-supprimer-droits-succession-million-112526
+    type: presse
+    publieLe: 2026-11-25
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

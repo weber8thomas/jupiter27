@@ -1,0 +1,43 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-18-le-grand-continent-glucksmann
+sujet: Élus jugés corrompus
+citation: 75 % des Français pensent que leurs dirigeants politiques sont déconnectés et corrompus. Ce chiffre est de 40 % en Italie, et moins encore en Allemagne.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Le chiffre français est juste : 76 % des Français jugent leurs dirigeants politiques plutôt corrompus, selon le baromètre du Cevipof de janvier 2026. Mais la même question donne 67 % en Italie et 49 % en Allemagne, et non 40 % et moins. L'écart avec l'Italie est donc bien plus faible qu'annoncé."
+resume: "Le chiffre français est juste : 76 % jugent leurs dirigeants plutôt corrompus. Mais la même enquête donne 67 % en Italie et 49 % en Allemagne, et non 40 % et moins. La France est bien devant, avec un écart plus petit avec l'Italie."
+chiffres:
+  - valeur: 67 %
+    libelle: des Italiens jugent leurs dirigeants politiques plutôt corrompus (Cevipof, janvier 2026)
+  - valeur: 49 %
+    libelle: des Allemands disent la même chose des leurs (Cevipof, janvier 2026)
+  - valeur: 76 %
+    libelle: des Français disent la même chose des leurs (Cevipof, janvier 2026)
+explication: |-
+  Raphaël Glucksmann compare trois pays, sans nommer l'enquête. Nous avons cherché dans le Baromètre de la confiance politique du Cevipof, qui pose les mêmes questions en France, en Italie et en Allemagne.
+
+  En janvier 2026, 76 % des Français interrogés répondent que leurs élus et dirigeants politiques sont « plutôt corrompus ». Le chiffre de 75 % est donc juste pour la France. Pour l'Italie, l'enquête donne 67 %, et non 40 %. Pour l'Allemagne, elle donne 49 %, et non moins de 40 %.
+
+  Sur le fait d'être « déconnectés », une autre question demande si les responsables politiques se préoccupent de ce que pensent les gens. La réponse est non pour 87 % des Français, 73 % des Italiens et 58 % des Allemands.
+
+  L'ordre des pays est donc bien celui qu'il décrit : la France est la plus critique des trois. Mais l'écart avec l'Italie est de 9 points sur la corruption, et non de 35. Une autre enquête, que nous n'avons pas trouvée, peut donner d'autres chiffres.
+sources:
+  - titre: Baromètre de la confiance politique, vague 17, janvier 2026
+    editeur: Sciences Po Cevipof
+    url: https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/Barometre_confiance_CEVIPOFVague17_fev2026_vd1.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: 78 % des Français n'ont pas confiance dans la politique, selon le baromètre Cevipof
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/78-des-francais-nont-pas-confiance-en-la-politique-selon-le-barometre-de-cevipof
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

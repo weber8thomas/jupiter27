@@ -3,7 +3,21 @@ date: 2026-12-13
 invite: David Lisnard
 candidat: lisnard
 url: https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html
+extraits:
+  - sujet: Primaire de la droite et du centre
+    passage: Je continue de proposer une primaire ouverte parce qu'il me semble que c'était le moins mauvais des systèmes pour une sélection à droite qui puisse permettre d'éviter la division et la compromission
+    page: https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html
+    notes:
+      - mots: Je continue de proposer une primaire ouverte
+        texte: Faute de primaire, 187 parlementaires de la droite et du centre ont appelé quatre candidats à débattre le 12 janvier. David Lisnard refusait alors un débat qui ne serait pas suivi d'un vote, selon franceinfo.
+        sources:
+          - titre: La primaire de la droite et du centre « moins probable », estime David Lisnard
+            editeur: franceinfo
+            url: https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html
+            type: presse
+            publieLe: 2026-12-13
+            consulteLe: 2026-12-25
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

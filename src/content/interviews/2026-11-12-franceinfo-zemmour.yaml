@@ -1,0 +1,28 @@
+media: franceinfo
+emission: Nos services publics
+date: 2026-11-12
+invite: Éric Zemmour
+candidat: zemmour
+url: https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html
+extraits:
+  - sujet: Postes publics
+    passage: il n'y a pas de feuille de licenciement, ce sont des emplois que nous ne renouvelons pas […] Un tiers des départs à la retraite ne sont pas remplacés
+    page: https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html
+    notes:
+      - mots: ce sont des emplois que nous ne renouvelons pas
+        texte: Son programme prévoit 800 000 suppressions de postes publics en cinq ans, sauf les enseignants, les policiers, les militaires et les soignants.
+        point: impots-dette/depenses-publiques
+  - sujet: Prison et peines
+    passage: Je vais recruter 40 000 gardiens de prison parce que je veux construire très rapidement 100 000 places de prison en préfabriqué […] moi ce que je propose ce sont des peines planchers pour imposer un minimum de peine à un délinquant
+    page: https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html
+    notes:
+      - mots: construire très rapidement 100 000 places de prison en préfabriqué
+        texte: "Sa réponse sur ce point donne un délai : 24 mois."
+        point: securite-justice/places-prison
+      - mots: des peines planchers pour imposer un minimum de peine
+        texte: Les peines planchers figurent dans sa réponse sur les peines minimales.
+        point: securite-justice/peines-minimales
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

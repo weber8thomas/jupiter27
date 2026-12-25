@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+interview: 2026-09-17-bfmtv-zemmour
+sujet: Recettes de l'État sur les carburants
+citation: L'État profite de façon indue de cette augmentation du prix de l'essence pour augmenter ses recettes.
+pageCitation: https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: La hausse des prix augmente bien la TVA perçue, mais les Français achètent moins de carburant et l'autre taxe, l'accise, rapporte moins. Au 10 septembre 2026, le gouvernement chiffrait le total à 10 millions d'euros de moins qu'un an plus tôt, puis à 407 millions de moins au 20 septembre.
+resume: La hausse des prix a fait monter la TVA. Mais les Français ont acheté moins de carburant, et l'autre taxe, l'accise, a rapporté moins. Au total, les recettes de l'État ont baissé, selon le gouvernement.
+chiffres:
+  - valeur: "- 407 M€"
+    libelle: de recettes sur les carburants au 20 septembre 2026, par rapport à 2025, depuis le début du conflit (ministre des Comptes publics)
+  - valeur: + 710 M€
+    libelle: de TVA sur la même période (ministre des Comptes publics)
+  - valeur: "- 1,117 Md€"
+    libelle: d'accise sur la même période (ministre des Comptes publics)
+explication: |-
+  Deux taxes principales portent sur les carburants. La TVA suit le prix : quand l'essence augmente, elle rapporte plus. L'accise est un montant fixe par litre : quand on achète moins de litres, elle rapporte moins.
+
+  L'État a bien gagné plus au début de la hausse. Début avril, le gouvernement parlait d'un surplus de 270 millions d'euros. Dans une réponse publiée le 2 juin, il reconnaît des recettes supplémentaires en mars et début avril.
+
+  Ensuite, la consommation a baissé. Cette même réponse indique que le total depuis le 1er mars est inférieur à celui de 2025. La semaine avant le 22 septembre, donc vers la date de l'interview, le ministre des Comptes publics parlait d'une baisse de 10 millions d'euros. Au 20 septembre, il a donné une baisse de 407 millions. La TVA avait rapporté 710 millions de plus, l'accise 1,117 milliard de moins.
+
+  Ces chiffres viennent du gouvernement. Le mot « indue » est l'opinion d'Éric Zemmour : cette vérification ne porte que sur la hausse des recettes.
+sources:
+  - titre: "Réponse à la question écrite n° 14105 : surplus de recettes fiscales lié à la hausse des prix du carburant"
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14105.pdf
+    type: primaire
+    publieLe: 2026-06-02
+    consulteLe: 2026-12-25
+  - titre: Le gouvernement prépare une règle d'or sur la TVA des carburants
+    editeur: Connaissance des énergies, avec AFP
+    url: https://www.connaissancedesenergies.org/afp/tva-accise-regle-dor-comment-fonctionne-la-fiscalite-sur-les-carburants-260922
+    type: presse
+    publieLe: 2026-09-22
+    consulteLe: 2026-12-25
+  - titre: "Carburants : Bercy chiffre à 357 millions d'euros la baisse des recettes fiscales de l'État"
+    editeur: Connaissance des énergies, avec AFP
+    url: https://www.connaissancedesenergies.org/afp/les-recettes-fiscales-de-letat-sur-le-carburant-en-baisse-de-357-millions-deuros-selon-david-amiel-261013
+    type: presse
+    publieLe: 2026-10-13
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -4,7 +4,48 @@ date: 2026-12-09
 invite: Marine Le Pen
 candidat: lepen
 url: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+extraits:
+  - sujet: Un référendum lancé par les citoyens
+    passage: Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum. C'est environ 5 % du corps électoral. Cela me paraît raisonnable pour déclencher une consultation nationale.
+    page: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: Deux millions de signatures me paraissent un seuil acceptable
+        texte: Elle propose un référendum d'initiative populaire limité aux lois. Il ne pourrait pas modifier la Constitution.
+        point: institutions/referendum
+      - mots: environ 5 % du corps électoral
+        texte: "L'ordre de grandeur est bon, mais un peu élevé : deux millions de signatures font 4 % des 50,2 millions d'inscrits en 2026."
+        verification: 2026-12-25/lepen-signatures-pour-un-referendum
+  - sujet: Un groupe à l'Assemblée
+    passage: En 2002, Jean-Marie Le Pen est arrivé au second tour de l'élection présidentielle, et il faudra attendre vingt ans pour avoir ne serait-ce qu'un groupe de députés à l'Assemblée nationale pour porter les idées de nos électeurs.
+    page: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: il faudra attendre vingt ans pour avoir ne serait-ce qu'un groupe de députés
+        texte: "C'est exact : le groupe du Rassemblement national date de juin 2022. Le parti en avait déjà eu un après les élections de 1986."
+        verification: 2026-12-24/lepen-groupe-assemblee-vingt-ans
+  - sujet: L'Union et les droits de l'homme
+    passage: Cela fait combien de temps, maintenant ? Un peu plus de vingt ans. Vingt ans que l'Union européenne refuse de signer la Convention européenne des droits de l'homme. Et pourquoi s'y refuse-t-elle ? […] Parce que la CJUE ne veut pas avoir de cour au-dessus d'elle.
+    page: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: Vingt ans que l'Union européenne refuse de signer
+        texte: L'Union n'a toujours pas rejoint la Convention. Mais le traité qui le prévoit s'applique depuis 17 ans, et deux projets d'accord ont été négociés.
+        verification: 2026-12-25/lepen-union-et-convention-des-droits
+      - mots: la CJUE ne veut pas avoir de cour au-dessus d'elle
+        texte: En 2014, la Cour de justice de l'Union a jugé un premier projet contraire aux traités. Elle est saisie d'un nouveau projet depuis novembre 2025.
+        sources:
+          - titre: La Convention et la Cour européennes des droits de l'homme (CEDH)
+            editeur: Toute l'Europe
+            url: https://www.touteleurope.eu/l-ue-dans-le-monde/la-convention-et-la-cour-europeennes-des-droits-de-l-homme-cedh/
+            type: presse
+            publieLe: 2026-11-04
+            consulteLe: 2026-12-25
+  - sujet: Peser au Conseil de l'Union
+    passage: "En 2026-2027, il y aura des élections dans quatre des cinq grands pays de l'Union : la Pologne, l'Italie, l'Espagne et la France. Ces quatre pays constituent une minorité de blocage."
+    page: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: Ces quatre pays constituent une minorité de blocage
+        texte: "C'est exact s'ils votent dans le même sens : ils réunissent environ 47 % de la population de l'Union, et il en faut plus de 35 %."
+        verification: 2026-12-25/lepen-minorite-de-blocage
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

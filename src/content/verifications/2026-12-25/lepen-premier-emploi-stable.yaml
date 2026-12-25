@@ -1,0 +1,55 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+sujet: Âge du premier emploi stable
+citation: l'âge moyen du premier emploi stable est aujourd'hui de 27 ans.
+pageCitation: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Elle reprend un chiffre du Conseil économique, social et environnemental (Cese), publié en 2019. Mais il circulait déjà en 2013 et sa méthode de calcul n'est pas précisée. Nous n'avons pas trouvé de mesure récente de l'Insee qui le confirme pour aujourd'hui.
+resume: C'est le chiffre donné par le Conseil économique, social et environnemental en 2019, et repris par l'Unédic en décembre 2026. Il date des années 2010.
+chiffres:
+  - valeur: 27 ans
+    libelle: âge moyen d'accès au premier emploi stable (CESE, 2019)
+  - valeur: 20 ans
+    libelle: âge moyen d'accès au premier emploi stable en 1975 (CESE, 2019)
+explication: |-
+  Marine Le Pen cite cet âge dans son discours d'Orléans, le 25 octobre 2026. Elle parle à ce moment de l'âge de la retraite et de l'entrée des jeunes sur le marché du travail.
+
+  Le chiffre vient d'un avis du Conseil économique, social et environnemental (CESE) de mars 2019 : l'âge moyen d'accès au premier emploi stable est passé de 20 ans en 1975 à 27 ans. L'Unédic l'a repris en décembre 2026. La Cour des comptes citait déjà 27 ans pour le premier CDI en 2016, d'après un avis du CESE de juin 2012.
+
+  Le mot « aujourd'hui » demande une précision : le chiffre de 27 ans était déjà cité en 2012, pour le premier CDI. Nous n'avons pas trouvé de mesure plus récente.
+
+  Une réserve vaut pour ce chiffre de 27 ans. Le CESE ne détaille pas son calcul. L'Insee a mesuré autre chose, pour des générations plus anciennes : l'âge du premier emploi de plus de six mois dans le privé, chez ceux qui l'ont eu avant 30 ans. Il était de 20 ans et 6 mois pour les personnes nées en 1954, et de 22 ans et 6 mois pour celles nées en 1970. Le résultat dépend donc de ce qu'on appelle un emploi stable.
+sources:
+  - titre: Les jeunes et l'avenir du travail
+    editeur: Conseil économique, social et environnemental
+    url: https://www.lecese.fr/sites/default/files/pdf/Avis/2019/2019_09_jeunes_avenir_travail.pdf
+    type: primaire
+    publieLe: 2019-03-27
+    consulteLe: 2026-12-25
+  - titre: "Baromètre Unédic : Les jeunes face aux défis du premier emploi"
+    editeur: Unédic
+    url: https://s3.eusc-de-east-1.amazonaws.eu/unedic-eks-prod-cms/2026/12/10/unedic-elabe-avec-france-travail-barometre-chomage-volet-8-jeunes-premier-emploi_uid_6b1aa3f6d7eda.pdf
+    type: primaire
+    publieLe: 2026-12-10
+    consulteLe: 2026-12-25
+  - titre: "Rapport public annuel 2016 : Le contrat de génération, les raisons d'un échec"
+    editeur: Cour des comptes
+    url: https://www.ccomptes.fr/sites/default/files/EzPublish/02-contrat-generation-RPA2016-Tome-1.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Économie et statistique n° 369-370 : Les trajectoires professionnelles, une analyse par cohorte"
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/fichier/1376015/es369g.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+prononce:
+  le: 2026-10-25
+  ou: Discours à Orléans
+relecture:
+  par: agents IA
+  le: 2026-12-25

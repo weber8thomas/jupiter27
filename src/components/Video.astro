@@ -24,7 +24,7 @@ const minutage = `${Math.floor(debut / 60)} min ${String(debut % 60).padStart(2,
       <svg viewBox="0 0 64 64" class="size-20 flex-none" aria-hidden="true"><rect width="64" height="64" class="fill-bleu group-hover:fill-encre" /><path d={video ? 'M24 18 46 32 24 46Z' : 'M18 19h28v5H18zM18 29.5h28v5H18zM18 40h17v5H18z'} class="fill-carte" /></svg>
       {candidat && <Portrait candidat={candidat} class="h-[92%]" />}
     </span>
-    <span class="border-bleu font-titre border-t-2 px-4 py-3 leading-tight font-bold">{lit ? 'Lire la vidéo' : video ? 'Voir la vidéo sur YouTube' : "Ouvrir l’interview"}{debut ? ` à ${minutage}` : ''}</span>
+    <span class="border-bleu font-titre border-t-2 px-4 py-3 leading-tight font-bold">{lit ? 'Lire la vidéo' : video ? 'Voir la vidéo sur YouTube' : media ? 'Ouvrir l’interview' : 'Ouvrir la page d’origine'}{debut ? ` à ${minutage}` : ''}</span>
   </a>
   {lit && <p class="text-encre-douce text-base">Rien n’est envoyé à YouTube avant votre clic. <a href={url}>{media ? versSite(url, media) : 'Page du média'}</a></p>}
 </div>

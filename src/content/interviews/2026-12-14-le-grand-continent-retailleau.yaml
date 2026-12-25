@@ -4,7 +4,42 @@ date: 2026-12-14
 invite: Bruno Retailleau
 candidat: retailleau
 url: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+extraits:
+  - sujet: Référendum
+    passage: Oui, je souhaite donc que le président de la République puisse demain soumettre au référendum tout projet de loi, à l'exception des lois constitutionnelles.
+    page: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+    notes:
+      - mots: soumettre au référendum tout projet de loi
+        texte: Aujourd'hui, l'article 11 de la Constitution limite les sujets possibles. Son programme prévoit d'ouvrir le référendum à tous les sujets de loi.
+        point: institutions/referendum
+  - sujet: Outils de la Constitution
+    passage: Toute la Constitution, rien que la Constitution. Je ne vois pas au nom de quoi le président de la République, je devrais dire l'exécutif, Premier ministre compris, se priverait d'outils que la Constitution met à sa disposition.
+    page: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+    notes:
+      - mots: se priverait d'outils que la Constitution met à sa disposition
+        texte: La question portait notamment sur l'article 49.3, qui permet de faire adopter un texte sans vote, sauf si une motion de censure est votée. Il compte garder cet outil.
+        point: institutions/article-49-3
+  - sujet: Budget à l'équilibre
+    passage: Depuis 1974, nous ne parvenons plus à voter un budget à l'équilibre ni à préserver la souveraineté de la nation. Au point où nous en sommes, ce type de mécanisme de discipline budgétaire est préférable.
+    page: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+    notes:
+      - mots: Depuis 1974, nous ne parvenons plus à voter un budget à l'équilibre
+        texte: Les comptes publics sont en déficit chaque année depuis 1975. Le budget de 1976 avait encore été voté en équilibre, mais il a fini en déficit.
+        verification: 2026-12-25/retailleau-budget-a-l-equilibre
+      - mots: ce type de mécanisme de discipline budgétaire
+        texte: Il parle de la « règle d'or », à inscrire dans la Constitution. Son programme prévoit un déficit sous 3 % du PIB en 2031.
+        point: impots-dette/deficit-dette
+  - sujet: Convention des droits de l'homme
+    passage: Du reste, le général de Gaulle n'avait pas voulu ratifier la CEDH, et il a fallu attendre 1974 et l'intérim qui a suivi la mort de Georges Pompidou – c'est Alain Poher qui a signé le décret – puis en 1981, avec François Mitterrand pour que chaque justiciable français puisse la saisir.
+    page: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+    notes:
+      - mots: il a fallu attendre 1974 et l'intérim qui a suivi la mort de Georges Pompidou
+        texte: La France a ratifié la Convention européenne des droits de l'homme le 3 mai 1974, pendant l'intérim d'Alain Poher.
+        verification: 2026-12-25/retailleau-cedh-1974-1981
+      - mots: puis en 1981, avec François Mitterrand pour que chaque justiciable français puisse la saisir
+        texte: La France a accepté les recours des particuliers le 2 octobre 1981.
+        verification: 2026-12-25/retailleau-cedh-1974-1981
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

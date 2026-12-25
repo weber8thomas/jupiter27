@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-11-08-franceinfo-roussel
+sujet: Salaires indexés sur l'inflation
+citation: aujourd’hui, il n’y a que le SMIC qui est indexé sur l’inflation et qui augmente de manière régulière.
+pageCitation: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/revalorisation-du-smic-fabien-roussel-souhaite-l-augmentation-generalisee-des-salaires_8273774.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le Code du travail prévoit que le Smic suit automatiquement les prix, et interdit aux accords collectifs d'indexer les autres salaires sur le Smic. C'est le seul salaire dont l'indexation est inscrite dans la loi. Les autres peuvent augmenter, mais par négociation ou décision de l'employeur.
+resume: C'est exact. La loi indexe le Smic sur les prix et interdit d'indexer automatiquement les autres salaires sur l'inflation. Ceux-ci peuvent augmenter, mais par décision ou par négociation.
+chiffres:
+  - valeur: 2 %
+    libelle: hausse des prix qui déclenche une hausse automatique du Smic (Code du travail, article L. 3231-5)
+  - valeur: "1958"
+    libelle: année de l'ordonnance qui interdit les clauses d'indexation, sauf exceptions prévues par la loi (Assemblée nationale)
+explication: |-
+  Le Smic suit les prix de façon automatique. Il est relevé chaque année au 1er janvier. Il augmente aussi en cours d'année dès que les prix ont progressé d'au moins 2 % depuis la dernière hausse.
+
+  Pour les autres salaires, l'indexation automatique est interdite. Un rapport de l'Assemblée nationale de 2023 le rappelle : le Code du travail interdit, dans les conventions, les clauses qui lient les salaires au Smic ou au niveau général des prix. L'exception prévue pour les salaires concerne le Smic.
+
+  Cela ne veut pas dire que les autres salaires n'augmentent jamais. Ils peuvent monter par une négociation dans la branche ou l'entreprise. Les plus bas sont aussi relevés quand le Smic les rattrape.
+sources:
+  - titre: Article L. 3231-5 du Code du travail
+    editeur: Code du travail numérique
+    url: https://code.travail.gouv.fr/code-du-travail/l3231-5
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport n° 1907 sur la proposition de loi visant à indexer les salaires sur l'inflation
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L16B1907.html
+    type: primaire
+    publieLe: 2023-11-22
+    consulteLe: 2026-12-25
+  - titre: Smic (salaire minimum interprofessionnel de croissance)
+    editeur: Service Public
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F2300
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

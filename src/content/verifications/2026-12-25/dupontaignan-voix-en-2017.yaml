@@ -1,0 +1,39 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-12-21-sud-radio-dupontaignan
+sujet: Résultat de 2017
+citation: Il y a eu quand même en 2017 deux millions de Français qui m'ont suivi.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le Conseil constitutionnel a compté 1 695 000 voix pour lui au premier tour de 2017, soit 4,70 % des suffrages exprimés. Il arrondit donc nettement vers le haut, d'environ 300 000 voix.
+resume: Au premier tour de 2017, Nicolas Dupont-Aignan a obtenu 1 695 000 voix, soit 4,70 % des suffrages exprimés. « Deux millions » est un arrondi vers le haut.
+chiffres:
+  - valeur: 1 695 000
+    libelle: voix au premier tour, le 23 avril 2017 (Conseil constitutionnel)
+  - valeur: 4,70 %
+    libelle: des suffrages exprimés au premier tour de 2017 (Digithèque MJP)
+explication: |-
+  Nicolas Dupont-Aignan était candidat à l'élection présidentielle de 2017. Le Conseil constitutionnel a publié les résultats du premier tour : il a obtenu 1 695 000 voix.
+
+  Cela représente 4,70 % des suffrages exprimés. Le chiffre exact est donc plus proche de 1,7 million que de deux millions. L'écart est d'environ 300 000 voix.
+
+  L'ordre de grandeur reste juste si l'on arrondit au million. C'est pourquoi nous jugeons la phrase plutôt vraie.
+sources:
+  - titre: "Décision n° 2017-169 PDR : résultats du premier tour de l'élection du Président de la République"
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Élection présidentielle de 2017
+    editeur: Digithèque MJP
+    url: https://mjp.univ-perp.fr/election/fr/fr2017.htm
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

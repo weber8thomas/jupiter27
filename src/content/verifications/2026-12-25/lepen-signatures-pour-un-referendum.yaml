@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+sujet: Signatures pour un référendum
+citation: Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum. C'est environ 5 % du corps électoral.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "L'ordre de grandeur est bon, mais arrondi vers le haut. L'Insee compte 50,2 millions d'électeurs inscrits en février 2026 : deux millions de signatures en représentent 4 %. Pour atteindre 5 %, il en faudrait environ 2,5 millions."
+resume: L'ordre de grandeur est bon, mais un peu élevé. Avec 50,2 millions d'électeurs inscrits en 2026, deux millions de signatures font 4 % du corps électoral.
+chiffres:
+  - valeur: 4 %
+    libelle: du corps électoral pour deux millions de signatures (notre calcul, d'après l'Insee, 2026)
+  - valeur: 50,2 millions
+    libelle: d'électeurs inscrits en février 2026, hors Nouvelle-Calédonie (Insee)
+explication: |-
+  Marine Le Pen propose un référendum lancé par les citoyens, à partir de deux millions de signatures. Cette vérification porte seulement sur la part que cela représente.
+
+  L'Insee compte 50 187 093 électeurs inscrits au 11 février 2026, sans la Nouvelle-Calédonie. Avec elle, on arrive à 50,4 millions. Deux millions de signatures font donc 4,0 % des inscrits.
+
+  Pour atteindre 5 %, il faudrait environ 2,5 millions de signatures. L'écart est d'un point, et Marine Le Pen dit « environ ».
+sources:
+  - titre: Corps électoral 2026. Insee Focus n° 378
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8888278
+    type: primaire
+    publieLe: 2026-03-11
+    consulteLe: 2026-12-25
+  - titre: "Municipales : combien de personnes susceptibles d'aller voter ce dimanche ?"
+    editeur: Banque des Territoires
+    url: https://www.banquedesterritoires.fr/municipales-combien-de-personnes-susceptibles-daller-voter-ce-dimanche
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

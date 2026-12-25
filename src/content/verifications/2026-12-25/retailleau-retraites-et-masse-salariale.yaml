@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-16-acteurs-publics-retailleau
+sujet: Retraites et salaires publics
+citation: les retraites, qui représentent un quart de la dépense publique totale, et, pour l'État, la masse salariale, qui en représente environ le tiers.
+pageCitation: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Il retrouve les chiffres officiels de 2025 : les retraites pèsent 24,3 % des dépenses publiques selon le Conseil d'orientation des retraites. Les dépenses de personnel représentent 35,4 % du budget général de l'État selon la Cour des comptes, pensions des fonctionnaires comprises."
+resume: Les deux proportions sont justes. En 2025, les retraites font 24,3 % des dépenses publiques. Les dépenses de personnel font 35,4 % du budget général de l'État.
+chiffres:
+  - valeur: 24,3 %
+    libelle: des dépenses publiques vont aux retraites en 2025 (Conseil d'orientation des retraites, 2026)
+  - valeur: 35,4 %
+    libelle: du budget général de l'État va aux dépenses de personnel en 2025 (Cour des comptes, 2026)
+explication: |-
+  Le Conseil d'orientation des retraites calcule chaque année le poids des pensions. En 2025, elles représentent 14,1 % du PIB et 24,3 % de l'ensemble des dépenses publiques. C'est bien environ un quart.
+
+  Pour l'État seul, la Cour des comptes compte 156,2 milliards d'euros de dépenses de personnel en 2025. Cela fait 35,4 % du budget général, un peu plus d'un tiers.
+
+  Deux précisions. Ce calcul de la Cour laisse de côté les remboursements d'impôts. Et les dépenses de personnel ne sont pas que des salaires : 107 milliards vont aux rémunérations, et 49,2 milliards aux pensions des anciens agents de l'État. Ces 49,2 milliards comptent donc aussi dans les dépenses de retraite.
+sources:
+  - titre: "Rapport annuel, juin 2026 : les dépenses de retraite"
+    editeur: Conseil d'orientation des retraites
+    url: https://www.cor-retraites.fr/sites/default/files/2026-06/RA_Part2_Chap1.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Le budget de l'État en 2025 : résultats et gestion"
+    editeur: Cour des comptes
+    url: https://www.ccomptes.fr/sites/default/files/2026-04/20260422-RBDE-2025.pdf
+    type: primaire
+    publieLe: 2026-04-22
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

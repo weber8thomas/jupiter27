@@ -1,0 +1,57 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-14-le-grand-continent-retailleau
+sujet: Convention des droits de l'homme
+citation: il a fallu attendre 1974 et l'intérim qui a suivi la mort de Georges Pompidou – c'est Alain Poher qui a signé le décret – puis en 1981, avec François Mitterrand pour que chaque justiciable français puisse la saisir.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Il rappelle des dates exactes. La France a ratifié la Convention le 3 mai 1974, et le décret de publication est signé d'Alain Poher, président par intérim. Le droit de recours individuel a été accepté en octobre 1981, sous François Mitterrand.
+resume: Les dates sont exactes. La France a ratifié la Convention européenne des droits de l'homme le 3 mai 1974, pendant l'intérim d'Alain Poher. Elle a accepté en octobre 1981 que chacun puisse porter une affaire à Strasbourg.
+chiffres:
+  - valeur: 3 mai 1974
+    libelle: ratification par la France, effectuée par Alain Poher, président par intérim (Sénat, 1995)
+  - valeur: 2 octobre 1981
+    libelle: la France accepte les recours des particuliers (Sénat, 1983)
+  - valeur: 24 ans
+    libelle: entre la signature de la Convention, en 1950, et sa ratification par la France (Sénat, 1995)
+explication: |-
+  La Convention européenne des droits de l'homme a été signée à Rome en novembre 1950. Un rapport du Sénat de 1995 indique que la France l'a ratifiée le 3 mai 1974, soit 24 ans plus tard. Il précise que cette ratification a été effectuée par Alain Poher, alors président de la République par intérim.
+
+  En 1974, la France n'a pas accepté les recours des particuliers. Elle l'a fait le 2 octobre 1981, selon un autre rapport du Sénat. François Mitterrand était président depuis mai 1981. Le ministère des Affaires étrangères donne les mêmes années.
+
+  Dans la même phrase, Bruno Retailleau dit que le général de Gaulle n'avait pas voulu ratifier ce texte. La Convention n'a en effet pas été ratifiée sous sa présidence. En novembre 1964, son ministre de la Justice, Jean Foyer, a refusé devant l'Assemblée de s'engager à la ratifier, selon une étude du juriste Alain Pellet parue en 1974. La juriste Anne-Marie Le Pourhiet rapporte que le général de Gaulle a lui-même écarté la ratification en Conseil des ministres. L'étude de 1974 signale toutefois un témoignage selon lequel il aurait ensuite été convaincu que ratifier était possible. Le rapport du Sénat de 1995 cite aussi, pour expliquer le retard, la crise de mai 1958, la guerre d'Algérie et des obstacles juridiques.
+sources:
+  - titre: Rapport n° 22 (1995-1996) sur le protocole n° 11 à la Convention européenne des droits de l'homme
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l95-022/l95-0223.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport n° 103 (1983-1984) sur le Pacte international relatif aux droits civils et politiques
+    editeur: Sénat
+    url: https://www.senat.fr/rap/1983-1984/i1983_1984_0103.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La France et la Cour européenne des droits de l'homme (page en anglais)
+    editeur: Ministère des Affaires étrangères
+    url: https://www.diplomatie.gouv.fr/en/the-ministry-in-action/action-for-peace-and-respect-for-human-rights/commitment-to-international-justice/france-and-the-european-court-of-human-rights
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: La ratification par la France de la Convention européenne des droits de l'homme
+    editeur: Alain Pellet, Revue du droit public
+    url: https://www.alainpellet.eu/_files/ugd/90698f_d0221c2b62954044bcbf4fa8b5dc5658.pdf
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "De l'État légal à l'empire des droits : comment la hiérarchie s'est inversée"
+    editeur: Fondation Res Publica
+    url: https://fondation-res-publica.org/2018/12/14/de-letat-legal-a-lempire-des-droits-comment-la-hierarchie-sest-inversee/
+    type: presse
+    publieLe: 2018-12-14
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

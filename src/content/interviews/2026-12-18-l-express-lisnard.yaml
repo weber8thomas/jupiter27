@@ -1,0 +1,32 @@
+media: L'Express
+emission: Grand entretien
+date: 2026-12-18
+invite: David Lisnard
+candidat: lisnard
+url: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
+extraits:
+  - sujet: Dette et indépendance
+    passage: Comment être indépendants dans nos prises de position si nous dépendons de créanciers étrangers à près de 60 % ?
+    page: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
+    notes:
+      - mots: créanciers étrangers à près de 60 %
+        texte: Fin mars 2026, 57,5 % de la dette négociable de l'État était détenue hors de France. Pour toute la dette publique, le FMI estime cette part à 52,7 % fin 2025.
+        verification: 2026-12-25/lisnard-dette-creanciers-etrangers
+  - sujet: Dissuasion nucléaire
+    passage: Nous avons, enfin, notre siège permanent au Conseil de sécurité de l’ONU, et notre dissuasion nucléaire, dont la décision d’engagement ne se partage pas, même si la portée de notre parapluie peut, elle, contribuer à la sécurité de nos partenaires européens.
+    page: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
+    notes:
+      - mots: dont la décision d’engagement ne se partage pas
+        texte: Il veut que la France reste seule à décider de l'emploi de l'arme nucléaire. Il accepte de discuter d'une protection étendue à l'Europe.
+        point: europe-defense/dissuasion-nucleaire
+  - sujet: Otan
+    passage: Mais aujourd’hui, un système de défense collective dans lequel la France pèse pleinement sur la prise de décision, y compris au sein du commandement intégré, me semble pertinent.
+    page: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
+    notes:
+      - mots: y compris au sein du commandement intégré
+        texte: Il souhaite que la France reste dans l'Otan et que les Européens dépendent moins des États-Unis pour leur défense.
+        point: europe-defense/place-otan
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: Nombre de bénévoles
+citation: nous avons en France 13 millions de bénévoles dans les associations.
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: L'étude « La France bénévole » de mai 2026 compte 13 à 13,5 millions de bénévoles dans les associations, soit un quart des Français. Un rapport de l'Assemblée nationale, qui cite une enquête publique de 2021, donnait environ 15 millions.
+resume: "C'est l'estimation la plus récente : entre 13 et 13,5 millions de bénévoles dans les associations en 2026. D'autres enquêtes donnent de 12 à 15 millions, selon la façon de compter."
+chiffres:
+  - valeur: 13 à 13,5 M
+    libelle: de bénévoles dans les associations en 2026 (Recherches & Solidarités)
+  - valeur: 12 M
+    libelle: de bénévoles dans les associations en 2025 (France Bénévolat)
+  - valeur: 15 M
+    libelle: de bénévoles dans les associations en 2021 (Injep)
+explication: |-
+  Il n'existe pas de registre des bénévoles. Leur nombre vient d'enquêtes, où des personnes disent si elles donnent du temps à une association.
+
+  L'étude « La France bénévole », publiée en mai 2026, estime leur nombre entre 13 et 13,5 millions. Elle s'appuie sur une enquête de l'Ifop auprès de 3 155 personnes de 15 ans et plus.
+
+  Un rapport de l'Assemblée nationale de novembre 2026 cite deux autres enquêtes. Celle de France Bénévolat compte environ 12 millions de bénévoles en 2025. Celle de l'Injep, un service de l'État, en comptait environ 15 millions en 2021. Le chiffre de 13 millions se situe entre les deux.
+
+  Tous ne s'engagent pas au même rythme. Selon l'étude de 2026, 10 millions donnent du temps toute l'année, et 5 à 5,2 millions chaque semaine.
+sources:
+  - titre: La France bénévole en 2026, 21e édition
+    editeur: Recherches & Solidarités
+    url: https://recherches-solidarites.org/wp-content/uploads/2026/05/La-France-benevole_26-05-2026.pdf
+    type: presse
+    publieLe: 2026-05-26
+    consulteLe: 2026-12-25
+  - titre: Rapport d'information n° 3450 sur l'évaluation des dispositifs de soutien à l'engagement bénévole de la population active
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/docs/RINFANR5L17B3450.raw
+    type: primaire
+    publieLe: 2026-11-10
+    consulteLe: 2026-12-25
+  - titre: 13 millions de Français donnent de leur temps à une association
+    editeur: Carenews
+    url: https://www.carenews.com/carenews-info/news/13-millions-de-francais-donnent-de-leur-temps-a-une-association
+    type: presse
+    publieLe: 2026-05-27
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

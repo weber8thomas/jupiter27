@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-12-08-france-5-philippe
+sujet: Déficit en Europe
+citation: le seul pays en Europe incapable de descendre en dessous de 5% de déficit sur notre PIB.
+pageCitation: https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: "En 2025, le déficit de la France était de 5,1 % du PIB. Trois autres pays de l'Union européenne dépassaient aussi 5 % : la Roumanie (7,8 %), la Pologne (7,2 %) et la Belgique (5,2 %), selon Eurostat. La France était d'ailleurs passée sous ce seuil en 2022, à 4,7 %."
+resume: "La France n'est pas le seul pays dans ce cas. En 2025, son déficit était de 5,1 % du PIB. Trois pays de l'Union européenne dépassaient aussi 5 % : la Roumanie, la Pologne et la Belgique."
+chiffres:
+  - valeur: "4"
+    libelle: pays de l'Union européenne au-dessus de 5 % de déficit en 2025, dont la France (Eurostat)
+  - valeur: 5,1 %
+    libelle: "du PIB : déficit de la France en 2025 (Eurostat)"
+  - valeur: 5,2 %
+    libelle: "du PIB : déficit de la Belgique en 2025 (Eurostat)"
+  - valeur: 7,8 %
+    libelle: "du PIB : déficit de la Roumanie en 2025 (Eurostat)"
+explication: |-
+  Selon franceinfo, qui rapporte l'émission, Édouard Philippe parle ici de la France.
+
+  Eurostat, l'office européen de statistiques, compare les déficits de 2025. La Roumanie est à 7,8 % du PIB, la Pologne à 7,2 %, la Belgique à 5,2 % et la France à 5,1 %. La France a donc le quatrième déficit le plus élevé des 27.
+
+  En 2024, le déficit français était de 5,8 %. La Roumanie, la Pologne, la Slovaquie et la Hongrie dépassaient aussi 5 %. La Slovaquie et la Hongrie sont repassées sous ce niveau en 2025.
+
+  La France fait partie des pays où le déficit reste élevé : il dépasse 5 % depuis 2023. Pour la même période, c'est aussi le cas de la Roumanie et de la Pologne.
+sources:
+  - titre: Euro area government deficit at 3.0% and EU at 3.1% of GDP
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-21102026-ap
+    type: primaire
+    publieLe: 2026-10-21
+    consulteLe: 2026-12-25
+  - titre: Government deficit/surplus, debt and associated data (gov_10dd_edpt1)
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=en&unit=PC_GDP&sector=S13&na_item=B9&time=2023&time=2024&time=2025
+    type: primaire
+    publieLe: 2026-10-21
+    consulteLe: 2026-12-25
+  - titre: La Belgique affichait l'année dernière le plus gros déficit budgétaire de la zone euro
+    editeur: La DH
+    url: https://www.dhnet.be/actu/economie/2026/04/22/la-belgique-affichait-lannee-derniere-le-plus-gros-deficit-budgetaire-de-la-zone-euro-ZARSIRABUZE5RCIB5BGT2FX4ME/
+    type: presse
+    publieLe: 2026-04-22
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

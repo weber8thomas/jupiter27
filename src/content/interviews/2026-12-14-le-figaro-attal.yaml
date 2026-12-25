@@ -3,7 +3,21 @@ date: 2026-12-14
 invite: Gabriel Attal
 candidat: attal
 url: https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa
+extraits:
+  - sujet: Situation dans les sondages
+    passage: Les favoris d’hier ne sont pas les favoris d’aujourd’hui. Les favoris d’aujourd’hui ne seront peut-être pas les favoris de demain
+    page: https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa
+    notes:
+      - mots: Les favoris d’hier ne sont pas les favoris d’aujourd’hui
+        texte: Dans un sondage Ifop de mi-novembre 2026, Édouard Philippe était entre 10 et 15 %, David Lisnard allait jusqu'à 12 % et Gabriel Attal était à 4 ou 5 %, ou 9 % sans Édouard Philippe.
+        sources:
+          - titre: "Présidentielle 2027 : Le Pen et Mélenchon qualifiés dans tous les scénarios, la droite et le centre dispersés"
+            editeur: Sud Radio
+            url: https://www.sudradio.fr/sud-radio/presidentielle-2027-le-pen-et-melenchon-qualifies-dans-tous-les-scenarios-la-droite-et-le-centre-disperses
+            type: presse
+            publieLe: 2026-11-18
+            consulteLe: 2026-12-25
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

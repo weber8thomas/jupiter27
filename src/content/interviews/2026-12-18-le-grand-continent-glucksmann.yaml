@@ -4,7 +4,51 @@ date: 2026-12-18
 invite: Raphaël Glucksmann
 candidat: glucksmann
 url: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+extraits:
+  - sujet: Vote et pouvoir du président
+    passage: "Je veux, dès l'élection, une Assemblée élue à la proportionnelle, qui puisse ensuite avoir des prérogatives élargies. Je proposerai donc un paquet de réformes en plus du changement immédiat du mode de scrutin : le vote de confiance obligatoire pour tout nouveau gouvernement, la motion de censure constructive, c'est-à-dire l'impossibilité de renverser un gouvernement si l'on n'a pas une majorité alternative à proposer et, cela va de pair, la suppression du 49.3."
+    page: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: une Assemblée élue à la proportionnelle
+        texte: Aujourd'hui, les députés sont élus au scrutin majoritaire, un par circonscription. Il propose la proportionnelle dès son arrivée au pouvoir.
+        point: institutions/scrutin-legislatif
+      - mots: le vote de confiance obligatoire pour tout nouveau gouvernement
+        texte: Aujourd'hui, ce vote est facultatif, comme il le rappelle plus loin dans l'entretien. Il veut le rendre obligatoire.
+        point: institutions/pouvoirs-president
+      - mots: la suppression du 49.3
+        texte: L'article 49.3 permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée. Il veut supprimer cet article.
+        point: institutions/article-49-3
+  - sujet: Confiance dans les élus
+    passage: Regardez les enquêtes d'opinion. 75 % des Français pensent que leurs dirigeants politiques sont déconnectés et corrompus. Ce chiffre est de 40 % en Italie, et moins encore en Allemagne.
+    page: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: 75 % des Français pensent que leurs dirigeants politiques sont déconnectés et corrompus
+        texte: Dans l'enquête du Cevipof de janvier 2026, 76 % des Français jugent leurs dirigeants politiques plutôt corrompus.
+        verification: 2026-12-25/glucksmann-elus-juges-corrompus
+      - mots: Ce chiffre est de 40 % en Italie, et moins encore en Allemagne
+        texte: La même enquête donne 67 % en Italie et 49 % en Allemagne. La France est bien devant, mais l'écart est plus petit.
+        verification: 2026-12-25/glucksmann-elus-juges-corrompus
+  - sujet: Colonies de vacances
+    passage: 5 millions d'enfants partaient en colos chaque année au début des années 1980, ils sont 800 000 aujourd'hui.
+    page: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: 5 millions d'enfants partaient en colos chaque année au début des années 1980
+        texte: Le pic officiel est d'environ 1,6 million de départs en 1983.
+        verification: 2026-12-24/glucksmann-colonies-de-vacances
+      - mots: ils sont 800 000 aujourd'hui
+        texte: On compte 1,3 million de départs en 2024-2025. Le chiffre de 800 000 est proche du nombre de séjours d'au moins cinq jours, en 2018-2019.
+        verification: 2026-12-24/glucksmann-colonies-de-vacances
+  - sujet: Avoirs russes et Ukraine
+    passage: J'ai pris l'exemple d'Orbán, prenons maintenant celui de la saisie des avoirs publics russes. 210 milliards d'euros gelés dans nos banques. […] Nous avons donc ces 210 milliards d'avoirs publics russes gelés dans nos banques.
+    page: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: la saisie des avoirs publics russes
+        texte: Il propose d'augmenter l'aide à l'Ukraine et de la financer par ces avoirs.
+        point: europe-defense/soutien-ukraine
+      - mots: Nous avons donc ces 210 milliards d'avoirs publics russes gelés dans nos banques
+        texte: Le montant est exact pour l'ensemble de l'Union européenne. La plus grande part est chez Euroclear, en Belgique.
+        verification: 2026-12-25/glucksmann-avoirs-russes-geles
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

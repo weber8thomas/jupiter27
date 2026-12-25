@@ -4,7 +4,38 @@ date: 2026-12-03
 invite: Fabien Roussel
 candidat: roussel
 url: https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html
+extraits:
+  - sujet: Pauvreté
+    passage: On a vu les chiffres de la hausse de la pauvreté dans notre pays, ça frappe beaucoup ma région à cause de la perte de l'industrie, à cause de cette montée du chômage.
+    page: https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html
+    notes:
+      - mots: la hausse de la pauvreté dans notre pays
+        texte: L'Insee compte 9,8 millions de personnes sous le seuil de pauvreté en 2024, contre 8,6 millions en 2017. Le nombre est presque stable entre 2023 et 2024.
+        verification: 2026-12-25/roussel-pauvrete-depuis-2017
+  - sujet: Élection présidentielle de 2012
+    passage: c'est d'ailleurs grâce à sa candidature en 2012, où il a fait 11%, que François Hollande a pu être élu président de la République ensuite, parce qu'il a appelé à voter pour François Hollande.
+    page: https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html
+    notes:
+      - mots: en 2012, où il a fait 11%
+        texte: Jean-Luc Mélenchon a obtenu 3 984 822 voix au premier tour en 2012, soit 11,1 % des suffrages exprimés.
+        sources:
+          - titre: "Décision n° 2012-152 PDR du 25 avril 2012 : résultats du premier tour"
+            editeur: Conseil constitutionnel
+            url: https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm
+            type: primaire
+            publieLe: 2012-04-25
+            consulteLe: 2026-12-25
+  - sujet: Plan climat
+    passage: Nous serons la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050 qui nous permet de sortir des énergies fossiles, doubler la production d'électricité décarbonée et réindustrialiser la France
+    page: https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html
+    notes:
+      - mots: une trajectoire jusqu'en 2050
+        texte: Son plan vise la neutralité carbone en 2050, avec des émissions divisées par sept.
+        point: environnement/objectif-emissions
+      - mots: sortir des énergies fossiles
+        texte: Il prévoit une sortie totale des énergies fossiles d'ici 2050.
+        point: energie/petrole-gaz
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

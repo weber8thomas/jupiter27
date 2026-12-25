@@ -1,0 +1,52 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-08-sauvons-l-europe-glucksmann
+sujet: Santé mentale des jeunes
+citation: Il faut s'arrêter une minute et se rendre compte que plus de 20 % des 15-25 ans présentent des troubles anxieux ou dépressifs.
+pageCitation: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Il donne le bon ordre de grandeur, avec une tranche d'âge un peu différente. Selon Santé publique France, 21,5 % des 18-29 ans ont connu un épisode dépressif en 2024 et 8,1 % un trouble anxieux généralisé. Une enquête de 2025 trouve 25 % de jeunes de 15 à 29 ans atteints de dépression, d'après un questionnaire.
+resume: C'est confirmé. En 2024, 21,5 % des 18-29 ans ont eu un épisode dépressif dans l'année. Une enquête de 2025 par questionnaire trouve une dépression chez 19 % des 15-17 ans, 27 % des 18-21 ans et 28 % des 22-25 ans.
+chiffres:
+  - valeur: 21,5 %
+    libelle: des 18-29 ans ont eu un épisode dépressif en un an (Santé publique France, 2024)
+  - valeur: 27 %
+    libelle: des 18-21 ans en dépression selon un questionnaire, et 28 % des 22-25 ans (Institut Montaigne et Mutualité, 2025)
+  - valeur: 8,1 %
+    libelle: des 18-29 ans ont eu un trouble anxieux généralisé en un an (Santé publique France, 2024)
+explication: |-
+  Santé publique France interroge régulièrement un grand nombre d'adultes sur leur santé. En 2024, 21,5 % des 18-29 ans ont eu un épisode dépressif au cours des douze derniers mois. Pour l'ensemble des 18-79 ans, c'est environ 16 %.
+
+  L'enquête mesure aussi le trouble anxieux généralisé : 8,1 % des 18-29 ans en 2024. Une même personne peut avoir les deux, donc ces chiffres ne s'additionnent pas. Mais la dépression seule dépasse déjà 20 %.
+
+  Pour les plus jeunes, une enquête de la Mutualité française, de l'Institut Montaigne et de l'Institut Terram a interrogé 5 633 jeunes de 15 à 29 ans en 2025. Elle trouve une dépression chez 19 % des 15-17 ans, 27 % des 18-21 ans et 28 % des 22-25 ans. L'ensemble des 15-25 ans dépasse donc 20 %.
+
+  Une précision : cette enquête repose sur un questionnaire rempli par les jeunes, pas sur un diagnostic de médecin. Et la statistique officielle de Santé publique France commence à 18 ans.
+
+  Une enquête Ipsos pour la Fédération hospitalière de France, publiée en 2026, porte sur l'anxiété : 42 % des 18-24 ans ont un score évocateur d'un trouble anxieux généralisé. C'est aussi le résultat d'un questionnaire.
+sources:
+  - titre: "Dépression et anxiété : données"
+    editeur: Santé publique France
+    url: https://www.santepubliquefrance.fr/depression-et-anxiete/donnees
+    type: primaire
+    publieLe: 2025-12-17
+    consulteLe: 2026-12-25
+  - titre: 2e enquête sur la santé mentale et la psychiatrie
+    editeur: Fédération hospitalière de France
+    url: https://www.fhf.fr/sites/default/files/2026-04/202604_FHF_CP_Psy.pdf
+    type: presse
+    publieLe: 2026-04-15
+    consulteLe: 2026-12-25
+  - titre: Santé mentale des jeunes de l'Hexagone aux Outre-mer
+    editeur: Institut Montaigne, Mutualité française et Institut Terram
+    url: https://institutmontaigne.org/ressources/pdfs/publications/sante-mentale-des-jeunes-de-lhexagone-aux-outre-mer-enquete.pdf
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

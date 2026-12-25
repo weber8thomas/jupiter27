@@ -1,0 +1,58 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+sujet: Nombre d'agents publics
+citation: nous avons aujourd'hui 5,9 millions d'agents publics, contre 4,6 millions il y a 30 ans
+pageCitation: https://t.me/s/EricZemmourOfficiel/8002
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Il retrouve le chiffre actuel : 5,85 millions d'agents fin 2024, arrondis à 5,9. Pour fin 1996, le ministère de la Fonction publique comptait 4,78 millions d'agents, un peu plus que les 4,6 cités. Le mode de calcul a changé depuis, ce qui rend la comparaison approximative."
+resume: L'ordre de grandeur est juste. La fonction publique compte 5,85 millions d'agents fin 2024. Fin 1996, le ministère en comptait 4,78 millions, un peu plus que les 4,6 millions cités.
+chiffres:
+  - valeur: 5,85 millions
+    libelle: d'agents publics fin 2024 (ministère de la Fonction publique)
+  - valeur: 4,78 millions
+    libelle: d'agents publics fin 1996 (ministère de la Fonction publique)
+  - valeur: + 24 %
+    libelle: d'agents publics de 1997 à 2023 (Fipeco, cité par Acteurs publics)
+  - valeur: + 14 %
+    libelle: d'habitants sur la même période (Acteurs publics)
+explication: |-
+  Éric Zemmour a écrit cette phrase sur sa chaîne Telegram, le 12 novembre 2026.
+
+  Au 31 décembre 2024, 5,85 millions d'agents travaillent dans la fonction publique, selon le ministère. Ce total réunit l'État, les collectivités locales et les hôpitaux. Arrondi, cela donne 5,8 ou 5,9 millions.
+
+  Fin 1996, il y a près de 30 ans, le ministère comptait 4,78 millions d'agents. C'est un peu plus que les 4,6 millions cités. Une réponse du gouvernement à l'Assemblée nationale donne 4,5 millions à la même date, mais sans les établissements publics nationaux. Les méthodes de calcul ont pu changer depuis : la comparaison donne un ordre de grandeur.
+
+  L'économiste François Ecalle, du site Fipeco, compare 1997 et 2023 : le nombre d'agents a augmenté de 24 %, soit 1,116 million de plus. La population a augmenté de 14 % sur la même période. Ces chiffres ne comptent pas les contrats aidés.
+sources:
+  - titre: Évolution des effectifs de la fonction publique en 2024
+    editeur: Ministère de la Fonction publique
+    url: https://www.fonction-publique.gouv.fr/files/files/publications/stats-rapides/evolution-des-effectifs-de-la-fonction-publique-en-2024.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Fonction publique : 24 % d'effectifs supplémentaires en 25 ans"
+    editeur: Acteurs publics
+    url: https://acteurspublics.fr/articles/fonction-publique-24-deffectifs-supplementaires-en-25-ans-fonction-publique-les-effectifs-ont-grossi-de-24-depuis-1997-fonction-publique-en-25-ans-une-hausse-de-24-des-effectifs/
+    type: presse
+    publieLe: 2025-06-11
+    consulteLe: 2026-12-25
+  - titre: L'emploi dans la fonction publique, mai 1999
+    editeur: Ministère de la Fonction publique
+    url: https://www.fonction-publique.gouv.fr/files/files/ArchivePortailFP/www.fonction-publique.gouv.fr/files/files/statistiques/point_stat/emploi_dans_la_fp_1999.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Réponse à la question écrite n° 16045
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/11/questions/QANR5L11QE16045.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+prononce:
+  le: 2026-11-12
+  ou: Message sur Telegram
+relecture:
+  par: agents IA
+  le: 2026-12-25

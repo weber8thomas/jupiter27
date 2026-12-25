@@ -1,0 +1,51 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+interview: 2026-11-26-europe-1-zemmour
+sujet: Arrêt de C8 et NRJ 12
+citation: on a fermé deux chaînes, C8 et NRJ 12
+pageCitation: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "C8 et NRJ 12 ont bien cessé d'émettre sur la TNT le 28 février 2025. L'Arcom, l'autorité de l'audiovisuel, n'a pas fermé les chaînes en cours d'autorisation : elle a retenu d'autres candidats quand leurs fréquences arrivaient à échéance. Le Conseil d'État a validé ce choix."
+resume: "Les deux chaînes ont cessé d'émettre le 28 février 2025. L'Arcom n'a pas ordonné leur fermeture : elle a choisi d'autres candidats pour les fréquences de la TNT, et le Conseil d'État a validé ce choix."
+chiffres:
+  - valeur: 28 février 2025
+    libelle: arrêt de C8 et de NRJ 12, à minuit (Puremédias)
+  - valeur: "11"
+    libelle: candidatures retenues par l'Arcom le 11 décembre 2024, sans C8 ni NRJ 12 (Conseil d'État)
+  - valeur: 20 ans
+    libelle: durée maximale d'une fréquence TNT sans nouvel appel à candidatures (Conseil d'État)
+explication: |-
+  C8 et NRJ 12 ont bien arrêté d'émettre le 28 février 2025 à minuit.
+
+  Leur autorisation d'utiliser une fréquence de la TNT arrivait à son terme. La loi impose alors un nouvel appel à candidatures. L'Arcom, l'autorité qui attribue les fréquences, a reçu 25 candidatures. Le 11 décembre 2024, elle en a retenu 11 et a rejeté celles de C8 et de NRJ 12.
+
+  Les deux chaînes ont saisi le Conseil d'État. Le 19 février 2025, il a jugé que l'Arcom n'avait « pas commis d'illégalité » en les écartant.
+
+  Le mot « fermé » résume donc le résultat. La décision portait sur l'attribution des fréquences, pas sur une interdiction des chaînes.
+sources:
+  - titre: "Fréquences TNT : l'Arcom doit évaluer l'opportunité d'un nouvel appel à candidatures, communiqué de presse"
+    editeur: Conseil d'État
+    url: https://conseil-etat.fr/Media/actualites/documents/2025/fevrier-2025/communique-de-presse-frequences-tnt.pdf
+    type: primaire
+    publieLe: 2025-02-19
+    consulteLe: 2026-12-25
+  - titre: "Fin de C8 et NRJ12 : Que s'est-il réellement passé à l'antenne à minuit ? Revivez les dernières minutes des deux chaînes de la TNT"
+    editeur: Puremédias
+    url: https://www.ozap.com/actu/fin-de-c8-et-nrj12-que-sest-il-reellement-passe-a-lantenne-a-minuit-revivez-les-dernieres-minutes-des-deux-chaines-de-la-tnt/648949
+    type: presse
+    publieLe: 2025-03-01
+    consulteLe: 2026-12-25
+  - titre: "Fréquences TNT : le Conseil d'État confirme l'éviction de C8 et NRJ12"
+    editeur: Le Club des juristes
+    url: https://www.leclubdesjuristes.com/en-bref/frequences-tnt-le-conseil-detat-confirme-leviction-de-c8-et-nrj12-9342/
+    type: presse
+    publieLe: 2025-02-19
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

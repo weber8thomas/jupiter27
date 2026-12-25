@@ -8,7 +8,44 @@ video:
   plateforme: youtube
   id: SONtPWZ-Q3k
   integrable: true
+extraits:
+  - sujet: Contrat première embauche
+    passage: Oui, je me suis trompé. J'ai fait une grosse erreur […] je ne consulte pas suffisamment
+    page: https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses
+    notes:
+      - mots: J'ai fait une grosse erreur
+        texte: Il parle du contrat première embauche, le CPE, créé par une loi du 31 mars 2006. En avril 2006, l'Assemblée a voté son remplacement par des aides à l'embauche des jeunes.
+        sources:
+          - titre: Proposition de loi sur l'accès des jeunes à la vie active en entreprise, texte adopté n° 573
+            editeur: Assemblée nationale
+            url: https://www.assemblee-nationale.fr/12/pdf/ta/ta0573.pdf
+            type: primaire
+            publieLe: 2006-04-12
+            consulteLe: 2026-12-25
+          - titre: Rapport n° 3016 sur la proposition de loi sur l'accès des jeunes à la vie active en entreprise
+            editeur: Assemblée nationale
+            url: https://www.assemblee-nationale.fr/12/pdf/rapports/r3016.pdf
+            type: primaire
+            consulteLe: 2026-12-25
+  - sujet: Autoroutes
+    passage: J'ai été amené à ouvrir les concessions d'autoroutes et je crois que c'était une grosse erreur
+    page: https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses
+    notes:
+      - mots: ouvrir les concessions d'autoroutes
+        texte: L'État a vendu ses parts dans trois sociétés d'autoroutes, ASF, APRR et Sanef, pour environ 14,8 milliards d'euros. La vente a été décidée en 2005 et faite en 2006.
+        sources:
+          - titre: Réponse du gouvernement à une question sur la cession des sociétés d'autoroutes
+            editeur: Sénat
+            url: https://www.senat.fr/questions/base/2005/qSEQ051019813.html
+            type: primaire
+            consulteLe: 2026-12-25
+          - titre: "Autoroutes : un rapport du Sénat pointe la «rentabilité hors normes» de 40 milliards d'euros d'ici 2036"
+            editeur: Public Sénat
+            url: https://www.publicsenat.fr/actualites/politique/autoroutes-un-rapport-du-senat-pointe-la-rentabilite-hors-normes-de-40
+            type: presse
+            publieLe: 2020-09-18
+            consulteLe: 2026-12-25
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

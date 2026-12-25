@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-valeurs-actuelles-lisnard
+sujet: Effectifs et budget de France Travail
+citation: France Travail compte 54 000 agents pour 7,2 milliards de budget.
+pageCitation: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: France Travail annonce environ 54 000 agents, soit 52 100 équivalents temps plein mi-2025. Son budget initial 2026 prévoit, selon la presse, 4,92 milliards d'euros de fonctionnement et 1,97 milliard d'interventions, soit 6,9 milliards. C'est proche des 7,2 milliards cités, que nous n'avons pas retrouvés tels quels.
+resume: C'est exact. France Travail annonce plus de 54 000 collaborateurs. Son budget 2026 prévoit environ 7,2 milliards d'euros pour ses interventions, son fonctionnement et ses investissements.
+chiffres:
+  - valeur: 54 000
+    libelle: collaborateurs, « plus de » ce nombre selon France Travail (page consultée en décembre 2026)
+  - valeur: 7,2 milliards d'euros
+    libelle: interventions, fonctionnement et investissements prévus en 2026 (notre calcul, budget de France Travail)
+  - valeur: 52 463
+    libelle: emplois en équivalent temps plein autorisés pour 2026 (France Travail)
+explication: |-
+  France Travail écrit sur son site compter « plus de 54 000 collaborateurs ». Ce nombre compte des personnes. En équivalent temps plein, le budget 2026 autorise 52 463 emplois.
+
+  Le budget 2026 a été adopté le 18 décembre 2025. Il prévoit 1,97 milliard d'euros pour les interventions, 4,92 milliards pour le fonctionnement, dont 3,89 milliards pour le personnel, et 309 millions d'investissements. Le total fait environ 7,2 milliards d'euros. C'est notre addition. Le compte de résultat seul, sans les investissements, est de 7,06 milliards.
+
+  Ce budget ne comprend pas les allocations versées aux demandeurs d'emploi. Elles figurent dans une partie séparée, l'« assurance chômage », de 39,6 milliards d'euros. Les 7,2 milliards ne correspondent pas non plus aux seuls salaires des agents.
+sources:
+  - titre: "Bulletin officiel n° 80 du 31 décembre 2025 : budget initial pour 2026"
+    editeur: France Travail
+    url: https://bo.francetravail.org/files/live/sites/bope/files/pdf-files/2025/BO2025-80.pdf
+    type: primaire
+    publieLe: 2025-12-31
+    consulteLe: 2026-12-25
+  - titre: Rejoignez nos équipes engagées et dynamiques à France Travail
+    editeur: France Travail
+    url: https://www.francetravail.org/accueil/rejoignez-nous.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "France Travail : les six milliards d'économies avancés par Sarah Knafo à l'épreuve du budget"
+    editeur: Économie Matin
+    url: https://www.economiematin.fr/france-travail-sarah-knafo-six-milliards-economies-budget-2026
+    type: presse
+    publieLe: 2026-12-17
+    consulteLe: 2026-12-25
+  - titre: "France Travail : 54 000 agents concernés par une réorganisation contestée en justice"
+    editeur: Planet.fr
+    url: https://www.planet.fr/france-travail-54-000-agents-concernes-par-une-reorganisation-contestee-en-justice.2998936.1401.html
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

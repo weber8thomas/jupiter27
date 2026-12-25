@@ -4,7 +4,39 @@ date: 2026-12-21
 invite: Nicolas Dupont-Aignan
 candidat: dupontaignan
 url: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+extraits:
+  - sujet: Budget 2027
+    passage: Les indemnités journalières des personnes qui ont un cancer vont être fiscalisées à 50 %, des ALD, des affections de longue durée, les accidents du travail à 100 %.
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+    notes:
+      - mots: vont être fiscalisées à 50 %
+        texte: C'est ce que prévoit le budget adopté le 18 décembre 2026. La moitié de ces indemnités entre dans le revenu imposable. Ce n'est pas un taux d'impôt.
+        verification: 2026-12-25/dupontaignan-indemnites-journalieres
+  - sujet: Élections municipales de 2026
+    passage: Après, il est disruptif parce qu'il est maire comme moi. D'ailleurs, on a été les deux seuls réélus à 80 % dès le premier tour.
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+    notes:
+      - mots: les deux seuls réélus à 80 % dès le premier tour
+        texte: 79,95 % à Yerres et 81,11 % à Cannes. Les deux autres maires candidats suivis ici, Fabien Roussel et Édouard Philippe, ont fait moins. Mais d'autres maires ont dépassé 80 %, par exemple à Barentin (81,72 %).
+        verification: 2026-12-25/dupontaignan-municipales-80-pour-cent
+  - sujet: Élection présidentielle de 2017
+    passage: Il y a eu quand même en 2017 deux millions de Français qui m'ont suivi. Il y a dans les sondages, le dernier sondage, 3,5 %, 4 %, celui à 2 %, celui à 1 %.
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+    notes:
+      - mots: en 2017 deux millions de Français qui m'ont suivi
+        texte: Il a obtenu 1 695 000 voix au premier tour de 2017, soit 4,70 % des suffrages exprimés.
+        verification: 2026-12-25/dupontaignan-voix-en-2017
+  - sujet: Accord avec le Mercosur
+    passage: Toute la classe politique a critiqué le Mercosur. Tous ! Mais aujourd'hui, il s'applique. […] Je me mets à la place des 55 % de Français de l'époque qui ont voté non au référendum, ils ne sont plus représentés dans la vie politique.
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+    notes:
+      - mots: Toute la classe politique a critiqué le Mercosur
+        texte: Son programme prévoit de rompre les accords signés par l'Union européenne, dont celui avec le Mercosur.
+        point: agriculture/libre-echange
+      - mots: 55 % de Français de l'époque qui ont voté non au référendum
+        texte: Le « non » au traité constitutionnel européen a obtenu 54,67 % des suffrages exprimés le 29 mai 2005.
+        verification: 2026-12-25/dupontaignan-referendum-2005
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

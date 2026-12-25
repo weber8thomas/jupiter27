@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-12-10-la-semaine-des-pyrenees-villepin
+sujet: Construction de logements
+citation: Quand j'étais Premier ministre, nous construisions le double de logements d'aujourd'hui.
+pageCitation: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Il était Premier ministre de mai 2005 à mai 2007. L'Insee compte environ 465 000 logements mis en chantier en 2005 et 494 000 en 2006, contre 265 000 en 2025. C'est près de 1,8 fois plus, un peu moins que le double.
+resume: "On construisait bien davantage : 493 800 logements mis en chantier en 2006, contre 264 800 en 2025, soit 1,9 fois plus. L'écart se réduit depuis : 319 569 sur les douze mois finis en octobre 2026."
+chiffres:
+  - valeur: 1,9 fois
+    libelle: plus de logements mis en chantier en 2006 qu'en 2025 (notre calcul, Insee)
+  - valeur: 493 800
+    libelle: logements mis en chantier en 2006 (Insee)
+  - valeur: 264 800
+    libelle: logements mis en chantier en 2025 (Insee)
+  - valeur: 319 569
+    libelle: logements mis en chantier de novembre 2025 à octobre 2026 (ministère, cité par Batiweb)
+explication: |-
+  Dominique de Villepin a été Premier ministre de 2005 à 2007. On compare ici les logements mis en chantier, c'est-à-dire ceux dont la construction a commencé.
+
+  Selon l'Insee, il y en a eu 464 900 en 2005, 493 800 en 2006 et 488 900 en 2007. En 2025, il y en a eu 264 800. L'année 2006 en compte donc 1,9 fois plus, presque le double.
+
+  La construction repart en 2026. De novembre 2025 à octobre 2026, 319 569 logements ont été mis en chantier. Par rapport à ce chiffre plus récent, l'année 2006 en compte 1,5 fois plus.
+
+  Ces chiffres ne disent pas pourquoi la construction a baissé. Elle dépend de nombreux éléments, comme les taux d'emprunt, les prix et les aides publiques.
+sources:
+  - titre: Logements mis en chantier, données annuelles de 2000 à 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2015606
+    type: primaire
+    publieLe: 2026-07-09
+    consulteLe: 2026-12-25
+  - titre: "Construction neuve : des signes de reprise en octobre"
+    editeur: Batiweb
+    url: https://www.batiweb.com/actualites/construction/construction-logements-neufs-octobre-2026-reprise-49688
+    type: presse
+    publieLe: 2026-11-27
+    consulteLe: 2026-12-25
+  - titre: "Dominique de Villepin en Martinique : évolution institutionnelle, sargasses, préfet maritime"
+    editeur: Outre-mer La 1ère
+    url: https://la1ere.franceinfo.fr/martinique/dominique-de-villepin-en-martinique-evolution-institutionnelle-sargasses-prefet-maritime-le-candidat-presente-ses-premieres-orientations-ultramarines-1768757.html
+    type: presse
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

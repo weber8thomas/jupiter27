@@ -1,0 +1,40 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-11-08-franceinfo-roussel
+sujet: Fin de l'échelle mobile des salaires
+citation: Avant, il existait un mécanisme dans la loi qui s’appelait l’échelle mobile des salaires, qui a été supprimée à la fin des années 80.
+pageCitation: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/revalorisation-du-smic-fabien-roussel-souhaite-l-augmentation-generalisee-des-salaires_8273774.html
+verdict: faux
+secondAvis:
+  verdict: trompeur
+  remarque: L'indexation des salaires sur les prix a bien existé, mais la loi ne la prévoyait que pour le salaire minimum. Pour les autres salaires, elle venait d'accords collectifs, interdits de le faire depuis la fin des années 1950. Elle a pris fin entre 1982 et 1984, et non à la fin des années 1980.
+resume: L'échelle mobile a bien existé, mais elle a pris fin en 1983, et non à la fin des années 80. Et depuis 1958, la loi interdisait déjà ces clauses, sauf pour le salaire minimum.
+chiffres:
+  - valeur: "1983"
+    libelle: année où prend fin l'indexation automatique des salaires (Assemblée nationale)
+  - valeur: "1958"
+    libelle: année de l'ordonnance qui interdit déjà les clauses d'indexation, sauf exceptions (Assemblée nationale)
+explication: |-
+  L'échelle mobile fait monter les salaires en même temps que les prix. Ce système a bien existé en France. Une première mesure date de juillet 1952, sous le gouvernement d'Antoine Pinay.
+
+  Il a pris fin en 1983, au moment du « tournant de la rigueur », selon un rapport de l'Assemblée nationale. Les salaires avaient d'abord été bloqués en 1982. C'est donc au début des années 80, et non à la fin.
+
+  Le mécanisme n'était pas non plus garanti par la loi pour tous les salaires. Depuis une ordonnance du 30 décembre 1958, les clauses d'indexation étaient interdites, sauf exceptions comme le salaire minimum. Des accords en contenaient quand même : le rapport parle d'une « tolérance » qui a cessé en 1983.
+sources:
+  - titre: Rapport n° 1907 sur la proposition de loi visant à indexer les salaires sur l'inflation
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L16B1907.html
+    type: primaire
+    publieLe: 2023-11-22
+    consulteLe: 2026-12-25
+  - titre: Relations sociales, fin 1982
+    editeur: Larousse, Journal de l'année
+    url: https://www.larousse.fr/archives/journaux_annee/fin_1982/20/productions
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

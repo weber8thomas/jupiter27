@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+interview: 2026-09-16-lcp-attal
+sujet: Croissance économique
+citation: Avant la dissolution, on arrivait à tutoyer les 2% de croissance. Aujourd'hui, on est quasiment en croissance nulle
+pageCitation: https://lcp.fr/actualites/la-dissolution-a-contribue-a-quasiment-flinguer-l-economie-francaise-estime-gabriel
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Selon l'Insee, la croissance était de 1,6 % en 2023 et de 1,5 % en 2024, année de la dissolution : proche de 2 %, sans l'atteindre. Le PIB a stagné au deuxième trimestre 2026, puis reculé de 0,2 % au troisième. Ces chiffres ne prouvent pas que la dissolution soit la cause du ralentissement."
+resume: La croissance était de 1,6 % en 2023, avant la dissolution de juin 2024. Elle était de 0,0 % au deuxième trimestre 2026. « Tutoyer les 2 % » arrondit vers le haut.
+chiffres:
+  - valeur: 1,6 %
+    libelle: de croissance en 2023, dernière année complète avant la dissolution (Insee)
+  - valeur: 0,0 %
+    libelle: de croissance au deuxième trimestre 2026, après -0,2 % au premier (Insee)
+explication: |-
+  Gabriel Attal compare la croissance avant et après la dissolution de l'Assemblée nationale, en juin 2024. Il était alors Premier ministre.
+
+  Selon l'Insee, la croissance a été de 2,7 % en 2022, puis de 1,6 % en 2023. C'est un peu moins que les 2 % cités.
+
+  La seconde partie est exacte. Quand il parle, le 16 septembre 2026, le dernier chiffre publié est celui du deuxième trimestre : la production est stable, après une baisse de 0,2 % au premier trimestre.
+
+  Une limite : ces chiffres ne disent pas quelle part de la baisse vient de la dissolution. La croissance était encore de 1,5 % en 2024, puis de 0,8 % en 2025. Pour 2026, Public Sénat cite aussi la guerre en Iran, l'été caniculaire et la faible consommation.
+sources:
+  - titre: Évolution du produit intérieur brut et de ses composantes, données annuelles de 1950 à 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2830613
+    type: primaire
+    publieLe: 2026-05-29
+    consulteLe: 2026-12-25
+  - titre: Au deuxième trimestre 2026, le PIB est stable
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9039499
+    type: primaire
+    publieLe: 2026-08-28
+    consulteLe: 2026-12-25
+  - titre: "Croissance française en berne : faut-il craindre une fin d'année difficile ?"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/croissance-francaise-en-berne-faut-il-craindre-une-fin-dannee-difficile
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

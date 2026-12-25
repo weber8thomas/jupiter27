@@ -1,0 +1,61 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Fréquence des cancers en France
+citation: On est parmi les records du monde pour l'incidence du cancer, avec 389,4 cas pour 100 000 habitants en France.
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Elle retrouve le taux de 389,4 tiré d'une étude du Lancet de 2025, qui place la France vers le 5e rang mondial. C'est un taux corrigé de l'âge, pas un nombre brut de cas. Le centre de recherche sur le cancer de l'OMS, avec une autre méthode, donne environ 300 pour 100 000 en 2024.
+resume: Le chiffre vient d'une étude mondiale publiée dans The Lancet, et la France est bien dans le haut des classements. Mais ce taux est corrigé selon l'âge, et d'autres bases donnent un taux plus bas.
+chiffres:
+  - valeur: 389,4
+    libelle: cas pour 100 000 habitants, taux corrigé selon l'âge (étude du Lancet, citée par Futura, Elsan et Santiane)
+  - valeur: "339"
+    libelle: cas pour 100 000 dans une autre base mondiale, données de 2022, 9e taux le plus élevé (WCRF)
+  - valeur: 433 136
+    libelle: nouveaux cas de cancer en France en 2023 (Institut national du cancer)
+explication: |-
+  Le chiffre de 389,4 cas pour 100 000 habitants vient d'une étude internationale publiée dans The Lancet en septembre 2025. Nous n'avons pas trouvé le tableau par pays en accès libre. Le magazine Futura, le groupe de cliniques Elsan et le courtier en assurance Santiane citent ce même chiffre.
+
+  C'est un taux « standardisé » : il est recalculé comme si tous les pays avaient la même répartition par âge. Il sert à comparer les pays. Il ne donne pas le nombre réel de cas pour 100 000 habitants.
+
+  Le rang de la France dépend de l'étude. Selon Futura, l'étude du Lancet la place parmi les dix premiers pays. Elsan cite Monaco, l'Australie, la Nouvelle-Zélande et le Danemark devant elle. Dans le tableau du Fonds mondial de recherche contre le cancer, la France métropolitaine a le 9e taux, avec 339 cas pour 100 000. Dans les deux cas, elle est parmi les pays où le taux est le plus élevé.
+
+  En France, l'Institut national du cancer donne pour 2023 un taux standardisé de 274 pour les femmes et de 354,9 pour les hommes. La méthode n'est pas la même que celle de l'étude du Lancet.
+sources:
+  - titre: Panorama des cancers en France, édition 2026
+    editeur: Institut national du cancer
+    url: https://www.ligue-cancer.net/sites/default/files/media/downloadable-files/2026-09/Panorama%20des%20cancers%202026.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Global cancer data by country
+    editeur: World Cancer Research Fund
+    url: https://www.wcrf.org/preventing-cancer/cancer-statistics/global-cancer-data-by-country/
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Cas de cancer en France 2025 : chiffres, classements et prévention"
+    editeur: Elsan
+    url: https://www.elsan.care/fr/nos-actualites/cas-de-cancer-en-france-2025-chiffres-classements-et-prevention
+    type: presse
+    publieLe: 2025-10-13
+    consulteLe: 2026-12-25
+  - titre: "Cancer en France : un taux d'incidence très élevé"
+    editeur: Santiane
+    url: https://www.santiane.fr/actualites/taux-incidence-cancer-france
+    type: presse
+    publieLe: 2025-10-15
+    consulteLe: 2026-12-25
+  - titre: Le nombre de cancers explose… et ce que prévoit cette étude devrait alerter tout le monde
+    editeur: Futura
+    url: https://www.futura-sciences.com/sante/actualites/cancer-nombre-cancers-explose-ce-prevoit-cette-etude-devrait-alerter-tout-monde-125914/
+    type: presse
+    publieLe: 2025-09-26
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

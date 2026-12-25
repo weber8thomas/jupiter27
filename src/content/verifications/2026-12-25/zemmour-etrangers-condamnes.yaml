@@ -1,0 +1,44 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+interview: 2026-11-26-europe-1-zemmour
+sujet: Étrangers condamnés en un an
+citation: Nous avons près de 90.000 étrangers condamnés par an
+pageCitation: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Il est proche des données de la Justice : 17 % des 559 444 condamnations de 2024 visent des étrangers, soit environ 95 000. Ce sont des condamnations, pas des personnes : une même personne peut être comptée plusieurs fois."
+resume: "L'ordre de grandeur est juste. En 2024, la justice a prononcé 96 439 condamnations contre des étrangers. Mais ce sont des condamnations, pas des personnes : une même personne peut être condamnée plusieurs fois."
+chiffres:
+  - valeur: 96 439
+    libelle: condamnations d'étrangers en 2024, chiffre provisoire (ministère de la Justice)
+  - valeur: 17,2 %
+    libelle: de toutes les condamnations de 2024 (ministère de la Justice)
+  - valeur: 453 900
+    libelle: personnes condamnées en 2024, toutes nationalités, pour 559 444 condamnations (ministère de la Justice)
+explication: |-
+  Le ministère de la Justice publie chaque année le nombre de condamnations selon la nationalité. En 2024, 96 439 condamnations concernaient des étrangers, soit 17,2 % du total. Ces données sont provisoires.
+
+  Éric Zemmour parle d'étrangers condamnés, donc de personnes. Le tableau compte des condamnations. Or une personne peut être condamnée plusieurs fois dans l'année : en 2024, 559 444 condamnations concernent 453 900 personnes, toutes nationalités réunies. Le nombre d'étrangers condamnés est donc plus bas que 96 439. Le rapport ne donne pas ce nombre.
+
+  Il multiplie ensuite ce chiffre par cinq pour arriver à 450 000 sur cinq ans. Ce calcul additionne des condamnations. Une personne condamnée deux années différentes y est comptée deux fois.
+
+  Ces condamnations couvrent les crimes, les délits et les contraventions les plus graves. Dans l'ensemble des condamnations, 95 % des infractions sont des délits.
+sources:
+  - titre: Rapport annuel sur les condamnations en France en 2024
+    editeur: Ministère de la Justice
+    url: https://www.justice.gouv.fr/sites/default/files/2026-02/Rapport%20annuel%20sur%20les%20condamnations%20en%20France%20en%202024.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Le vrai du faux. La moitié des personnes interpellées à Paris, Lyon et Marseille sont-elles des étrangers ?
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/le-vrai-du-faux-la-moitie-des-personnes-interpellees-a-paris-lyon-et-marseille-sont-elles-des-etrangers_5859773.html
+    type: presse
+    publieLe: 2023-06-15
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

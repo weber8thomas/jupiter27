@@ -1,0 +1,41 @@
+media: France 2
+emission: 20 Heures
+date: 2026-11-23
+invite: Dominique de Villepin
+candidat: villepin
+url: https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html
+extraits:
+  - sujet: Rôle du président
+    passage: Et c'est pour cela qu'il faut changer la fonction présidentielle. Oublions l'hyper-président qui est aujourd'hui un président fantôme. Retrouvons un président arbitre.
+    page: https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html
+    notes:
+      - mots: Retrouvons un président arbitre
+        texte: Dans un article publié en mai 2026, il veut un président au-dessus des partis et du travail quotidien du gouvernement.
+        point: institutions/pouvoirs-president
+  - sujet: Droits de succession
+    passage: Au-dessus d'un million et jusqu'à 5 millions, il y a une imposition accélérée à 50% et au-dessus de 5 millions à 60%
+    page: https://www.franceinfo.fr/elections/retraites-droits-de-succession-niches-fiscales-dominique-de-villepin-presente-les-premieres-mesures-de-son-programme-pour-la-presidentielle_8296785.html
+    notes:
+      - mots: Au-dessus d'un million
+        texte: Son programme supprime les droits de succession en ligne directe jusqu'à un million d'euros, puis taxe davantage les successions les plus élevées.
+        point: impots-dette/droits-succession
+  - sujet: Dette et déficit
+    passage: avoir une proposition qui va un peu au-delà de la règle d'or et qui permet, sur cinq ans, d'avoir la garantie que chaque année, on va diminuer la dette et diminuer nos déficits
+    page: https://www.franceinfo.fr/elections/retraites-droits-de-succession-niches-fiscales-dominique-de-villepin-presente-les-premieres-mesures-de-son-programme-pour-la-presidentielle_8296785.html
+    notes:
+      - mots: chaque année, on va diminuer la dette
+        texte: Son programme prévoit de passer sous 3 % de déficit en 2031 et de stabiliser la dette.
+        point: impots-dette/deficit-dette
+      - mots: diminuer nos déficits
+        texte: En 2025, le déficit public était de 5,1 % du PIB.
+        sources:
+          - titre: Dette et déficit publics au sens de Maastricht en 2025, tableau 3.106
+            editeur: Insee
+            url: https://www.insee.fr/fr/statistiques/8988843
+            type: primaire
+            publieLe: 2026-08-28
+            consulteLe: 2026-12-25
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

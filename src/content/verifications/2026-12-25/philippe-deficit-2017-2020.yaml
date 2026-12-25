@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-12-11-le-grand-continent-philippe
+sujet: Déficit de 2017 à 2020
+citation: Je n'ai pas eu besoin de règle d'or pour diminuer le déficit de 2017 à 2018, de 2018 à 2019 et de 2019 à 2020, avant qu'à partir de mars 2020 les dépenses liées au Covid ne s'envolent.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Le déficit a bien baissé de 2017 à 2018, de 3,4 % à 2,3 % du PIB. Mais il est remonté à 2,4 % en 2019, puis à 8,9 % en 2020 avec le Covid. La hausse de 2019 vient d'un surcoût ponctuel lié à la fin du CICE : sans lui, l'Insee calculait un déficit en baisse. Pour 2020, aucun résultat annuel ne montre de baisse."
+resume: Le déficit a nettement baissé en 2018, de 3,4 % à 2,3 % du PIB. Mais il n'a pas baissé en 2019, à 2,4 %. Une baisse était prévue pour 2020 ; l'année a fini à 8,9 %, avec le Covid.
+chiffres:
+  - valeur: 3,4 %
+    libelle: "du PIB : déficit public en 2017 (Insee)"
+  - valeur: 2,3 %
+    libelle: "du PIB : déficit public en 2018 (Insee)"
+  - valeur: 2,4 %
+    libelle: "du PIB : déficit public en 2019 (Insee)"
+  - valeur: 8,9 %
+    libelle: "du PIB : déficit public en 2020, année du Covid (Insee)"
+explication: |-
+  Édouard Philippe a été Premier ministre de mai 2017 à juillet 2020. Il cite trois baisses du déficit, une par an.
+
+  La première est exacte. Selon l'Insee, le déficit public passe de 77,1 milliards d'euros en 2017 à 54,6 milliards en 2018. La deuxième ne se voit pas dans les chiffres : le déficit remonte à 58,2 milliards en 2019, soit 2,4 % du PIB après 2,3 %. Il reste plus bas qu'en 2017.
+
+  Pour 2020, il met à part les dépenses liées au Covid. Le budget présenté en septembre 2019 prévoyait bien une baisse, à 2,2 % du PIB. C'était une prévision. Sur l'année entière, le déficit a atteint 8,9 %.
+
+  À l'époque, le déficit de 2019 était estimé à environ 3 % du PIB. Le gouvernement expliquait cette hausse surtout par un effet temporaire : le remplacement d'un crédit d'impôt pour les entreprises, le CICE, par des baisses de cotisations. L'Insee a révisé ses chiffres depuis.
+sources:
+  - titre: Dette et déficit publics au sens de Maastricht en 2025, tableau 3.106
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8988843
+    type: primaire
+    publieLe: 2026-08-28
+    consulteLe: 2026-12-25
+  - titre: "Conseil des ministres du vendredi 27 septembre 2019 : projet de loi de finances pour 2020"
+    editeur: Élysée
+    url: https://www.elysee.fr/emmanuel-macron/2019/09/26/conseil-des-ministres-du-vendredi-27-septembre-2019
+    type: primaire
+    publieLe: 2019-09-27
+    consulteLe: 2026-12-25
+  - titre: Est-il vrai qu'Édouard Philippe est le seul Premier ministre à avoir maintenu le déficit à 3% du PIB ou moins en 20 ans ?
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-est-il-vrai-qu-edouard-philippe-est-le-seul-premier-ministre-a-avoir-maintenu-le-deficit-a-3-du-pib-ou-moins-en-20-ans_8300544.html
+    type: verification
+    publieLe: 2026-12-10
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

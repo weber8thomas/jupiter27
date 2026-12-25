@@ -1,0 +1,27 @@
+media: Sauvons l'Europe
+date: 2026-12-08
+invite: Raphaël Glucksmann
+candidat: glucksmann
+url: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+extraits:
+  - sujet: Votes à l'unanimité en Europe
+    passage: "Mais nous pouvons commencer dès aujourd'hui, sans attendre une révision des traités : passer à la majorité qualifiée sur les sanctions grâce aux clauses passerelles, pour qu'aucun État ne puisse bloquer seul le soutien à l'Ukraine."
+    page: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+    notes:
+      - mots: passer à la majorité qualifiée sur les sanctions
+        texte: Aujourd'hui, un seul État peut bloquer ces décisions. Dans un entretien au Grand Continent, il propose de supprimer ce droit de veto.
+        point: europe-defense/traites-europeens
+  - sujet: Santé mentale et réseaux sociaux
+    passage: Et il y a aussi la santé mentale. Il faut s'arrêter une minute et se rendre compte que plus de 20 % des 15-25 ans présentent des troubles anxieux ou dépressifs. […] J'ai voté pour fixer à 16 ans l'âge d'accès aux réseaux sociaux.
+    page: https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/
+    notes:
+      - mots: plus de 20 % des 15-25 ans présentent des troubles anxieux ou dépressifs
+        texte: Une enquête de 2025 par questionnaire trouve une dépression chez 19 % des 15-17 ans, 27 % des 18-21 ans et 28 % des 22-25 ans.
+        verification: 2026-12-25/glucksmann-sante-mentale-des-jeunes
+      - mots: fixer à 16 ans l'âge d'accès aux réseaux sociaux
+        texte: Le projet de son parti, présenté en juin 2025, prévoit une interdiction avant 15 ans.
+        point: societe-numerique/reseaux-sociaux-mineurs
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25
