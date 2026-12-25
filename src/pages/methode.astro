@@ -2,6 +2,7 @@
 import Echiquier from '../components/Echiquier.astro';
 import Page from '../layouts/Page.astro';
 import { lireCandidats, lireVerifications } from '../lib/contenu';
+import { SEUIL } from '../lib/bilan';
 import { equilibre } from '../lib/equite';
 import { NOM } from '../lib/site';
 import { VERDICTS } from '../lib/schemas';
@@ -60,6 +61,8 @@ const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none f
     <div class="flex max-w-[68ch] flex-col gap-4">
       <p>Nous choisissons des phrases qui portent sur un fait : un chiffre, une date, une comparaison. Jamais une opinion ni une promesse. Le décompte des 14 derniers jours, plus bas, montre si un candidat est trop ou trop peu vérifié. Sur l’accueil, le propos le plus récent vient toujours en premier, quel que soit son verdict.</p>
       <p>Chaque verdict s’appuie sur deux sources indépendantes au moins, dont une officielle. Une seconde analyse est faite sans connaître le premier verdict, et tout écart est signalé.</p>
+      <p>Le bilan par candidat compte ces phrases. Il ne dit pas si une personne ment ou non : il dépend des phrases choisies. Le pourcentage réunit « vrai » et « plutôt vrai », sans les phrases invérifiables, et n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
+      <p>Les extraits d’interview sont courts, copiés mot pour mot d’une page écrite. Chaque note renvoie à une vérification, à une réponse du programme ou à une source. Pour l’interview entière, un lien mène au média.</p>
       <p>En cas d’hésitation entre deux verdicts, nous retenons le plus favorable à la personne et expliquons la nuance.</p>
     </div>
     <dl class="flex max-w-3xl flex-col gap-2">

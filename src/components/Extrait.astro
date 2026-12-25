@@ -1,0 +1,50 @@
+---
+import type { FicheTheme, FicheVerification } from '../lib/contenu';
+import { surligner } from '../lib/extraits';
+import type { Extrait } from '../lib/schemas';
+import { typo } from '../lib/texte';
+import Source from './Source.astro';
+import Verdict from './Verdict.astro';
+
+/** Un passage d'interview, ses mots surlignés, et une note pour chacun. */
+interface Props {
+  extrait: Extrait;
+  /** Distingue les ancres quand une page montre plusieurs extraits. */
+  cle: string;
+  verifications: FicheVerification[];
+  themes: FicheTheme[];
+  /** La vérification déjà ouverte : sa note ne renvoie pas à la page où l'on est. */
+  ici?: string;
+}
+const { extrait, cle, verifications, themes, ici } = Astro.props;
+const question = (chemin: string) => {
+  const [t, p] = chemin.split('/');
+  return themes.find((x) => x.id === t)?.points.find((x) => x.id === p)?.titre;
+};
+---
+
+<div class="grid grid-cols-[minmax(0,1fr)] gap-x-10 gap-y-4 wrap-anywhere lg:grid-cols-[3fr_2fr]">
+  <blockquote class="border-bleu self-start border-l-4 pl-4 text-[1.2rem] leading-relaxed md:text-[1.35rem]">
+    <p>«&nbsp;{surligner(extrait).map(({ texte, note }) => (note === undefined ? typo(texte) : <a href={`#${cle}-${note + 1}`} id={`${cle}-mots-${note + 1}`} class="surligne">{typo(texte)}<sup aria-hidden="true">{note + 1}</sup><span class="sr-only"> (note {note + 1})</span></a>))}&nbsp;»</p>
+  </blockquote>
+  <ol class="flex flex-col gap-3">
+    {
+      extrait.notes.map((n, i) => {
+        const v = n.verification ? verifications.find((x) => x.id === n.verification) : undefined;
+        const titre = n.point && question(n.point);
+        return (
+          <li id={`${cle}-${i + 1}`} class="note bg-carte border-filet flex scroll-mt-24 gap-3 rounded-2xl border-2 p-3.5">
+            <span aria-hidden="true" class="bg-bleu text-carte font-titre flex size-7 flex-none items-center justify-center rounded-full text-sm font-bold">{i + 1}</span>
+            <div class="flex min-w-0 flex-col items-start gap-1.5">
+              {v && <Verdict verdict={v.verdict} />}
+              <p class="leading-snug">{typo(n.texte)}</p>
+              {v && v.id !== ici && <a href={`/verifications/${v.id}`} class="py-1 text-base">Voir la vérification</a>}
+              {titre && <a href={`/themes/${n.point!.replace('/', '#')}`} class="py-1 text-base">Comparer : {typo(titre)}</a>}
+              {n.sources.map((s) => <Source source={s} bref />)}
+            </div>
+          </li>
+        );
+      })
+    }
+  </ol>
+</div>

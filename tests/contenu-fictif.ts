@@ -63,7 +63,7 @@ for (let t = 1; t <= NB_THEMES; t++) {
 
 VERDICTS.forEach((verdict, i) => {
   const interview = `2027-01-04-radio-${ids[i]}`;
-  ecrire(`interviews/${interview}`, { media: 'Radio Témoin', emission: 'Le matin', date: '2027-01-04', invite: `Camille ${PERSONNES[i]}`, candidat: ids[i], url: 'https://radio.example/matin', ...(i < 2 ? { video: { plateforme: 'youtube', id: 'AAAAAAAAAA0', integrable: i === 0 } } : {}), ...relu });
+  ecrire(`interviews/${interview}`, { media: 'Radio Témoin', emission: 'Le matin', date: '2027-01-04', invite: `Camille ${PERSONNES[i]}`, candidat: ids[i], url: 'https://radio.example/matin', ...(i < 2 ? { video: { plateforme: 'youtube', id: 'AAAAAAAAAA0', integrable: i === 0 } } : {}), ...(i > 1 ? { extraits: [{ sujet: 'Les ponts', passage: `Bonjour. La ville compte ${i + 12} ponts. […] Je changerai le point 1.`, page: 'https://radio.example/matin', notes: [{ mots: `${i + 12} ponts`, texte: 'Le tableau annuel en compte douze.', verification: `2027-01-05/propos-${i + 1}` }, { mots: 'Je changerai le point 1', texte: 'Sa réponse figure au programme.', point: 'theme-1/point-1', sources: [presse] }] }] } : {}), ...relu });
   ecrire(
     `verifications/2027-01-05/propos-${i + 1}`,
     verification({ verdict, secondAvis: { verdict: i === 2 ? 'faux' : verdict }, candidat: ids[i]!, auteur: `Camille ${PERSONNES[i]}`, interview, minutage: 760, citation: `La ville compte ${i + 12} ponts.`, chiffres: [{ valeur: '12 ponts', libelle: 'ouverts en 2026, selon le tableau annuel' }], explication: 'Premier paragraphe.\n\nSecond paragraphe.', ...relu }),

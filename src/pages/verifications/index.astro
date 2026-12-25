@@ -1,6 +1,7 @@
 ---
 import Portrait from '../../components/Portrait.astro';
 import Verdict from '../../components/Verdict.astro';
+import VuesVerifications from '../../components/VuesVerifications.astro';
 import Page from '../../layouts/Page.astro';
 import { lireCandidats, lireVerifications } from '../../lib/contenu';
 import { VERDICTS } from '../../lib/schemas';
@@ -18,6 +19,7 @@ const CHAMP = 'champ';
     <section class="flex max-w-3xl flex-col gap-5">
       <h1 class="font-titre text-[clamp(min(2.6rem,11vw),6vw,4.4rem)] leading-[0.95] font-extrabold tracking-tight">Vrai ou faux ?</h1>
       <p class="text-lg md:text-xl">Le verdict porte sur une phrase, jamais sur une personne.</p>
+      <VuesVerifications ici="liste" />
     </section>
     {
       verifications.length > 0 && (
@@ -63,7 +65,7 @@ const CHAMP = 'champ';
                         </span>
                         <span class="font-titre text-base leading-tight font-bold max-md:flex max-md:min-h-9 max-md:items-end max-md:pr-[min(5.4rem,22vw)]">{typo(v.sujet)}</span>
                         <span class="text-[clamp(1.3rem,3vw,1.7rem)] leading-tight font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                        <span class="text-encre-douce text-base">{v.auteur}</span>
+                        <span class="text-encre-douce text-base">{v.auteur}, {dateLongue(v.dit)}</span>
                         <span class="leading-snug max-md:hidden">{typo(v.resume)}</span>
                       </span>
                     </a>

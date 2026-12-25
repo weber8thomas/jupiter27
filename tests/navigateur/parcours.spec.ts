@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 
-const PAGES = ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes', '/themes/theme-1', '/verifications', '/verifications/2027-01-05/propos-1', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales', '/404'];
+const PAGES = ['/', '/candidats', '/candidats/exemple', '/comparer', '/themes', '/themes/theme-1', '/verifications', '/verifications/2027-01-05/propos-1', '/verifications/2027-01-05/propos-3', '/verifications/bilan', '/interviews/2027-01-04-radio-modele', '/interviews', '/methode', '/corrections', '/credits', '/mentions-legales', '/404'];
 
 const externes = (page: Page) => {
   const vues: string[] = [];
@@ -78,7 +78,7 @@ test('accueil : changer de question, lire une réponse, préparer un face-à-fac
 test('une carte d’interview est un seul grand lien', async ({ page }) => {
   await page.goto('/interviews');
   const cartes = page.locator('[data-ligne]:visible');
-  for (const carte of await cartes.all()) await expect(carte.getByRole('link').first()).toHaveAttribute('href', /^https:\/\//);
+  for (const carte of await cartes.all()) await expect(carte.getByRole('link').first()).toHaveAttribute('href', /^(https:\/\/|\/interviews\/)/);
 });
 
 test('comparer trois candidats, filtrer, partager, revenir', async ({ page }) => {
@@ -217,6 +217,24 @@ test('les noms tiennent sur une ligne et rien n’est coupé', async ({ page }, 
       expect(coupes, `${chemin} à ${largeur} px`).toEqual([]);
     }
   }
+});
+
+test('de l’interview annotée à la vérification, puis au bilan', async ({ page }) => {
+  await page.goto('/interviews');
+  await page.getByRole('link', { name: /Camille Modèle/ }).click();
+  await expect(page).toHaveURL(/\/interviews\/2027-01-04-radio-modele$/);
+  await page.getByRole('link', { name: /14 ponts/ }).click();
+  await expect(page).toHaveURL(/#e1-1$/);
+  await page.getByRole('link', { name: 'Voir la vérification' }).click();
+  await expect(page.getByRole('heading', { name: 'Dans l’interview' })).toBeVisible();
+  await page.goto('/verifications');
+  await page.getByRole('link', { name: 'Par candidat' }).click();
+  await expect(page.locator('[data-bilan]')).toHaveCount(12);
+  const fiche = page.locator('[data-bilan="modele"]');
+  await expect(fiche).toContainText('1 phrase vérifiée');
+  await expect(fiche).not.toContainText('%');
+  await fiche.getByText('Phrases et dates').click();
+  await expect(fiche.getByText('4 janvier 2027')).toBeVisible();
 });
 
 test('au retour en arrière, les menus et la page disent la même chose', async ({ page }) => {

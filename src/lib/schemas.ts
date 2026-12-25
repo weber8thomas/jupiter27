@@ -219,6 +219,39 @@ export const schemaCandidat = z
 
 /* ---------- Interviews ---------- */
 
+/** Une note accrochée à quelques mots d'un extrait : un propos vérifié, une réponse du programme, ou un fait avec sa source. */
+const schemaNote = z
+  .strictObject({
+    /** Les mots surlignés, tels qu'ils sont dans le passage. */
+    mots: texte(300),
+    texte: texte(320),
+    /** `<date>/<identifiant>` d'un propos vérifié. */
+    verification: z.string().regex(/^\d{4}-\d\d-\d\d\/[a-z0-9-]+$/).optional(),
+    /** `<thème>/<point>` d'une question du site. */
+    point: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/).optional(),
+    sources: z.array(schemaSource).max(3).default([]),
+  })
+  .refine((n) => n.verification || n.point || n.sources.length, 'une note renvoie à un propos vérifié, à une question ou à une source');
+
+export const schemaExtrait = z
+  .strictObject({
+    sujet: texte(48),
+    /** Mots exacts, retrouvés dans la page par le contrôle automatique. Court : le reste se lit chez le média. */
+    passage: texte(700),
+    page: adresse,
+    minutage: z.int().min(0).optional(),
+    notes: z.array(schemaNote).min(1).max(4),
+  })
+  .superRefine((e, ctx) => {
+    let fin = 0;
+    for (const [i, n] of e.notes.entries()) {
+      const debut = e.passage.indexOf(n.mots, fin);
+      if (debut < 0) ctx.addIssue({ code: 'custom', message: 'ces mots ne sont pas dans le passage, ou les notes ne suivent pas son ordre', path: ['notes', i, 'mots'] });
+      else fin = debut + n.mots.length;
+    }
+  });
+export type Extrait = z.infer<typeof schemaExtrait>;
+
 export const schemaInterview = z
   .strictObject({
     media: texte(80),
@@ -228,6 +261,8 @@ export const schemaInterview = z
     candidat: slug,
     url: adresse,
     video: z.strictObject({ plateforme: z.literal('youtube'), id: z.string().regex(/^[\w-]{11}$/), integrable: z.boolean() }).optional(),
+    /** Peu d'extraits, et courts : c'est une citation, pas une copie de l'interview. */
+    extraits: z.array(schemaExtrait).max(5).default([]),
     ...relisible,
   })
   .superRefine((i, ctx) => verifierRelecture(i, ctx));

@@ -1,0 +1,51 @@
+---
+import Extrait from '../../components/Extrait.astro';
+import Nom from '../../components/Nom.astro';
+import Partager from '../../components/Partager.astro';
+import Video from '../../components/Video.astro';
+import Page from '../../layouts/Page.astro';
+import { type FicheInterview, lireCandidats, lireInterviews, lireThemes, lireVerifications } from '../../lib/contenu';
+import { versSite } from '../../lib/liens';
+import { dateLongue, de, typo } from '../../lib/texte';
+
+export async function getStaticPaths() {
+  return (await lireInterviews()).filter((i) => i.extraits.length).map((interview) => ({ params: { id: interview.id }, props: { interview } }));
+}
+interface Props {
+  interview: FicheInterview;
+}
+const { interview: i } = Astro.props;
+const candidat = (await lireCandidats()).find((c) => c.id === i.candidat);
+const verifications = await lireVerifications();
+const themes = await lireThemes();
+const ou = [i.emission, i.media].filter(Boolean).join(', ');
+/** Une phrase vérifiée sans extrait reste annoncée ici. */
+const cites = new Set(i.extraits.flatMap((e) => e.notes.map((n) => n.verification)));
+const autres = verifications.filter((v) => v.interview === i.id && !cites.has(v.id));
+---
+
+<Page titre={`${i.invite}, ${i.media}, ${dateLongue(i.date)}`} description={`Extraits annotés de l’interview de ${i.invite} : ${ou}, ${dateLongue(i.date)}.`}>
+  <section class="flex flex-wrap items-start gap-x-14 gap-y-5">
+    <div class="flex min-w-0 flex-[999_1_28rem] flex-col items-start gap-4">
+      <h1 class="font-titre w-full text-[2.9rem] leading-none font-extrabold tracking-tight lg:text-[4rem]"><Nom texte={i.invite} /></h1>
+      <p class="font-titre text-xl leading-tight font-bold">{typo(ou)}</p>
+      <p class="text-encre-douce">{dateLongue(i.date)}</p>
+      <p>Extraits choisis et annotés par des IA. Touchez les mots surlignés pour lire la note.</p>
+      <p class="flex flex-wrap gap-x-6"><a href={i.url} class="py-1 font-semibold">L’interview complète : {versSite(i.url, i.media).toLowerCase().startsWith('compte') ? 'compte rendu' : i.media}</a>{candidat && <a href={`/candidats/${candidat.id}`} class="py-1">Fiche {de(candidat.prenom)} {candidat.nom}</a>}</p>
+      <Partager texte="Partager" />
+    </div>
+    <div class="min-w-0 flex-[1_1_20rem]">
+      <Video candidat={candidat} titre={typo(ou)} url={i.url} video={i.video} media={i.media} />
+    </div>
+  </section>
+  {
+    i.extraits.map((e, n) => (
+      <section class="rubrique">
+        <h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">{typo(e.sujet)}</h2>
+        <Extrait extrait={e} cle={`e${n + 1}`} verifications={verifications} themes={themes} />
+        {(e.minutage !== undefined || e.page !== i.url) && <p class="text-base">{e.minutage !== undefined && `À ${Math.floor(e.minutage / 60)} min ${String(e.minutage % 60).padStart(2, '0')}. `}{e.page !== i.url && <a href={e.page}>Page où ces mots sont écrits</a>}</p>}
+      </section>
+    ))
+  }
+  {autres.length > 0 && <section class="rubrique"><h2 class="font-titre text-[1.75rem] leading-none font-extrabold tracking-tight">Aussi vérifié</h2><ul>{autres.map((v) => <li><a href={`/verifications/${v.id}`}>{typo(v.sujet)}</a></li>)}</ul></section>}
+</Page>

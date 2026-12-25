@@ -45,7 +45,7 @@ Un fichier YAML par élément, dans `src/content/` :
 | `candidats/<id>.yaml` | identité, échiquier, parcours, votes, affaires, résultats… |
 | `themes/<id>.yaml` | un thème et ses 6 questions |
 | `positions/<theme>/<point>.yaml` | la réponse de chaque candidat à une question |
-| `interviews/<id>.yaml` | média, date, lien, vidéo |
+| `interviews/<id>.yaml` | média, date, lien, vidéo, extraits annotés |
 | `verifications/<date>/<id>.yaml` | un propos vérifié |
 | `portraits/<id>.svg` et `.webp` | portrait en deux encres, crédité dans la fiche |
 
