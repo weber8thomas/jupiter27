@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-09-20-sud-radio-dupontaignan
+sujet: Référendum de 2005
+citation: Je constate que l’Union européenne, qui a été rejetée par 55 % des Français en 2005, n’a rien à voir avec l’idée européenne de départ.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Le « non » a bien obtenu 54,67 % des suffrages exprimés le 29 mai 2005. Mais la question portait sur la ratification du traité établissant une Constitution pour l'Europe, pas sur l'Union européenne elle-même ni sur l'appartenance de la France à celle-ci.
+resume: Le « non » a obtenu 54,67 % des voix au référendum du 29 mai 2005. Mais la question portait sur un traité, la Constitution européenne. Elle ne portait pas sur l'Union européenne elle-même.
+chiffres:
+  - valeur: 54,67 %
+    libelle: des suffrages exprimés pour le « non », le 29 mai 2005 (Conseil constitutionnel)
+  - valeur: 15 449 508
+    libelle: votes « non », sur 28 257 778 suffrages exprimés (Conseil constitutionnel)
+explication: |-
+  Le référendum du 29 mai 2005 a bien donné la victoire au « non ». Le Conseil constitutionnel a compté 15 449 508 « non » et 12 808 270 « oui ». Cela fait 54,67 % des suffrages exprimés, soit 55 % en arrondissant.
+
+  La question posée était : « Approuvez-vous le projet de loi qui autorise la ratification du traité établissant une Constitution pour l'Europe ? » Les électeurs ont donc refusé un nouveau traité. On ne leur demandait pas s'ils voulaient rester dans l'Union européenne, ni s'ils la rejetaient.
+
+  Une précision sur le chiffre : 55 % est la part des votants qui ont choisi « oui » ou « non ». Environ 31 % des électeurs inscrits se sont abstenus.
+
+  Dans une interview du 21 décembre 2026, Nicolas Dupont-Aignan parle des « 55 % de Français de l'époque qui ont voté non au référendum ». Cette formule correspond au résultat officiel.
+sources:
+  - titre: "Référendum du 29 mai 2005 : résultats définitifs nationaux"
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/referendum-traite-constitution-pour-l-europe/resultats-definitifs-nationaux
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Question posée aux électeurs le 29 mai 2005
+    editeur: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/referendum-traite-constitution-pour-l-europe/question-posee-aux-electeurs-le-29-mai-2005
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: 20 ans après, la plaie encore vive du référendum sur la Constitution européenne
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/20-ans-apres-la-plaie-encore-vive-du-referendum-sur-la-constitution-europeenne
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

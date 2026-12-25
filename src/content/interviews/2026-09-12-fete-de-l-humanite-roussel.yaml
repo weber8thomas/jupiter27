@@ -1,0 +1,42 @@
+media: Fête de l'Humanité
+emission: Discours sur la grande scène
+date: 2026-09-12
+invite: Fabien Roussel
+candidat: roussel
+url: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+extraits:
+  - sujet: Prix de l'électricité et du gaz
+    passage: La hausse des factures continue. Elle s'ajoute au prix de l'électricité qui a augmenté. […] de 50 % en dix ans. Elle s'ajoute au prix du gaz qui, lui, a augmenté de 100 %
+    page: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+    notes:
+      - mots: de 50 % en dix ans
+        texte: Entre début 2016 et début 2026, le prix du kilowattheure pour les ménages a augmenté d'environ 47 % pour l'électricité et 107 % pour le gaz.
+        verification: 2026-12-25/roussel-prix-electricite-et-gaz
+  - sujet: Pauvreté
+    passage: 10 millions de nos compatriotes aujourd'hui vivent sous le seuil de pauvreté. C'est 1,2 million de plus qu'en 2017.
+    page: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+    notes:
+      - mots: 10 millions de nos compatriotes
+        texte: L'Insee compte 9,8 millions de personnes sous le seuil de pauvreté en 2024, contre 8,6 millions en 2017.
+        verification: 2026-12-25/roussel-pauvrete-depuis-2017
+  - sujet: Impôt sur la fortune
+    passage: Oui, nous rétablirons l'impôt de solidarité sur la fortune. Oui. Oui, nous mettrons des cotisations sur les revenus financiers et sur les dividendes pour financer la Sécurité sociale et notre système de retraite par répartition.
+    page: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+    notes:
+      - mots: nous rétablirons l'impôt de solidarité sur la fortune
+        texte: Le retour de l'impôt sur la fortune fait partie de ses propositions.
+        point: impots-dette/grandes-fortunes
+      - mots: des cotisations sur les revenus financiers
+        texte: Il veut faire cotiser les revenus financiers des entreprises autant que les salaires.
+        point: impots-dette/impots-entreprises
+  - sujet: Nationalisation d'une banque
+    passage: nous mettons à l'ordre du jour l'impérieuse nécessité de nationaliser une grande banque pour reprendre la main sur notre économie et sur notre capacité à financer notre économie.
+    page: https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel
+    notes:
+      - mots: nationaliser une grande banque
+        texte: Il fait cette proposition dans la partie de son discours consacrée à la dette.
+        point: impots-dette/deficit-dette
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

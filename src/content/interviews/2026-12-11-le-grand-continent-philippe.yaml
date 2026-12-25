@@ -4,7 +4,39 @@ date: 2026-12-11
 invite: Édouard Philippe
 candidat: philippe
 url: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+extraits:
+  - sujet: Article 49.3
+    passage: mon expérience, c'est qu'en un peu plus de trois ans, je l'ai utilisé une seule fois, pour faire avancer l'adoption d'un texte qui avait fait l'objet d'une discussion très longue et d'une tentative très claire de ralentissement, voire d'obstruction. […] Le 49.3 peut être utilisé de cette manière, à condition de ne pas l'être trop souvent.
+    page: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: je l'ai utilisé une seule fois
+        texte: C'est exact. Son gouvernement a utilisé le 49.3 une fois, le 29 février 2020, sur la réforme des retraites.
+        verification: 2026-12-24/philippe-usage-du-49-3
+      - mots: à condition de ne pas l'être trop souvent
+        texte: Il veut garder l'article 49.3 et l'utiliser peu.
+        point: institutions/article-49-3
+  - sujet: Majorité après une présidentielle
+    passage: Il n'y a que deux cas où la majorité absolue a manqué, et ce sont deux élections marquées par la réélection d'un président sortant, sans engagements programmatiques très clairs.
+    page: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: deux cas où la majorité absolue a manqué
+        texte: "C'est exact pour les législatives qui suivent une présidentielle : 1988 et 2022. En 2024, il n'y a pas eu de majorité absolue non plus, mais après une dissolution."
+        verification: 2026-12-25/philippe-majorites-relatives
+  - sujet: Budget de l'Espagne
+    passage: Elle n'a pas adopté de nouveau budget depuis trois ans, elle en est même à son quatrième exercice sous le même budget.
+    page: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: quatrième exercice sous le même budget
+        texte: C'est exact. L'Espagne applique depuis 2023 le budget voté en décembre 2022.
+        verification: 2026-12-25/philippe-budget-espagne
+  - sujet: Déficit public
+    passage: Je n'ai pas eu besoin de règle d'or pour diminuer le déficit de 2017 à 2018, de 2018 à 2019 et de 2019 à 2020, avant qu'à partir de mars 2020 les dépenses liées au Covid ne s'envolent.
+    page: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: diminuer le déficit de 2017 à 2018, de 2018 à 2019 et de 2019 à 2020
+        texte: Selon l'Insee, le déficit passe de 3,4 % du PIB en 2017 à 2,3 % en 2018, puis 2,4 % en 2019. En 2020, année du Covid, il atteint 8,9 %.
+        verification: 2026-12-25/philippe-deficit-2017-2020
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

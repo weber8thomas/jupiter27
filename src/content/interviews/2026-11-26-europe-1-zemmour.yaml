@@ -1,0 +1,68 @@
+media: Europe 1 / CNews
+emission: Objectif Élysée 2027
+date: 2026-11-26
+invite: Éric Zemmour
+candidat: zemmour
+url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+extraits:
+  - sujet: Assurance chômage
+    passage: Au lieu de 18 mois d'indemnisation, on réduit à un an. […] Et enfin, nous supprimons la prise en compte par le chômage des ruptures conventionnelles.
+    page: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+    notes:
+      - mots: 18 mois d'indemnisation
+        texte: C'est la durée maximale avant 55 ans. Depuis le 1er septembre 2026, elle est de 15 mois après une rupture conventionnelle individuelle.
+        sources:
+          - titre: "Durée d'indemnisation : combien de temps êtes-vous indemnisé ?"
+            editeur: Mes Droits Chômage
+            url: https://mesdroitschomage.fr/guides/duree-indemnisation-chomage/
+            type: presse
+            publieLe: 2026-11-25
+            consulteLe: 2026-12-25
+          - titre: "Assurance chômage : ce qui change le 1er septembre 2026"
+            editeur: Unédic
+            url: https://www.unedic.org/actualites/assurance-chomage-ce-qui-change-le-1er-septembre-2026
+            type: primaire
+            consulteLe: 2026-12-25
+      - mots: nous supprimons la prise en compte par le chômage des ruptures conventionnelles
+        texte: "C'est sa réponse sur ce point : ne plus indemniser les ruptures conventionnelles, et ramener la durée d'indemnisation de 18 à 12 mois."
+        point: travail/assurance-chomage
+  - sujet: Emploi des jeunes
+    passage: On a 35% des jeunes qui travaillent. Avant le collège unique, on avait plus de 50%. La réforme scolaire va nous permettre de revenir à ce taux de 50%
+    page: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+    notes:
+      - mots: On a 35% des jeunes qui travaillent. Avant le collège unique, on avait plus de 50%.
+        texte: "C'est exact pour les 15 à 24 ans : 34,5 % ont un emploi en 2025, contre 53,7 % en 1975. Selon l'Insee, l'allongement des études a fait reculer l'activité des jeunes jusqu'à la fin des années 1990."
+        verification: 2026-12-25/zemmour-emploi-des-jeunes
+      - mots: La réforme scolaire
+        texte: "Sa réponse sur ce point : mettre fin au collège unique et créer des classes de niveau dès la sixième."
+        point: education/groupes-de-niveau
+  - sujet: C8 et NRJ 12
+    passage: Et on a fermé deux chaînes, C8 et NRJ 12 et on demande aujourd'hui la fermeture d'une troisième.
+    page: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+    notes:
+      - mots: on a fermé deux chaînes, C8 et NRJ 12
+        texte: "Plutôt vrai : elles ont cessé d'émettre le 28 février 2025. L'Arcom ne les a pas interdites, elle a choisi d'autres candidats pour les fréquences de la TNT."
+        verification: 2026-12-25/zemmour-arret-c8-nrj12
+      - mots: on demande aujourd'hui la fermeture d'une troisième
+        texte: Il parle de CNews. Selon Europe 1, l'association Reporters sans frontières a demandé une interdiction de diffusion d'un mois.
+        sources:
+          - titre: Ce qu'il faut retenir de l'émission « Objectif Élysée 2027 » avec Éric Zemmour
+            editeur: Europe 1
+            url: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+            type: presse
+            publieLe: 2026-11-26
+            consulteLe: 2026-12-25
+  - sujet: Étrangers condamnés
+    passage: Je veux renvoyer les étrangers délinquants et je veux renvoyer les chômeurs de plus de six mois. Nous avons près de 90.000 étrangers condamnés par an, donc 450.000 sur cinq ans.
+    page: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+    notes:
+      - mots: Je veux renvoyer les étrangers délinquants et je veux renvoyer les chômeurs de plus de six mois
+        texte: "Sa réponse sur ce point : renvoyer les étrangers en situation irrégulière, les délinquants étrangers et les étrangers au chômage de longue durée."
+        point: immigration/expulsions
+      - mots: Nous avons près de 90.000 étrangers condamnés par an
+        texte: "Plutôt vrai : 96 439 condamnations d'étrangers en 2024. Ce sont des condamnations, pas des personnes : une même personne peut être condamnée plusieurs fois."
+        verification: 2026-12-25/zemmour-etrangers-condamnes
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

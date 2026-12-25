@@ -35,7 +35,7 @@ export async function lireVerifications() {
     .map(({ id, data }) => {
       const interview = data.interview ? interviews.get(data.interview) : undefined;
       /** Où et quand la phrase a été dite. */
-      return { id, ...data, dit: interview?.date ?? data.date, media: interview?.media, extrait: interview?.extraits.find((e) => e.notes.some((n) => n.verification === id)) };
+      return { id, ...data, dit: interview?.date ?? data.prononce?.le ?? data.date, media: interview?.media ?? data.prononce?.ou, extrait: interview?.extraits.find((e) => e.notes.some((n) => n.verification === id)) };
     })
     .sort(ordreVerifications);
 }

@@ -43,6 +43,7 @@ Lance un agent neuf qui reçoit seulement la citation, l'auteur, la date et la p
 
 - Un fichier `verifications/<date>/<identifiant>.yaml` par propos, un fichier `interviews/<date>-<media>-<candidat>.yaml` par interview. Les champs sont décrits dans `src/lib/schemas.ts`.
 - `sujet` dit de quoi parle la phrase en trois ou quatre mots neutres (« Article 49.3 », « Colonies de vacances »). Il ne laisse pas deviner le verdict.
+- Une phrase dite ailleurs que dans une interview du site n'a pas de champ `interview` : elle porte `prononce`, avec le jour (`le`) et l'endroit (`ou`, « Discours à Lyon »).
 - `chiffres` va dans le même sens que la phrase : si elle parle de ceux qui partent, pas la part de ceux qui restent. Le chiffre qui tranche vient en premier. Un calcul de ta part le dit dans son libellé.
 - `resume` répond en une ou deux phrases. `explication` tient en trois à cinq courts paragraphes : ce qui est dit, ce que montrent les données, ce qui manque.
 - Chaque interview lue à l'écrit reçoit des `extraits` : 1 à 4 passages de 80 à 600 caractères, moins de 1 500 au total. C'est une citation, pas une copie : l'interview entière reste chez le média.

@@ -8,7 +8,20 @@ video:
   plateforme: youtube
   id: KvWqB0xieQ0
   integrable: true
+extraits:
+  - sujet: Les propriétaires des médias
+    passage: La presse est totalement indépendante mais elle est dans la main de quelques propriétaires. Ce qui est en cause en France, c'est la pluralité
+    page: https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html
+    notes:
+      - mots: elle est dans la main de quelques propriétaires
+        texte: Son programme prévoit une loi contre la concentration des médias. Elle encadrerait la possibilité pour un même groupe de détenir à la fois des journaux, des télévisions et des radios.
+        sources:
+          - titre: "Programme, chapitre 1 : Le pouvoir au peuple"
+            editeur: Site de campagne de Jean-Luc Mélenchon
+            url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1
+            type: candidat
+            consulteLe: 2026-12-25
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

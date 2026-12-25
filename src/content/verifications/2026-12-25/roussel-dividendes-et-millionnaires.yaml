@@ -1,0 +1,61 @@
+date: 2026-12-25
+candidat: roussel
+auteur: Fabien Roussel
+interview: 2026-11-03-franceinfo-roussel
+sujet: Dividendes et nombre de millionnaires
+citation: Nous sommes le deuxième pays au monde à distribuer le plus de dividendes après les États-Unis et avant la Chine, nous sommes le troisième pays en nombre de millionnaires
+pageCitation: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/mobilisations-sociales-colere-des-lyceens-presidentielle-le-8h30-franceinfo-de-fabien-roussel_8244898.html
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: La France est deuxième pour les dividendes au seul deuxième trimestre 2026, quand la plupart de ses entreprises paient. Sur l'année 2024, elle est quatrième, derrière aussi le Royaume-Uni et le Japon. Sa troisième place en millionnaires vient du rapport UBS 2025 ; dans celui de 2026, le Japon et l'Allemagne la devancent.
+resume: Ces rangs ont existé, mais la France est deuxième pour un seul trimestre, celui où ses entreprises versent presque tout. Sur l'année 2024, elle est quatrième. Elle est sixième pour les millionnaires en 2025.
+chiffres:
+  - valeur: 4e
+    libelle: rang de la France pour les dividendes sur toute l'année 2024, devant la Chine (notre classement, données Janus Henderson)
+  - valeur: 2e
+    libelle: rang de la France pour les dividendes au deuxième trimestre 2026 (Janus Henderson)
+  - valeur: 6e
+    libelle: rang de la France en nombre de millionnaires en dollars en 2025 (UBS, édition 2026)
+  - valeur: 3e
+    libelle: rang de la France en nombre de millionnaires en dollars en 2024 (UBS, édition 2025)
+explication: |-
+  Le classement des dividendes vient de la société de gestion Janus Henderson, qui suit les grandes entreprises cotées. Au deuxième trimestre 2026, la France est bien deuxième, avec 70,4 milliards de dollars, derrière les États-Unis (177,2 milliards).
+
+  Mais les entreprises françaises versent presque tous leurs dividendes au deuxième trimestre. Au premier trimestre 2026, la France était dix-septième, selon Contrepoints. Sur toute l'année 2024, elle a versé 74,2 milliards de dollars. Elle est alors quatrième, derrière les États-Unis (651,7), le Royaume-Uni (90,6) et le Japon (86). Elle est devant la Chine (62,7), comme le dit Fabien Roussel.
+
+  Pour les millionnaires, la source est la banque suisse UBS. Son édition 2025 plaçait la France troisième, avec 2,9 millions de personnes en 2024. L'édition suivante, parue en juin 2026, avant l'interview, la place sixième. Les États-Unis, la Chine, le Japon, l'Allemagne et le Royaume-Uni sont devant.
+
+  Le patrimoine est compté en dollars et comprend les logements. La France reste dans les premiers rangs mondiaux sur les deux sujets, mais pas aux places citées sur une année entière ou dans le dernier rapport.
+sources:
+  - titre: "Global Dividend Index, édition 45 : dividendes annuels par pays, de 2018 à 2024"
+    editeur: Janus Henderson
+    url: https://cdn.janushenderson.com/webdocs/JHGDI_Edition_45_final_Report.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Global Dividends & Buybacks Index, édition 2 : deuxième trimestre 2026"
+    editeur: Janus Henderson
+    url: https://cdn.janushenderson.com/webdocs/JHGDBI_Report_Edition+2_Final.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Dividendes : 61 milliards d'euros, beaucoup de bruit et autant de contresens"
+    editeur: Contrepoints
+    url: https://contrepoints.org/dividendes-61-milliards-deuros-beaucoup-de-bruit-et-autant-de-contresens/
+    type: presse
+    publieLe: 2026-09-30
+    consulteLe: 2026-12-25
+  - titre: "UBS: U.S. Added 440,000 Millionaires in 2025"
+    editeur: 401(k) Specialist
+    url: https://401kspecialistmag.com/u-s-added-more-than-440000-millionaires-in-2025-ubs-finds/
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Avec près de 2,9 millions de millionnaires, la France se hisse au 3e rang mondial
+    editeur: Boursorama
+    url: https://www.boursorama.com/budget/actualites/avec-pres-de-2-9-millions-de-millionnaires-la-france-se-hisse-au-3e-rang-mondial-1748ea756ff4f68e3c24a6dafd65f275
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

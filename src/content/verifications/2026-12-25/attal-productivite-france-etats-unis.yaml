@@ -1,0 +1,53 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+interview: 2026-11-19-france-2-attal
+sujet: Productivité et salaires
+citation: Si la productivité en France avait connu la même croissance que la productivité américaine depuis le début des années 2000, on gagnerait 50% de plus.
+pageCitation: https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: Le décrochage est réel, mais 50 % est exagéré. De 2000 à 2025, la productivité horaire a gagné environ 17 % en France et 65 % dans les entreprises américaines hors agriculture, soit un écart d'environ 40 %.
+resume: La productivité a bien augmenté plus vite aux États-Unis qu'en France depuis 2000. Mais avec la hausse américaine, la production par personne en emploi serait plus haute d'environ 27 %, pas de 50 %.
+chiffres:
+  - valeur: +27 %
+    libelle: de production par personne en emploi en France avec la hausse américaine (notre calcul, données de la Banque mondiale)
+  - valeur: +43 %
+    libelle: aux États-Unis entre 2000 et 2025, par personne en emploi (notre calcul, Banque mondiale)
+  - valeur: +13 %
+    libelle: en France entre 2000 et 2025, par personne en emploi (notre calcul, Banque mondiale)
+explication: |-
+  La productivité mesure ce qui est produit par personne en emploi, ou par heure de travail. L'écart entre les deux pays est réel. Entre 2000 et 2025, la production par personne en emploi a augmenté d'environ 43 % aux États-Unis et de 13 % en France, selon les données de la Banque mondiale, hors inflation.
+
+  Si la France avait suivi le rythme américain, cette production serait aujourd'hui plus haute d'environ 27 %. C'est à peu près la moitié du chiffre cité. D'autres mesures donnent un autre résultat. Par heure de travail, l'OFCE, un centre de recherche en économie, mesure un écart de 0,5 point par an entre 1995 et 2019. La mesure la plus élevée que nous ayons calculée est d'environ 39 %. Elle compare la productivité par heure des entreprises américaines hors agriculture à celle de toute l'économie française, donc deux ensembles différents.
+
+  Deuxième limite : une hausse de la productivité n'augmente pas les salaires d'autant de façon automatique. Cela dépend aussi du partage entre salaires et bénéfices, et des cotisations.
+
+  Le compte rendu de franceinfo ne donne pas la source du chiffre de 50 %. Nous n'avons trouvé aucune mesure qui y conduise.
+sources:
+  - titre: "PIB par personne en emploi, en dollars constants de 2021 : France et États-Unis, 2000 à 2025"
+    editeur: Banque mondiale
+    url: https://api.worldbank.org/v2/country/FRA;USA/indicator/SL.GDP.PCAP.EM.KD?format=json&date=2000:2025&per_page=100
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: The Widening Productivity Gap and the Underperformance of ICT-Intensive Sectors in France
+    editeur: OFCE
+    url: https://www.ofce.sciences-po.fr/blog2024/en/2024/20241118_SBPG
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Productivité réelle du travail par heure travaillée, France, 2000 à 2025
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?format=JSON&geo=FR&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2000
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Nonfarm Business Sector: Labor Productivity (données du Bureau of Labor Statistics)"
+    editeur: Réserve fédérale de Saint-Louis
+    url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OPHNFB&cosd=2000-01-01
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

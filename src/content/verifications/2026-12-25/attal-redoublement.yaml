@@ -1,0 +1,46 @@
+date: 2026-12-25
+candidat: attal
+auteur: Gabriel Attal
+interview: 2026-10-15-franceinfo-attal
+sujet: Redoublement
+citation: On ne peut pas garder un système à l'école où les élèves glissent de classe en classe (...), c'est pour ça que quand j'étais ministre, j'avais rétabli le redoublement qui avait pratiquement disparu
+pageCitation: https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-nombre-de-lycees-bloques-ne-peut-pas-etre-le-barometre-du-mouvement-car-le-malaise-reste-assure-gabriel-attal_8238310.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: trompeur
+  remarque: Un décret de mars 2024, annoncé quand il était ministre, permet à l'école de décider le redoublement et non plus seulement de le proposer. Mais il était déjà autorisé par un décret de 2018 et reste rare.
+resume: Un décret de mars 2024 permet aux enseignants de décider un redoublement, et non plus seulement de le proposer. Il est paru quand Gabriel Attal était Premier ministre. Le redoublement était devenu rare, mais restait possible.
+chiffres:
+  - valeur: 98 %
+    libelle: des élèves passaient chaque année du CP au CE1 (ministère de l'Éducation nationale, 2024)
+  - valeur: 4,5 %
+    libelle: des élèves avaient redoublé au cours de leur scolarité (ministère de l'Éducation nationale, 2024)
+explication: |-
+  Gabriel Attal a été ministre de l'Éducation nationale de juillet 2023 à janvier 2024, puis Premier ministre.
+
+  Le redoublement était bien devenu rare. En 2024, le ministère indiquait que 98 % des élèves passaient chaque année du CP au CE1. Seuls 4,5 % des élèves avaient redoublé au cours de leur scolarité.
+
+  La règle a changé avec un décret du 16 mars 2024. À l'école élémentaire, le conseil des maîtres peut « décider » un redoublement. Avant, il pouvait seulement le « proposer ». Les parents gardent un droit de recours.
+
+  Deux nuances. Le redoublement n'avait pas été supprimé : un décret de 2018 l'encadrait déjà, et celui de 2024 l'a rendu plus facile à décider. Et ce décret date de la période où Gabriel Attal était Premier ministre. Il avait annoncé la mesure le 5 décembre 2023, quand il était ministre de l'Éducation nationale. La seconde analyse juge le mot « rétabli » trompeur, car le redoublement reste rare. Nous retenons le verdict le plus favorable : la règle a bien changé, et la phrase dit elle-même que le redoublement avait « pratiquement » disparu, pas qu'il était interdit.
+sources:
+  - titre: "Question écrite n° 15087 : redoublement"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE15087.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Groupes de niveau, redoublement : le gouvernement passe en force malgré l'hostilité de la communauté éducative"
+    editeur: Maire-info
+    url: https://www.maire-info.com/aducation/groupes-de-niveau-redoublement-le-gouvernement-passe-en-force-malgre-lhostilite-de-la-communaute-educative-article-28421
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Question écrite n° 16484 : décret sur le redoublement, dispositif d'appel"
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE16484.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

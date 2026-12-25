@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: villepin
+auteur: Dominique de Villepin
+interview: 2026-11-05-france-2-villepin
+sujet: Dividendes versés
+citation: il y a eu 100 milliards d'euros de distribués en dividendes l'année dernière
+pageCitation: https://www.franceinfo.fr/politique/les-propos-qu-il-tient-sont-une-incitation-au-racisme-assure-dominique-de-villepin-apres-les-paroles-d-edouard-philippe-sur-les-francais-issus-de-l-immigration_8268926.html
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: L'ordre de grandeur correspond aux 107,5 milliards d'euros rendus en 2025 par les groupes du CAC 40 à leurs actionnaires. Mais ce total comprend 72,8 milliards de dividendes et 34,8 milliards de rachats d'actions. Pour l'ensemble des entreprises, les montants de l'Insee sont plus élevés, car ils comptent aussi les dividendes versés entre sociétés.
+resume: "L'ordre de grandeur existe : les groupes du CAC 40 ont versé 107,5 milliards d'euros à leurs actionnaires en 2025. Mais ce total ajoute aux dividendes, 72,8 milliards, des rachats d'actions."
+chiffres:
+  - valeur: 72,8 Md€
+    libelle: de dividendes versés par les groupes du CAC 40 en 2025 (lettre Vernimmen)
+  - valeur: 107,5 Md€
+    libelle: de dividendes et de rachats d'actions, CAC 40, 2025 (lettre Vernimmen)
+  - valeur: 59,4 Md€
+    libelle: de dividendes versés moins dividendes reçus, sociétés non financières, 2025 (notre calcul, Insee)
+explication: |-
+  Dominique de Villepin ne dit pas de quelles entreprises il parle. Il part de ce montant pour proposer qu'un euro sur trois aille aux salariés.
+
+  Le chiffre le plus proche est celui de la lettre Vernimmen, une publication financière. En 2025, les groupes du CAC 40 ont reversé 107,5 milliards d'euros à leurs actionnaires. Ce total compte 72,8 milliards de dividendes et 34,8 milliards de rachats d'actions. Quand une entreprise rachète ses propres actions, l'argent va aussi à des actionnaires, mais ce n'est pas un dividende.
+
+  L'Insee compte plus large : toutes les sociétés non financières installées en France. Elles ont versé 297,9 milliards d'euros de dividendes en 2025, et en ont reçu 238,5 milliards, car elles sont souvent actionnaires d'autres sociétés. La différence est de 59,4 milliards.
+
+  Le montant de 100 milliards est donc proche de ce que les actionnaires du CAC 40 ont touché, mais pas des seuls dividendes.
+sources:
+  - titre: "Entreprises non financières en 2025, tableau 7.101 : compte des sociétés non financières"
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8988829?sommaire=8988934
+    type: primaire
+    publieLe: 2026-06-04
+    consulteLe: 2026-12-25
+  - titre: "Cac 40 : voici les groupes du CAC 40 qui ont le plus rendu de cash à leurs actionnaires en 2025"
+    editeur: BFM Bourse
+    url: https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-totalenergies-sanofi-bnp-paribas-axa-lvmh-voici-les-groupes-du-cac-40-qui-ont-le-plus-rendu-de-cash-a-leurs-actionnaires-en-2025-1154553.html
+    type: presse
+    publieLe: 2026-01-25
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

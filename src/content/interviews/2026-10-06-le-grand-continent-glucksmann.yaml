@@ -1,0 +1,28 @@
+media: Le Grand Continent
+emission: Quelle géopolitique pour la primaire socialiste ?
+date: 2026-10-06
+invite: Raphaël Glucksmann
+candidat: glucksmann
+url: https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/
+extraits:
+  - sujet: Pétrole et gaz importés
+    passage: "Le choc pétrolier que nous subissons depuis février, le plus violent depuis 1973, le rappelle : près des deux tiers de notre énergie viennent encore du pétrole et du gaz importés, pour un milliard d'euros par semaine."
+    page: https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/
+    notes:
+      - mots: près des deux tiers de notre énergie viennent encore du pétrole et du gaz importés
+        texte: En 2025, le pétrole et le gaz font environ 56 % de l'énergie consommée par les usagers. C'est un peu moins que deux tiers.
+        verification: 2026-12-25/glucksmann-petrole-et-gaz-importes
+      - mots: pour un milliard d'euros par semaine
+        texte: La facture énergétique était de 45,8 milliards d'euros en 2025, soit près de 0,9 milliard par semaine. Les prix ont monté en 2026.
+        verification: 2026-12-25/glucksmann-petrole-et-gaz-importes
+  - sujet: Intelligence artificielle
+    passage: "Mais la souveraineté ne se résume pas à un grand modèle : elle exige de maîtriser toute la chaîne, des puces au cloud, de l'énergie aux compétences. Je propose donc un plan IA européen."
+    page: https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/
+    notes:
+      - mots: Je propose donc un plan IA européen
+        texte: Son programme prévoit un plan européen pour maîtriser toute la chaîne de l'intelligence artificielle.
+        point: societe-numerique/intelligence-artificielle
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

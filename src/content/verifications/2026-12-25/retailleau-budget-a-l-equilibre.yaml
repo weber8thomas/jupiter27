@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-14-le-grand-continent-retailleau
+sujet: Budget à l'équilibre
+citation: Depuis 1974, nous ne parvenons plus à voter un budget à l'équilibre
+pageCitation: https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Il a raison sur le résultat : les comptes publics sont en déficit chaque année depuis 1975. Mais les budgets de 1975 et 1976 avaient bien été votés en équilibre, selon un rapport du Sénat ; c'est leur exécution qui a fini en déficit."
+resume: "Les comptes publics n'ont plus été en excédent depuis 1974, c'est exact. Une précision sur le mot « voter » : le budget de 1976, voté fin 1975, était encore en équilibre sur le papier. Il a fini en déficit."
+chiffres:
+  - valeur: "1974"
+    libelle: dernière année où les comptes publics finissent en excédent, de 0,1 % du PIB (Insee)
+  - valeur: 5,1 %
+    libelle: "du PIB : déficit public en 2025 (Insee)"
+  - valeur: 17 milliards
+    libelle: de francs de déficit réel en 1976, pour un budget voté en équilibre (Larousse, Journal de l'année)
+explication: |-
+  L'Insee publie le solde des comptes publics depuis 1949. Il est positif de 0,1 % du PIB en 1974. Il est négatif toutes les années suivantes, jusqu'en 2025, avec un déficit de 5,1 % du PIB.
+
+  Bruno Retailleau parle du budget « voté ». C'est un peu différent. Le parlement vote un budget avant le début de l'année, avec des prévisions. Un rapport du Sénat de 1976 rappelle que les budgets de 1975 et de 1976 avaient été votés en équilibre. Le projet de budget pour 1977 était aussi présenté en léger excédent.
+
+  Ces prévisions n'ont pas tenu. L'année 1975 a fini avec environ 38 milliards de francs de déficit, et 1976 avec environ 17 milliards.
+
+  La date de 1974 est donc juste pour les comptes réels. Pour le vote, il faut ajouter un ou deux ans. Une proposition de loi déposée à l'Assemblée en 2025 retient la même date que Bruno Retailleau.
+sources:
+  - titre: Capacité ou besoin de financement des administrations publiques par sous-secteur
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2381402
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Rapport n° 65 sur le projet de loi de finances pour 1977
+    editeur: Sénat
+    url: https://www.senat.fr/rap/1976-1977/i1976_1977_0065_01.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Journal de l'année, édition 1977 : budget"
+    editeur: Larousse
+    url: https://www.larousse.fr/archives/journaux_annee/1977/42/budget
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: Proposition de loi constitutionnelle n° 880
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B0880.html
+    type: primaire
+    publieLe: 2025-02-03
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

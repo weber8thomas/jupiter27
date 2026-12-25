@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-valeurs-actuelles-lisnard
+sujet: Part du travail dans les titres de séjour
+citation: "Aujourd’hui, elle ne représenterait qu’environ 13 % des titres de séjour : 87 % relèveraient d’autres motifs."
+pageCitation: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le ministère de l'Intérieur compte 51 190 premiers titres de séjour pour motif économique en 2025, sur 384 230, soit 13,3 %. Ce calcul porte sur les premiers titres délivrés dans l'année, pas sur tous les titres en cours de validité.
+resume: C'est exact pour les premiers titres de séjour. En 2025, 13 % ont été délivrés pour un motif économique, selon l'Insee. Ce chiffre ne compte pas tous les étrangers qui travaillent.
+chiffres:
+  - valeur: 13 %
+    libelle: des premiers titres de séjour délivrés pour un motif économique en 2025 (Insee)
+  - valeur: 51 000
+    libelle: premiers titres pour motif économique, sur 377 000 en 2025 (Insee)
+  - valeur: 31 %
+    libelle: des premiers titres délivrés pour des études, le premier motif en 2025 (Insee)
+explication: |-
+  David Lisnard parle ici de l'immigration de travail. L'Insee publie la répartition des premiers titres de séjour par motif. En 2025, 377 000 ont été délivrés, dont 51 000 pour un motif économique, soit 13 %.
+
+  Les autres motifs représentent donc 87 %. Les études viennent en tête (31 %), devant la famille (24 %) et les motifs humanitaires (23 %). Le reste correspond à des motifs divers.
+
+  Deux précisions. Ces chiffres portent sur les premiers titres délivrés dans l'année, et non sur les 4,5 millions d'étrangers qui ont un titre valide. Ensuite, le motif du titre ne dit pas qui travaille : le chiffre des titres économiques ne permet pas de compter tous les nouveaux arrivants qui ont un emploi, rappelle La Clé Publique.
+
+  La part du motif économique a augmenté : elle était de 9 % en 2011.
+sources:
+  - titre: Immigration, intégration et discriminations
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8996938
+    type: primaire
+    publieLe: 2026-10-15
+    consulteLe: 2026-12-25
+  - titre: "Immigration : les « 500 000 entrées » mélangent quatre réalités"
+    editeur: La Clé Publique
+    url: https://laclepublique.fr/national/articles/2026/2026-09-02-immigration-chiffres-bardella/
+    type: presse
+    publieLe: 2026-09-02
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

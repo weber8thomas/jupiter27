@@ -1,0 +1,54 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-10-29-agra-presse-batho
+sujet: Nombre d'agriculteurs depuis 1950
+citation: le nombre d'agriculteurs a été divisé par six depuis les années cinquante
+pageCitation: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Elle retrouve l'ordre de grandeur pour les fermes : 2,3 millions d'exploitations en 1955, 349 600 en 2023 en France métropolitaine, soit 6,6 fois moins. Ce chiffre compte des exploitations, pas des personnes : une ferme peut avoir plusieurs exploitants."
+resume: "L'ordre de grandeur est juste. C'est le nombre d'exploitations agricoles qui a été divisé par six environ : 2,3 millions en 1955, 349 600 en 2023."
+chiffres:
+  - valeur: 2,3 millions
+    libelle: d'exploitations agricoles en 1955 (Insee)
+  - valeur: 349 600
+    libelle: exploitations en France métropolitaine en 2023 (Agreste)
+  - valeur: 6,6
+    libelle: fois moins d'exploitations entre 1955 et 2023 (notre calcul)
+  - valeur: 400 000
+    libelle: personnes environ ont pour emploi principal agriculteur exploitant en 2019 (Insee)
+explication: |-
+  En 1955, la France comptait 2,3 millions d'exploitations agricoles, selon l'Insee. En 2023, elle en compte 349 600 en métropole, selon le service statistique du ministère de l'Agriculture. C'est 6,6 fois moins.
+
+  Le recensement de 2020 en comptait 389 800. Avec ce chiffre, le nombre d'exploitations a été divisé par 5,9.
+
+  Delphine Batho parle des agriculteurs, pas des exploitations. Les deux nombres ne sont pas identiques, car une exploitation peut avoir plusieurs chefs. En 2019, l'Insee comptait environ 400 000 personnes dont l'emploi principal est agriculteur exploitant. Nous n'avons pas trouvé de série unique qui compte ces personnes depuis les années 1950.
+sources:
+  - titre: L'agriculture française depuis cinquante ans
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/fichier/1372289/agrifra07c.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Enquête sur la structure des exploitations agricoles en 2023
+    editeur: Agreste, ministère de l'Agriculture
+    url: https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/Pri2502/Primeur2025-2_ESEA-2023_v2.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Recensement agricole 2020
+    editeur: Agreste, ministère de l'Agriculture
+    url: https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/Pri2213/Primeur%202022-13_RA2020_%20VersionD%C3%A9finitive.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Les agriculteurs : de moins en moins nombreux et de plus en plus d'hommes"
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/4806717
+    type: primaire
+    publieLe: 2020-10-23
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

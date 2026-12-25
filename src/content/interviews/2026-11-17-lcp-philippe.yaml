@@ -8,7 +8,15 @@ video:
   plateforme: youtube
   id: Z8JbqHbTSGs
   integrable: true
+extraits:
+  - sujet: Santé mentale des jeunes
+    passage: Non. On n'est pas très bon. Parce qu'on ne regarde pas assez. Parce qu'on n'écoute pas assez
+    page: https://lcp.fr/actualites/j-ai-deja-fait-des-erreurs-bien-sur-beaucoup-edouard-philippe-passe-le-brevet
+    notes:
+      - mots: on ne regarde pas assez
+        texte: Son programme prévoit un bilan de santé mentale à l'école pour chaque enfant, à six et à douze ans.
+        point: sante/sante-mentale
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

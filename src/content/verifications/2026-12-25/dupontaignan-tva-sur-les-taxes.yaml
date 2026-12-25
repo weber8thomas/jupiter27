@@ -1,0 +1,42 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-09-20-sud-radio-dupontaignan
+sujet: TVA sur les carburants
+citation: Je supprime la TVA sur la taxe. Vous savez qu’on est un des seuls pays au monde à taxer une taxe.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+verdict: faux
+secondAvis:
+  verdict: faux
+  remarque: La TVA s'applique bien sur les taxes des carburants en France, mais ce n'est pas une exception. L'article 78 de la directive européenne sur la TVA impose d'inclure les autres taxes dans le prix taxé, dans tous les pays de l'Union. Le Royaume-Uni fait de même.
+resume: En France, la TVA s'applique bien aussi aux taxes sur les carburants. Mais cette règle vient d'une directive européenne. Elle vaut dans les 27 pays de l'Union européenne.
+chiffres:
+  - valeur: "27"
+    libelle: pays de l'Union européenne soumis à la directive sur la TVA, qui prévoit cette règle
+  - valeur: 21,4 %
+    libelle: taux moyen de TVA sur les carburants dans l'Union européenne, contre 20 % en France (Toute l'Europe, novembre 2026)
+explication: |-
+  Le mécanisme existe. En France, la TVA sur les carburants se calcule sur le prix qui comprend déjà l'accise, une taxe sur l'énergie. On paie donc de la TVA sur une taxe.
+
+  La France n'est pas un cas rare. En 2020, le ministère de l'Économie et des Finances a expliqué cette règle dans une réponse à une question écrite de Nicolas Dupont-Aignan, alors député. La base de la TVA comprend tous les impôts et taxes, sauf la TVA elle-même. C'est ce que prévoit la directive européenne de 2006 sur la TVA. Selon le ministère, « toute autre solution serait contraire au droit communautaire ».
+
+  La directive s'applique à tous les États membres. Le site Toute l'Europe décrit le même calcul pour les carburants dans les pays de l'Union : la TVA s'ajoute après les droits d'accise.
+
+  Nous n'avons pas trouvé de liste officielle pour tous les pays du monde. Mais les 27 pays de l'Union suffisent à montrer que la France n'est pas « un des seuls ».
+sources:
+  - titre: "Question écrite n° 24836 : double taxation sur l'énergie"
+    editeur: Assemblée nationale
+    url: https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE24836.pdf
+    type: primaire
+    publieLe: 2020-03-03
+    consulteLe: 2026-12-25
+  - titre: "Essence, diesel : quel est le prix des carburants dans l'Union européenne ?"
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/economie-et-social/le-prix-des-carburants-en-europe/
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

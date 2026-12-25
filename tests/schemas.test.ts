@@ -37,6 +37,11 @@ describe('vérifications', () => {
     refuse(schemaVerification.safeParse(verification({ statut: 'relu' })), /qui l’a relu/);
     refuse(schemaVerification.safeParse(verification({ relecture: { par: 'x', le: '2027-01-05' } })), /statut/);
   });
+  it('demande où et quand une phrase a été dite, une seule fois', () => {
+    ok(schemaVerification.safeParse(verification({ interview: '2027-01-04-radio-exemple' })));
+    refuse(schemaVerification.safeParse({ ...verification(), prononce: undefined }), /où et quand/);
+    refuse(schemaVerification.safeParse({ ...verification(), interview: '2027-01-04-radio-exemple' }), /où et quand/);
+  });
   it('refuse un champ inconnu, pour attraper les fautes de frappe', () => {
     refuse(schemaVerification.safeParse({ ...verification(), verdikt: 'faux' }));
   });

@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: philippe
+auteur: Édouard Philippe
+interview: 2026-12-11-le-grand-continent-philippe
+sujet: Budget de l'Espagne
+citation: Elle n'a pas adopté de nouveau budget depuis trois ans, elle en est même à son quatrième exercice sous le même budget.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le dernier budget de l'État voté en Espagne est celui de 2023. Il a été prolongé en 2024, 2025 et 2026 : 2026 est donc bien le quatrième exercice sous ce budget. Le gouvernement espagnol l'a encore prolongé pour 2027, le 21 décembre 2026."
+resume: C'est exact. Le dernier budget voté en Espagne est celui de 2023. Il a été reconduit en 2024, en 2025 et en 2026, ce qui fait quatre années sous le même budget.
+chiffres:
+  - valeur: "4"
+    libelle: années sous le même budget en Espagne, de 2023 à 2026 (notre calcul)
+  - valeur: "2023"
+    libelle: année du dernier budget voté en Espagne (loi du 23 décembre 2022)
+explication: |-
+  « Elle » désigne l'Espagne. Édouard Philippe la cite pour dire qu'un État peut fonctionner un temps sans voter de nouveau budget. Il ajoute qu'il n'y voit pas un modèle.
+
+  La dernière loi de budget espagnole date du 23 décembre 2022 et porte sur l'année 2023. Si aucun nouveau budget n'est voté avant le 1er janvier, la Constitution espagnole prévoit que l'ancien continue de s'appliquer.
+
+  C'est ce qui s'est passé pour 2024, 2025 et 2026. L'année 2026 est donc bien la quatrième sous ce budget. Le 21 décembre 2026, après l'entretien, le gouvernement espagnol a organisé une nouvelle reconduction pour 2027.
+
+  « Depuis trois ans » se comprend comme trois budgets non adoptés. En dates, le dernier vote remonte à presque quatre ans.
+sources:
+  - titre: Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023
+    editeur: Boletín Oficial del Estado
+    url: https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Acuerdo por el que se establecen los criterios de aplicación para 2027 de la prórroga de los PGE vigentes en 2026
+    editeur: Ministère des Finances d'Espagne
+    url: https://www.hacienda.gob.es/gl-ES/Prensa/Noticias/Paginas/2026/20261221-NP-PRORROGA-PGE-2027.aspx
+    type: primaire
+    publieLe: 2026-12-21
+    consulteLe: 2026-12-25
+  - titre: El Gobierno vuelve a agotar los plazos legales para presentar los Presupuestos Generales del Estado
+    editeur: Newtral
+    url: https://www.newtral.es/presupuestos-generales-estado-pge-gobierno-hacienda/20261001/
+    type: presse
+    publieLe: 2026-10-01
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

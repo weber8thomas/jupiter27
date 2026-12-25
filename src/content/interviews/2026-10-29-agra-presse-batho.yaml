@@ -1,0 +1,55 @@
+media: Agra Presse
+date: 2026-10-29
+invite: Delphine Batho
+candidat: batho
+url: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+extraits:
+  - sujet: Aides de la PAC
+    passage: Dans cinq ans, les aides Pac seront conditionnées à l'agriculture biologique et à l'agroécologie. Dans l'immédiat, les aides seront donc maintenues.
+    page: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+    notes:
+      - mots: les aides Pac seront conditionnées à l'agriculture biologique et à l'agroécologie
+        texte: "C'est sa réponse sur ce point : réserver les aides publiques à l'agriculture biologique et à l'agroécologie à la fin du quinquennat."
+        point: agriculture/aides-europeennes
+  - sujet: Nombre d'agriculteurs
+    passage: On ne peut pas dire que le système actuel les rémunère bien. Ça, ce n'est pas vrai. Et le nombre d'agriculteurs a été divisé par six depuis les années cinquante.
+    page: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+    notes:
+      - mots: le nombre d'agriculteurs a été divisé par six depuis les années cinquante
+        texte: "Plutôt vrai : c'est le nombre d'exploitations qui a été divisé par six environ, de 2,3 millions en 1955 à 349 600 en 2023."
+        verification: 2026-12-25/batho-nombre-agriculteurs
+  - sujet: Interdiction de pesticides
+    passage: Une interdiction immédiate des pesticides cancérigènes et des pesticides qui se dégradent en PFAS, c'est-à-dire qui deviennent des polluants éternels.
+    page: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+    notes:
+      - mots: Une interdiction immédiate des pesticides cancérigènes
+        texte: Sa réponse sur ce point prévoit aussi de sortir de tous les pesticides en cinq ans.
+        point: agriculture/pesticides
+  - sujet: Néonicotinoïdes
+    passage: Je suis à l'origine de l'interdiction des néonicotinoïdes en France. À l'époque, on m'avait prédit un effondrement des rendements dans un certain nombre de productions.
+    page: https://www.agra.fr/formats/interviews/delphine-batho-conditionner-les-aides-pac-la-bio-dici-cinq-ans
+    notes:
+      - mots: Je suis à l'origine de l'interdiction des néonicotinoïdes en France
+        texte: Le 19 mars 2015, les députés ont voté un amendement de Delphine Batho et Gérard Bapt pour interdire ces insecticides. L'interdiction s'applique depuis le 1er septembre 2018. Des dérogations ont été accordées pour la betterave en 2021 et 2022, puis jugées illégales par le Conseil d'État en 2023.
+        sources:
+          - titre: Interdiction d'utilisation des produits à base de néonicotinoïdes
+            editeur: Terre-net
+            url: https://www.terre-net.fr/produits-phytos/article/108745/les-neonicotinoides-interdits-a-compter-du-1er-janvier-2016
+            type: presse
+            publieLe: 2015-03-23
+            consulteLe: 2026-12-25
+          - titre: Question écrite n° 9608 sur l'application de l'article 125 de la loi biodiversité
+            editeur: Assemblée nationale
+            url: https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE9608.pdf
+            type: primaire
+            consulteLe: 2026-12-25
+          - titre: "Néonicotinoïdes : pas de dérogation possible à l'interdiction européenne"
+            editeur: Conseil d'État
+            url: https://conseil-etat.fr/actualites/neonicotinoides-pas-de-derogation-possible-a-l-interdiction-europeenne
+            type: primaire
+            publieLe: 2023-05-03
+            consulteLe: 2026-12-25
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -4,7 +4,35 @@ date: 2026-12-21
 invite: Jean-Luc Mélenchon
 candidat: melenchon
 url: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+extraits:
+  - sujet: La France de 1958 et celle de 2026
+    passage: Plus de la moitié de la population désormais ne vit plus dans son département de naissance. […] En 1958, le premier emploi stable était à 20 ans, aujourd'hui, il est à 27 ans.
+    page: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: Plus de la moitié de la population
+        texte: "C'est exact, de peu : environ 50,4 % de la population en 2023, d'après les données de l'Insee."
+        verification: 2026-12-24/melenchon-departement-de-naissance
+      - mots: le premier emploi stable était à 20 ans, aujourd'hui, il est à 27 ans
+        texte: Ces deux âges viennent d'un avis du Conseil économique, social et environnemental de 2019. Mais 20 ans est l'âge de 1975, pas de 1958.
+        verification: 2026-12-25/melenchon-premier-emploi-stable
+  - sujet: Révoquer un élu par référendum
+    passage: À présent il s'agit de passer à une constitution dont le cœur est la souveraineté permanente du peuple avec le droit au référendum d'initiative citoyenne et au référendum révocatoire. […] Quant au référendum révocatoire, il est en place en Équateur pour tous les élus, au Mexique pour le président, dans 19 États fédérés des États-Unis d'Amérique et dans 2 provinces du Canada.
+    page: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: droit au référendum d'initiative citoyenne et au référendum révocatoire
+        texte: Son programme prévoit un référendum citoyen pour proposer ou abroger une loi, révoquer un élu ou modifier la Constitution.
+        point: institutions/referendum
+      - mots: dans 19 États fédérés des États-Unis d'Amérique et dans 2 provinces du Canada
+        texte: Les chiffres sont exacts. En Colombie-Britannique, il s'agit d'une pétition suivie d'une élection partielle, sans vote de révocation.
+        verification: 2026-12-25/melenchon-referendum-revocatoire
+  - sujet: Les brevets sur les vaccins
+    passage: La levée des brevets sur les vaccins ? J'y ai appelé avec Lula pendant le Covid. Tous les pays du continent africain l'ont réclamée. En France, jusqu'en 1959, il était interdit de déposer un brevet sur un vaccin.
+    page: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: jusqu'en 1959, il était interdit de déposer un brevet sur un vaccin
+        texte: "C'est exact pour le vaccin lui-même : la loi de 1844 excluait les remèdes des brevets. Un procédé de fabrication pouvait, lui, être breveté."
+        verification: 2026-12-25/melenchon-brevets-sur-les-vaccins
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

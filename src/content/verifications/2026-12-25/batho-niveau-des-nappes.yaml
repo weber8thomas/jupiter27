@@ -1,0 +1,45 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Niveau des nappes phréatiques
+citation: 62 % des nappes phréatiques au moment où je parle de France sont en dessous de leur niveau habituel
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Elle est très proche du dernier bilan du BRGM, le service géologique national : 60 % des points de mesure étaient sous la normale au 1er décembre 2026, après 64 % fin octobre. Le bilan compte des points de mesure, pas des nappes entières."
+resume: C'est exact. Au 15 décembre 2026, le BRGM, le service géologique national, classe 62 % des points de mesure des nappes sous les normales du mois.
+chiffres:
+  - valeur: 62 %
+    libelle: des points de mesure sous les normales du mois, au 15 décembre 2026 (BRGM)
+  - valeur: 60 %
+    libelle: au 1er décembre 2026 (BRGM, cité par Terre-net)
+  - valeur: 64 %
+    libelle: fin octobre 2026 (BRGM, cité par Terre-net)
+explication: |-
+  Le BRGM suit le niveau des nappes d'eau souterraine et publie un bulletin de situation. Celui du 15 décembre 2026 indique que 62 % des points d'observation sont sous les normales mensuelles.
+
+  Le pourcentage porte sur des points de mesure, pas sur des nappes entières. La formule de Delphine Batho est donc un raccourci. Terre-net emploie le même pour les chiffres du 1er décembre.
+
+  Le même bulletin note que les nappes se remplissent depuis un mois : le niveau monte sur 62 % des points, il est stable sur 12 % et il baisse sur 26 %.
+
+  Dans la même phrase, Delphine Batho attribue cette situation au changement climatique. Cette vérification ne porte que sur le chiffre.
+sources:
+  - titre: Nappes d'eau souterraine au 15 décembre 2026
+    editeur: BRGM
+    url: https://www.brgm.fr/fr/actualite/communique-presse/nappes-eau-souterraine-au-15-decembre-2026
+    type: primaire
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+  - titre: La situation des nappes phréatiques reste « dégradée » en ce début décembre
+    editeur: Terre-net
+    url: https://www.terre-net.fr/irrigation/article/907120/la-situation-des-nappes-phreatiques-reste-degradee
+    type: presse
+    publieLe: 2026-12-08
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

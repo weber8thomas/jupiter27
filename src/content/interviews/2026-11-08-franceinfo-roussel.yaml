@@ -1,0 +1,28 @@
+media: franceinfo
+emission: Le Grand Enjeu
+date: 2026-11-08
+invite: Fabien Roussel
+candidat: roussel
+url: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/revalorisation-du-smic-fabien-roussel-souhaite-l-augmentation-generalisee-des-salaires_8273774.html
+extraits:
+  - sujet: Smic et inflation
+    passage: aujourd’hui, il n’y a que le SMIC qui est indexé sur l’inflation et qui augmente de manière régulière. Et là, le gouvernement va peut-être proposer juste d’avancer d’un mois l’augmentation du SMIC, parce qu’il va augmenter automatiquement au 1er janvier.
+    page: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/revalorisation-du-smic-fabien-roussel-souhaite-l-augmentation-generalisee-des-salaires_8273774.html
+    notes:
+      - mots: il n’y a que le SMIC qui est indexé sur l’inflation
+        texte: La loi indexe le Smic sur les prix. Elle interdit l'indexation automatique des autres salaires.
+        verification: 2026-12-25/roussel-smic-indexe-inflation
+  - sujet: Échelle mobile des salaires
+    passage: L’ensemble des salaires indexés sur l’inflation, l’ensemble des salaires indexés sur le SMIC. Avant, il existait un mécanisme dans la loi qui s’appelait l’échelle mobile des salaires, qui a été supprimée à la fin des années 80. Il faudrait la rétablir
+    page: https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/revalorisation-du-smic-fabien-roussel-souhaite-l-augmentation-generalisee-des-salaires_8273774.html
+    notes:
+      - mots: L’ensemble des salaires indexés sur l’inflation
+        texte: Son programme prévoit d'indexer les salaires sur les prix et de porter le Smic à 2 200 euros brut par mois.
+        point: pouvoir-achat/smic-bas-salaires
+      - mots: qui a été supprimée à la fin des années 80
+        texte: L'indexation automatique des salaires a pris fin en 1983. Depuis 1958, la loi interdisait déjà ces clauses, sauf pour le salaire minimum.
+        verification: 2026-12-25/roussel-echelle-mobile-des-salaires
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

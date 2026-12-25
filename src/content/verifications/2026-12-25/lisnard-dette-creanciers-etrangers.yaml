@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-l-express-lisnard
+sujet: Part de la dette détenue hors de France
+citation: Comment être indépendants dans nos prises de position si nous dépendons de créanciers étrangers à près de 60 % ?
+pageCitation: https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: La Banque de France compte 58,4 % de la dette publique de long terme détenue par des non-résidents fin juin 2026. Pour la seule dette négociable de l'État, la part était de 56 % fin 2025. Les non-résidents comprennent aussi des investisseurs de la zone euro.
+resume: "C'est juste, en arrondissant, pour la dette de l'État sur les marchés : 57,5 % était détenue hors de France fin mars 2026. Pour l'ensemble de la dette publique, la part est plus basse : 52,7 % fin 2025."
+chiffres:
+  - valeur: 57,5 %
+    libelle: de la dette négociable de l'État détenue par des non-résidents, fin mars 2026 (Banque de France)
+  - valeur: 52,7 %
+    libelle: des titres de toute la dette publique détenus par des non-résidents, fin 2025 (estimation du FMI)
+  - valeur: 47,5 %
+    libelle: de la dette négociable de l'État détenue par des non-résidents, fin 2021 (Banque de France)
+explication: |-
+  David Lisnard ne précise pas de quelle dette il parle. Le chiffre le plus suivi porte sur la dette négociable de l'État, celle qui s'échange sur les marchés. Fin mars 2026, 57,5 % était détenue par des non-résidents, selon la Banque de France. Ce chiffre figure dans un rapport du gouvernement annexé au budget 2027. « Près de 60 % » est donc un arrondi.
+
+  Si l'on prend toute la dette publique, avec la Sécurité sociale et les collectivités, la part est plus basse. Le FMI l'estime à 52,7 % fin 2025, selon le même rapport.
+
+  La part détenue hors de France monte depuis 2022. Elle était de 47,5 % fin 2021. Le rapport l'explique par la fin des achats de dette de la Banque centrale européenne, que la Banque de France réalisait en partie.
+
+  Un non-résident n'est pas forcément un État étranger. Ce sont aussi des banques, des assureurs ou des fonds. Près des trois quarts viennent de la zone euro, selon un rapport du Sénat. Cette vérification porte sur le chiffre, et non sur son effet sur l'indépendance du pays, qui est un avis.
+sources:
+  - titre: Rapport sur la dette des administrations publiques, annexe au projet de loi de finances pour 2027
+    editeur: Gouvernement, via Vie publique
+    url: https://www.vie-publique.fr/files/rapport/pdf/304888.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Projet de loi de finances pour 2027 : engagements financiers de l'État"
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l26-156-313/l26-156-313_mono.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Qui détient vraiment la dette française ?
+    editeur: La Note
+    url: https://lanote.net/articles/detention-dette-francaise
+    type: presse
+    publieLe: 2026-08-13
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

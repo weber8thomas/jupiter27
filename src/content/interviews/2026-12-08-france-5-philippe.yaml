@@ -1,0 +1,18 @@
+media: France 5
+emission: C à vous
+date: 2026-12-08
+invite: Édouard Philippe
+candidat: philippe
+url: https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html
+extraits:
+  - sujet: Déficit en Europe
+    passage: le seul pays en Europe incapable de descendre en dessous de 5% de déficit sur notre PIB.
+    page: https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html
+    notes:
+      - mots: le seul pays en Europe
+        texte: "En 2025, quatre pays de l'Union européenne dépassaient 5 % de déficit : la Roumanie, la Pologne, la Belgique et la France."
+        verification: 2026-12-25/philippe-deficit-europe
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

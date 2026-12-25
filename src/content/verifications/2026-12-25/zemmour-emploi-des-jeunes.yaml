@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: zemmour
+auteur: Éric Zemmour
+interview: 2026-11-26-europe-1-zemmour
+sujet: Part des jeunes qui travaillent
+citation: On a 35% des jeunes qui travaillent. Avant le collège unique, on avait plus de 50%.
+pageCitation: https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Il retrouve les chiffres de l'Insee pour les 15-24 ans : 53,8 % en emploi en 1975, 34,5 % en 2025. Le lien avec le collège unique n'est pas établi par ces chiffres : l'Insee explique surtout le recul de l'activité des jeunes par des études plus longues."
+resume: "C'est exact pour les 15 à 24 ans : 34,5 % ont un emploi en 2025, contre 53,7 % en 1975. Selon l'Insee, l'allongement des études a fait reculer l'activité des jeunes jusqu'à la fin des années 1990."
+chiffres:
+  - valeur: 34,5 %
+    libelle: des 15 à 24 ans ont un emploi en 2025 (Insee)
+  - valeur: 53,7 %
+    libelle: en 1975 (Insee)
+  - valeur: 51,5 %
+    libelle: en 1977, année où le collège unique entre en vigueur (Insee)
+explication: |-
+  L'Insee mesure la part des 15 à 24 ans qui ont un emploi. Elle est de 34,5 % en 2025. Elle était de 53,7 % en 1975, de 52,8 % en 1976 et de 51,5 % en 1977.
+
+  Le collège unique vient de la réforme Haby. Elle supprime les filières en sixième à partir de la rentrée 1977. Avant cette date, le taux dépassait bien 50 %.
+
+  La phrase rapproche deux dates. Elle ne prouve pas que le collège unique est la cause de la baisse. L'Insee explique le recul de la part des jeunes présents sur le marché du travail, jusqu'à la fin des années 1990, par l'allongement des études.
+
+  Éric Zemmour dit aussi que sa réforme scolaire permettra de revenir à 50 %. C'est une prévision : cette vérification ne porte pas dessus.
+sources:
+  - titre: "Activité, emploi et chômage en 2025 et en séries longues : l'emploi"
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8901327?sommaire=8977323
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Population active, France, portrait social
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/8612528?sommaire=8612596
+    type: primaire
+    publieLe: 2025-11-18
+    consulteLe: 2026-12-25
+  - titre: "Primaire et secondaire : lente mise en place de la réforme Haby, Journal de l'année 1977"
+    editeur: Larousse
+    url: https://www.larousse.fr/archives/journaux_annee/1977/305/education
+    type: presse
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

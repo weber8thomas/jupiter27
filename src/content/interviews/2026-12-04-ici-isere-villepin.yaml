@@ -1,0 +1,18 @@
+media: ICI Isère
+emission: L'invité d'ICI Matin
+date: 2026-12-04
+invite: Dominique de Villepin
+candidat: villepin
+url: https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-isere/presidentielle-2027-dominique-de-villepin-de-passage-en-isere-ce-vendredi-aupres-des-etudiants-4307310
+extraits:
+  - sujet: Orientation après le bac
+    passage: "faciliter l'orientation : Parcoursup doit être ramené à un outil d'aide à la décision, mais nous avons besoin de construire un véritable service d'orientation pour les jeunes"
+    page: https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-isere/presidentielle-2027-dominique-de-villepin-de-passage-en-isere-ce-vendredi-aupres-des-etudiants-4307310
+    notes:
+      - mots: un outil d'aide à la décision
+        texte: "C'est aussi ce que prévoit son programme : un outil pour les conseillers d'orientation."
+        point: education/parcoursup
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

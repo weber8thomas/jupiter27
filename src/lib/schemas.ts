@@ -277,6 +277,8 @@ export const schemaVerification = z
     candidat: slug,
     auteur: texte(120),
     interview: slug.optional(),
+    /** Pour une phrase dite ailleurs que dans une interview du site : la date et l'endroit, « Discours à Lyon ». */
+    prononce: z.strictObject({ le: jour, ou: texte(80) }).optional(),
     /** De quoi parle la phrase, en trois ou quatre mots neutres : « Article 49.3 », « Colonies de vacances ». */
     sujet: texte(48),
     /** Mots exacts, retrouvés dans la page `pageCitation` par le contrôle automatique. */
@@ -296,6 +298,7 @@ export const schemaVerification = z
   })
   .superRefine((v, ctx) => {
     verifierRelecture(v, ctx);
+    if (!v.interview === !v.prononce) ctx.addIssue({ code: 'custom', message: 'il faut soit `interview`, soit `prononce` : où et quand la phrase a été dite', path: ['prononce'] });
     if (v.verdict === 'inverifiable') return;
     if (editeurs(v.sources).size < 2)
       ctx.addIssue({ code: 'custom', message: 'il faut deux sources indépendantes', path: ['sources'] });

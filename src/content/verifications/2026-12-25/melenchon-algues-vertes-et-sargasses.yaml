@@ -1,0 +1,57 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+interview: 2026-12-13-rci-melenchon
+sujet: Algues vertes et sargasses
+citation: Je voudrais savoir pourquoi on donne plus d'argent pour les algues vertes en Bretagne que pour les sargasses ici en Martinique.
+pageCitation: https://rci.fm/martinique/infos/Politique/Loctroi-de-mer-est-la-moins-chere-des-surtaxes-Jean-Luc-Melenchon-refuse-sa
+verdict: vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: Le plan algues vertes prévoit 128,6 millions d'euros sur 2022-2027, contre 36 millions pour les sargasses aux Antilles sur 2022-2025. Mais l'État n'apporte que 48,5 millions du plan breton, ce qui réduit l'écart. Il a aussi annoncé 107 millions pour les sargasses sur 2027-2030.
+resume: Les budgets publiés vont dans ce sens. Le plan breton prévoit 128,6 millions d'euros sur six ans. Le plan 2022-2025 contre les sargasses en prévoyait 36 sur quatre ans, pour l'ensemble des territoires touchés.
+chiffres:
+  - valeur: 21,4 M€
+    libelle: par an en moyenne, prévus contre les algues vertes en Bretagne de 2022 à 2027 (notre calcul, d'après la Cour des comptes)
+  - valeur: 9 M€
+    libelle: par an en moyenne, prévus par le plan Sargasses II, pas seulement pour la Martinique (notre calcul, d'après le Sénat)
+  - valeur: 4,9 M€
+    libelle: budget 2026 du groupement public qui lutte contre les sargasses en Martinique (RTBF)
+explication: |-
+  Jean-Luc Mélenchon compare l'argent public dépensé contre deux sortes d'algues qui s'échouent sur les côtes.
+
+  En Bretagne, la Cour des comptes chiffre le plan 2022-2027 à 128,6 millions d'euros prévus. L'argent vient de l'État, de l'agence de l'eau, de l'Union européenne et des collectivités. Une bonne part finance des changements dans les fermes. Les sommes vraiment payées sont plus basses : environ 12 millions d'euros par an jusqu'à fin 2024.
+
+  Contre les sargasses, le plan précédent était doté de 36 millions d'euros sur quatre ans, pour plusieurs territoires. Au Sénat, le 9 décembre 2026, la ministre des Outre-mer a parlé d'une dizaine de millions d'euros de l'État par an. En Martinique, le groupement public chargé de cette lutte a un budget de 4,9 millions d'euros pour 2026. Les communes paient aussi une part. Si on compte seulement l'argent de l'État, l'écart est moins net. Le plan breton prévoit 48,5 millions d'euros de l'État, soit environ 8 millions par an, contre une dizaine de millions par an pour l'ensemble des territoires touchés par les sargasses.
+
+  Une précision : la ministre a annoncé un nouveau plan pour 2027-2030, à près de 27 millions d'euros par an pour l'ensemble des territoires touchés. La part de la Martinique n'est pas connue.
+sources:
+  - titre: La lutte contre la prolifération des algues vertes en Bretagne
+    editeur: Cour des comptes
+    url: https://www.ccomptes.fr/sites/default/files/2026-07/20260710-Lutte-contre-la-proliferation-des-algues-vertes-en-Bretagne.pdf
+    type: primaire
+    publieLe: 2026-07-10
+    consulteLe: 2026-12-25
+  - titre: "Compte rendu intégral de la séance du 9 décembre 2026 : la crise des sargasses dans les Caraïbes"
+    editeur: Sénat
+    url: https://senat.fr/seances/s202612/s20261209/s20261209_mono.html
+    type: primaire
+    publieLe: 2026-12-09
+    consulteLe: 2026-12-25
+  - titre: "« Avant, c'était le paradis » : en Martinique, l'enfer des sargasses"
+    editeur: RTBF
+    url: https://www.rtbf.be/article/avant-c-etait-le-paradis-en-martinique-l-enfer-des-sargasses-11792028
+    type: presse
+    publieLe: 2026-10-03
+    consulteLe: 2026-12-25
+  - titre: Sargasses aux Antilles. L'État devrait engager 107 millions d'euros sur quatre ans
+    editeur: Karibinfo
+    url: https://www.karibinfo.com/news/sargasses-aux-antilles-letat-devrait-engager-107-millions-deuros-sur-quatre-ans/
+    type: presse
+    publieLe: 2026-12-10
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

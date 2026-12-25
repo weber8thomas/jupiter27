@@ -1,0 +1,49 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-12-18-le-grand-continent-glucksmann
+sujet: Avoirs publics russes gelés
+citation: Nous avons donc ces 210 milliards d'avoirs publics russes gelés dans nos banques.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Il reprend l'ordre de grandeur admis : environ 210 milliards d'euros d'avoirs de la banque centrale russe sont immobilisés dans l'Union européenne. Près de 185 milliards se trouvent chez Euroclear, un dépositaire de titres situé à Bruxelles, et non dans des banques françaises."
+resume: Le montant est exact pour l'Union européenne. Environ 210 milliards d'euros de la Banque centrale de Russie y sont bloqués depuis 2022. La plus grande part est chez Euroclear, un dépositaire de titres installé en Belgique.
+chiffres:
+  - valeur: 210 milliards
+    libelle: d'euros de la Banque centrale de Russie bloqués dans l'Union européenne (Parlement européen, 2025)
+  - valeur: 185 milliards
+    libelle: d'euros environ détenus par Euroclear, en Belgique (Le Club des juristes, 2025)
+explication: |-
+  Après l'invasion de l'Ukraine, en février 2022, l'Union européenne a interdit les opérations sur les réserves de la Banque centrale de Russie. Une note du service de recherche du Parlement européen évalue à environ 210 milliards d'euros les avoirs ainsi bloqués dans les pays de l'Union.
+
+  « Nos banques » désigne ici l'Europe, pas la France. La plupart de ces avoirs sont gérés par Euroclear, une société installée en Belgique qui conserve des titres financiers. Le Club des juristes parle d'environ 185 milliards d'euros. Selon une source européenne citée par Boursorama, 19 milliards se trouvent en France.
+
+  La même note précise que le montant exact par pays est difficile à établir, car les informations officielles manquent.
+
+  Cette vérification porte seulement sur le montant. Elle ne dit pas si ces avoirs peuvent être saisis, ce que des juristes et des États discutent encore.
+sources:
+  - titre: Confiscation of immobilised Russian sovereign assets (en anglais)
+    editeur: Service de recherche du Parlement européen
+    url: https://eprs.europarl.europa.eu/contents/publications/EPRS/2025/09/EPRS_BRI(2025)775908.html
+    type: primaire
+    publieLe: 2025-09-08
+    consulteLe: 2026-12-25
+  - titre: "Actifs russes gelés : la Banque centrale de Russie attaque Euroclear en justice"
+    editeur: Le Club des juristes
+    url: https://www.leclubdesjuristes.com/en-bref/actifs-russes-geles-la-banque-centrale-de-russie-attaque-euroclear-en-justice-13371/
+    type: presse
+    publieLe: 2025-12-15
+    consulteLe: 2026-12-25
+  - titre: "Avoirs russes gelés : Moscou met la pression sur Euroclear avec la Belgique dans le viseur"
+    editeur: Boursorama
+    url: https://www.boursorama.com/actualite-economique/actualites/avoirs-russes-geles-moscou-met-la-pression-sur-euroclear-avec-la-belgique-dans-le-viseur-ab5ac91dcebee312322efc170db47b9e
+    type: presse
+    publieLe: 2025-12-12
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,65 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-12-21-sud-radio-dupontaignan
+sujet: Score aux municipales de 2026
+citation: Après, il est disruptif parce qu'il est maire comme moi. D'ailleurs, on a été les deux seuls réélus à 80 % dès le premier tour.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Les deux scores sont exacts : au premier tour de 2026, 79,95 % à Yerres pour lui et 81,11 % à Cannes pour David Lisnard. Mais ils ne sont pas les deux seuls parmi tous les maires : Christophe Bouillon a obtenu 81,72 % à Barentin. La phrase peut se comprendre comme visant les seuls candidats à la présidentielle."
+resume: "Nicolas Dupont-Aignan a obtenu 79,95 % à Yerres et David Lisnard 81,11 % à Cannes, dès le premier tour. Parmi les candidats à la présidentielle suivis ici, ils sont les deux seuls. Parmi tous les maires, non : à Barentin, le score est de 81,72 %."
+chiffres:
+  - valeur: 79,95 %
+    libelle: pour la liste de Nicolas Dupont-Aignan à Yerres, au premier tour (ministère de l'Intérieur)
+  - valeur: 81,11 %
+    libelle: pour la liste de David Lisnard à Cannes, au premier tour (ministère de l'Intérieur)
+  - valeur: 51,06 %
+    libelle: pour la liste de Fabien Roussel à Saint-Amand-les-Eaux, au premier tour (ministère de l'Intérieur)
+  - valeur: 43,76 %
+    libelle: pour la liste d'Édouard Philippe au Havre, au premier tour (ministère de l'Intérieur)
+explication: |-
+  Nicolas Dupont-Aignan parle ici de David Lisnard, maire de Cannes et candidat comme lui à l'élection présidentielle.
+
+  Les deux scores sont exacts, à l'arrondi près. Aux élections municipales de mars 2026, sa liste a obtenu 79,95 % des voix à Yerres, face à une autre liste. Celle de David Lisnard a obtenu 81,11 % à Cannes, face à deux autres listes. Les deux ont gagné au premier tour.
+
+  « Les deux seuls » est exact si l'on compare les candidats à la présidentielle qui sont maires et que ce site suit. Fabien Roussel a gagné au premier tour avec 51,06 %. Édouard Philippe a eu 43,76 % au premier tour et a gagné au second. Mais la phrase ne le précise pas. Si l'on compare avec tous les maires, elle est inexacte : à Barentin, en Seine-Maritime, la liste de Christophe Bouillon a obtenu 81,72 % au premier tour, face à une autre liste. Nous retenons la lecture la plus favorable.
+
+  Le mot « réélu » convient à David Lisnard, maire de Cannes depuis 2014. Nicolas Dupont-Aignan, lui, a retrouvé la mairie de Yerres en 2026. Il l'avait déjà dirigée de 1995 à 2017.
+sources:
+  - titre: "Municipales 2026 : résultats à Yerres"
+    editeur: Ministère de l'Intérieur
+    url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/11/91/91691/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Municipales 2026 : résultats à Cannes"
+    editeur: Ministère de l'Intérieur
+    url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/93/06/06029/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Municipales 2026 : résultats à Saint-Amand-les-Eaux"
+    editeur: Ministère de l'Intérieur
+    url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/32/59/59526/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Municipales 2026 : résultats au Havre"
+    editeur: Ministère de l'Intérieur
+    url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/28/76/76351/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Élections municipales 2026 à Yerres : candidats et résultats"
+    editeur: Datan
+    url: https://datan.fr/elections/resultats/essonne-91/ville_yerres
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: "Municipales 2026 : résultats à Barentin"
+    editeur: Ministère de l'Intérieur
+    url: https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/28/76/76057/
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

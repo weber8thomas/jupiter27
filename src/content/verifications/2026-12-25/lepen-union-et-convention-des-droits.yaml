@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: lepen
+auteur: Marine Le Pen
+interview: 2026-12-09-le-grand-continent-lepen
+sujet: Convention des droits de l'homme
+citation: Cela fait combien de temps, maintenant ? Un peu plus de vingt ans. Vingt ans que l'Union européenne refuse de signer la Convention européenne des droits de l'homme.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: trompeur
+  remarque: "L'Union n'a toujours pas adhéré, alors que le traité de Lisbonne, en vigueur depuis 2009, le prévoit. Mais parler de refus induit en erreur : elle négocie depuis 2010. Sa Cour de justice a bloqué un premier projet en 2014 ; un texte révisé, adopté en 2023, lui est soumis depuis novembre 2025."
+resume: L'Union n'a toujours pas rejoint la Convention, alors qu'un traité le prévoit. Mais ce traité s'applique depuis 17 ans, et l'Union a négocié deux projets d'accord. Le premier a été bloqué par sa Cour de justice.
+chiffres:
+  - valeur: 17 ans
+    libelle: depuis l'entrée en vigueur du traité de Lisbonne, le 1er décembre 2009 (notre calcul)
+  - valeur: "2"
+    libelle: projets d'accord négociés, en 2013 et en 2023
+explication: |-
+  Le traité de Lisbonne dit que l'Union européenne adhère à la Convention européenne des droits de l'homme. Marine Le Pen reproche à l'Union de ne pas l'avoir fait.
+
+  Le fait principal est exact. Les 27 pays de l'Union font partie de la Convention, mais l'Union elle-même n'en fait pas partie. La Cour de justice de l'Union l'écrit encore en décembre 2026.
+
+  La durée est plus courte que « un peu plus de vingt ans ». Le traité est entré en vigueur le 1er décembre 2009, soit 17 ans. Avant lui, l'Union n'avait pas de base juridique pour adhérer.
+
+  Le mot « refuse » demande aussi une nuance. Des négociations ont commencé en 2010 et abouti à un projet en 2013. En 2014, la Cour de justice l'a jugé contraire aux traités. Marine Le Pen cite d'ailleurs cette Cour comme la cause du blocage. Un nouveau projet a été adopté en 2023. La Commission a demandé en novembre 2025 à la Cour s'il est conforme aux traités, et l'audience était prévue les 7 et 8 décembre 2026.
+sources:
+  - titre: "Audience : avis 1/25"
+    editeur: Cour de justice de l'Union européenne
+    url: https://curia.europa.eu/site/jcms/p1_1000090079/fr/audience-avis-1/25
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Communiqué n° 180/14 : avis 2/13 sur l'adhésion de l'Union à la Convention"
+    editeur: Cour de justice de l'Union européenne
+    url: https://curia.europa.eu/jcms/upload/docs/application/pdf/2014-12/cp140180fr.pdf
+    type: primaire
+    publieLe: 2014-12-18
+    consulteLe: 2026-12-25
+  - titre: La Convention et la Cour européennes des droits de l'homme (CEDH)
+    editeur: Toute l'Europe
+    url: https://www.touteleurope.eu/l-ue-dans-le-monde/la-convention-et-la-cour-europeennes-des-droits-de-l-homme-cedh/
+    type: presse
+    publieLe: 2026-11-04
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

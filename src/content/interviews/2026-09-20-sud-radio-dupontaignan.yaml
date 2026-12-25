@@ -1,0 +1,38 @@
+media: Sud Radio
+emission: L'invité politique
+date: 2026-09-20
+invite: Nicolas Dupont-Aignan
+candidat: dupontaignan
+url: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+extraits:
+  - sujet: Union européenne
+    passage: Je constate que l’Union européenne, qui a été rejetée par 55 % des Français en 2005, n’a rien à voir avec l’idée européenne de départ. […] Je crois qu’on peut avoir une belle Europe avec des nations libres.
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+    notes:
+      - mots: rejetée par 55 % des Français en 2005
+        texte: Le « non » a obtenu 54,67 % des voix. Mais le vote portait sur le traité constitutionnel européen, pas sur l'Union elle-même.
+        verification: 2026-12-25/dupontaignan-referendum-2005
+      - mots: une belle Europe avec des nations libres
+        texte: Son programme prévoit de sortir de l'Union européenne, si les Français l'acceptent par référendum.
+        point: europe-defense/traites-europeens
+  - sujet: Prix des carburants
+    passage: "Je supprime les certificats d’économie d’énergie inventés par une directive européenne : 15 centimes. Je supprime la TVA sur la taxe. Vous savez qu’on est un des seuls pays au monde à taxer une taxe. Quinze centimes, cela fait 30 centimes. Et je supprime les accises de 20 centimes : 50 centimes, pour arriver au niveau de l’Espagne."
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+    notes:
+      - mots: on est un des seuls pays au monde à taxer une taxe
+        texte: La règle vient d'une directive européenne. Elle s'applique dans les 27 pays de l'Union.
+        verification: 2026-12-25/dupontaignan-tva-sur-les-taxes
+      - mots: 50 centimes, pour arriver au niveau de l’Espagne
+        texte: La réponse retenue sur ce site, tirée de son programme, indique une baisse de 40 centimes par litre.
+        point: pouvoir-achat/prix-energie
+  - sujet: Ukraine
+    passage: La seule chose que veut la Russie, c’est qu’elle ne soit pas dans l’OTAN et qu’elle ne soit pas dans l’Union européenne. Nous n’avons pas besoin de l’Ukraine dans l’Union européenne. Faisons-en un pays neutre, défendons sa souveraineté.
+    page: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible
+    notes:
+      - mots: Faisons-en un pays neutre
+        texte: C'est sa position sur l'entrée de l'Ukraine dans l'Union européenne. Il veut aussi que la France en sorte.
+        point: europe-defense/elargissement-union
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

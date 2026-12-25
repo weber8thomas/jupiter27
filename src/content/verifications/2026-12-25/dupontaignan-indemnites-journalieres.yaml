@@ -1,0 +1,55 @@
+date: 2026-12-25
+candidat: dupontaignan
+auteur: Nicolas Dupont-Aignan
+interview: 2026-12-21-sud-radio-dupontaignan
+sujet: Impôt sur les indemnités journalières
+citation: Les indemnités journalières des personnes qui ont un cancer vont être fiscalisées à 50 %, des ALD, des affections de longue durée, les accidents du travail à 100 %.
+pageCitation: https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Le budget 2027, adopté le 18 décembre 2026, rend imposables la moitié des indemnités journalières liées à une affection de longue durée, jusqu'ici exonérées, et la totalité de celles liées à un accident du travail, contre la moitié avant. Le 21 décembre, la loi n'était pas encore publiée.
+resume: C'est ce que prévoit le budget 2027 adopté le 18 décembre 2026. La moitié des indemnités pour affection de longue durée entre dans le revenu imposable, et la totalité pour les accidents du travail.
+chiffres:
+  - valeur: 50 %
+    libelle: des indemnités pour affection de longue durée soumises à l'impôt sur le revenu (texte adopté)
+  - valeur: 100 %
+    libelle: des indemnités pour accident du travail soumises à l'impôt sur le revenu, contre la moitié jusqu'ici (texte adopté)
+explication: |-
+  Les indemnités journalières sont versées par la Sécurité sociale pendant un arrêt de travail. Le budget de l'État pour 2027 change les règles pour l'impôt sur le revenu.
+
+  Pour une affection de longue durée, comme un cancer, elles n'étaient pas imposées. Le texte prévoit de n'en exonérer que la moitié. Pour un accident du travail ou une maladie professionnelle, la moitié était imposée. Le texte supprime cette exonération : tout devient imposable.
+
+  Une précision : 50 % et 100 % sont les parts ajoutées au revenu imposable. Ce ne sont pas des taux d'impôt. Le montant à payer dépend ensuite des revenus du foyer. Une personne qui reste non imposable après ce changement ne paiera pas d'impôt sur le revenu.
+
+  Le Sénat avait voté une imposition complète pour les affections de longue durée. La version finale revient à la moitié. Le texte a été considéré comme adopté le 18 décembre 2026, avec l'article 49.3. Nous avons lu la version provisoire publiée par l'Assemblée nationale.
+
+  Au 25 décembre 2026, la loi n'est pas encore promulguée. Le Conseil constitutionnel a été saisi le 21 décembre, et cette mesure fait partie de celles qui sont contestées. Elle peut donc encore changer.
+sources:
+  - titre: Projet de loi de finances pour 2027, texte adopté n° 413 (texte définitif, version provisoire)
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire
+    type: primaire
+    publieLe: 2026-12-18
+    consulteLe: 2026-12-25
+  - titre: Rapport général n° 156 (2026-2027) sur le projet de loi de finances pour 2027, article 2
+    editeur: Sénat
+    url: https://www.senat.fr/rap/l26-156-21/l26-156-212.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Budget 2027 : le Sénat vote la fiscalisation intégrale des indemnités pour affections de longue durée"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-la-fiscalisation-integrale-des-indemnites-pour-affections-de-longue-duree
+    type: presse
+    consulteLe: 2026-12-25
+  - titre: La matinale du 23 décembre 2026
+    editeur: LégiFiscal
+    url: https://www.legifiscal.fr/la-matinale/2026-12-23.html
+    type: presse
+    publieLe: 2026-12-23
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

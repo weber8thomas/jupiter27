@@ -1,0 +1,58 @@
+date: 2026-12-25
+candidat: melenchon
+auteur: Jean-Luc Mélenchon
+interview: 2026-12-21-le-grand-continent-melenchon
+sujet: Référendum révocatoire à l'étranger
+citation: Quant au référendum révocatoire, il est en place en Équateur pour tous les élus, au Mexique pour le président, dans 19 États fédérés des États-Unis d'Amérique et dans 2 provinces du Canada.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Les textes confirment ces exemples : l'Équateur pour tous les élus, le Mexique pour le président. Aux États-Unis, 19 États permettent de révoquer des élus de l'État. Au Canada, la Colombie-Britannique et l'Alberta le permettent pour leurs députés. Les règles et les élus concernés varient."
+resume: C'est exact. Les Constitutions de l'Équateur et du Mexique le prévoient, ainsi que 19 États américains et deux provinces canadiennes. Les règles changent d'un endroit à l'autre.
+chiffres:
+  - valeur: "19"
+    libelle: États américains où les électeurs peuvent révoquer des élus de l'État (Parlement de Californie, d'après la NCSL, 2021)
+  - valeur: "2"
+    libelle: "provinces canadiennes avec une loi de révocation : Alberta et Colombie-Britannique (CBC, 2025)"
+explication: |-
+  Un référendum révocatoire permet aux électeurs de mettre fin au mandat d'un élu avant son terme. Jean-Luc Mélenchon cite quatre pays où il existe.
+
+  En Équateur, l'article 105 de la Constitution permet de révoquer toutes les autorités élues. Au Mexique, l'article 35 le prévoit pour le président de la République.
+
+  Aux États-Unis, un document du Parlement de Californie compte 19 États où les électeurs peuvent révoquer des élus de l'État, d'après la conférence nationale des parlements des États (NCSL). Dans sept d'entre eux, il faut un motif précis. Au Canada, seules l'Alberta et la Colombie-Britannique ont une loi de ce type, selon CBC.
+
+  Une précision sur la Colombie-Britannique : il n'y a pas de vote de révocation. Si plus de 40 % des électeurs de la circonscription signent la pétition, le député perd son siège et une élection partielle est organisée.
+sources:
+  - titre: Constitución de la República del Ecuador, 2008 (article 105)
+    editeur: Political Database of the Americas, université de Georgetown
+    url: https://pdba.georgetown.edu/Constitutions/Ecuador/ecuador08.html
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Constitución Política de los Estados Unidos Mexicanos (article 35, IX)
+    editeur: Chambre des députés du Mexique
+    url: https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Evaluating California's State and Local Recall Process
+    editeur: Parlement de Californie
+    url: https://aelc.assembly.ca.gov/sites/aelc.assembly.ca.gov/files/December%206%202021%20Hearing%20Overview%20and%20Background.pdf
+    type: primaire
+    publieLe: 2021-12-06
+    consulteLe: 2026-12-25
+  - titre: Recall
+    editeur: Elections BC
+    url: https://elections.bc.ca/voting-and-elections/recall/
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Want to recall a Canadian politician? It's not easy, if it's even allowed where you live
+    editeur: CBC News
+    url: https://www.cbc.ca/news/politics/recall-election-alberta-bc-9.7013963
+    type: presse
+    publieLe: 2025-12-14
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

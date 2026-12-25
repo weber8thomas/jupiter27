@@ -14,6 +14,7 @@ export const verification = (ajout: Partial<z.input<typeof schemaVerification>> 
   pageCitation: 'https://quotidien.example/entretien',
   verdict: 'vrai',
   sujet: 'Sujet inventé',
+  ...(ajout.interview ? {} : { prononce: { le: '2027-01-04', ou: 'Réunion publique inventée' } }),
   secondAvis: { verdict: 'vrai' },
   resume: 'Le tableau annuel en recense douze.',
   explication: 'Le tableau annuel liste douze ponts ouverts à la circulation.',

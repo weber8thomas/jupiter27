@@ -1,0 +1,25 @@
+media: BFMTV
+emission: Face à BFM
+date: 2026-09-17
+invite: Éric Zemmour
+candidat: zemmour
+url: https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html
+extraits:
+  - sujet: Recettes sur les carburants
+    passage: Mais il y a une autre raison […] L'État profite de façon indue de cette augmentation du prix de l'essence pour augmenter ses recettes.
+    page: https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html
+    notes:
+      - mots: L'État profite de façon indue de cette augmentation du prix de l'essence pour augmenter ses recettes.
+        texte: "Trompeur : la TVA a rapporté plus, mais l'accise a rapporté moins, car les ventes ont baissé. Au total, les recettes étaient en baisse de 407 millions d'euros au 20 septembre 2026, selon le gouvernement."
+        verification: 2026-12-25/zemmour-recettes-carburants
+  - sujet: Retraite par capitalisation
+    passage: On va progressivement mettre de la capitalisation et on va progressivement sortir de la répartition mais je reconnais que ça va prendre très longtemps.
+    page: https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-immigration-voile-marine-le-pen-ce-qu-il-faut-retenir-de-l-interview-d-eric-zemmour-sur-bfmtv_AV-202609170966.html
+    notes:
+      - mots: on va progressivement sortir de la répartition
+        texte: "Sa réponse sur ce point : garder la répartition pour les personnes nées avant 1980, et inciter les suivantes à épargner davantage pour leur retraite."
+        point: retraites/capitalisation
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

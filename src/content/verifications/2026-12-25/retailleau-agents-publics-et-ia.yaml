@@ -1,0 +1,47 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-16-acteurs-publics-retailleau
+sujet: Agents publics et IA
+citation: Les trois grandes inspections générales de l'État ont par ailleurs estimé qu'environ 1,13 million de postes d'agents publics étaient exposés à l'intelligence artificielle, dont 700 000 très fortement.
+pageCitation: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Il cite bien le rapport des trois inspections : 1,13 million d'agents exposés, dont plus de 700 000 dans les deux catégories les plus élevées. Le rapport précise qu'il mesure une exposition possible des tâches, et non des gains de productivité."
+resume: Les deux chiffres sont dans le rapport des trois inspections, publié en 2026. Il précise qu'il mesure une exposition possible à l'intelligence artificielle, et non des gains de temps ou des postes en moins.
+chiffres:
+  - valeur: 1,13 million
+    libelle: d'agents publics exposés à l'intelligence artificielle, soit 20 % (Igas, IGF et IGA, 2026)
+  - valeur: 700 000
+    libelle: agents et plus dans les deux catégories les plus exposées, soit 13 % (Igas, IGF et IGA, 2026)
+explication: |-
+  Le rapport vient de l'Inspection générale des affaires sociales, de l'Inspection générale des finances et de l'Inspection générale de l'administration. Il classe les métiers publics selon une grille de l'Organisation internationale du travail.
+
+  Résultat : 20 % des agents publics sont considérés comme exposés, soit 1,13 million. Parmi eux, plus de 700 000 sont dans les deux catégories du haut, soit une exposition importante ou très importante. L'expression « très fortement » regroupe ces deux catégories.
+
+  Le rapport ajoute une limite. Ces chiffres mesurent une exposition possible des métiers. Ils ne sont pas une estimation directe des gains de productivité. Un métier exposé peut changer sans disparaître.
+
+  Bruno Retailleau en déduit ensuite 300 000 postes économisés. Ce nombre est son propre calcul. Il n'est pas vérifié ici.
+sources:
+  - titre: Déploiement de l'IA dans l'administration publique, rapport Igas, IGF et IGA (version anglaise)
+    editeur: Igas
+    url: https://www.igas.gouv.fr/sites/igas/files/2026-09/AI%20and%20the%20public%20administration_Report%20IGAS%20IGF%20IGA_June%2026%20%28002%29.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Déploiement de l'IA dans l'administration publique : synthèse et recommandations"
+    editeur: Igas
+    url: https://www.igas.gouv.fr/sites/igas/files/2026-07/Rapport%20IGF-IGAS-IGA%20D%C3%A9ploiement%20IA%20dans%20AP%20%28synth%C3%A8se%20et%20recommandations%29_0.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "IA dans l'administration : l'apport du rapport Igas-IGF-IGA"
+    editeur: Fondation iFRAP
+    url: https://www.ifrap.org/fonction-publique-et-administration/ia-dans-ladministration-lapport-du-rapport-igasigfiga
+    type: presse
+    publieLe: 2026-07-09
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

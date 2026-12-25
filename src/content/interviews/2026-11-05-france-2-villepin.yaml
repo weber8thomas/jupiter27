@@ -1,0 +1,21 @@
+media: France 2
+emission: Les 4 Vérités
+date: 2026-11-05
+invite: Dominique de Villepin
+candidat: villepin
+url: https://www.franceinfo.fr/politique/les-propos-qu-il-tient-sont-une-incitation-au-racisme-assure-dominique-de-villepin-apres-les-paroles-d-edouard-philippe-sur-les-francais-issus-de-l-immigration_8268926.html
+extraits:
+  - sujet: Dividendes et salaires
+    passage: puisqu'il y a eu 100 milliards d'euros de distribués en dividendes l'année dernière, 100 milliards qui sont touchés par les actionnaires, si sur trois euros, il y avait un euro distribué aux salariés, ça ferait 33 milliards pour les salariés […] alors que tout pèse sur le travail en ce qui concerne le financement de la protection sociale, faire basculer cela vers un impôt plus large comme la CSG, ce qui permettrait d'apporter 200 euros par mois pour chaque salarié.
+    page: https://www.franceinfo.fr/politique/les-propos-qu-il-tient-sont-une-incitation-au-racisme-assure-dominique-de-villepin-apres-les-paroles-d-edouard-philippe-sur-les-francais-issus-de-l-immigration_8268926.html
+    notes:
+      - mots: il y a eu 100 milliards d'euros de distribués en dividendes l'année dernière
+        texte: Les groupes du CAC 40 ont versé 72,8 milliards d'euros de dividendes en 2025. On arrive à 107,5 milliards en ajoutant leurs rachats d'actions.
+        verification: 2026-12-25/villepin-dividendes
+      - mots: un impôt plus large comme la CSG
+        texte: Son programme prévoit de transférer plus de 200 milliards d'euros de cotisations vers la CSG en dix ans.
+        point: pouvoir-achat/smic-bas-salaires
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

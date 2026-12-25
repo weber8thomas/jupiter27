@@ -1,0 +1,55 @@
+date: 2026-12-25
+candidat: glucksmann
+auteur: Raphaël Glucksmann
+interview: 2026-10-06-le-grand-continent-glucksmann
+sujet: Pétrole et gaz importés
+citation: près des deux tiers de notre énergie viennent encore du pétrole et du gaz importés, pour un milliard d'euros par semaine.
+pageCitation: https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Il arrondit vers le haut : pétrole et gaz font environ 59 % de la consommation finale d'énergie en 2025, et 38 % si l'on compte toute la chaleur produite par le nucléaire. La facture énergétique a atteint 45,8 milliards d'euros en 2025, soit un peu moins d'un milliard par semaine."
+resume: L'ordre de grandeur est bon. Le pétrole et le gaz font environ 56 % de l'énergie consommée par les usagers en 2025, un peu moins de deux tiers. La facture était de 45,8 milliards d'euros en 2025, soit près de 0,9 milliard par semaine.
+chiffres:
+  - valeur: 56 %
+    libelle: de l'énergie finale vient directement du pétrole et du gaz en 2025 (38 % et 18 %, total de notre calcul, SDES)
+  - valeur: 0,9 milliard
+    libelle: "d'euros par semaine : facture énergétique de 45,8 milliards en 2025, divisée par 52 (notre calcul, SDES)"
+  - valeur: 42,1 milliards
+    libelle: d'euros de facture pétrolière seule, de septembre 2025 à août 2026 (ministère, cité par Économie Matin)
+explication: |-
+  Il y a deux façons de compter. L'énergie finale est celle que consomment les ménages, les entreprises et les transports. En 2025, le pétrole en fournit 38 % et le gaz 18 %, soit environ 56 %. Avec le charbon et l'électricité produite à partir de ces énergies, les énergies fossiles atteignent 58 %. C'est un peu moins que deux tiers.
+
+  L'énergie primaire compte aussi la chaleur produite par les centrales nucléaires. Avec ce calcul, le pétrole pèse 26 % et le gaz 12 %. La part est alors plus faible.
+
+  Pour le coût, la facture énergétique de la France était de 45,8 milliards d'euros en 2025, surtout à cause du pétrole et du gaz. Cela fait près de 0,9 milliard par semaine. Les prix ont monté en 2026 : entre septembre 2025 et août 2026, le pétrole seul a coûté 42,1 milliards d'euros. Le milliard par semaine est donc un bon ordre de grandeur.
+
+  La phrase commence par une comparaison avec le choc pétrolier de 1973. Cette vérification ne porte pas dessus.
+sources:
+  - titre: "Chiffres clés de l'énergie, édition 2026 : consommation finale d'énergie"
+    editeur: SDES, ministère de la Transition écologique
+    url: https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/7-consommation-finale-denergie-par-secteur.php
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Chiffres clés de l'énergie, édition 2026 : bilan énergétique de la France"
+    editeur: SDES, ministère de la Transition écologique
+    url: https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/6-bilan-energetique-de-la-france.php
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: Bilan énergétique de la France en 2025, données provisoires
+    editeur: SDES, ministère de la Transition écologique
+    url: https://www.statistiques.developpement-durable.gouv.fr/bilan-energetique-de-la-france-en-2025-donnees-provisoires
+    type: primaire
+    publieLe: 2026-04-22
+    consulteLe: 2026-12-25
+  - titre: "Pétrole : cette dépendance qui coûte plus de 42 milliards d'euros à la France"
+    editeur: Économie Matin
+    url: https://www.economiematin.fr/petrole-dependance-france-facture-scenario-negawatt-2027
+    type: presse
+    publieLe: 2026-12-02
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

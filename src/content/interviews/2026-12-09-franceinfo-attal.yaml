@@ -1,0 +1,21 @@
+media: franceinfo
+emission: 8h30 franceinfo
+date: 2026-12-09
+invite: Gabriel Attal
+candidat: attal
+url: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-retraites-crise-des-lyceens-presidentielle-le-8h30-franceinfo-de-gabriel-attal_8298537.html
+extraits:
+  - sujet: Salaires et dépenses sociales
+    passage: J'en ai marre que les Français qui travaillent, les classes moyennes, reçoivent des injonctions permanentes, qu'on leur explique qu'il va falloir qu'elles travaillent plus pour gagner plus […] Je veux qu'on limite les dépenses sociales pour qu'on puisse investir davantage dans l'éducation, dans la jeunesse
+    page: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-retraites-crise-des-lyceens-presidentielle-le-8h30-franceinfo-de-gabriel-attal_8298537.html
+    notes:
+      - mots: les Français qui travaillent, les classes moyennes
+        texte: Son programme supprime la CSG sur les 3 000 premiers euros bruts de salaire, pour tous les salariés.
+        point: pouvoir-achat/smic-bas-salaires
+      - mots: Je veux qu'on limite les dépenses sociales
+        texte: Son programme prévoit 150 milliards d'euros d'économies en cinq ans, dont deux tiers sur les dépenses sociales.
+        point: impots-dette/depenses-publiques
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

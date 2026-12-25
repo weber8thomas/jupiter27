@@ -1,0 +1,48 @@
+date: 2026-12-25
+candidat: retailleau
+auteur: Bruno Retailleau
+interview: 2026-12-16-acteurs-publics-retailleau
+sujet: Tentatives d'homicide
+citation: En dix ans, les tentatives d'homicide ont doublé et concernent de plus en plus de mineurs.
+pageCitation: https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Il s'accorde avec les chiffres du ministère de l'Intérieur : les tentatives d'homicide ont augmenté de 8 % par an en moyenne de 2016 à 2025, soit un doublement. Sur dix ans, le nombre de mineurs mis en cause a été multiplié par 2,2, contre 1,9 pour les majeurs."
+resume: Les chiffres du ministère de l'Intérieur le confirment. Le nombre de victimes a doublé entre 2016 et 2025. Le nombre de mineurs mis en cause aussi, de 207 à 464. Leur part, elle, est restée stable, autour de 12 %.
+chiffres:
+  - valeur: x 2
+    libelle: "victimes de tentative d'homicide : 2 259 en 2016, 4 477 en 2025 (SSMSI, 2026)"
+  - valeur: "464"
+    libelle: mineurs mis en cause pour tentative d'homicide en 2025, contre 207 en 2016 (SSMSI, 2026)
+  - valeur: 12 %
+    libelle: "environ : part des mineurs parmi les mis en cause, stable depuis 2016 (SSMSI, 2026)"
+explication: |-
+  Le service statistique du ministère de l'Intérieur compte 2 259 victimes de tentative d'homicide en 2016 et 4 477 en 2025. Le nombre a donc doublé, avec une hausse de 8 % par an en moyenne.
+
+  Pour les mineurs, le nombre de mis en cause passe de 207 en 2016 à 464 en 2025. Il a donc plus que doublé. Un rapport remis au ministère de la Justice en 2025 fait le même constat, avec 205 mineurs en 2016 et 441 en 2024. Le nombre de victimes mineures a été multiplié par 2,8.
+
+  Une nuance : le nombre d'adultes mis en cause a presque doublé lui aussi. La part des mineurs est donc restée stable, autour de 12 %. Toutes infractions confondues, le nombre de mineurs mis en cause a baissé de 15 % sur la période.
+
+  Une limite : la frontière est mince entre une tentative d'homicide et des violences graves. Le rapport remis au ministère de la Justice dit qu'une partie de la hausse peut venir de la façon dont les faits sont classés. Le ministère de l'Intérieur a comparé des dossiers de 2018 et de 2022 : il n'a pas vu de différence notable dans ce classement.
+sources:
+  - titre: "Insécurité et délinquance en 2025 : bilan statistique, édition 2026"
+    editeur: SSMSI, ministère de l'Intérieur
+    url: https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-07/Ins%C3%A9curit%C3%A9%20et%20d%C3%A9linquance%20en%202025%20-%20Bilan%20statistique%20-%20%C3%A9dition%202026%20-%20SSMSI.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Interstats Analyse n° 81 : victimes et mis en cause mineurs, état des lieux sur dix ans (copie hébergée par drugz.fr)"
+    editeur: SSMSI, ministère de l'Intérieur
+    url: https://drugz.fr/assets/studies/prix-prohibition/6/ssmsi-interstats-analyse-81-2026-mineurs.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Améliorer la justice des mineurs : mieux lutter contre la délinquance, rapport de mission, juillet 2025"
+    editeur: Ministère de la Justice
+    url: https://www.vie-publique.fr/files/rapport/pdf/300726.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

@@ -1,0 +1,24 @@
+media: franceinfo
+date: 2026-10-15
+invite: Gabriel Attal
+candidat: attal
+url: https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-nombre-de-lycees-bloques-ne-peut-pas-etre-le-barometre-du-mouvement-car-le-malaise-reste-assure-gabriel-attal_8238310.html
+extraits:
+  - sujet: Redoublement
+    passage: On ne peut pas garder un système à l'école où les élèves glissent de classe en classe (...), c'est pour ça que quand j'étais ministre, j'avais rétabli le redoublement qui avait pratiquement disparu
+    page: https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-nombre-de-lycees-bloques-ne-peut-pas-etre-le-barometre-du-mouvement-car-le-malaise-reste-assure-gabriel-attal_8238310.html
+    notes:
+      - mots: j'avais rétabli le redoublement qui avait pratiquement disparu
+        texte: Un décret de mars 2024 permet aux enseignants de décider un redoublement, et plus seulement de le proposer. Gabriel Attal était alors Premier ministre.
+        verification: 2026-12-25/attal-redoublement
+  - sujet: Lycéens et orientation
+    passage: "Je pense que le problème vient de deux choses : l'orientation (...), certains jeunes se retrouvent seuls face à une plateforme"
+    page: https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-nombre-de-lycees-bloques-ne-peut-pas-etre-le-barometre-du-mouvement-car-le-malaise-reste-assure-gabriel-attal_8238310.html
+    notes:
+      - mots: certains jeunes se retrouvent seuls face à une plateforme
+        texte: Il parle de Parcoursup. Il propose de garder cette plateforme et de mieux accompagner les lycéens dans leurs choix.
+        point: education/parcoursup
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

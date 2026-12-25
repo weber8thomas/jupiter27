@@ -1,0 +1,41 @@
+date: 2026-12-25
+candidat: batho
+auteur: Delphine Batho
+interview: 2026-12-24-sud-radio-batho
+sujet: Émissions importées
+citation: la moitié, aujourd'hui, du bilan carbone de la France, ce sont ce qu'on appelle des émissions importées
+pageCitation: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Elle retrouve l'estimation officielle : en 2025, les émissions importées représentent 52 % de l'empreinte carbone de la France, soit 296 millions de tonnes sur 571. Ce calcul porte sur ce que la France consomme, pas sur les seules émissions de son territoire."
+resume: C'est exact. Selon l'Insee et le service statistique du ministère de l'Écologie, les importations représentent environ la moitié de l'empreinte carbone de la France.
+chiffres:
+  - valeur: 50 %
+    libelle: de l'empreinte carbone vient des importations en 2024, soit 284 millions de tonnes sur 563 (SDES)
+  - valeur: 571 Mt
+    libelle: empreinte carbone de la France en 2025, dont environ la moitié est importée (Insee)
+explication: |-
+  L'empreinte carbone compte les gaz à effet de serre liés à ce que le pays consomme, y compris ce qui est produit à l'étranger. C'est ce que Delphine Batho appelle ici le bilan carbone.
+
+  Pour 2024, le service statistique du ministère de l'Écologie l'estime à 563 millions de tonnes équivalent CO2. Les importations en représentent 284 millions, soit 50 %. Pour 2025, l'Insee écrit aussi que l'empreinte est « issue aujourd'hui pour moitié des importations ».
+
+  Il existe une autre mesure, l'inventaire national. Il ne compte que les émissions produites sur le territoire, donc pas les émissions importées. La phrase est juste pour l'empreinte, pas pour l'inventaire.
+sources:
+  - titre: L'empreinte carbone de la France de 1990 à 2024
+    editeur: SDES, ministère de l'Écologie
+    url: https://www.statistiques.developpement-durable.gouv.fr/lempreinte-carbone-de-la-france-de-1990-2024
+    type: primaire
+    publieLe: 2025-10-16
+    consulteLe: 2026-12-25
+  - titre: Émissions de gaz à effet de serre et empreinte carbone de la France en 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9074153
+    type: primaire
+    publieLe: 2026-10-13
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

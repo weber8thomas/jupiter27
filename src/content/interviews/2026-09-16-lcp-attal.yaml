@@ -1,0 +1,21 @@
+media: LCP
+emission: Discours au French Digital Day, rapporté par LCP
+date: 2026-09-16
+invite: Gabriel Attal
+candidat: attal
+url: https://lcp.fr/actualites/la-dissolution-a-contribue-a-quasiment-flinguer-l-economie-francaise-estime-gabriel
+extraits:
+  - sujet: Croissance économique
+    passage: Avant la dissolution, on arrivait à tutoyer les 2% de croissance. Aujourd'hui, on est quasiment en croissance nulle
+    page: https://lcp.fr/actualites/la-dissolution-a-contribue-a-quasiment-flinguer-l-economie-francaise-estime-gabriel
+    notes:
+      - mots: on arrivait à tutoyer les 2% de croissance
+        texte: La croissance était de 1,6 % en 2023, dernière année complète avant la dissolution, selon l'Insee.
+        verification: 2026-12-25/attal-croissance-et-dissolution
+      - mots: on est quasiment en croissance nulle
+        texte: L'Insee a mesuré une croissance de 0,0 % au deuxième trimestre 2026, après -0,2 % au premier.
+        verification: 2026-12-25/attal-croissance-et-dissolution
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

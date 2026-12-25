@@ -4,7 +4,21 @@ date: 2026-12-23
 invite: Édouard Philippe
 candidat: philippe
 url: https://www.tf1info.fr/politique/videos/video-gaspard-g-les-dossiers-edouard-philippe-face-a-ses-dossiers-2484170.html
+extraits:
+  - sujet: Maintien de sa candidature
+    passage: Si à la fin du mois de février, début mars, je considère que je n'ai pas de chance de gagner […] je prendrai mes responsabilités
+    page: https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html
+    notes:
+      - mots: à la fin du mois de février, début mars
+        texte: Le premier tour est prévu les 10 et 11 avril 2027, et le second les 24 et 25 avril.
+        sources:
+          - titre: Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril
+            editeur: Outre-mer La 1ère
+            url: https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-elysee-1770113.html
+            type: presse
+            publieLe: 2026-12-23
+            consulteLe: 2026-12-25
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

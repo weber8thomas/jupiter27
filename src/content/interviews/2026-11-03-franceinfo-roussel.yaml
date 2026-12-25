@@ -1,0 +1,28 @@
+media: franceinfo
+emission: 8h30 franceinfo
+date: 2026-11-03
+invite: Fabien Roussel
+candidat: roussel
+url: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/mobilisations-sociales-colere-des-lyceens-presidentielle-le-8h30-franceinfo-de-fabien-roussel_8244898.html
+extraits:
+  - sujet: Smic et salaires
+    passage: un Smic brut à 2 200 euros et une indexation des salaires sur le Smic […] La politique de l'offre n'a pas marché, nous voulons une politique de relance.
+    page: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/mobilisations-sociales-colere-des-lyceens-presidentielle-le-8h30-franceinfo-de-fabien-roussel_8244898.html
+    notes:
+      - mots: un Smic brut à 2 200 euros
+        texte: Cette mesure est dans son programme. Il veut aussi indexer les salaires sur les prix.
+        point: pouvoir-achat/smic-bas-salaires
+  - sujet: Dividendes et millionnaires
+    passage: Nous sommes le deuxième pays au monde à distribuer le plus de dividendes après les États-Unis et avant la Chine, nous sommes le troisième pays en nombre de millionnaires
+    page: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/mobilisations-sociales-colere-des-lyceens-presidentielle-le-8h30-franceinfo-de-fabien-roussel_8244898.html
+    notes:
+      - mots: le deuxième pays au monde à distribuer le plus de dividendes
+        texte: La France est deuxième au deuxième trimestre 2026. Sur toute l'année 2024, elle est quatrième.
+        verification: 2026-12-25/roussel-dividendes-et-millionnaires
+      - mots: le troisième pays en nombre de millionnaires
+        texte: C'était son rang pour 2024 selon UBS. Pour 2025, elle est sixième.
+        verification: 2026-12-25/roussel-dividendes-et-millionnaires
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

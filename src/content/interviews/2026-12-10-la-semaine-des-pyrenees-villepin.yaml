@@ -1,0 +1,51 @@
+media: La Semaine des Pyrénées
+emission: Entretien avec la Tribune des Jeunes
+date: 2026-12-10
+invite: Dominique de Villepin
+candidat: villepin
+url: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+extraits:
+  - sujet: Bénévoles
+    passage: nous avons en France 13 millions de bénévoles dans les associations. C'est remarquable, il y a autant de bonnes volontés. Nous avons un million d'associations qui tiennent encore notre pays.
+    page: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+    notes:
+      - mots: 13 millions de bénévoles
+        texte: C'est exact. Une étude de 2026 en estime le nombre entre 13 et 13,5 millions. D'autres enquêtes donnent de 12 à 15 millions.
+        verification: 2026-12-25/villepin-benevoles
+      - mots: un million d'associations
+        texte: Un rapport de l'Assemblée nationale en compte 1,37 million. Près de neuf sur dix n'ont aucun salarié.
+        sources:
+          - titre: Rapport d'information n° 3450 sur l'évaluation des dispositifs de soutien à l'engagement bénévole de la population active
+            editeur: Assemblée nationale
+            url: https://www.assemblee-nationale.fr/dyn/docs/RINFANR5L17B3450.raw
+            type: primaire
+            publieLe: 2026-11-10
+            consulteLe: 2026-12-25
+  - sujet: Jeunes et précarité
+    passage: ce n'est pas un hasard si près d'une personne sur deux accueillie aux Restos du cœur en France a moins de 25 ans
+    page: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+    notes:
+      - mots: près d'une personne sur deux
+        texte: C'est exact. Selon les Restos du Cœur, la moitié des personnes accueillies ont moins de 25 ans, et 40 % sont mineures.
+        verification: 2026-12-25/villepin-restos-du-coeur
+  - sujet: Héritage
+    passage: Pour combler l'inégalité de la transmission, il faut savoir que, dans les années 1960, l'héritage ne représentait que 35 % de la richesse d'un individu ; aujourd'hui, c'est 60 %. Pour corriger cette inégalité, qui ne cesse de grandir, nous devons prévoir d'ouvrir un compte à chaque naissance, financé par les plus gros héritages
+    page: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+    notes:
+      - mots: l'héritage ne représentait que 35 % de la richesse d'un individu ; aujourd'hui, c'est 60 %
+        texte: Ces deux chiffres viennent d'une note de 2021 sur le patrimoine de tout le pays. Les 35 % portent sur le début des années 1970, pas sur les années 1960.
+        verification: 2026-12-25/villepin-part-de-l-heritage
+      - mots: financé par les plus gros héritages
+        texte: Son programme prévoit des taux de 50 à 60 % sur les successions les plus élevées.
+        point: impots-dette/droits-succession
+  - sujet: Logement
+    passage: S'il y a un impensé dans la société française, c'est l'absence totale de politique du logement. Quand j'étais Premier ministre, nous construisions le double de logements d'aujourd'hui. Nous sommes aujourd'hui dans l'incapacité de répondre aux besoins de nos compatriotes.
+    page: https://www.lasemainedespyrenees.fr/politique-presidentielle-entretien-avec-dominique-de-villepin/
+    notes:
+      - mots: le double de logements d'aujourd'hui
+        texte: En 2006, 493 800 logements ont été mis en chantier, contre 264 800 en 2025, soit 1,9 fois plus. La construction repart en 2026.
+        verification: 2026-12-25/villepin-construction-de-logements
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25

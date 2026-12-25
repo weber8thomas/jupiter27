@@ -4,7 +4,39 @@ date: 2026-12-24
 invite: Delphine Batho
 candidat: batho
 url: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+extraits:
+  - sujet: Niveau des nappes
+    passage: Nappes phréatiques dont je rappelle qu'elles sont dans un piteux état, puisque 62 % des nappes phréatiques au moment où je parle de France sont en dessous de leur niveau habituel, là, pour le coup, à cause du changement climatique.
+    page: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+    notes:
+      - mots: 62 % des nappes phréatiques au moment où je parle de France sont en dessous de leur niveau habituel
+        texte: "C'est exact : au 15 décembre 2026, 62 % des points de mesure sont sous les normales du mois. Le même bulletin note que les nappes se remplissent depuis un mois."
+        verification: 2026-12-25/batho-niveau-des-nappes
+  - sujet: Émissions importées
+    passage: Vous savez que la moitié, aujourd'hui, du bilan carbone de la France, ce sont ce qu'on appelle des émissions importées, donc c'est lié à tout ce qu'on importe de l'extérieur.
+    page: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+    notes:
+      - mots: la moitié, aujourd'hui, du bilan carbone de la France, ce sont ce qu'on appelle des émissions importées
+        texte: "C'est exact : en 2024, 50 % de l'empreinte carbone de la France vient des importations, selon le ministère de l'Écologie."
+        verification: 2026-12-25/batho-emissions-importees
+  - sujet: Pesticides et cancers
+    passage: L'interdiction des pesticides cancérogènes. […] On est parmi les records du monde pour l'incidence du cancer, avec 389,4 cas pour 100 000 habitants en France.
+    page: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+    notes:
+      - mots: L'interdiction des pesticides cancérogènes
+        texte: "Sa réponse sur ce point : sortir des pesticides en cinq ans, et retirer tout de suite l'autorisation de ceux qui provoquent des cancers."
+        point: agriculture/pesticides
+      - mots: On est parmi les records du monde pour l'incidence du cancer, avec 389,4 cas pour 100 000 habitants en France.
+        texte: "Plutôt vrai : ce taux vient d'une étude parue dans The Lancet. Il est corrigé selon l'âge, et d'autres bases donnent un taux plus bas, avec la France au 9e rang."
+        verification: 2026-12-25/batho-incidence-des-cancers
+  - sujet: Aliments importés
+    passage: Vous savez que la part de produits alimentaires importés en France a doublé au cours des 20 dernières années.
+    page: https://www.sudradio.fr/sud-radio/delphine-batho-lecologie-politique-est-en-train-dorganiser-sa-disparition
+    notes:
+      - mots: la part de produits alimentaires importés en France a doublé au cours des 20 dernières années
+        texte: "Trompeur : c'est le montant des importations qui a doublé, en euros. Nous n'avons trouvé aucune source officielle qui montre un doublement de leur part. Cette part est estimée à 20 % ou à 40 % selon la méthode."
+        verification: 2026-12-25/batho-aliments-importes
 statut: relu
 relecture:
   par: agents IA
-  le: 2026-12-24
+  le: 2026-12-25

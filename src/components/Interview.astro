@@ -23,7 +23,7 @@ const adresse = annotee ? `/interviews/${i.id}` : i.video ? `https://www.youtube
   <span class="trame-ciel flex w-[min(5.4rem,22vw)] flex-none items-end self-stretch overflow-hidden px-1 pt-2 sm:w-28">{candidat && <Portrait candidat={candidat} class="w-full" />}</span>
   <span class="flex min-w-0 flex-1 flex-col justify-center gap-0.5 px-3.5 py-3">
     <Balise class="font-titre text-[1.35rem] leading-tight font-extrabold tracking-tight group-hover:underline"><Nom texte={i.invite} place={21} /></Balise>
-    <span class="leading-snug">{i.media}<span class="max-md:sr-only">{i.emission && `, ${typo(i.emission)}`}</span></span>
+    <span class="leading-snug">{typo(i.media)}<span class="max-md:sr-only">{i.emission && `, ${typo(i.emission)}`}</span></span>
     <span class="text-encre-douce text-base leading-snug">{dateLongue(i.date)}</span>
     <span class="font-titre text-bleu pt-1 text-base leading-tight font-bold">{annotee ? `${i.extraits.length} extrait${i.extraits.length > 1 ? 's' : ''} annoté${i.extraits.length > 1 ? 's' : ''}` : lit ? 'Regarder ici' : i.video ? 'Regarder sur YouTube' : <>{action.replace(/ sur .*/, '')}<span class:list={[action.startsWith('Ouvrir') && 'max-md:sr-only']}>{action.match(/ sur .*/)?.[0]}</span></>}</span>
   </span>

@@ -1,0 +1,50 @@
+date: 2026-12-25
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-18-valeurs-actuelles-lisnard
+sujet: Place de la France dans les classements
+citation: En cinq ans, je veux que la France intègre les dix premiers pays européens, alors qu’elle est aujourd’hui dernière ou avant-dernière selon les différents classements internationaux sur les fondamentaux, notamment les mathématiques, la science et l’expression française.
+pageCitation: https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: En CM1, l'enquête Timss 2023 place bien la France en queue des pays européens, surtout en maths. Mais dans Pisa 2025, à 15 ans, elle est dans la moyenne de l'OCDE en sciences, en maths et en lecture, au niveau de l'Allemagne en maths et en lecture. Elle n'est donc pas dernière ou avant-dernière partout.
+resume: C'est proche des résultats d'une enquête, menée en CM1 en mathématiques et en sciences. Dans l'autre grande enquête, à 15 ans, la France est dans la moyenne de l'OCDE en mathématiques et en lecture.
+chiffres:
+  - valeur: "458"
+    libelle: score de la France en mathématiques à 15 ans, contre 463 en moyenne dans l'OCDE (Pisa 2025)
+  - valeur: "456"
+    libelle: score de la France en lecture à 15 ans, contre 461 en moyenne dans l'OCDE (Pisa 2025)
+  - valeur: "484"
+    libelle: score de la France en mathématiques en CM1, contre 524 en moyenne dans l'Union européenne (Timss 2023)
+explication: |-
+  Deux grandes enquêtes internationales mesurent le niveau des élèves en mathématiques et en sciences. Timss teste notamment les élèves de CM1. Pisa teste les élèves de 15 ans, aussi en lecture.
+
+  Dans Timss 2023, la France est bien en bas du tableau. En mathématiques, elle obtient 484 points, contre 524 en moyenne dans l'Union européenne. Parmi les pays comparés par le ministère, seul le Chili fait nettement moins bien. En sciences, elle obtient 488 points, contre 518. Chypre, la Belgique francophone et le Chili sont derrière elle.
+
+  Pisa 2025 donne une autre image. En mathématiques, la France a 458 points et la moyenne de l'OCDE est de 463. L'écart n'est pas jugé significatif : 19 pays de l'OCDE font mieux, 11 ont un score similaire et 7 font moins bien. En lecture, 19 pays font mieux et 12 font moins bien. La Slovaquie, les Pays-Bas ou la Grèce y ont un score plus bas que la France.
+
+  La France n'est donc pas dernière ou avant-dernière dans « les différents classements », et pas en lecture dans Pisa. En revanche, les scores français ont baissé entre 2022 et 2025 : de 16 points en mathématiques et de 18 points en lecture.
+sources:
+  - titre: "PISA 2025 : les acquis des élèves de 15 ans en compréhension de l'écrit et en culture mathématique en baisse en France et dans l'OCDE"
+    editeur: Depp (ministère de l'Éducation nationale)
+    url: https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-40pisa-mathspdf-520231.pdf
+    type: primaire
+    publieLe: 2026-09-08
+    consulteLe: 2026-12-25
+  - titre: "Timss 2023 en CM1 : les résultats en mathématiques et en sciences restent stables en France, sous la moyenne européenne"
+    editeur: Depp (ministère de l'Éducation nationale)
+    url: https://www.education.gouv.fr/sites/default/files/document/depp-ni-2024-47-404523.pdf
+    type: primaire
+    consulteLe: 2026-12-25
+  - titre: "Timss 2023 : des résultats alarmants en maths qui alertent aussi sur le décrochage des filles en CM1"
+    editeur: Café pédagogique
+    url: https://www.cafepedagogique.net/2024/12/05/timss-2023-des-resultats-alarmants-des-le-cm1-qui-alertent-aussi-sur-le-decrochage-des-filles-en-cm1/
+    type: presse
+    publieLe: 2024-12-05
+    consulteLe: 2026-12-25
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-25
