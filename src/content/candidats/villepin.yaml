@@ -782,6 +782,45 @@ polemiques:
     relecture:
       par: agents IA
       le: 2026-12-25
+  - titre: Propos sur la « domination financière » dans les médias et la culture
+    date: 23 novembre 2023
+    faits: "Dans Quotidien, sur TMC, Yann Barthès l'interroge sur l'hésitation des artistes à s'exprimer sur le conflit au Proche-Orient. Il évoque une « domination financière » sur les médias, l'art et la musique aux États-Unis, visible aussi en France selon lui. Le 26 novembre, un présentateur de BFMTV, qui reçoit Yonathan Arfi, président du Crif, affirme qu'il « dénonce la domination de la finance juive ». La chaîne s'excuse le 28 novembre. Le 3 avril 2024, l'Arcom la met en demeure : les propos du présentateur et de son invité donnaient une « présentation factuellement inexacte » des siens."
+    critiques: En 2023, Éric Ciotti, chef des Républicains, lui reproche des théories complotistes. Yonathan Arfi juge ses propos insidieusement antisémites. Le 9 avril 2025, à l'Assemblée, la députée Caroline Yadan (groupe EPR) estime qu'ils « relèvent d’une rhétorique complotiste ».
+    reponse: "En 2023, selon Arab News, il dit que critiquer le poids de la finance sur la liberté d'expression n'est pas antisémite, et nie toute haine du peuple juif. Le 7 octobre 2024, il dit de l'expression « domination financière juive » : « Je n'ai jamais employé ce terme ! » Le 9 avril 2025, il répond : « En ce qui concerne la domination financière, je persiste et je signe ». Il cite le Washington Post, X et des « oligarques » capables, selon lui, de « manipuler l’information »."
+    sources:
+      - titre: L’ancien Premier ministre français Dominique de Villepin accusé d’antisémitisme
+        editeur: Arab News
+        url: https://www.arabnews.fr/france/lancien-premier-ministre-francais-dominique-de-villepin-accuse-dantisemitisme-449381
+        type: presse
+        publieLe: 2023-12-01
+        consulteLe: 2026-12-26
+      - titre: 'Emission "120 minutes" diffusée le 26 novembre 2023 : BFM TV mise en demeure'
+        editeur: Arcom
+        url: https://www.arcom.fr/se-documenter/espace-juridique/decisions/emission-120-minutes-diffusee-le-26-novembre-2023-bfm-tv-mise-en-demeure
+        type: primaire
+        publieLe: 2024-04-30
+        consulteLe: 2026-12-26
+      - titre: "\"La domination de la finance juive\" : BFMTV mise en demeure par l'Arcom après avoir déformé des propos de Dominique de Villepin"
+        editeur: Puremédias
+        url: https://www.ozap.com/actu/-la-domination-de-la-finance-juive-bfmtv-mise-en-demeure-par-l-arcom-apres-avoir-deforme-des-propos-de-dominique-de-villepin/643719
+        type: presse
+        publieLe: 2024-04-30
+        consulteLe: 2026-12-26
+      - titre: "\"Les journalistes, vous avez une responsabilité majeure\" : Dominique de Villepin s'emporte à propos du conflit Israël/Gaza face à Jérôme Chapuis sur Franceinfo"
+        editeur: Puremédias
+        url: https://www.ozap.com/actu/-les-journalistes-vous-avez-une-responsabilite-majeure-dominique-de-villepin-s-emporte-a-propos-du-conflit-israel-gaza-face-a-jerome-chapuis-sur-franceinfo/646067
+        type: presse
+        publieLe: 2024-10-07
+        consulteLe: 2026-12-26
+      - titre: "Commission des affaires étrangères, compte rendu n° 51 : audition de M. Dominique de Villepin (9 avril 2025)"
+        editeur: Assemblée nationale
+        url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_afetr/l17cion_afetr2425051_compte-rendu.pdf
+        type: primaire
+        consulteLe: 2026-12-26
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
   - titre: Questions sur ses liens avec le Qatar
     date: 9 avril 2025
     faits: Lors d'une audition à l'Assemblée, la députée Caroline Yadan l'interroge. Elle cite une enquête du Point de 2012 selon laquelle il avait pour client un fonds de l'épouse de l'émir du Qatar. En décembre 2025, après cette audition, la cellule investigation de Radio France rapporte qu'après Matignon, la fille de l'émir lui a confié un poste à l'Autorité des musées.

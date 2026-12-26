@@ -295,6 +295,106 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-25
+  - texte: Accord entre l'Union européenne et les États-Unis sur le transfert de données bancaires pour la lutte contre le financement du terrorisme (SWIFT)
+    date: 2010-07-08
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2010/0178(NLE)#vote-14908
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Cadre financier pluriannuel de l'Union européenne pour 2014-2020 (approbation)
+    date: 2013-11-19
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2011/0177(APP)#vote-37843
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Règlement sur les paiements directs aux agriculteurs, dans la réforme de la politique agricole commune (PAC)
+    date: 2013-11-20
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2011/0280(COD)#vote-37827
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Règlement sur la résolution des défaillances bancaires, avec un mécanisme et un fonds uniques (union bancaire)
+    date: 2014-04-15
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2013/0253(COD)#vote-45822
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Accord d'association entre l'Union européenne et l'Ukraine (approbation)
+    date: 2014-09-16
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2013/0151A(NLE)#vote-47986
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Directive sur l'utilisation des données des passagers aériens contre le terrorisme et la grande criminalité (PNR)
+    date: 2016-04-14
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2011/0023(COD)#vote-66468
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Directive sur la protection du secret des affaires
+    date: 2016-04-14
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2013/0402(COD)#vote-65888
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Règlement créant le corps européen de garde-frontières et de garde-côtes
+    date: 2016-07-06
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2015/0310(COD)#vote-71071
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Accord économique et commercial global entre l'Union européenne et le Canada (CETA) (approbation)
+    date: 2017-02-15
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2016/0205(NLE)#vote-77143
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Directive relative à la lutte contre le terrorisme
+    date: 2017-02-16
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://parltrack.org/dossier/2015/0281(COD)#vote-77251
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
   - texte: Projet de loi renforçant la sécurité intérieure et la lutte contre le terrorisme (première lecture)
     date: 2017-10-03
     chambre: assemblee

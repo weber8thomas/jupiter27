@@ -173,6 +173,26 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Accord de libre-échange entre l'Union européenne et le Viêt Nam (approbation)
+    date: 2020-02-12
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://parltrack.org/dossier/2018/0356(NLE)#vote-112321
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Loi européenne sur le climat (neutralité climatique en 2050)
+    date: 2021-06-24
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://parltrack.org/dossier/2020/0036(COD)#vote-134029
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
   - texte: Règlement sur les plans stratégiques de la politique agricole commune (PAC) pour 2023-2027
     date: 2021-11-23
     chambre: parlement_europeen
@@ -183,6 +203,56 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Règlement sur les services numériques (DSA)
+    date: 2022-07-05
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/146649
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Objection au classement du gaz et du nucléaire parmi les activités durables (taxonomie européenne)
+    date: 2022-07-06
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/146888
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Directive sur des salaires minimaux adéquats dans l'Union européenne
+    date: 2022-09-14
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/147342
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Règlement sur les émissions de CO2 des voitures et des camionnettes, avec la fin de la vente des modèles thermiques neufs en 2035
+    date: 2023-02-14
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/152544
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Règlement sur le mécanisme d'ajustement carbone aux frontières
+    date: 2023-04-18
+    chambre: parlement_europeen
+    vote: pour
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/154165
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
   - texte: Règlement sur la restauration de la nature
     date: 2024-02-27
     chambre: parlement_europeen
@@ -213,6 +283,16 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Règlement sur la surveillance des budgets nationaux (réforme du pacte de stabilité, volet préventif)
+    date: 2024-04-23
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/168292
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
   - texte: Directive sur le devoir de vigilance des entreprises
     date: 2024-04-24
     chambre: parlement_europeen
@@ -223,6 +303,36 @@ votes:
     relecture:
       par: agents IA
       le: 2026-12-24
+  - texte: Élection de la Commission européenne présidée par Ursula von der Leyen
+    date: 2024-11-27
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://howtheyvote.eu/votes/170611
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Motion de censure contre la Commission européenne
+    date: 2025-07-10
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://howtheyvote.eu/votes/178149
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Directive « omnibus » qui réduit les obligations des entreprises sur le devoir de vigilance et les rapports de durabilité
+    date: 2025-12-16
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: contre
+    scrutin: https://howtheyvote.eu/votes/182518
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
   - texte: Demande d'avis à la Cour de justice de l'Union européenne sur l'accord entre l'Union européenne et le Mercosur
     date: 2026-01-21
     chambre: parlement_europeen
