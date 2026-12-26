@@ -173,6 +173,26 @@ parcours:
       par: agents IA
       le: 2026-12-24
 votes:
+  - texte: Accord de libre-échange entre l'Union européenne et le Viêt Nam (approbation)
+    date: 2020-02-12
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://parltrack.org/dossier/2018/0356(NLE)#vote-112321
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
+  - texte: Loi européenne sur le climat (neutralité climatique en 2050)
+    date: 2021-06-24
+    chambre: parlement_europeen
+    vote: contre
+    voteDuGroupe: pour
+    scrutin: https://parltrack.org/dossier/2020/0036(COD)#vote-134029
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-26
   - texte: Règlement sur les plans stratégiques de la politique agricole commune (PAC) pour 2023-2027
     date: 2021-11-23
     chambre: parlement_europeen
