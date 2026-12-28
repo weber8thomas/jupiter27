@@ -1,0 +1,77 @@
+date: 2026-12-28
+candidat: philippe
+auteur: Édouard Philippe
+prononce:
+  le: 2026-12-28
+  ou: Message sur X
+sujet: Recours à la force des États-Unis
+citation: C’est aussi la troisième fois que Donald Trump recourt à la force, après le Venezuela et l’Iran, sans mandat de l’ONU ni concertation avec ses alliés ni stratégie claire
+pageCitation: https://www.lalibre.be/international/europe/elections-france/2026/12/28/lattaque-americaine-a-cuba-fait-reagir-les-candidats-a-la-presidentielle-en-france-MTJDY6V7WVA77FPO4W4J7IABK4/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Venezuela (3 janvier 2026), Iran (28 février) et Cuba (28 décembre) sont bien trois États attaqués, sans mandat de l'ONU connu. Mais ce n'est pas le troisième recours à la force : l'Iran avait déjà été frappé en juin 2025, puis la Syrie et le Nigeria en décembre 2025. L'Iran a été attaqué avec Israël, un allié ; la France, elle, n'avait été « ni prévenue, ni impliquée »."
+resume: Pour la France, les opérations au Venezuela et en Iran étaient contraires au droit international. Paris dit que ses alliés n'ont pas été prévenus des frappes de février sur l'Iran, menées avec Israël. Mais Donald Trump a aussi fait frapper d'autres pays.
+chiffres:
+  - valeur: 7 pays
+    libelle: frappés par les États-Unis entre janvier 2025 et mars 2026, avant Cuba (Le Grand Continent)
+  - valeur: 637 frappes
+    libelle: au moins, du 20 janvier au 8 décembre 2025, dont 500 au Yémen (ACLED, cité par Le Grand Continent)
+explication: |-
+  Édouard Philippe a écrit cette phrase sur X le 28 décembre 2026, quelques heures après les frappes américaines sur La Havane.
+
+  Le droit international permet d'employer la force avec l'accord du pays concerné, avec une autorisation du Conseil de sécurité de l'ONU, ou en légitime défense. Au Venezuela, le 3 janvier 2026, il n'y avait ni accord ni autorisation, selon le Club des juristes. Le Premier ministre français a dit que l'opération « contrevient à la Charte des Nations unies ». Pour l'Iran, Emmanuel Macron a parlé d'opérations menées « en dehors du droit international ».
+
+  Sur les alliés, Emmanuel Macron a dit le 28 février 2026 que la France n'avait été « ni prévenue, ni impliquée », « tout comme » ses alliés. Mais les frappes sur l'Iran ont été menées avec Israël, allié des États-Unis. Pour Cuba, nous n'avons pas trouvé d'information publique sur une consultation des alliés.
+
+  Le compte de trois ne couvre pas toutes les actions militaires. Depuis janvier 2025, Donald Trump a aussi fait frapper des cibles au Yémen, en Somalie, en Syrie et au Nigeria. Ces frappes visaient surtout des groupes armés, comme les Houthis ou Daech. L'Iran a été frappé deux fois : en juin 2025, puis à partir de février 2026. Pendant son premier mandat, en avril 2017, les États-Unis avaient aussi frappé une base aérienne de l'armée syrienne.
+
+  Dire que la stratégie n'est pas « claire » est une opinion. Nous ne la vérifions pas.
+sources:
+  - titre: Conseil de défense et de sécurité nationale sur la situation en Iran et au Moyen-Orient
+    editeur: Présidence de la République
+    url: https://www.elysee.fr/emmanuel-macron/2026/02/28/conseil-de-defense-et-de-securite-nationale-sur-la-situation-en-iran-et-au-moyen-orient
+    type: primaire
+    publieLe: 2026-02-28
+    consulteLe: 2026-12-28
+  - titre: Adresse aux Français sur la situation en Iran et au Moyen-Orient
+    editeur: Présidence de la République
+    url: https://www.elysee.fr/emmanuel-macron/2026/03/03/adresse-aux-francais-sur-la-situation-en-iran-et-au-moyen-orient
+    type: primaire
+    publieLe: 2026-03-03
+    consulteLe: 2026-12-28
+  - titre: Compte rendu de la première séance du mardi 6 janvier 2026
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mardi-06-janvier-2026
+    type: primaire
+    publieLe: 2026-01-06
+    consulteLe: 2026-12-28
+  - titre: "Opération américaine au Vénézuéla : que dit le droit international ?"
+    editeur: Le Club des juristes
+    url: https://www.leclubdesjuristes.com/international/operation-americaine-au-venezuela-que-dit-le-droit-international-13537/
+    type: presse
+    publieLe: 2026-01-06
+    consulteLe: 2026-12-28
+  - titre: Donald Trump a ordonné plus de frappes en un an que Biden au cours de ses quatre années de mandat
+    editeur: Le Grand Continent
+    url: https://legrandcontinent.eu/fr/2026/01/03/donald-trump-a-ordonne-plus-de-frappes-en-un-an-que-biden-au-cours-de-ses-quatre-annees-de-mandat/
+    type: presse
+    publieLe: 2026-01-03
+    consulteLe: 2026-12-28
+  - titre: Au-delà de l'Iran, quels sont les pays que Trump et ses proches ont menacé ou attaqué en un an ?
+    editeur: Le Grand Continent
+    url: https://legrandcontinent.eu/fr/2026/03/10/carte-pays-cible-trump/
+    type: presse
+    publieLe: 2026-03-10
+    consulteLe: 2026-12-28
+  - titre: Les États-Unis affirment avoir détruit 20% de l'aviation syrienne dans la frappe de la base aérienne de Shayrat
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/monde/revolte-en-syrie/frappe-americaine-en-syrie/les-etats-unis-affirment-avoir-detruit-20-de-l-aviation-syrienne-dans-la-frappe-de-la-base-aerienne-de-shayrat_2140370.html
+    type: presse
+    publieLe: 2017-04-11
+    consulteLe: 2026-12-28
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-28

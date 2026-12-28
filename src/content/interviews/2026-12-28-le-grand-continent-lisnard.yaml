@@ -1,0 +1,41 @@
+media: Le Grand Continent
+date: 2026-12-28
+invite: David Lisnard
+candidat: lisnard
+url: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+extraits:
+  - sujet: Dépense publique et justice
+    passage: La France a la dépense publique la plus élevée des pays développés, à 58 % du PIB, un record hors Covid. […] Or la France compte nettement moins de greffiers que la médiane européenne, et elle est, avec l’Irlande, le pays d’Europe qui a le moins de procureurs par habitant.
+    page: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: La France a la dépense publique la plus élevée des pays développés, à 58 % du PIB, un record hors Covid
+        texte: "Plutôt vrai : 57,6 % du PIB au printemps 2026, le taux le plus élevé d'Europe. Sur l'année 2025, la Finlande était juste devant. Le record hors Covid date de 2013, avec 58,6 %."
+        verification: 2026-12-28/lisnard-depense-publique-rang
+      - mots: la France compte nettement moins de greffiers que la médiane européenne, et elle est, avec l’Irlande, le pays d’Europe qui a le moins de procureurs par habitant
+        texte: C'est exact selon le Conseil de l'Europe, avec des données de 2022. Le chiffre sur les greffiers porte sur tout le personnel des tribunaux qui n'est pas juge.
+        verification: 2026-12-28/lisnard-greffiers-et-procureurs
+  - sujet: Mobilité sociale
+    passage: En France, il faut six générations à un enfant né dans une famille modeste pour atteindre le revenu moyen, contre deux au Danemark, où la liberté scolaire existe.
+    page: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: il faut six générations à un enfant né dans une famille modeste pour atteindre le revenu moyen, contre deux au Danemark
+        texte: "Plutôt vrai : ce sont les chiffres d'une étude de l'OCDE de 2018. C'est un calcul théorique, qui part des 10 % de familles les plus modestes."
+        verification: 2026-12-28/lisnard-six-generations
+  - sujet: Agressions dans la rue
+    passage: Or il ne remplit plus cette mission, puisque jamais depuis quarante ans les Français n’ont été autant agressés dans la rue.
+    page: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: jamais depuis quarante ans les Français n’ont été autant agressés dans la rue
+        texte: "Invérifiable : nous n'avons trouvé aucune série publique sur les agressions dans la rue depuis quarante ans. Les données partielles ne vont pas toutes dans le même sens."
+        verification: 2026-12-28/lisnard-agressions-dans-la-rue
+  - sujet: Majorité à l'Assemblée
+    passage: Chaque fois qu’un nouveau président de la République a été élu et que des élections législatives ont suivi immédiatement, elles lui ont donné la majorité absolue. Ce fut le cas de François Mitterrand en 1981, de Nicolas Sarkozy en 2007, malgré les soubresauts de l’entre-deux-tours, de François Hollande en 2012 et d’Emmanuel Macron en 2017.
+    page: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+    notes:
+      - mots: Chaque fois qu’un nouveau président de la République a été élu et que des élections législatives ont suivi immédiatement, elles lui ont donné la majorité absolue
+        texte: C'est exact pour ces quatre élections. La majorité absolue a manqué en 1988 et en 2022, mais après la réélection d'un président.
+        verification: 2026-12-28/lisnard-majorite-apres-presidentielle
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-28

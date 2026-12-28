@@ -1,0 +1,56 @@
+date: 2026-12-28
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-28-le-grand-continent-lisnard
+sujet: Mobilité sociale
+citation: En France, il faut six générations à un enfant né dans une famille modeste pour atteindre le revenu moyen, contre deux au Danemark, où la liberté scolaire existe.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: plutot_vrai
+  remarque: "Ces chiffres viennent d'un rapport de l'OCDE de 2018 : six générations en France, deux au Danemark. Il s'agit d'une simulation théorique, qui part des 10 % de familles les plus pauvres, et non d'une durée observée. Une étude publiée par l'Insee en 2023 confirme une mobilité des revenus plus faible en France qu'au Danemark."
+resume: "Les deux chiffres sont ceux d'une étude de l'OCDE de 2018 : six générations en France, deux au Danemark. Il s'agit d'un calcul théorique, qui part des 10 % de familles les plus modestes."
+chiffres:
+  - valeur: "6"
+    libelle: générations en France pour passer des 10 % les plus modestes au revenu moyen (OCDE, 2018)
+  - valeur: "2"
+    libelle: générations au Danemark, selon la même étude
+explication: |-
+  L'OCDE a publié cette estimation en juin 2018. Des rapports du Sénat la reprennent : six générations en France, deux au Danemark, trois en Espagne et quatre en Belgique.
+
+  Le calcul concerne les descendants des 10 % de familles aux revenus les plus bas. La phrase parle, plus largement, d'une famille modeste.
+
+  Ces générations n'ont pas été observées. Une mission du Sénat parle d'une donnée « purement théorique ». Selon un chercheur de France Stratégie qu'elle a entendu, aucun pays ne suit des familles sur six générations. Avec ce même calcul, l'écart se réduit déjà de 85 % en trois générations.
+
+  La phrase cite aussi la liberté scolaire au Danemark. Les pages que nous avons lues ne mesurent pas son effet sur cet écart.
+
+  Une autre étude, publiée par l'Insee en 2023, trouve aussi une mobilité des revenus plus faible en France qu'au Danemark. Elle ne calcule pas un nombre de générations.
+
+  Nous n'avons pas pu ouvrir l'étude de l'OCDE elle-même. Pour les chiffres de six et deux générations, nos sources la reprennent.
+sources:
+  - titre: Qui est mieux classé que ses parents dans l'échelle des revenus ? (Économie et Statistique n° 540)
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/fichier/7661153/01_ES540_Sicsic_FR.pdf
+    type: primaire
+    consulteLe: 2026-12-28
+  - titre: Bilan de faillite, chronique d'un naufrage annoncé, position personnelle du rapporteur (rapport n° 125, 2019-2020)
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r19-125-2/r19-125-232.html
+    type: primaire
+    consulteLe: 2026-12-28
+  - titre: L'égalité des chances, jalon des politiques de jeunesse (rapport n° 848, 2020-2021)
+    editeur: Sénat
+    url: https://www.senat.fr/rap/r20-848/r20-8481.html
+    type: primaire
+    consulteLe: 2026-12-28
+  - titre: Six générations pour qu'un enfant pauvre s'élève dans l'échelle sociale en France
+    editeur: Europe 1
+    url: https://www.europe1.fr/societe/six-generations-pour-quun-enfant-pauvre-seleve-dans-lechelle-sociale-en-france-3682763
+    type: presse
+    publieLe: 2018-06-15
+    consulteLe: 2026-12-28
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-28

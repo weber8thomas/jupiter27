@@ -254,23 +254,23 @@ affaires:
         type: presse
         publieLe: 2026-11-27
         consulteLe: 2026-12-24
-      - titre: "Prêts consentis au parti Reconquête : Éric Zemmour placé sous le statut de témoin assisté"
-        editeur: AFP, reprise par Yahoo Actualités
-        url: https://fr.news.yahoo.com/pr%C3%AAts-consentis-au-parti-reconqu%C3%AAte-144748755.html
+      - titre: Eric Zemmour placé sous le statut de témoin assisté dans l'affaire des prêts accordés au parti Reconquête
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-place-sous-le-statut-de-temoin-assiste-dans-l-affaire-des-prets-accordes-au-parti-reconquete_8303232.html
         type: presse
         publieLe: 2026-11-27
-        consulteLe: 2026-12-24
+        consulteLe: 2026-12-28
       - titre: Éric Zemmour placé sous le statut de témoin assisté dans une affaire de prêts consentis par des particuliers à Reconquête
         editeur: BFMTV, repris par Yahoo Actualités
         url: https://fr.news.yahoo.com/%C3%A9ric-zemmour-plac%C3%A9-statut-t%C3%A9moin-161101198.html
         type: presse
         publieLe: 2026-11-27
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur Pétain et les juifs français (2019)
     statutJuridique: condamnation_definitive
     resume: "En octobre 2019, sur CNews, il avait soutenu que le maréchal Pétain avait sauvé les juifs français. Poursuivi pour contestation de crime contre l'humanité, il a été relaxé par le tribunal, puis par la cour d'appel de Paris en mai 2022. La Cour de cassation a annulé cette relaxe. En avril 2025, la cour d'appel l'a condamné à 10 000 euros d'amende. La Cour de cassation a rejeté son pourvoi le 24 novembre 2026 : la condamnation est définitive. Il niait toute contestation de crime contre l'humanité et estimait que ce débat relevait des historiens, pas de la justice."
@@ -293,11 +293,11 @@ affaires:
         type: presse
         publieLe: 2022-05-12
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur l'Institut national d'études démographiques (2021)
     statutJuridique: condamnation_definitive
     resume: "Le 2 avril 2021, sur CNews, il avait accusé l'Ined de « trafiquer » les chiffres de l'immigration. Le 29 janvier 2024, le tribunal judiciaire de Paris l'a jugé coupable de complicité de diffamation publique envers une administration publique : 1 500 euros d'amende avec sursis. Il invoquait sa bonne foi, que le tribunal a écartée. La cour d'appel de Paris a confirmé le 11 décembre 2024. La Cour de cassation a rejeté son pourvoi le 27 janvier 2026 : la condamnation est définitive."
@@ -313,11 +313,11 @@ affaires:
         url: https://mediaterranee.com/0322026-diffamation-envers-lined-eric-zemmour-et-cnews-definitivement-condamnes.html
         type: presse
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur les mineurs étrangers isolés (2020)
     statutJuridique: condamnation_definitive
     resume: "Le 29 septembre 2020, sur CNews, il avait dit des mineurs isolés : « ils sont voleurs, ils sont assassins, ils sont violeurs, c'est tout ce qu'ils sont ». Le 17 janvier 2022, le tribunal correctionnel de Paris l'a condamné à 10 000 euros d'amende (100 jours-amende à 100 euros). La cour d'appel a confirmé le 12 septembre 2024. La Cour de cassation a rejeté son pourvoi le 2 décembre 2025 : la condamnation pour complicité d'injure publique et de provocation à la haine est définitive. Son avocat la jugeait « particulièrement injuste », les mineurs isolés n'étant pas, selon lui, « une race ou une ethnie »."
@@ -346,11 +346,11 @@ affaires:
         type: presse
         publieLe: 2024-09-12
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur l'avocat Patrick Klugman (2022)
     statutJuridique: condamnation_definitive
     resume: "En avril 2022, sur France 2, il avait accusé l'avocat Patrick Klugman de vouloir « étouffer l'affaire » de la mort de Jérémie Cohen. Jugé coupable de diffamation, il a été condamné par la cour d'appel, le 5 décembre 2024, à 1 000 euros d'amende. La Cour de cassation a rejeté son pourvoi le 2 décembre 2025 : la condamnation est définitive."
@@ -367,11 +367,11 @@ affaires:
         type: presse
         publieLe: 2025-12-02
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Discours à la « Convention de la droite » (2019)
     statutJuridique: condamnation_definitive
     resume: Le 28 septembre 2019, dans un discours, il avait évoqué des immigrés « colonisateurs » et une « islamisation de la rue ». Condamné à 10 000 euros d'amende en septembre 2020, il a été relaxé en appel en septembre 2021. La Cour de cassation a annulé cette relaxe en février 2023. Le 22 février 2024, la cour d'appel de Paris l'a condamné à 15 000 euros d'amende pour injures publiques et provocation à la haine raciale. Le rejet de son pourvoi, en septembre 2025, a rendu la condamnation définitive.
@@ -394,11 +394,11 @@ affaires:
         type: presse
         publieLe: 2024-02-22
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur le prénom d'Hapsatou Sy (2018)
     statutJuridique: condamnation_definitive
     resume: "En septembre 2018, lors de l'enregistrement d'une émission de C8, il avait dit à la chroniqueuse Hapsatou Sy : « c'est votre prénom qui est une insulte à la France ». Le 12 janvier 2023, le tribunal correctionnel de Paris l'a jugé coupable d'injure publique à caractère raciste : 4 000 euros d'amende et 3 000 euros de dommages et intérêts. Son avocat a dénoncé une décision qui « n'a pas de sens juridique ». La cour d'appel a confirmé le 28 mars 2024. La Cour de cassation a rejeté son pourvoi le 2 septembre 2025 : la condamnation est définitive."
@@ -421,11 +421,11 @@ affaires:
         type: presse
         publieLe: 2023-01-12
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Passage d'un livre sur la déportation d'homosexuels (2021)
     statutJuridique: relaxe
     resume: "Dans un essai paru en 2021, il donnait raison à un ancien député pour qui la déportation d'homosexuels depuis la France était une « légende ». Six associations ont porté plainte en mars 2022 pour contestation de crime contre l'humanité. Le 18 septembre 2025, le tribunal correctionnel de Paris l'a relaxé. Le parquet n'a pas fait appel : cette relaxe est définitive. Des associations ont fait appel pour leurs seuls intérêts civils, c'est-à-dire d'éventuels dommages et intérêts. La cour d'appel de Paris a confirmé le jugement le 25 juin 2026. Selon la Ligue des droits de l'Homme, partie civile, un pourvoi en cassation a été formé."
@@ -447,14 +447,14 @@ affaires:
         type: presse
         publieLe: 2026-05-28
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur une sortie scolaire à Calais (2022)
     statutJuridique: relaxe
-    resume: L'enseignante Sophie Djigo lui reprochait, ainsi qu'à huit autres personnes, des propos diffamatoires sur une sortie à Calais, où ses étudiants devaient rencontrer des bénévoles d'une association d'aide aux migrants. Il avait parlé de « grand endoctrinement ». Le 9 juin 2026, le tribunal correctionnel de Paris a relaxé les neuf prévenus. Selon une tribune parue dans Politis, il a jugé que ces propos étaient blessants, mais pas diffamatoires. Sophie Djigo a annoncé faire appel. Au 24 décembre 2026, nous n'avons trouvé aucune information sur la suite.
+    resume: L'enseignante Sophie Djigo lui reprochait, ainsi qu'à huit autres personnes, des propos diffamatoires sur une sortie à Calais, où ses étudiants devaient rencontrer des bénévoles d'une association d'aide aux migrants. Il avait parlé de « grand endoctrinement ». Le 9 juin 2026, le tribunal correctionnel de Paris a relaxé les neuf prévenus. Selon une tribune parue dans Politis, il a jugé que ces propos étaient blessants, mais pas diffamatoires. Sophie Djigo a annoncé faire appel. Au 28 décembre 2026, nous n'avons trouvé aucune information sur la suite.
     sources:
       - titre: Une professeure de philosophie perd son procès en diffamation contre une dizaine de prévenus, dont Éric Zemmour et des élus du RN
         editeur: France 3 Hauts-de-France
@@ -474,11 +474,11 @@ affaires:
         type: presse
         publieLe: 2026-06-17
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur la délinquance et l'immigration (2022)
     statutJuridique: relaxe
     resume: "Le 26 janvier 2022, sur Public Sénat, il avait dit : « Si nous avons une délinquance aussi explosive, c'est à cause de l'immigration ». Il était poursuivi pour provocation à la haine en raison de l'origine. Le 2 juillet 2025, le tribunal correctionnel de Paris l'a relaxé. Selon le tribunal, « aussi excessifs ou provocants que ces propos puissent paraître », ils ne s'appliquent pas à tous les immigrés, « mais à sa seule fraction délinquante ». Selon la Ligue des droits de l'Homme, partie civile, le ministère public n'a pas fait appel et ce jugement est définitif."
@@ -507,11 +507,11 @@ affaires:
         type: primaire
         publieLe: 2023-03-22
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Entretien au journal italien Corriere della Sera (2014)
     statutJuridique: relaxe
     resume: Il était poursuivi pour provocation à la haine envers les musulmans, après un entretien paru en octobre 2014 dans ce journal. Condamné à 3 000 euros d'amende en décembre 2015, puis en appel en novembre 2016, il a obtenu l'annulation de cette condamnation par la Cour de cassation. Le 29 novembre 2018, la cour d'appel de Paris l'a relaxé. Elle a jugé qu'il n'était « pas prouvé » qu'il savait que ce journal était publié en France.
@@ -528,11 +528,11 @@ affaires:
         type: presse
         publieLe: 2018-11-30
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Chronique sur RTL (2014)
     statutJuridique: relaxe
     resume: Il était poursuivi pour diffamation raciale et provocation à la haine raciale, après une chronique de mai 2014 sur RTL où il parlait de « bandes » d'étrangers. Le tribunal correctionnel de Paris l'a relaxé en septembre 2015. Il a jugé que ses propos ne s'appliquaient « qu'à une fraction des communautés visées ». La cour d'appel de Paris a confirmé la relaxe le 22 juin 2016.
@@ -554,11 +554,11 @@ affaires:
         url: https://www.dhnet.be/actu/monde/eric-zemmour-un-habitue-des-controverses-retour-sur-ces-autres-affaires-dans-lesquelles-il-a-ete-juge-61941a367b50a648b2d15b6f
         type: presse
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
 resultats:
   - scrutin: Élection présidentielle
     annee: 2022

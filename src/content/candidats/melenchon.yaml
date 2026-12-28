@@ -640,7 +640,7 @@ changements:
 affaires:
   - titre: Assistants parlementaires européens
     statutJuridique: enquete_close
-    resume: "Une information judiciaire a été ouverte en France en 2018. La question est de savoir si des assistants payés par le Parlement européen ont travaillé pour l'activité politique nationale de Jean-Luc Mélenchon, alors député européen. Les juges d'instruction ont clos leur enquête le 7 mai 2026 sans aucune mise en examen. Deux anciens assistants ont le statut de témoin assisté. Le parquet doit rendre son réquisitoire, puis les juges décideront. Faute de mise en examen, un non-lieu est l'issue la plus probable, selon BFMTV et Le Monde. Au 24 décembre 2026, nous n'avons trouvé aucune décision publiée. La France insoumise affirme : « à aucun moment, il ne pouvait nous être reproché la moindre infraction »."
+    resume: "Une information judiciaire a été ouverte en France en 2018. La question est de savoir si des assistants payés par le Parlement européen ont travaillé pour l'activité politique nationale de Jean-Luc Mélenchon, alors député européen. Les juges d'instruction ont clos leur enquête en mai 2026 sans aucune mise en examen. Deux anciens assistants ont le statut de témoin assisté. Le parquet doit rendre son réquisitoire, puis les juges décideront. Faute de mise en examen, un non-lieu est l'issue la plus probable, selon BFMTV et Le Monde. Au 28 décembre 2026, nous n'avons trouvé aucune décision publiée. La France insoumise affirme : « à aucun moment, il ne pouvait nous être reproché la moindre infraction »."
     sources:
       - titre: "Affaire des assistants parlementaires européens : pourquoi Jean-Luc Mélenchon était-il visé par la justice ?"
         editeur: Toute l'Europe
@@ -653,11 +653,11 @@ affaires:
         type: presse
         publieLe: 2026-05-26
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Perquisition au siège de La France insoumise
     statutJuridique: condamnation_definitive
     resume: "Le 16 octobre 2018, une perquisition a lieu au siège de son mouvement. Il lui était reproché d'avoir bousculé un représentant du parquet et un policier et d'avoir appelé à « enfoncer la porte ». Le 9 décembre 2019, le tribunal correctionnel de Bobigny l'a condamné pour rébellion et provocation à trois mois de prison avec sursis et 8 000 euros d'amende. Il n'a pas fait appel : la condamnation est définitive. En principe, une peine avec sursis est considérée comme « non avenue » si aucune nouvelle infraction entraînant sa révocation n'est commise dans les cinq ans. Nous n'avons trouvé aucune information sur une révocation. Au procès, il s'était défendu d'avoir voulu user de la violence physique. Il a parlé d'« un jugement politique »."
@@ -680,11 +680,11 @@ affaires:
         type: primaire
         publieLe: 2025-10-31
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Poursuites de Marine Le Pen pour injure
     statutJuridique: relaxe
     resume: "Le 5 mars 2011, il avait employé le mot « fasciste » à propos de Marine Le Pen, qui l'a poursuivi pour injure. Le tribunal correctionnel de Paris l'a relaxé en avril 2014. La cour d'appel de Paris a ensuite débouté Marine Le Pen. Le 28 février 2017, la Cour de cassation a rejeté son pourvoi : elle a jugé que ces propos, tenus dans un débat politique, « ne dépassaient pas les limites admissibles de la liberté d'expression ». La relaxe est définitive."
@@ -701,11 +701,11 @@ affaires:
         type: presse
         publieLe: 2017-02-28
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
 resultats:
   - scrutin: Élections européennes, circonscription Sud-Ouest (tête de liste)
     annee: 2009

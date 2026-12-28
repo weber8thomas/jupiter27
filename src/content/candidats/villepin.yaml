@@ -362,11 +362,11 @@ affaires:
         type: presse
         publieLe: 2011-04-29
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Statuettes reçues comme ministre des Affaires étrangères
     statutJuridique: classement_sans_suite
     resume: L'enquête a été classée sans suite. Le procureur de la République financier l'a annoncé le 4 décembre 2026. Elle avait été ouverte le 19 mai 2026 pour recel de détournement de fonds publics et portait sur des statuettes reçues entre 2002 et 2004, puis conservées. Selon le procureur, aucune des infractions examinées n'était « susceptible d'être caractérisée avec une force probante suffisante », et les faits étaient de toute façon prescrits. Dominique de Villepin a rendu les objets au ministère le 4 mai 2026. Il a reconnu « une erreur », en rappelant qu'il « n'y avait pas d'encadrement de ces situations à l'époque ».
@@ -389,11 +389,11 @@ affaires:
         type: presse
         publieLe: 2026-12-04
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
 resultats: []
 patrimoine: []
 equipe:

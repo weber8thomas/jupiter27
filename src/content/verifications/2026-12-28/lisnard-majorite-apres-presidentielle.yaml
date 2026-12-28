@@ -1,0 +1,64 @@
+date: 2026-12-28
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-28-le-grand-continent-lisnard
+sujet: Majorité à l'Assemblée
+citation: Chaque fois qu’un nouveau président de la République a été élu et que des élections législatives ont suivi immédiatement, elles lui ont donné la majorité absolue. Ce fut le cas de François Mitterrand en 1981, de Nicolas Sarkozy en 2007, malgré les soubresauts de l’entre-deux-tours, de François Hollande en 2012 et d’Emmanuel Macron en 2017.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le parti du président a obtenu la majorité absolue dans les quatre cas : 285 sièges sur 491 en 1981, puis, sur 577, 320 en 2007, 295 en 2012 et 314 en 2017. La règle ne vaut que pour un nouveau président. Après sa réélection en 1988, François Mitterrand n'a eu qu'une majorité relative (275 sièges), comme Emmanuel Macron en 2022."
+resume: C'est exact pour les quatre élections citées. Les deux fois où la majorité absolue a manqué après une présidentielle, en 1988 et en 2022, le président venait d'être réélu.
+chiffres:
+  - valeur: 4 sur 4
+    libelle: "nouveaux présidents avec une majorité absolue aux législatives suivantes : 1981, 2007, 2012 et 2017"
+  - valeur: "285"
+    libelle: députés socialistes sur 491 en 1981
+  - valeur: "320"
+    libelle: députés du groupe UMP sur 577 en 2007
+  - valeur: 295 et 314
+    libelle: députés du parti du président sur 577, en 2012 (PS) et en 2017 (La République en marche)
+explication: |-
+  La majorité absolue, c'est plus de la moitié des députés : 246 sur 491 en 1981, 289 sur 577 depuis 2007.
+
+  Le parti du nouveau président a dépassé ce seuil à lui seul les quatre fois. Le groupe socialiste comptait 285 députés en 1981 et le groupe UMP 320 en 2007. Le Parti socialiste en avait 295 en 2012 et La République en marche 314 en 2017.
+
+  La phrase parle d'un nouveau président. Elle ne couvre donc pas les réélections. En 1988, après celle de François Mitterrand, il manquait 13 sièges à son camp. En 2022, après celle d'Emmanuel Macron, son camp n'a pas eu la majorité absolue non plus. En 2002, après la réélection de Jacques Chirac, sa majorité comptait 365 députés.
+
+  En 1995, Jacques Chirac a été élu sans que des législatives suivent. Ces résultats passés ne disent pas ce que sera le vote de 2027.
+sources:
+  - titre: Législatures de la Ve République, résultats et effectifs des groupes
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/histoire/leg5repnew.asp
+    type: primaire
+    consulteLe: 2026-12-28
+  - titre: Les visages de l'Assemblée nationale de 2007 à 2022
+    editeur: LCP - Assemblée nationale
+    url: https://lcp.fr/actualites/les-visages-de-l-assemblee-nationale-de-2007-a-2022-120512
+    type: presse
+    publieLe: 2022-06-08
+    consulteLe: 2026-12-28
+  - titre: "Législatives 2022 : Ensemble loin de la majorité absolue, le RN crée la surprise, la Nupes fait une percée"
+    editeur: LCP - Assemblée nationale
+    url: https://lcp.fr/actualites/legislatives-2022-ensemble-loin-de-la-majorite-absolue-nupes-et-rn-confirment-leur
+    type: presse
+    publieLe: 2022-06-19
+    consulteLe: 2026-12-28
+  - titre: Allocution radiotélévisée de François Mitterrand sur le résultat des élections législatives de 1988
+    editeur: Élysée
+    url: https://www.elysee.fr/francois-mitterrand/1988/06/14/allocution-radiotelevisee-de-m-francois-mitterrand-president-de-la-republique-sur-le-resultat-des-elections-legislatives-de-1988-la-reconduction-de-m-michel-rocard-au-poste-de-premier-ministre-et-les-projets-daction-du-gouvernement-paris-mardi-14
+    type: primaire
+    publieLe: 1988-06-14
+    consulteLe: 2026-12-28
+  - titre: "Législatives : une majorité parlementaire obtenue pour tous les présidents ?"
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/replay-jt/france-2/20-heures/legislatives-une-majorite-parlementaire-obtenue-pour-tous-les-presidents_2205730.html
+    type: presse
+    publieLe: 2017-05-24
+    consulteLe: 2026-12-28
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-28

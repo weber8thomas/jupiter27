@@ -1,0 +1,63 @@
+date: 2026-12-28
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-28-le-grand-continent-lisnard
+sujet: Agressions dans la rue
+citation: Or il ne remplit plus cette mission, puisque jamais depuis quarante ans les Français n’ont été autant agressés dans la rue.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+verdict: inverifiable
+secondAvis:
+  verdict: inverifiable
+  remarque: Aucune série publique trouvée ne mesure les agressions dans la rue sur quarante ans. Les coups et blessures graves enregistrés montent de 294 à 613 pour 100 000 habitants entre 2008 et 2024, mais les vols avec violence reculent de 167 à 83. Dans les enquêtes auprès des victimes, les violences physiques passent de 2,2 % des 18-75 ans en 2010-2012 à 1,9 % en 2016-2018.
+resume: Nous n'avons trouvé aucune série publique qui compte les agressions dans la rue sur quarante ans. Les données partielles vont dans des sens différents selon la source et la gravité des faits.
+chiffres:
+  - valeur: 2 à 3 %
+    libelle: de la population victime de violences physiques sans incapacité de travail de plus de huit jours, taux relativement stable de 1984 à 2012
+  - valeur: 862 000
+    libelle: victimes de violences physiques par an en 2016-2018, contre 961 000 en 2010-2012 (enquête Insee)
+  - valeur: + 0,4
+    libelle: victime enregistrée pour 1 000 habitants entre 2019 et 2025, violences physiques hors famille (police et gendarmerie)
+explication: |-
+  Pour vérifier cette phrase, il faudrait un même décompte des agressions dans la rue depuis les années 1980. Nous n'en avons pas trouvé. La première enquête nationale auprès des victimes date de 1986. Depuis, les questions et les méthodes ont changé plusieurs fois.
+
+  Un rapport de l'Assemblée nationale de 2014 présente des courbes de 1984 à 2012, tirées des travaux de deux chercheurs. Les violences avec plus de huit jours d'incapacité de travail augmentent depuis le milieu des années 1990. Les autres violences physiques sont relativement stables.
+
+  Ensuite, l'enquête de l'Insee montre une baisse : 961 000 victimes de violences physiques par an en 2010-2012, puis 862 000 en 2016-2018. Ces chiffres couvrent tous les lieux, pas seulement la rue.
+
+  Les violences physiques enregistrées par la police et la gendarmerie augmentent. Les coups et blessures graves passent de 294 à 613 pour 100 000 habitants entre 2008 et 2024, selon Eurostat. Les vols avec violence reculent de 167 à 83. Hors du cadre familial, le taux de victimes de violences physiques a progressé de 0,4 pour 1 000 habitants entre 2019 et 2025. Mais ces chiffres dépendent aussi des plaintes et de la façon d'enregistrer les faits.
+
+  Aucune de ces données ne permet de dire si le niveau actuel dans la rue est le plus haut depuis quarante ans.
+sources:
+  - titre: Infractions enregistrées par la police, coups et blessures graves et vols avec violence, France
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/crim_off_cat?format=JSON&geo=FR&unit=P_HTHAB&iccs=ICCS020111&iccs=ICCS0401
+    type: primaire
+    consulteLe: 2026-12-28
+  - titre: Rapport d'information sur la lutte contre l'insécurité sur tout le territoire (n° 2311)
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/14/rap-info/i2311.asp
+    type: primaire
+    consulteLe: 2026-12-28
+  - titre: Depuis 2010, les phénomènes délinquants se transforment tandis que le sentiment d'insécurité reste globalement stable
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/5763625?sommaire=5763633
+    type: primaire
+    publieLe: 2021-12-09
+    consulteLe: 2026-12-28
+  - titre: Délinquance, La France et ses territoires
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9036214?sommaire=8688001
+    type: primaire
+    publieLe: 2026-09-24
+    consulteLe: 2026-12-28
+  - titre: Désintox. Non, la France n'est pas plus violente qu'il y a 30 ans
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/faits-divers/police/desintox-non-la-france-n-est-pas-plus-violente-qu-il-y-a-30-ans_4086763.html
+    type: verification
+    publieLe: 2020-08-27
+    consulteLe: 2026-12-28
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-28

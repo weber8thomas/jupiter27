@@ -530,11 +530,11 @@ affaires:
         type: presse
         publieLe: 2026-12-17
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur l'association La Cimade (2022)
     statutJuridique: condamnation_definitive
     resume: En janvier 2022, sur BFMTV, elle a accusé cette association d'aide aux migrants d'« organiser la filière d'immigration clandestine en provenance des Comores » à Mayotte. Elle a été jugée coupable de diffamation. La cour d'appel de Paris a confirmé le 11 septembre 2024 une amende de 500 euros avec sursis. La Cour de cassation a rejeté son pourvoi le 16 décembre 2025. La condamnation est définitive.
@@ -551,14 +551,14 @@ affaires:
         type: presse
         publieLe: 2025-12-18
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Message sur une étudiante voilée (2019)
     statutJuridique: relaxe
-    resume: "Une ancienne étudiante lui reprochait une injure publique : en 2019, sur un réseau social, Marine Le Pen avait associé à l'« islam radical » une photo d'elle voilée. Le 20 janvier 2026, le tribunal correctionnel de Paris l'a relaxée. Il a jugé qu'associer une personne à la pratique rigoriste d'une religion n'avait pas de caractère injurieux. Cette décision pouvait faire l'objet d'un appel. Au 24 décembre 2026, nous n'avons trouvé aucune information sur un appel."
+    resume: "Une ancienne étudiante lui reprochait une injure publique : en 2019, sur un réseau social, Marine Le Pen avait associé à l'« islam radical » une photo d'elle voilée. Le 20 janvier 2026, le tribunal correctionnel de Paris l'a relaxée. Il a jugé qu'associer une personne à la pratique rigoriste d'une religion n'avait pas de caractère injurieux. Cette décision pouvait faire l'objet d'un appel. Au 28 décembre 2026, nous n'avons trouvé aucune information sur un appel."
     sources:
       - titre: Marine Le Pen relaxée dans une affaire d'injure publique envers une femme associée à l'« islam radical »
         editeur: franceinfo
@@ -571,11 +571,11 @@ affaires:
         url: https://www.brut.media/fr/articles/marine-le-pen-relaxee-dans-une-affaire-dinjure-publique-envers-une-femme-voilee-associee-a-l-islam-radical
         type: presse
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Photos d'exactions du groupe État islamique (2015)
     statutJuridique: relaxe
     resume: Elle était poursuivie pour avoir diffusé sur Twitter, en décembre 2015, trois photos d'exactions du groupe État islamique. Le parquet avait requis 5 000 euros d'amende. Elle invoquait sa liberté d'expression et d'information et dénonçait un « procès politique ». Le 4 mai 2021, le tribunal correctionnel de Nanterre l'a relaxée. Il a jugé que cette diffusion s'inscrivait dans une démarche de protestation politique et contribuait au débat public. Nous n'avons pas trouvé d'information sur un éventuel appel.
@@ -597,11 +597,11 @@ affaires:
         url: https://www.franceinfo.fr/politique/front-national/photos-de-l-ei-publiees-par-marine-le-pen/
         type: presse
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Propos sur les prières de rue (2010)
     statutJuridique: relaxe
     resume: Elle était poursuivie pour provocation à la discrimination, à la violence ou à la haine en raison de la religion. En décembre 2010, dans une réunion publique à Lyon, elle avait comparé les prières de rue de musulmans à une « occupation du territoire ». Le procureur avait requis la relaxe. Le 15 décembre 2015, le tribunal correctionnel de Lyon l'a relaxée. Nous n'avons pas trouvé d'information sur un éventuel appel.
@@ -618,14 +618,14 @@ affaires:
         type: presse
         publieLe: 2015-12-15
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
   - titre: Tract attribué à Jean-Luc Mélenchon (2012)
     statutJuridique: relaxe
-    resume: Pendant les législatives de 2012 à Hénin-Beaumont, ses équipes avaient distribué un tract attribué à tort à Jean-Luc Mélenchon, qui l'a citée devant le tribunal. Le 3 avril 2014, le tribunal correctionnel de Béthune l'a condamnée à 10 000 euros d'amende. Le 19 mai 2015, la cour d'appel de Douai l'a relaxée. Elle a jugé qu'il n'était pas démontré que Marine Le Pen ait été à l'origine du tract ni de sa distribution. Au 24 décembre 2026, nous n'avons trouvé aucune information sur un pourvoi en cassation.
+    resume: Pendant les législatives de 2012 à Hénin-Beaumont, ses équipes avaient distribué un tract attribué à tort à Jean-Luc Mélenchon, qui l'a citée devant le tribunal. Le 3 avril 2014, le tribunal correctionnel de Béthune l'a condamnée à 10 000 euros d'amende. Le 19 mai 2015, la cour d'appel de Douai l'a relaxée. Elle a jugé qu'il n'était pas démontré que Marine Le Pen ait été à l'origine du tract ni de sa distribution. Au 28 décembre 2026, nous n'avons trouvé aucune information sur un pourvoi en cassation.
     sources:
       - titre: "Affaire du « faux tract » de Mélenchon : Marine Le Pen relaxée"
         editeur: Europe 1
@@ -651,11 +651,11 @@ affaires:
         type: presse
         publieLe: 2014-04-03
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
 resultats:
   - scrutin: Élection présidentielle
     annee: 2012
