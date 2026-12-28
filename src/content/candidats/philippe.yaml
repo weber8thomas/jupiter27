@@ -500,7 +500,7 @@ changements:
 affaires:
   - titre: Cité numérique du Havre
     statutJuridique: temoin_assiste
-    resume: "Il est témoin assisté et n'est pas mis en examen. Il conteste les faits. Une information judiciaire est ouverte à Paris depuis mai 2026, après la plainte d'une ancienne directrice générale adjointe de la communauté urbaine du Havre, qu'il préside. Elle porte notamment sur l'animation de la Cité numérique, confiée en juillet 2020 à une association par une convention qu'il a signée. Infractions examinées : détournement de fonds publics, favoritisme, prise illégale d'intérêts, concussion et harcèlement moral. Deux juges d'instruction l'ont entendu le 29 octobre 2026. Son avocat parle d'une « décision favorable ». Une autre enquête, au Havre, porte sur des frais payés par la communauté urbaine, après une nouvelle plainte de la même personne. Il dénonce une « vendetta judiciaire »."
+    resume: "Il est témoin assisté, il n'est pas mis en examen. Ce statut peut changer. Il conteste les faits. Une information judiciaire est ouverte à Paris depuis mai 2026, après la plainte d'une ancienne directrice générale adjointe de la communauté urbaine du Havre, qu'il préside. Elle porte notamment sur l'animation de la Cité numérique, confiée en juillet 2020 à une association par une convention qu'il a signée. Infractions examinées : détournement de fonds publics, favoritisme, prise illégale d'intérêts, concussion et harcèlement moral. Deux juges l'ont entendu le 29 octobre 2026. Son avocat parle d'une « décision favorable ». Une autre enquête, au Havre, porte sur des frais payés par la communauté urbaine, après une nouvelle plainte de la même personne. Il dénonce une « vendetta judiciaire »."
     sources:
       - titre: Communiqué de presse du procureur de la République financier du 19 mai 2026
         editeur: Tribunal judiciaire de Paris, parquet national financier
@@ -538,11 +538,11 @@ affaires:
         type: presse
         publieLe: 2026-11-24
         consulteLe: 2026-12-25
-    controleLe: 2026-12-25
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-25
+      le: 2026-12-28
   - titre: Gestion de l'épidémie de Covid-19
     statutJuridique: non_lieu
     resume: La Cour de justice de la République a rendu un non-lieu le 7 juillet 2025 en faveur d'Édouard Philippe, d'Agnès Buzyn et d'Olivier Véran. L'information judiciaire était ouverte depuis juillet 2020, après des plaintes de médecins, de syndicats et de particuliers. Elle portait sur l'abstention volontaire de combattre un sinistre et la mise en danger de la vie d'autrui. Il avait le statut de témoin assisté. Le procureur général près la Cour de cassation avait requis ce non-lieu en mai 2025. Il relevait que le gouvernement avait pris « de nombreuses initiatives » contre l'épidémie.
@@ -565,11 +565,11 @@ affaires:
         type: presse
         publieLe: 2025-05-21
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
 resultats:
   - scrutin: Élections législatives, Seine-Maritime (7e circonscription)
     annee: 2012

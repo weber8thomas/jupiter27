@@ -1,0 +1,53 @@
+date: 2026-12-28
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-28-le-grand-continent-lisnard
+sujet: Greffiers et procureurs
+citation: Or la France compte nettement moins de greffiers que la médiane européenne, et elle est, avec l’Irlande, le pays d’Europe qui a le moins de procureurs par habitant.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: Selon la Cepej (données 2022), la France compte 37,3 personnels non-juges dans les tribunaux pour 100 000 habitants, contre une médiane européenne de 57,9. Elle compte 3,2 procureurs pour 100 000 habitants, contre 12,2 en moyenne. La catégorie des personnels non-juges est plus large que celle des seuls greffiers.
+resume: C'est ce que montre la comparaison du Conseil de l'Europe publiée en 2024. Avec 3 procureurs pour 100 000 habitants, la France et l'Irlande ont le taux le plus bas des pays comparés. En France, le personnel des tribunaux hors juges est sous la médiane.
+chiffres:
+  - valeur: "3"
+    libelle: procureurs pour 100 000 habitants en France et en Irlande, contre une médiane européenne de 11,2 (données 2022)
+  - valeur: 37,3
+    libelle: agents non-juges dans les tribunaux pour 100 000 habitants en France, contre une médiane de 57,9 (données 2022)
+explication: |-
+  Ces chiffres viennent de la Cepej, la commission du Conseil de l'Europe qui compare les systèmes judiciaires. Son rapport d'octobre 2024 porte sur l'année 2022 et sur 44 États membres.
+
+  Pour les procureurs, le rapport donne un minimum de 3 pour 100 000 habitants, en France et en Irlande, et un maximum de 24, en Bulgarie, en Lettonie et en Moldavie. Dans le détail, la France en compte 3,2 et l'Irlande 2,7. La médiane européenne est de 11,2.
+
+  Pour les greffiers, la comparaison porte sur tout le personnel non-juge des tribunaux, dont les greffiers font partie. La France en a 37,3 pour 100 000 habitants, contre une médiane européenne de 57,9. Nous n'avons pas trouvé de médiane pour les seuls greffiers.
+
+  Nos sources reprennent toutes ce même rapport. La Cepej a publié une nouvelle édition en décembre 2026, que nous n'avons pas pu ouvrir.
+sources:
+  - titre: Systèmes judiciaires européens, rapport d'évaluation 2024 (données 2022), analyses générales
+    editeur: Cepej, Conseil de l'Europe
+    url: https://www.leclubdesjuristes.com/wp-content/uploads/2024/10/CEPEJ-Rapport-Evaluation-2024-Analyses-generales.pdf
+    type: primaire
+    consulteLe: 2026-12-28
+  - titre: Avis sur le projet de loi de finances pour 2026, justice et accès au droit (n° 2006, tome V)
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/opendata/AVISANR5L17B2006-tV.html
+    type: primaire
+    publieLe: 2025-10-27
+    consulteLe: 2026-12-28
+  - titre: Amendement n° II-CF1777 au projet de loi de finances pour 2025
+    editeur: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/amendements/0324C/CION_FIN/CF1777
+    type: primaire
+    consulteLe: 2026-12-28
+  - titre: "Rapport de la CEPEJ : quelle efficacité de la justice en France ?"
+    editeur: Le Club des juristes
+    url: https://www.leclubdesjuristes.com/en-bref/rapport-de-la-cepej-quelle-efficacite-de-la-justice-en-france-7312/
+    type: presse
+    publieLe: 2024-10-16
+    consulteLe: 2026-12-28
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-28

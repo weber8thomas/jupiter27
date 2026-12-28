@@ -1,0 +1,53 @@
+date: 2026-12-28
+candidat: lisnard
+auteur: David Lisnard
+interview: 2026-12-28-le-grand-continent-lisnard
+sujet: Niveau de la dépense publique
+citation: La France a la dépense publique la plus élevée des pays développés, à 58 % du PIB, un record hors Covid.
+pageCitation: https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/
+verdict: plutot_vrai
+secondAvis:
+  verdict: trompeur
+  remarque: "Selon Eurostat, la dépense publique atteint 57,3 % du PIB en 2025 (57,2 % selon l'Insee), derrière la Finlande (57,5 %). La France repasse première de l'UE au 2e trimestre 2026, avec 57,6 %. Ce n'est pas un record hors Covid pour la France : 58,6 % en 2013, 58,4 % en 2014. Les deux analyses ont trouvé les mêmes chiffres. Nous gardons le verdict le plus favorable, car le niveau et le rang tiennent sur le dernier trimestre connu ; seul le record est inexact."
+resume: "Au printemps 2026, la France a le ratio le plus élevé d'Europe, à 57,6 % du PIB. Sur l'année 2025, la Finlande était juste devant. Mais ce n'est pas un record hors Covid : la France était à 58,6 % en 2013."
+chiffres:
+  - valeur: 57,6 %
+    libelle: du PIB au 2e trimestre 2026, le taux le plus élevé des pays européens suivis (Eurostat)
+  - valeur: 57,3 %
+    libelle: du PIB en 2025, derrière la Finlande à 57,5 % (Eurostat)
+  - valeur: 58,6 %
+    libelle: du PIB en 2013, plus haut niveau français hors Covid depuis 1995 (Eurostat)
+explication: |-
+  La phrase dit trois choses : un niveau de 58 % du PIB, une première place parmi les pays développés et un record hors Covid.
+
+  Le niveau est proche. Eurostat compte 57,3 % en 2025, puis 57,6 % au deuxième trimestre 2026. Ce dernier chiffre s'arrondit à 58 %.
+
+  Le rang dépend de la période. Sur l'année 2025, la Finlande est à 57,5 %, un peu plus que la France. L'Insee donne le même ordre. Aux deux premiers trimestres 2026, la France passe devant : 57,6 % contre 55,6 % pour la Finlande au deuxième trimestre. Ces chiffres trimestriels sont provisoires.
+
+  Le record n'est pas confirmé. La dépense publique atteignait 58,6 % du PIB en 2013 et 58,4 % en 2014, avant le Covid.
+
+  Notre comparaison porte sur l'Europe. Nous n'avons pas pu ouvrir les données du FMI et de l'OCDE pour les autres pays développés.
+sources:
+  - titre: Comptes trimestriels des administrations publiques, dépense totale en % du PIB, données corrigées des saisons
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggnfa?format=JSON&unit=PC_GDP&sector=S13&na_item=TE&s_adj=SCA&lastTimePeriod=4
+    type: primaire
+    publieLe: 2026-10-21
+    consulteLe: 2026-12-28
+  - titre: Dépenses des administrations publiques en % du PIB, données annuelles, France et Finlande
+    editeur: Eurostat
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&unit=PC_GDP&sector=S13&na_item=TE&geo=FR&geo=FI
+    type: primaire
+    publieLe: 2026-10-21
+    consulteLe: 2026-12-28
+  - titre: Dépenses des administrations publiques dans l'Union européenne, données annuelles de 2010 à 2025
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/2381406
+    type: primaire
+    publieLe: 2026-07-16
+    consulteLe: 2026-12-28
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-28

@@ -490,11 +490,11 @@ affaires:
         type: presse
         publieLe: 2018-06-06
         consulteLe: 2026-12-24
-    controleLe: 2026-12-24
+    controleLe: 2026-12-28
     statut: relu
     relecture:
       par: agents IA
-      le: 2026-12-24
+      le: 2026-12-28
 resultats:
   - scrutin: Élection présidentielle
     annee: 2012
