@@ -426,6 +426,71 @@ affaires:
     relecture:
       par: agents IA
       le: 2026-12-28
+  - titre: Propos sur les musulmans dans « C à vous » (2016)
+    statutJuridique: condamnation_definitive
+    resume: "En septembre 2016, sur France 5, il avait dit qu'il fallait donner aux musulmans « le choix entre l'islam et la France ». En juin 2017, le tribunal correctionnel de Paris l'a condamné à 5 000 euros d'amende. Le 3 mai 2018, la cour d'appel de Paris l'a jugé coupable de provocation à la haine religieuse pour deux passages de l'émission et a réduit l'amende à 3 000 euros. Le 17 septembre 2019, la Cour de cassation a rejeté son pourvoi : la condamnation est définitive. Il estimait que la France violait sa liberté d'expression. Le 20 décembre 2022, la Cour européenne des droits de l'homme a jugé que cette liberté n'avait pas été violée."
+    sources:
+      - titre: Éric Zemmour définitivement condamné à 3.000 euros d'amende pour provocation à la haine religieuse
+        editeur: Puremédias
+        url: https://www.ozap.com/actu/eric-zemmour-definitivement-condamne-a-3-000-euros-d-amende-pour-provocation-a-la-haine-religieuse/583655
+        type: presse
+        publieLe: 2019-09-19
+        consulteLe: 2026-12-29
+      - titre: La Cour européenne des droits de l'homme déboute Eric Zemmour, qui contestait une condamnation pour des propos visant les musulmans
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/la-cedh-deboute-eric-zemmour-qui-contestait-une-condamnation-pour-des-propos-visant-les-musulmans_5554866.html
+        type: presse
+        publieLe: 2022-12-20
+        consulteLe: 2026-12-29
+      - titre: "Eric Zemmour, un habitué des controverses: retour sur ces autres affaires dans lesquelles il a été jugé"
+        editeur: La Libre Belgique
+        url: https://www.lalibre.be/international/europe/2021/11/16/eric-zemmour-un-habitue-des-controverses-retour-sur-ces-autres-affaires-dans-lesquelles-il-a-ete-juge-GTAXT644I5EA7EFZJQAYFLXDMM/
+        type: presse
+        publieLe: 2021-11-16
+        consulteLe: 2026-12-29
+      - titre: "Candidature d'Eric Zemmour à la présidentielle : on fait le point sur les procédures judiciaires contre le polémiste"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/candidature-d-eric-zemmour-a-la-presidentielle-on-fait-le-point-sur-les-procedures-judiciaires-contre-le-polemiste_4855861.html
+        type: presse
+        publieLe: 2021-12-01
+        consulteLe: 2026-12-29
+    controleLe: 2026-12-29
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-29
+  - titre: Propos sur Canal+ et France Ô (2010)
+    statutJuridique: condamnation_definitive
+    resume: "Le 6 mars 2010, sur Canal+, à propos des contrôles de police, il avait dit que « la plupart des trafiquants sont noirs et arabes ». Sur France Ô, il avait dit que des employeurs « ont le droit » de refuser des Arabes ou des Noirs. Le 18 février 2011, le tribunal correctionnel de Paris l'a condamné pour provocation à la discrimination raciale, à 2 000 euros d'amende avec sursis au total. Il l'a relaxé pour la diffamation. Éric Zemmour n'a pas fait appel : la condamnation est définitive. Au procès, il s'était dit observateur de la réalité, et non « provocateur »."
+    sources:
+      - titre: "Candidature d'Eric Zemmour à la présidentielle : on fait le point sur les procédures judiciaires contre le polémiste"
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/politique/eric-zemmour/candidature-d-eric-zemmour-a-la-presidentielle-on-fait-le-point-sur-les-procedures-judiciaires-contre-le-polemiste_4855861.html
+        type: presse
+        publieLe: 2021-12-01
+        consulteLe: 2026-12-29
+      - titre: "Eric Zemmour, un habitué des controverses: retour sur ces autres affaires dans lesquelles il a été jugé"
+        editeur: La Libre Belgique
+        url: https://www.lalibre.be/international/europe/2021/11/16/eric-zemmour-un-habitue-des-controverses-retour-sur-ces-autres-affaires-dans-lesquelles-il-a-ete-juge-GTAXT644I5EA7EFZJQAYFLXDMM/
+        type: presse
+        publieLe: 2021-11-16
+        consulteLe: 2026-12-29
+      - titre: "Eric Zemmour : Le chroniqueur condamné... ne fera pas appel !"
+        editeur: Purepeople
+        url: https://www.purepeople.com/article/eric-zemmour-le-chroniqueur-est-condamne_a74301/1
+        type: presse
+        publieLe: 2011-02-28
+        consulteLe: 2026-12-29
+      - titre: Eric Zemmour condamné pour provocation à la discrimination raciale
+        editeur: franceinfo
+        url: https://www.franceinfo.fr/faits-divers/eric-zemmour-condamne-pour-provocation-a-la-discrimination-raciale_1630049.html
+        type: presse
+        consulteLe: 2026-12-29
+    controleLe: 2026-12-29
+    statut: relu
+    relecture:
+      par: agents IA
+      le: 2026-12-29
   - titre: Passage d'un livre sur la déportation d'homosexuels (2021)
     statutJuridique: relaxe
     resume: "Dans un essai paru en 2021, il donnait raison à un ancien député pour qui la déportation d'homosexuels depuis la France était une « légende ». Six associations ont porté plainte en mars 2022 pour contestation de crime contre l'humanité. Le 18 septembre 2025, le tribunal correctionnel de Paris l'a relaxé. Le parquet n'a pas fait appel : cette relaxe est définitive. Des associations ont fait appel pour leurs seuls intérêts civils, c'est-à-dire d'éventuels dommages et intérêts. La cour d'appel de Paris a confirmé le jugement le 25 juin 2026. Selon la Ligue des droits de l'Homme, partie civile, un pourvoi en cassation a été formé."
