@@ -18,6 +18,21 @@ Cinq phrases au plus par parti et par jour, selon les interviews du jour. C'est 
 - Travaille dans un environnement sans secret ni connecteur. Son réseau n'ouvre qu'une liste de sites : si une page est refusée, cherche la même information sur un autre, et ne cite jamais une page que tu n'as pas ouverte.
 - Si une pull request « Propos vérifiés du … » d'un jour précédent est restée ouverte, termine-la d'abord : corrige ce qui bloque et fusionne-la, ou ferme-la en disant pourquoi.
 
+## Quel modèle pour quoi
+
+Le quota est limité. Donne le bon modèle à chaque agent (paramètre `model` de l'outil Agent), et ne lance pas d'agent pour un camp où la recherche n'a rien donné.
+
+| Travail | Modèle |
+|---|---|
+| Trouver les interviews et relever les phrases (étape 1) | `haiku` |
+| Première recherche du lundi sur les affaires et les figures suivies (étape 5) | `sonnet` |
+| Choix des phrases, rédaction, second avis, contrôle, et tout texte d'affaire réécrit ou contesté | celui de la session, sans paramètre `model` |
+
+- L'agent `haiku` trouve et recopie, il ne juge pas. Demande-lui pour chaque camp : la liste des pages ouvertes, celles qui ont refusé, puis chaque phrase vérifiable mot pour mot, avec qui parle, sa fonction, la date et l'adresse de la page.
+- Il ouvre d'abord les pages politiques et les pages d'invités des médias autorisés (RTL, BFMTV, Radio France, TF1 Info, franceinfo, Public Sénat, LCP, Le Parisien, Le Figaro), puis il cherche par nom. Trois agents suffisent : gauche, centre, droite.
+- Rien de ce qu'il rapporte n'est acquis : rouvre toi-même la page de chaque phrase choisie avant de la rédiger, et vérifie les mots, la personne et la date.
+- S'il oublie un camp ou ne liste pas ses pages, relance ce camp avec `sonnet`.
+
 ## 1. Choisir
 
 1. Pour chacun des douze camps, cherche les interviews et discours des dernières 24 heures : le candidat d'abord, puis les personnes de `src/content/suivis.yaml` (sans `fin`). Personne d'autre. Fais la même recherche pour tous, et note les camps où elle n'a rien donné.
@@ -64,9 +79,9 @@ Lance un agent neuf qui reçoit seulement la citation, l'auteur, la date et la p
 
 Une affaire qui a changé et que le site ne met pas à jour est une faute grave.
 
-1. Pour chaque élément de `affaires` dans `src/content/candidats/`, cherche une décision, un appel, un désistement ou un classement depuis `controleLe`.
+1. Pour chaque élément de `affaires` dans `src/content/candidats/`, cherche une décision, un appel, un désistement ou un classement depuis `controleLe`. Un ou deux agents `sonnet` font cette recherche et donnent, pour chaque affaire, les pages ouvertes et leur date.
 2. Rien de neuf : change seulement `controleLe`. Du neuf : réécris le texte et le statut avec leurs sources, une officielle ou deux médias.
-3. Donne tous ces textes à deux agents neufs, qui rendent chacun leur avis. Une date changée compte comme un texte modifié.
+3. Donne tous ces textes à deux agents neufs, qui rendent chacun leur avis. Une date changée compte comme un texte modifié. Pour les affaires sans rien de neuf, ces deux agents peuvent être des `sonnet`, différents de ceux qui ont cherché. Un texte réécrit, un statut changé ou un désaccord revient à deux agents du modèle de la session.
 4. Au moindre doute, l'avis est `retirer`. Relance alors `pnpm valider` avec `--retirer` : toutes les fiches rappellent déjà que cette liste peut être incomplète, sans viser personne.
 5. Relis aussi `suivis.yaml` : fonction toujours exacte, même règle pour tous (écrite dans `src/pages/methode.astro`), six personnes au plus par camp, personne qui soutienne un autre candidat ou conteste cette candidature. Quelqu'un qui part reçoit une date de `fin`, il n'est jamais effacé. Quelqu'un qui arrive doit être confirmé par une page ouverte et par un second agent. Modifie directement `src/content/suivis.yaml` : `pnpm valider` ne le copie pas.
 6. Tout part dans la même pull request que les propos du jour, qui dit seulement combien d'affaires et de fonctions ont été revues.
@@ -101,4 +116,4 @@ Sinon, laisse-la ouverte et dis ce qui bloque. Ne saute aucun test et ne force j
 
 ## Pour finir
 
-Écris trois lignes en français : ce qui est en ligne, ce qui a bloqué, ce qui demande une décision. Donne aussi le nombre de phrases par camp et le nombre d'agents lancés. S'il n'y a rien à signaler, une ligne suffit.
+Écris trois lignes en français : ce qui est en ligne, ce qui a bloqué, ce qui demande une décision. Donne aussi le nombre de phrases par camp et le nombre d'agents lancés, par modèle. S'il n'y a rien à signaler, une ligne suffit.
