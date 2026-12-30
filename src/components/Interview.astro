@@ -2,6 +2,7 @@
 import type { FicheCandidat, lireInterviews } from '../lib/contenu';
 import { versSite } from '../lib/liens';
 import { dateLongue, typo } from '../lib/texte';
+import Camp from './Camp.astro';
 import Nom from './Nom.astro';
 import Visage from './Visage.astro';
 
@@ -20,11 +21,12 @@ const adresse = annotee ? `/interviews/${i.id}` : i.video ? `https://www.youtube
 ---
 
 <a href={adresse} data-video={lit ? i.video!.id : undefined} data-titre={`${i.invite}, ${i.media}`} class="border-filet bg-carte text-encre hover:text-encre appui group flex items-center overflow-hidden rounded-2xl border-2 pr-3 no-underline">
-  <span class="trame-ciel flex w-[min(5.4rem,22vw)] flex-none items-end self-stretch overflow-hidden px-1 pt-2 sm:w-28">{candidat && <Visage candidat={candidat} fonction={i.fonction} class="w-full" />}</span>
+  <span class="trame-ciel flex w-[min(5.4rem,22vw)] flex-none items-end self-stretch overflow-hidden px-1 pt-2 sm:w-28 max-md:w-[4.9rem]">{candidat && <Visage candidat={candidat} nom={i.invite} fonction={i.fonction} class="w-full" />}</span>
   <span class="flex min-w-0 flex-1 flex-col justify-center gap-0.5 px-3.5 py-3">
     <Balise class="font-titre text-[1.35rem] leading-tight font-extrabold tracking-tight group-hover:underline"><Nom texte={i.invite} place={21} /></Balise>
-    {i.fonction && <span class="text-base leading-snug">{typo(i.fonction)}</span>}
-    <span class="leading-snug">{typo(i.media)}<span class="max-md:sr-only">{i.emission && `, ${typo(i.emission)}`}</span></span>
+    {i.fonction && <span class="font-titre text-base leading-tight">{typo(i.fonction)}</span>}
+    {i.fonction && candidat && <span class="flex py-0.5"><Camp candidat={candidat} /></span>}
+    <span class="leading-snug max-md:text-base">{typo(i.media)}<span class="max-md:sr-only">{i.emission && `, ${typo(i.emission)}`}</span></span>
     <span class="text-encre-douce text-base leading-snug">{dateLongue(i.date)}</span>
     <span class="font-titre text-bleu pt-1 text-base leading-tight font-bold">{annotee ? `${i.extraits.length} extrait${i.extraits.length > 1 ? 's' : ''} annoté${i.extraits.length > 1 ? 's' : ''}` : lit ? 'Regarder ici' : i.video ? 'Regarder sur YouTube' : <>{action.replace(/ sur .*/, '')}<span class:list={[action.startsWith('Ouvrir') && 'max-md:sr-only']}>{action.match(/ sur .*/)?.[0]}</span></>}</span>
   </span>

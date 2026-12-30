@@ -21,20 +21,22 @@ const DERNIERES = 10;
     <p class="text-lg md:text-xl">{verifications.length} phrases vérifiées. Le rangement va de gauche à droite : ce n’est pas un classement.</p>
     <VuesVerifications ici="bilan" />
   </section>
-  <p class="bulle max-w-3xl !p-4 leading-snug">Ces chiffres décrivent les phrases que nous avons choisies, pas tout ce que dit une personne. Un pourcentage ne compte que les phrases du candidat, pas celles de son camp. Quelques verdicts de plus peuvent changer un pourcentage. Il n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
+  <p class="border-bleu max-w-3xl border-l-4 pl-3.5 text-base leading-snug md:text-lg">Ces chiffres décrivent les phrases que nous avons choisies, pas tout ce que dit une personne. Un pourcentage ne compte que les phrases du candidat, pas celles de son camp. Quelques verdicts de plus peuvent changer un pourcentage. Il n’apparaît qu’à partir de {SEUIL} phrases tranchées.</p>
   <ul class="grid items-start gap-x-8 gap-y-4 lg:grid-cols-2">
     {
       candidats.map((c) => {
         const { siennes, camp } = separer(verifications.filter((v) => v.candidat === c.id).sort((a, b) => b.dit.localeCompare(a.dit)));
         return (
-          <li data-bilan={c.id} class="arrive bg-carte border-filet flex min-w-0 flex-col gap-3 rounded-2xl border-2 p-4 pt-3">
-            <div class="flex items-end gap-3">
+          <li data-bilan={c.id} class="arrive bg-carte border-filet flex min-w-0 flex-col gap-1.5 rounded-2xl border-2 p-3.5">
+            <div class="flex items-start gap-3.5">
               <Portrait candidat={c} class="w-[min(4.4rem,18vw)] flex-none" />
-              <h2 class="font-titre min-w-0 flex-1 self-center text-[1.4rem] leading-tight font-extrabold tracking-tight">
+              <div class="flex min-w-0 flex-1 flex-col gap-1.5">
+              <h2 class="font-titre text-[1.3rem] leading-tight font-extrabold tracking-tight">
                 <a href={`/candidats/${c.id}`}><Nom texte={`${c.prenom} ${c.nom}`} /></a>
               </h2>
+              <Bilan bilan={bilan(siennes.map((v) => v.verdict))} />
+              </div>
             </div>
-            <Bilan bilan={bilan(siennes.map((v) => v.verdict))} />
             {siennes.length ? (
               <details>
                 <summary class="font-titre min-h-11 content-center font-bold">Phrases et dates</summary>

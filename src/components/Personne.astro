@@ -1,0 +1,26 @@
+---
+import type { FicheCandidat } from '../lib/contenu';
+import { typo } from '../lib/texte';
+import Camp from './Camp.astro';
+import Nom from './Nom.astro';
+import Visage from './Visage.astro';
+
+/** Qui parle : son visage, son nom, sa fonction ou son parti, et le candidat dont elle est proche. */
+interface Props {
+  candidat: FicheCandidat;
+  nom: string;
+  fonction?: string | undefined;
+  class?: string;
+}
+const { candidat, nom, fonction, class: classe } = Astro.props;
+---
+
+<span class:list={['relative flex min-w-0 items-end gap-3', classe]}>
+  <Visage candidat={candidat} nom={nom} fonction={fonction} class="w-[4.2rem] flex-none md:w-20" />
+  <span class="font-titre flex min-w-0 flex-1 flex-col gap-0.5 self-center text-base leading-tight">
+    <strong class="text-[1.15rem] font-extrabold tracking-tight"><Nom texte={nom} /></strong>
+    <span><span class="sr-only">, </span>{typo(fonction ?? candidat.parti)}</span>
+    {fonction && <span class="flex pt-1"><Camp candidat={candidat} /></span>}
+    <slot />
+  </span>
+</span>

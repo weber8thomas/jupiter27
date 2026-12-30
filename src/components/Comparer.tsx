@@ -257,7 +257,7 @@ export default function Comparer({ candidats, themes, depart }: Props) {
                 {[...groupes, [VIDE, vides] as const, [ATTENTE, attente] as const].filter(([, qui]) => qui.length).map(([titre, qui]) => (
                   <section key={titre} className="border-filet flex flex-wrap items-center gap-x-7 gap-y-3 border-t-2 py-5">
                     <h3 className={`font-titre min-w-0 flex-[1_1_12rem] text-[1.35rem] leading-tight font-bold ${qui === vides || qui === attente ? 'text-encre-douce' : ''}`}>{typo(titre)}</h3>
-                    <ul className="flex flex-[3_1_18rem] flex-wrap gap-2">
+                    <ul className="grid flex-[3_1_18rem] grid-cols-[repeat(auto-fill,minmax(min(100%,8.3rem),1fr))] gap-2 md:flex md:flex-wrap">
                       {qui.map((c) => (
                         <li key={c.id} className="max-w-full min-w-0">
                           <a href={lien(`candidats/${c.id}`)} className="pastille hover:border-bleu">

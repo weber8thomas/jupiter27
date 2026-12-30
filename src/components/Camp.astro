@@ -1,0 +1,11 @@
+---
+import type { FicheCandidat } from '../lib/contenu';
+
+/** Dit de quel candidat une figure est proche. Le nom seul : jamais le visage du candidat à côté des mots d'un autre. */
+interface Props {
+  candidat: FicheCandidat;
+}
+const { candidat: c } = Astro.props;
+---
+
+<span class="font-titre border-bleu text-bleu inline-flex max-w-full rounded-full border-[1.5px] px-2.5 py-0.5 text-[0.9rem] leading-tight font-bold">Camp {c.nom}</span>

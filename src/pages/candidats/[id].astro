@@ -4,6 +4,7 @@ import Echiquier from '../../components/Echiquier.astro';
 import Bilan from '../../components/Bilan.astro';
 import Nom from '../../components/Nom.astro';
 import Phrases from '../../components/Phrases.astro';
+import Visage from '../../components/Visage.astro';
 import Portrait from '../../components/Portrait.astro';
 import Programme from '../../components/Programme.astro';
 import Source from '../../components/Source.astro';
@@ -12,6 +13,7 @@ import { casePubliee, type FicheCandidat, lireCandidats, lirePositions, lireThem
 import { bilan, separer } from '../../lib/bilan';
 import { NOMS_CHAMBRES, NOMS_STATUTS, NOMS_VOTES } from '../../lib/libelles';
 import type { LISTES_FICHE } from '../../lib/schemas';
+import { lireSuivis } from '../../lib/suivis';
 import { dateLongue, typo } from '../../lib/texte';
 
 export async function getStaticPaths() {
@@ -35,12 +37,14 @@ const programme = themes.map((theme) => ({
 const remplis = programme.flatMap((t) => t.points).filter((p) => p.reponse).length;
 const total = themes.length * 6;
 const attendues = programme.flatMap((t) => t.points).filter((p) => !p.relue).length;
+const figures = (lireSuivis()[c.id] ?? []).filter((s) => !s.fin);
 const incomplet = (liste: (typeof LISTES_FICHE)[number]) => c.incomplet.includes(liste);
 const ATTENTE = 'Cette rubrique est incomplète : une information reste à vérifier.';
 const RIEN_TROUVE = 'Nous n’avons rien trouvé à afficher ici avec des sources assez solides.';
 
 const RUBRIQUES = [
   ['programme', 'Programme'],
+  ...(figures.length ? ([['camp', 'Son camp']] as const) : []),
   ['parcours', 'Parcours et partis'],
   ['decisions', 'Décisions au pouvoir'],
   ['votes', 'Votes clés'],
@@ -80,7 +84,7 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
       <p class="font-titre text-lg leading-tight font-bold md:text-xl">{typo(c.parti)}</p>
       {c.resume && <p class="max-w-[56ch] leading-normal md:text-xl">{typo(c.resume)}</p>}
       <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-        <a href={`/programmes/${c.id}`} class="bouton bouton-plein">Son programme en bref</a>
+        <a href={`/programmes/${c.id}`} class="bouton bouton-plein max-md:w-full">Son programme en bref</a>
         <BoutonCarnet id={c.id} nom={c.nom} />
         {c.programme && <a href={c.programme} class="px-2 py-2.5">Son programme complet</a>}
         {c.site && <a href={c.site} class="px-2 py-2.5">Son site</a>}
@@ -134,6 +138,30 @@ const H2 = 'font-titre text-[clamp(min(2rem,8.5vw),5vw,2.9rem)] leading-none fon
         </p>
         <Programme candidat={c} />
       </section>
+
+      {
+        figures.length > 0 && (
+          <section id="camp" class="flex flex-col gap-4">
+            <h2 class={H2}>Son camp</h2>
+            <p>Les figures dont nous vérifions aussi les phrases : son équipe, son parti ({typo(c.parti)}) ou un allié. <a href="/methode">Comment nous les choisissons</a></p>
+            <ul class="grid gap-3 sm:grid-cols-2">
+              {figures.map((s) => {
+                const n = camp.filter((v) => v.auteur === s.nom).length;
+                return (
+                  <li class="border-filet bg-carte flex min-w-0 items-end gap-3 overflow-hidden rounded-2xl border-2 pt-2 pr-3 pl-2.5">
+                    <Visage candidat={c} nom={s.nom} fonction={s.fonction} class="w-[4.6rem] flex-none" />
+                    <span class="font-titre flex min-w-0 flex-1 flex-col gap-0.5 self-center pb-2 text-base leading-tight">
+                      <strong class="text-[1.15rem] font-extrabold tracking-tight"><Nom texte={s.nom} /></strong>
+                      <span>{typo(s.fonction)}</span>
+                      <span class="flex flex-wrap gap-x-4"><a href={s.source} class="py-1.5" aria-label={`Source : ${s.nom}, ${s.fonction}`}>Source</a>{n > 0 && <a href="#verifications" class="py-1.5">{n} phrase{n > 1 && 's'} vérifiée{n > 1 && 's'}</a>}</span>
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )
+      }
 
       {
         listes.map(([id, faits]) => (

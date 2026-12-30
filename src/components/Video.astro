@@ -1,10 +1,13 @@
 ---
 import type { FicheCandidat } from '../lib/contenu';
 import { versSite } from '../lib/liens';
-import Portrait from './Portrait.astro';
+import Visage from './Visage.astro';
 
 interface Props {
   candidat: FicheCandidat | undefined;
+  /** Qui parle, et sa fonction s'il n'est pas le candidat. */
+  nom: string;
+  fonction?: string | undefined;
   titre: string;
   url: string;
   media?: string | undefined;
@@ -12,7 +15,7 @@ interface Props {
   /** Moment du propos, en secondes. */
   debut?: number | undefined;
 }
-const { candidat, titre, url, media, video, debut = 0 } = Astro.props;
+const { candidat, nom, fonction, titre, url, media, video, debut = 0 } = Astro.props;
 const lit = video?.integrable;
 const adresse = video ? `https://www.youtube.com/watch?v=${video.id}${debut ? `&t=${debut}s` : ''}` : url;
 const minutage = `${Math.floor(debut / 60)} min ${String(debut % 60).padStart(2, '0')}`;
@@ -20,11 +23,11 @@ const minutage = `${Math.floor(debut / 60)} min ${String(debut % 60).padStart(2,
 
 <div class="flex flex-col gap-2">
   <a href={adresse} data-video={lit ? video!.id : undefined} data-debut={debut} data-titre={titre} class="border-bleu bg-carte text-encre appui group flex flex-col overflow-hidden rounded-2xl border-2 no-underline">
-    <span class="trame-ciel flex aspect-video items-end justify-between gap-4 overflow-hidden pr-4">
+    <span class:list={[!video && 'max-md:hidden', 'trame-ciel flex aspect-video items-end justify-between gap-4 overflow-hidden pr-4']}>
       <svg viewBox="0 0 64 64" class="size-20 flex-none" aria-hidden="true"><rect width="64" height="64" class="fill-bleu group-hover:fill-encre" /><path d={video ? 'M24 18 46 32 24 46Z' : 'M18 19h28v5H18zM18 29.5h28v5H18zM18 40h17v5H18z'} class="fill-carte" /></svg>
-      {candidat && <Portrait candidat={candidat} class="h-[92%]" />}
+      {candidat && <Visage candidat={candidat} nom={nom} fonction={fonction} class="h-[92%]" />}
     </span>
-    <span class="border-bleu font-titre border-t-2 px-4 py-3 leading-tight font-bold">{lit ? 'Lire la vidéo' : video ? 'Voir la vidéo sur YouTube' : media ? 'Ouvrir l’interview' : 'Ouvrir la page d’origine'}{debut ? ` à ${minutage}` : ''}</span>
+    <span class:list={['border-bleu font-titre px-4 py-3 leading-tight font-bold md:border-t-2', video && 'border-t-2']}>{lit ? 'Lire la vidéo' : video ? 'Voir la vidéo sur YouTube' : media ? 'Ouvrir l’interview' : 'Ouvrir la page d’origine'}{debut ? ` à ${minutage}` : ''}</span>
   </a>
   {lit && <p class="text-encre-douce text-base">Rien n’est envoyé à YouTube avant votre clic. <a href={url}>{media ? versSite(url, media) : 'Page du média'}</a></p>}
 </div>

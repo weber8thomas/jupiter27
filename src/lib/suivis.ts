@@ -9,6 +9,8 @@ const schemaSuivi = z.strictObject({
   fonction: z.string().trim().min(3).max(80),
   source: z.url({ protocol: /^https$/ }),
   controleLe: z.iso.date(),
+  /** La photo libre dont le portrait est tiré. Sans elle, un buste sans visage. */
+  portrait: z.strictObject({ auteurPhoto: z.string().trim().min(2).max(120), licence: z.string().trim().min(2).max(60), urlPhoto: z.url({ protocol: /^https$/ }) }).optional(),
   /** La personne a quitté sa fonction : ses anciennes phrases restent, on n'en ajoute plus. */
   fin: z.iso.date().optional(),
 });
@@ -20,6 +22,14 @@ export function lireSuivis(racine = process.env['CONTENU'] ?? 'src/content'): Su
   const chemin = join(racine, 'suivis.yaml');
   return existsSync(chemin) ? schemaSuivis.parse(parse(readFileSync(chemin, 'utf8'))) : {};
 }
+
+/** Le nom du fichier de portrait d'une figure suivie : « Étienne Blanc » donne `etienne-blanc`. */
+export const identifiant = (nom: string) =>
+  nom
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-');
 
 /** Le nom à écrire sous une phrase : « Prénom Nom », ou « Prénom Nom, sa fonction » pour quelqu'un d'autre que le candidat. */
 export const signature = (nom: string, fonction?: string) => (fonction ? `${nom}, ${fonction}` : nom);

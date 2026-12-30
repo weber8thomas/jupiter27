@@ -1,11 +1,12 @@
 ---
 import Extrait from '../../components/Extrait.astro';
-import Nom from '../../components/Nom.astro';
+import Personne from '../../components/Personne.astro';
 import Partager from '../../components/Partager.astro';
 import Video from '../../components/Video.astro';
 import Page from '../../layouts/Page.astro';
 import { type FicheInterview, lireCandidats, lireInterviews, lireThemes, lireVerifications } from '../../lib/contenu';
 import { versSite } from '../../lib/liens';
+
 import { dateLongue, de, typo } from '../../lib/texte';
 
 export async function getStaticPaths() {
@@ -27,16 +28,21 @@ const autres = verifications.filter((v) => v.interview === i.id && !cites.has(v.
 <Page titre={`${i.invite}, ${i.media}, ${dateLongue(i.date)}`} description={`Extraits annotés de l’interview de ${i.invite} : ${ou}, ${dateLongue(i.date)}.`}>
   <section class="flex flex-wrap items-start gap-x-14 gap-y-5">
     <div class="flex min-w-0 flex-[999_1_28rem] flex-col items-start gap-4">
-      <h1 class="font-titre w-full text-[2.9rem] leading-none font-extrabold tracking-tight lg:text-[4rem]"><Nom texte={i.invite} /></h1>
-      {i.fonction && <p class="font-titre text-xl leading-tight font-bold">{typo(i.fonction)}</p>}
-      <p class="font-titre text-xl leading-tight font-bold">{typo(ou)}</p>
-      <p class="text-encre-douce">{dateLongue(i.date)}</p>
+      {
+        candidat && (
+          <a href={`/candidats/${candidat.id}`} class="text-encre hover:text-encre border-filet w-full max-w-xl border-b-2 no-underline">
+            <Personne candidat={candidat} nom={i.invite} fonction={i.fonction} /><span class="sr-only">Fiche {de(candidat.prenom)} {candidat.nom}</span>
+          </a>
+        )
+      }
+      <h1 class="font-titre text-[clamp(min(1.9rem,8vw),4vw,3.2rem)] leading-[1.02] font-extrabold tracking-tight text-balance"><span class="sr-only">{i.invite}, </span>{typo(ou)}</h1>
+      <p class="text-encre-douce -mt-2">{dateLongue(i.date)}</p>
       <p>Extraits choisis et annotés par des IA. Touchez les mots surlignés pour lire la note.</p>
-      <p class="flex flex-wrap gap-x-6"><a href={i.url} class="py-1 font-semibold">L’interview complète : {versSite(i.url, i.media).toLowerCase().startsWith('compte') ? 'compte rendu' : i.media}</a>{candidat && <a href={`/candidats/${candidat.id}`} class="py-1">Fiche {de(candidat.prenom)} {candidat.nom}</a>}</p>
+      <p class="flex flex-wrap gap-x-6"><a href={i.url} class="py-1 font-semibold">L’interview complète : {versSite(i.url, i.media).toLowerCase().startsWith('compte') ? 'compte rendu' : i.media}</a></p>
       <Partager texte="Partager" />
     </div>
-    <div class="min-w-0 flex-[1_1_20rem]">
-      <Video candidat={i.fonction ? undefined : candidat} titre={typo(ou)} url={i.url} video={i.video} media={i.media} />
+    <div class:list={['min-w-0 flex-[1_1_20rem]', !i.video && 'max-md:hidden']}>
+      <Video candidat={candidat} nom={i.invite} fonction={i.fonction} titre={typo(ou)} url={i.url} video={i.video} media={i.media} />
     </div>
   </section>
   {

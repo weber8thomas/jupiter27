@@ -1,13 +1,18 @@
 ---
 import Page from '../layouts/Page.astro';
 import { lireCandidats } from '../lib/contenu';
+import { figures } from '../lib/portraits';
 import { NOM } from '../lib/site';
 
-const portraits = (await lireCandidats()).filter((c) => c.portrait);
+const portraits = [...(await lireCandidats()).flatMap((c) => (c.portrait ? [{ nom: `${c.prenom} ${c.nom}`, photo: c.portrait }] : [])), ...figures.map((f) => ({ nom: f.nom, photo: f.portrait })).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'))];
 /** Le texte des licences courantes : les Creative Commons demandent d’en donner le lien. */
 const LICENCES: Record<string, string> = {
   'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/deed.fr',
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/deed.fr',
+  'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/deed.fr',
+  'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/deed.fr',
+  'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/deed.fr',
+  'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/deed.fr',
   CC0: 'https://creativecommons.org/publicdomain/zero/1.0/deed.fr',
 };
 const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none font-extrabold tracking-tight';
@@ -19,13 +24,13 @@ const H2 = 'font-titre text-[clamp(min(1.8rem,7.6vw),4vw,2.5rem)] leading-none f
     portraits.length > 0 && (
       <section class="rubrique">
         <h2 class={H2}>Portraits</h2>
-        <p class="max-w-[68ch]">Chaque portrait est une trame en deux couleurs, tirée d’une photo sous licence libre par un même programme pour tous. Aucun visage n’est redessiné. La photo est recadrée et son fond retiré.</p>
+        <p class="max-w-[68ch]">Chaque portrait est une trame en deux couleurs, tirée d’une photo sous licence libre par un même programme pour tous. Aucun visage n’est redessiné. La photo est recadrée et son fond retiré. Quand nous n’avons pas de photo libre d’une personne, un buste sans visage la remplace.</p>
         <ul>
-          {portraits.map((c) => (
+          {portraits.map(({ nom, photo }) => (
             <li class="border-filet flex flex-wrap justify-between gap-x-6 gap-y-1 border-b-2 py-3">
-              <strong>{c.prenom} {c.nom}</strong>
+              <strong>{nom}</strong>
               <span>
-                <a href={c.portrait!.urlPhoto}>{c.portrait!.auteurPhoto}</a>, {LICENCES[c.portrait!.licence] ? <a href={LICENCES[c.portrait!.licence]}>{c.portrait!.licence}</a> : c.portrait!.licence}
+                <a href={photo.urlPhoto}>{photo.auteurPhoto}</a>, {LICENCES[photo.licence] ? <a href={LICENCES[photo.licence]}>{photo.licence}</a> : photo.licence}
               </span>
             </li>
           ))}
