@@ -1,0 +1,50 @@
+date: 2026-12-30
+candidat: retailleau
+auteur: Pierre-Henri Dumont
+fonction: porte-parole de Bruno Retailleau
+interview: 2026-12-30-franceinfo-dumont
+sujet: Présidence du G7
+citation: La France est, jusqu'à demain, à la tête du G7.
+pageCitation: https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/frappes-americaines-a-cuba-si-on-voulait-agir-il-y-avait-des-moyens-d-agir-estime-pierre-henri-dumont-le-porte-parole-de-bruno-retailleau_8343806.html
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "La présidence du G7 change chaque année. Celle de la France a débuté le 1er janvier 2026 pour un an, selon l'Élysée : elle s'achève donc le 31 décembre 2026, lendemain de l'interview."
+resume: La France préside le G7 en 2026, et cette présidence s'achève à la fin de l'année. La phrase est dite le 30 décembre, veille du dernier jour. Les États-Unis prennent ensuite le relais.
+chiffres:
+  - valeur: "2026"
+    libelle: année de la présidence française du G7
+  - valeur: 1 an
+    libelle: durée de la présidence, assurée à tour de rôle par l'un des sept États
+explication: |-
+  La phrase est dite le 30 décembre 2026. « Jusqu'à demain » désigne donc le 31 décembre.
+
+  C'est exact. L'Élysée indique que la France assure la présidence du G7 en 2026. Cette présidence change chaque année : l'un des sept États l'exerce, fournit les moyens de travail du groupe et fixe ses orientations politiques.
+
+  En novembre 2026, La Libre, qui reprenait l'agence Belga, écrivait que la présidence française s'achève à la fin de l'année et que les États-Unis prennent le relais.
+
+  Pierre-Henri Dumont ajoute que la France aurait pu convoquer une réunion du G7 après les frappes américaines à Cuba. C'est un avis sur ce qu'il fallait faire. Nous ne le vérifions pas.
+sources:
+  - titre: Le mot du Président de la République
+    editeur: Élysée
+    url: https://www.elysee.fr/G7evian/2025/12/15/le-mot-du-president-de-la-republique
+    type: primaire
+    publieLe: 2025-12-15
+    consulteLe: 2026-12-30
+  - titre: Qu'est-ce que le G7 ?
+    editeur: Élysée
+    url: https://www.elysee.fr/G7evian/2026/02/24/quest-ce-que-le-g7
+    type: primaire
+    publieLe: 2025-12-13
+    consulteLe: 2026-12-30
+  - titre: Le G7 des Affaires étrangères rapatrié à Paris à quelques jours de l'événement
+    editeur: La Libre
+    url: https://www.lalibre.be/dernieres-depeches/2026/11/05/le-g7-des-affaires-etrangeres-rapatrie-a-paris-a-quelques-jours-de-levenement-NMRCPHO5CFE7BCXB2CKCBQBQ4Q/
+    type: presse
+    publieLe: 2026-11-05
+    consulteLe: 2026-12-30
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-30
