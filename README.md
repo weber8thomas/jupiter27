@@ -49,6 +49,7 @@ Un fichier YAML par élément, dans `src/content/` :
 | `verifications/<date>/<id>.yaml` | un propos vérifié |
 | `suivis.yaml` | les figures de chaque parti dont on vérifie aussi les propos |
 | `portraits/<id>.svg` et `.webp` | portrait en deux encres, crédité dans la fiche |
+| `portraits/<prenom-nom>.webp` | portrait d'une figure suivie, crédité dans `suivis.yaml` ; sans lui, un buste sans visage |
 
 Les règles sont dans `src/lib/schemas.ts`. Les principales :
 

@@ -1,3 +1,4 @@
+import { identifiant } from '../src/lib/suivis';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { compteARebours, ECHEANCES, enReserve, joursAvantVote } from '../src/lib/calendrier';
@@ -303,5 +304,12 @@ describe('ouverture du site', () => {
     expect(manques({ ouvert: true, adresse: 'https://exemple.fr', contact: 'mailto:a@exemple.fr' })).toEqual([]);
     expect(manques({ ouvert: true, adresse: 'https://exemple.fr/site', contact: 'mailto:a@exemple.fr' })).toEqual([]);
     expect(manques(EDITION)).toEqual([]);
+  });
+});
+
+describe('portraits des figures suivies', () => {
+  it('nomme le fichier d’après la personne', () => {
+    expect(identifiant('Étienne Blanc')).toBe('etienne-blanc');
+    expect(identifiant('François-Xavier Bellamy')).toBe('francois-xavier-bellamy');
   });
 });

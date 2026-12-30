@@ -9,13 +9,13 @@ import Programmes from '../components/Programmes.astro';
 import Silhouette from '../components/Silhouette.astro';
 import Source from '../components/Source.astro';
 import Titre from '../components/Titre.astro';
-import Visage from '../components/Visage.astro';
+import Personne from '../components/Personne.astro';
 import Verdict from '../components/Verdict.astro';
 import Page from '../layouts/Page.astro';
 import { faceAFace, questions, rang } from '../lib/accueil';
 import { compteARebours, ECHEANCES } from '../lib/calendrier';
 import { casePubliee, groupes, lireCandidats, lireInterviews, lirePositions, lireThemes, lireVerifications } from '../lib/contenu';
-import { BLOCS, NOMS_BLOCS, parts, position } from '../lib/echiquier';
+import { BLOCS } from '../lib/echiquier';
 import { FLECHE, ICONES_THEMES } from '../lib/icones';
 import { NOM } from '../lib/site';
 import { dateCourte, soude, typo } from '../lib/texte';
@@ -76,7 +76,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
                 {rangs.map(({ titre, qui, muet }) => (
                   <section data-groupe-reponse class="border-filet md:border-bleu flex min-w-0 flex-col gap-2.5 border-t-2 pt-2.5 md:min-w-28 md:[flex:var(--n)_1_calc(var(--n)*5.6rem)]" style={`--n:${qui.length}`}>
                     <h3 class:list={['font-titre text-[1.2rem] leading-tight font-bold md:min-h-[4.6em] md:text-[1.15rem]', muet && 'text-encre-douce']}>{typo(titre)}</h3>
-                    <ul class="flex flex-wrap gap-2 md:gap-x-0.5 md:gap-y-3">
+                    <ul class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,8.3rem),1fr))] gap-2 md:flex md:flex-wrap md:gap-x-0.5 md:gap-y-3">
                       {qui.map((c) => (
                         <li class="max-w-full min-w-0 md:w-[5.5rem]">
                           <button type="button" data-visage aria-expanded="false" aria-controls={`r-${theme.id}-${c.id}`} class="visage group">
@@ -126,7 +126,8 @@ const interviews = (await lireInterviews()).slice(0, 4);
   {
     candidats.length > 0 && (
       <section class="rubrique">
-        <Titre>Les programmes en bref</Titre>
+        <Titre suite={{ href: '/candidats', texte: 'Toutes les fiches' }}>Programmes en bref</Titre>
+        <p class="text-encre-douce -mt-2 text-base md:hidden">De gauche à droite, selon les blocs du ministère de l’Intérieur. <a href="/methode">Comment nous classons</a></p>
         <Programmes />
       </section>
     )
@@ -169,23 +170,11 @@ const interviews = (await lireInterviews()).slice(0, 4);
     )
   }
 
-  <section class="rubrique">
+  <section class:list={['rubrique', candidats.length > 0 && 'max-md:hidden']}>
     <Titre suite={candidats.length ? { href: '/candidats', texte: 'Toutes les fiches' } : undefined}>De gauche à droite</Titre>
     {
       candidats.length ? (
         <div>
-          <ul class="flex flex-col gap-4 md:hidden">
-            {BLOCS.map((bloc) => {
-              const { rouge } = parts(position(bloc));
-              const qui = candidats.filter((c) => c.echiquier.bloc === bloc);
-              return qui.length > 0 && (
-                <li class="arrive flex flex-col gap-2">
-                  <span class="font-titre flex items-center gap-2.5 font-bold"><span aria-hidden="true" class="h-1.5 w-8 rounded-full" style={`background:color-mix(in srgb, var(--color-rouge) ${rouge * 100}%, var(--color-bleu))`} />{NOMS_BLOCS[bloc]}</span>
-                  <span class="flex flex-wrap gap-2">{qui.map((c) => <a href={`/candidats/${c.id}`} class="pastille max-w-full"><Portrait candidat={c} />{c.nom}</a>)}</span>
-                </li>
-              );
-            })}
-          </ul>
           <div class="hidden md:block">
           <div class="grid grid-cols-5 items-end">
             {BLOCS.map((bloc) => (
@@ -234,14 +223,7 @@ const interviews = (await lireInterviews()).slice(0, 4);
                   </span>
                   <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
                   <span class="text-[1.2rem] leading-snug font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                  <span class="mt-auto flex items-end justify-between gap-3">
-                    <span class="font-titre min-w-0 flex-1 pb-4 text-base leading-tight">
-                      <strong class="block"><Nom texte={v.auteur} /></strong>
-                      {v.fonction && <span class="block">{typo(v.fonction)}</span>}
-                      {[v.media, dateCourte(v.dit)].filter(Boolean).join(', ')}
-                    </span>
-                    {c && <Visage candidat={c} fonction={v.fonction} class="w-20 flex-none" />}
-                  </span>
+                  {c && <Personne candidat={c} nom={v.auteur} fonction={v.fonction} class="border-filet mt-auto border-t pt-2.5"><span class="text-encre-douce pt-0.5 pb-2">{[v.media, dateCourte(v.dit)].filter(Boolean).join(', ')}</span></Personne>}
                 </a>
               </li>
             );
@@ -277,10 +259,10 @@ const interviews = (await lireInterviews()).slice(0, 4);
     themes.length > 0 && (
       <section class="rubrique">
         <Titre suite={{ href: '/themes', texte: 'Chercher une question' }}>Par thème</Titre>
-        <ul class="font-titre flex flex-wrap gap-2 md:grid md:grid-cols-3 lg:grid-cols-5">
+        <ul class="font-titre grid grid-cols-[repeat(auto-fill,minmax(min(100%,8.3rem),1fr))] gap-2 md:grid-cols-3 lg:grid-cols-5">
           {themes.map((t) => (
             <li>
-              <a href={`/themes/${t.id}`} class="border-bleu bg-carte hover:bg-bleu hover:text-carte appui flex h-full min-h-12 items-center gap-2 rounded-full border-2 px-3.5 py-1.5 max-md:whitespace-nowrap md:min-h-14 md:rounded-2xl md:px-3 text-[1.05rem] leading-tight font-bold no-underline">
+              <a href={`/themes/${t.id}`} class="border-bleu bg-carte hover:bg-bleu hover:text-carte appui flex h-full min-h-14 items-center gap-2 rounded-2xl border-2 px-3 py-1.5 text-base md:text-[1.05rem] leading-tight font-bold no-underline">
                 <Icone trace={ICONES_THEMES[t.id] ?? FLECHE} />{t.nom}
               </a>
             </li>

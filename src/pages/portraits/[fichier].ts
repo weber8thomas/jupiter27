@@ -2,11 +2,11 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { APIRoute } from 'astro';
 import { lireCandidats } from '../../lib/contenu';
-import { casePortrait, DOSSIER_PORTRAITS } from '../../lib/portraits';
+import { casePortrait, DOSSIER_PORTRAITS, figures } from '../../lib/portraits';
 
 export async function getStaticPaths() {
   const candidats = (await lireCandidats()).filter((c) => c.portrait && casePortrait(c.id));
-  return candidats.flatMap((c) => ['svg', 'webp'].map((ext) => ({ params: { fichier: `${c.id}.${ext}` } })));
+  return [...candidats.flatMap((c) => [`${c.id}.svg`, `${c.id}.webp`]), ...figures.map((f) => `${f.id}.webp`)].map((fichier) => ({ params: { fichier } }));
 }
 
 export const GET: APIRoute = ({ params }) => {

@@ -1,5 +1,6 @@
 ---
 import Extrait from '../../components/Extrait.astro';
+import Personne from '../../components/Personne.astro';
 import Partager from '../../components/Partager.astro';
 import Source from '../../components/Source.astro';
 import Verdict from '../../components/Verdict.astro';
@@ -20,7 +21,7 @@ const candidat = (await lireCandidats()).find((c) => c.id === v.candidat);
 const interview = v.interview ? (await lireInterviews()).find((i) => i.id === v.interview) : undefined;
 const toutes = await lireVerifications();
 const themes = await lireThemes();
-const contexte = interview ? `${v.qui}, ${interview.emission ? `${interview.emission}, ` : ''}${interview.media}, ${dateLongue(interview.date)}` : `${v.qui}, ${v.media}, ${dateLongue(v.dit)}`;
+const contexte = [interview?.emission, interview?.media ?? v.media, dateLongue(v.dit)].filter(Boolean).join(', ');
 const accord = v.secondAvis.verdict === v.verdict;
 const H2 = 'font-titre text-[clamp(min(1.9rem,8vw),4vw,2.6rem)] leading-none font-extrabold tracking-tight';
 ---
@@ -28,16 +29,22 @@ const H2 = 'font-titre text-[clamp(min(1.9rem,8vw),4vw,2.6rem)] leading-none fon
 <Page titre={`${v.sujet}, ${v.auteur} : ${NOMS_VERDICTS[v.verdict].toLowerCase()}`} description={v.resume}>
   <section class="flex flex-wrap items-start gap-x-14 gap-y-7">
     <div class="flex min-w-0 flex-[999_1_32rem] flex-col items-start gap-5">
-      <p class="text-[min(2.2rem,9vw)] md:text-[2.9rem]"><Verdict verdict={v.verdict} /></p>
+      {
+        candidat && (
+          <a href={`/candidats/${candidat.id}`} class="text-encre hover:text-encre border-filet w-full max-w-xl border-b-2 no-underline">
+            <Personne candidat={candidat} nom={v.auteur} fonction={v.fonction} /><span class="sr-only">Fiche {de(candidat.prenom)} {candidat.nom}</span>
+          </a>
+        )
+      }
+      <p class="text-[min(1.9rem,8vw)] md:text-[2.9rem]"><Verdict verdict={v.verdict} /></p>
       <p class="font-titre text-xl leading-tight font-bold">{typo(v.sujet)}</p>
       <h1 class="text-[clamp(min(1.55rem,6.6vw),4vw,3.1rem)] leading-[1.2] font-semibold text-balance">{typo(`« ${v.citation} »`)}</h1>
       <p class="text-encre-douce">{typo(contexte)}. <a href={v.pageCitation}>Où la phrase est citée</a></p>
       <p class="max-w-[62ch] text-[1.2rem] md:text-[1.35rem] leading-normal">{typo(v.resume)}</p>
-      {candidat && <p><a href={`/candidats/${candidat.id}`}>Fiche {de(candidat.prenom)} {candidat.nom}</a></p>}
       <Partager texte="Partager" />
     </div>
     <div class="min-w-0 flex-[1_1_20rem]">
-      <Video candidat={v.fonction ? undefined : candidat} titre={typo(interview?.emission ?? contexte)} url={interview?.url ?? v.pageCitation} video={interview?.video} media={interview?.media} debut={v.minutage} />
+      <Video candidat={candidat} nom={v.auteur} fonction={v.fonction} titre={typo(interview?.emission ?? contexte)} url={interview?.url ?? v.pageCitation} video={interview?.video} media={interview?.media} debut={v.minutage} />
     </div>
   </section>
 

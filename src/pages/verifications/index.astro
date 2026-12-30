@@ -1,5 +1,5 @@
 ---
-import Visage from '../../components/Visage.astro';
+import Personne from '../../components/Personne.astro';
 import Verdict from '../../components/Verdict.astro';
 import VuesVerifications from '../../components/VuesVerifications.astro';
 import Page from '../../layouts/Page.astro';
@@ -58,15 +58,14 @@ const CHAMP = 'champ';
           const c = candidats.find((x) => x.id === v.candidat);
           return (
             <li data-ligne data-verdict={v.verdict} data-candidat={v.candidat} class="arrive border-filet border-b-2 max-md:bg-carte max-md:mt-3 max-md:rounded-2xl max-md:border-2 max-md:px-4">
-              <a href={`/verifications/${v.id}`} class="group text-encre flex items-start gap-5 py-4 no-underline max-md:relative md:py-5">
-                {c && <Visage candidat={c} fonction={v.fonction} class="w-[min(4.6rem,19vw)] flex-none max-md:absolute max-md:top-3 max-md:right-0 md:w-28" />}
-                <span class="flex min-w-0 flex-col items-start gap-2.5 wrap-anywhere max-md:w-full">
-                  <span class="text-2xl">
+              <a href={`/verifications/${v.id}`} class="group text-encre flex flex-col gap-3 py-3.5 no-underline md:grid md:grid-cols-[17rem_1fr] md:gap-8 md:py-5">
+                {c && <Personne candidat={c} nom={v.auteur} fonction={v.fonction} class="max-md:border-filet max-md:-mx-4 max-md:-mt-3.5 max-md:border-b max-md:px-4 max-md:pt-2.5 md:!items-start"><span class="text-encre-douce pt-0.5">{dateLongue(v.dit)}</span></Personne>}
+                <span class="flex min-w-0 flex-col items-start gap-2 wrap-anywhere">
+                  <span class="text-[1.3rem] md:text-2xl">
                     <Verdict verdict={v.verdict} />
                   </span>
-                  <span class="font-titre text-base leading-tight font-bold max-md:flex max-md:min-h-9 max-md:items-end max-md:pr-[min(5.4rem,22vw)]">{typo(v.sujet)}</span>
-                  <span class="text-[clamp(1.3rem,3vw,1.7rem)] leading-tight font-semibold group-hover:underline">{typo(`« ${v.citation} »`)}</span>
-                  <span class="text-encre-douce text-base">{typo(v.qui)}, {dateLongue(v.dit)}</span>
+                  <span class="font-titre text-base leading-tight font-bold">{typo(v.sujet)}</span>
+                  <span class="text-[clamp(1.2rem,3vw,1.7rem)] leading-snug font-semibold group-hover:underline md:leading-tight">{typo(`« ${v.citation} »`)}</span>
                   <span class="leading-snug max-md:hidden">{typo(v.resume)}</span>
                 </span>
               </a>

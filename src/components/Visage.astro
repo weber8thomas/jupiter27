@@ -1,15 +1,26 @@
 ---
 import type { FicheCandidat } from '../lib/contenu';
+import { vignette } from '../lib/portraits';
 import Portrait from './Portrait.astro';
 import Silhouette from './Silhouette.astro';
 
-/** Le portrait du candidat, ou un buste sans visage quand la phrase est d'une autre personne de son camp. */
+/** Le portrait de la personne qui parle : le candidat, ou une figure de son camp. Sans photo libre, un buste sans visage. */
 interface Props {
   candidat: FicheCandidat;
+  nom: string;
   fonction?: string | undefined;
   class?: string;
 }
-const { candidat, fonction, class: classe } = Astro.props;
+const { candidat, nom, fonction, class: classe } = Astro.props;
+const fichier = fonction && vignette(candidat.id, nom);
 ---
 
-{fonction ? <Silhouette id={`p-${candidat.id}-${Math.random().toString(36).slice(2, 7)}`} bloc={candidat.echiquier.bloc} alt="" class={`aspect-12/13 ${classe ?? ''}`} /> : <Portrait candidat={candidat} class={classe} />}
+{
+  !fonction ? (
+    <Portrait candidat={candidat} class={classe} />
+  ) : fichier ? (
+    <img src={`/portraits/${fichier}.webp`} alt="" width="360" height="390" loading="lazy" decoding="async" class:list={['block aspect-12/13 object-contain object-bottom', classe]} />
+  ) : (
+    <Silhouette id={`p-${candidat.id}-${Math.random().toString(36).slice(2, 7)}`} bloc={candidat.echiquier.bloc} alt="" class={`aspect-12/13 ${classe ?? ''}`} />
+  )
+}

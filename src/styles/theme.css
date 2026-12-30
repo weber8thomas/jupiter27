@@ -255,7 +255,7 @@
   }
   /* Une personne à toucher : son portrait et son nom sur une ligne. */
   .pastille {
-    @apply font-titre border-filet bg-carte text-encre flex min-h-13 min-w-0 cursor-pointer items-center gap-1.5 overflow-hidden rounded-full border-2 pr-4 pl-1.5 text-[0.98rem] leading-none font-bold whitespace-nowrap no-underline;
+    @apply font-titre border-filet bg-carte text-encre flex min-h-13 min-w-0 cursor-pointer items-center gap-1.5 overflow-hidden rounded-full border-2 pr-2.5 pl-1.5 text-[min(0.92rem,3.75vw)] tracking-tight leading-none font-bold whitespace-nowrap no-underline;
   }
   .pastille img,
   .pastille svg {
@@ -279,7 +279,7 @@
   }
   @media (width < 48rem) {
     .visage {
-      @apply border-filet bg-carte text-encre aria-expanded:border-bleu aria-expanded:bg-bleu aria-expanded:text-carte flex min-h-13 max-w-full items-center gap-2 overflow-hidden rounded-full border-2 pr-4 pl-2 text-[0.98rem] leading-none whitespace-nowrap transition-[scale,background-color] active:scale-96;
+      @apply border-filet bg-carte text-encre aria-expanded:border-bleu aria-expanded:bg-bleu aria-expanded:text-carte flex min-h-13 w-full items-center gap-1.5 overflow-hidden rounded-full border-2 pr-2 pl-1.5 text-[min(0.92rem,3.75vw)] tracking-tight leading-none whitespace-nowrap transition-[scale,background-color] active:scale-96;
     }
     .visage-image {
       width: 2.6rem;
