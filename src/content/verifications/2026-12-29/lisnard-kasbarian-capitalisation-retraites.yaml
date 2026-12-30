@@ -1,0 +1,80 @@
+date: 2026-12-29
+candidat: lisnard
+auteur: Guillaume Kasbarian
+fonction: président du Parti de la liberté
+interview: 2026-12-29-rtl-kasbarian
+sujet: Retraite par capitalisation
+citation: À un moment où personne ne voulait entendre parler de la capitalisation, c'était le seul à dire 'On ne peut pas continuer avec un système 100% répartition qui est déficitaire', qui est la première dépense publique de l'État
+pageCitation: https://www.rtl.fr/actu/politique/trois-etages-de-retraites-l-ancien-ministre-macroniste-guillaume-kasbarian-soutien-de-david-lisnard-defend-sur-rtl-leur-projet-de-reforme-pour-2027-7900711431
+verdict: trompeur
+secondAvis:
+  verdict: trompeur
+  remarque: "Le déficit de 2025 est confirmé, et les retraites pèsent près d'un quart des dépenses publiques. Mais David Lisnard n'était pas le seul : François Fillon en 2017 et des sénateurs LR en 2023 défendaient une part de capitalisation. Guillaume Kasbarian ne précise pas la période dont il parle. La dépense est surtout celle de la Sécurité sociale, pas de l'État seul."
+resume: "Le déficit est exact, et les retraites pèsent 24,3 % des dépenses publiques. Mais David Lisnard n'était pas le seul : François Fillon proposait une part de capitalisation en 2017, et le Sénat a voté en 2023 un amendement de la droite demandant un rapport sur le sujet."
+chiffres:
+  - valeur: "2017"
+    libelle: année où François Fillon, candidat à la présidentielle, propose de compléter la répartition par une part de capitalisation
+  - valeur: 163 voix
+    libelle: contre 126, au Sénat en mars 2023, pour demander un rapport sur un régime obligatoire par capitalisation
+  - valeur: 0,2 % du PIB
+    libelle: de déficit du système de retraite en 2025, hors produits et charges financiers
+  - valeur: 422 milliards
+    libelle: d'euros de dépenses de retraite en 2025, soit 24,3 % de l'ensemble des dépenses publiques
+explication: |-
+  La phrase parle de David Lisnard. Elle dit trois choses : il était le seul à défendre la capitalisation, le système est en déficit, et les retraites sont la première dépense publique.
+
+  « Le seul » : d'autres responsables de droite ont défendu cette idée. En avril 2017, Public Sénat écrivait que François Fillon voulait compléter la répartition par une part de capitalisation. En mars 2023, le Sénat a adopté un amendement de Jean-François Husson et Bruno Retailleau, entre autres signataires. Il demandait un rapport sur un régime obligatoire par capitalisation. Guillaume Kasbarian ne dit pas de quelle période il parle.
+
+  Le déficit : c'est exact. Le Comité de suivi des retraites, qui reprend les chiffres du Conseil d'orientation des retraites, compte 0,2 % du PIB de déficit en 2025, hors produits et charges financiers. En les comptant, le déficit est de 0,04 %. Selon ces projections, il resterait à 0,2 % en 2030, puis atteindrait 2,4 % en 2070.
+
+  La première dépense : les retraites ont coûté 422 milliards d'euros en 2025. Dans son étude, l'Insee les range dans la protection sociale, premier poste avec 715 milliards. Le poste suivant, la santé, est à 268 milliards : selon notre comparaison, les retraites seules le dépassent. Ces montants portent sur toutes les administrations publiques, dont la Sécurité sociale, pas sur le seul État.
+
+  Nous n'avons pas pu établir quand David Lisnard a défendu la capitalisation pour la première fois. Il plaidait déjà pour une capitalisation obligatoire en novembre 2024, sur France 2.
+sources:
+  - titre: Quelle retraite demain ? Tout dépend du futur président
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/quelle-retraite-demain-tout-depend-du-futur-president-58710
+    type: presse
+    publieLe: 2017-04-13
+    consulteLe: 2026-12-30
+  - titre: Compte rendu intégral de la séance du 5 mars 2023, amendement n° 1968 rectifié quater
+    editeur: Sénat
+    url: https://www.senat.fr/seances/s202303/s20230305/s20230305001.html
+    type: primaire
+    publieLe: 2023-03-05
+    consulteLe: 2026-12-30
+  - titre: "Retraites : le Sénat vote un amendement pour lancer la réflexion sur la capitalisation"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/retraites-le-senat-vote-un-amendement-pour-lancer-la-reflexion-sur-la
+    type: presse
+    publieLe: 2023-03-05
+    consulteLe: 2026-12-30
+  - titre: Scrutin n° 163, séance du 5 mars 2023
+    editeur: Sénat
+    url: https://www.senat.fr/scrutin-public/2022/scr2022-163.html
+    type: primaire
+    publieLe: 2023-03-05
+    consulteLe: 2026-12-30
+  - titre: "Système des retraites : « On est en train de planter toutes les générations qui arrivent », estime David Lisnard, président de l'Association des maires de France"
+    editeur: franceinfo
+    url: https://www.franceinfo.fr/politique/systeme-des-retraites-on-est-en-train-de-planter-toutes-les-generations-qui-arrivent-estime-david-lisnard-maire-de-cannes_6894434.html
+    type: presse
+    publieLe: 2024-11-13
+    consulteLe: 2026-12-30
+  - titre: Avis 2026
+    editeur: Comité de suivi des retraites
+    url: https://www.vie-publique.fr/files/rapport/pdf/304047.pdf
+    type: primaire
+    publieLe: 2026-07-09
+    consulteLe: 2026-12-30
+  - titre: "Usage de l'argent public : les dépenses publiques par fonction en 2025"
+    editeur: Insee
+    url: https://www.insee.fr/fr/statistiques/9164148
+    type: primaire
+    publieLe: 2026-12-02
+    consulteLe: 2026-12-30
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-30

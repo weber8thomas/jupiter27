@@ -108,6 +108,10 @@ lisnard:
   fonction: secrétaire générale de Nouvelle Énergie
   source: https://www.sudradio.fr/politique/presidentielle-qui-sont-les-piliers-engages-aux-cotes-de-david-lisnard
   controleLe: '2026-12-28'
+- nom: Guillaume Kasbarian
+  fonction: président du Parti de la liberté
+  source: https://france3-regions.franceinfo.fr/centre-val-de-loire/eure-et-loir/presidentielle-2027-guillaume-kasbarian-depute-d-eure-et-loir-annonce-soutenir-david-lisnard-3461672.html
+  controleLe: '2026-12-30'
 melenchon:
 - nom: Manuel Bompard
   fonction: coordinateur de LFI et directeur de campagne
