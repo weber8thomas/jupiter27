@@ -1,0 +1,19 @@
+media: franceinfo
+emission: L'invité politique
+date: 2026-12-30
+invite: Pierre-Henri Dumont
+candidat: retailleau
+fonction: porte-parole de Bruno Retailleau
+url: https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/frappes-americaines-a-cuba-si-on-voulait-agir-il-y-avait-des-moyens-d-agir-estime-pierre-henri-dumont-le-porte-parole-de-bruno-retailleau_8343806.html
+extraits:
+  - sujet: Présidence du G7
+    passage: Et si on voulait agir, il y avait des moyens d'agir. La France est, jusqu'à demain, à la tête du G7. On aurait très bien pu convoquer une réunion du G7, réunir cette réunion.
+    page: https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/frappes-americaines-a-cuba-si-on-voulait-agir-il-y-avait-des-moyens-d-agir-estime-pierre-henri-dumont-le-porte-parole-de-bruno-retailleau_8343806.html
+    notes:
+      - mots: La France est, jusqu'à demain, à la tête du G7.
+        texte: "C'est exact : la présidence française du G7 couvre l'année 2026 et s'achève à la fin de l'année. Les États-Unis prennent ensuite le relais."
+        verification: 2026-12-30/retailleau-dumont-presidence-g7
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-30
