@@ -1,0 +1,29 @@
+media: RTL
+emission: L'invité RTL de 7h40
+date: 2026-12-29
+invite: Guillaume Kasbarian
+candidat: lisnard
+fonction: président du Parti de la liberté
+url: https://www.rtl.fr/programmes/l-invite-de-7h40/7900711419-il-y-a-une-ligne-rouge-pour-l-ancien-ministre-guillaume-kasbarian-l-alliance-europeenne-de-sarah-knafo-est-un-obstacle-pour-un-rapprochement-avec-david-lisnard-pour-2027
+extraits:
+  - sujet: Retraite par capitalisation
+    passage: À un moment où personne ne voulait entendre parler de la capitalisation, c'était le seul à dire 'On ne peut pas continuer avec un système 100% répartition qui est déficitaire', qui est la première dépense publique de l'État
+    page: https://www.rtl.fr/actu/politique/trois-etages-de-retraites-l-ancien-ministre-macroniste-guillaume-kasbarian-soutien-de-david-lisnard-defend-sur-rtl-leur-projet-de-reforme-pour-2027-7900711431
+    notes:
+      - mots: c'était le seul à dire 'On ne peut pas continuer avec un système 100% répartition
+        texte: "Trompeur : François Fillon proposait une part de capitalisation en 2017, et le Sénat a demandé en 2023 un rapport sur le sujet. Le déficit, lui, est exact : 0,2 % du PIB en 2025, hors produits et charges financiers."
+        verification: 2026-12-29/lisnard-kasbarian-capitalisation-retraites
+      - mots: la première dépense publique de l'État
+        texte: Les retraites représentent 24,3 % des dépenses de toutes les administrations publiques en 2025. Ce chiffre ne porte pas sur le seul État.
+        verification: 2026-12-29/lisnard-kasbarian-capitalisation-retraites
+  - sujet: Groupe européen de Sarah Knafo
+    passage: Il y a une ligne rouge, qui est celle de David Lisnard, qui est qu'aujourd'hui Sarah Knafo siège dans un groupe européen avec des députés de l'AfD […] qui sont tout sauf des libéraux
+    page: https://www.rtl.fr/actu/politique/il-y-a-une-ligne-rouge-l-ancien-minstre-guillaume-kasbarian-soutien-de-david-lisnard-estime-sur-rtl-que-l-alliance-europeenne-de-sarah-knafo-empeche-tout-rapprochement-pour-2027-7900711404
+    notes:
+      - mots: Sarah Knafo siège dans un groupe européen avec des députés de l'AfD
+        texte: "C'est exact : elle siège dans le groupe Europe des nations souveraines, où l'AfD compte 15 élus sur 29. « Tout sauf des libéraux » est un jugement, que nous ne vérifions pas."
+        verification: 2026-12-29/lisnard-kasbarian-groupe-europeen-knafo
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-30

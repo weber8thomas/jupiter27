@@ -1,0 +1,48 @@
+date: 2026-12-29
+candidat: lisnard
+auteur: Guillaume Kasbarian
+fonction: président du Parti de la liberté
+interview: 2026-12-29-rtl-kasbarian
+sujet: Groupe européen de Sarah Knafo
+citation: Il y a une ligne rouge, qui est celle de David Lisnard, qui est qu'aujourd'hui Sarah Knafo siège dans un groupe européen avec des députés de l'AfD […] qui sont tout sauf des libéraux
+pageCitation: https://www.rtl.fr/actu/politique/il-y-a-une-ligne-rouge-l-ancien-minstre-guillaume-kasbarian-soutien-de-david-lisnard-estime-sur-rtl-que-l-alliance-europeenne-de-sarah-knafo-empeche-tout-rapprochement-pour-2027-7900711404
+verdict: vrai
+secondAvis:
+  verdict: vrai
+  remarque: "Le fait est exact : l'AfD compte 15 des 29 élus du groupe, et Sarah Knafo en est vice-présidente. Dire de ces élus qu'ils sont « tout sauf des libéraux » est un jugement politique, que le verdict ne tranche pas."
+resume: Sarah Knafo siège bien avec les députés de l'AfD, dans le groupe Europe des nations souveraines. Notre verdict porte sur ce seul fait. Dire que ces députés sont « tout sauf des libéraux » est un jugement politique.
+chiffres:
+  - valeur: 15 sur 29
+    libelle: membres du groupe élus de l'AfD, sur la liste du Parlement européen au 30 décembre 2026 (notre décompte)
+  - valeur: 14 sur 25
+    libelle: membres du groupe élus de l'AfD à sa création, en juillet 2024
+explication: |-
+  La phrase contient un fait et un jugement. Le fait : Sarah Knafo siège dans le même groupe que des députés de l'AfD, un parti allemand.
+
+  C'est exact. Élue de Reconquête, elle a rejoint en juillet 2024 le groupe Europe des nations souveraines, formé autour de l'AfD. Il comptait alors 25 députés, dont 14 de l'AfD.
+
+  Elle y siège toujours. Le Parlement européen la présente comme vice-présidente du groupe. Sur sa liste, consultée le 30 décembre 2026, nous comptons 29 membres du groupe, dont 15 de l'AfD. Elle en est la seule élue française.
+
+  « Tout sauf des libéraux » est un jugement sur les idées de l'AfD. Il dépend du sens donné au mot « libéral ». Nous ne le vérifions pas.
+sources:
+  - titre: Députés au Parlement européen, liste complète
+    editeur: Parlement européen
+    url: https://www.europarl.europa.eu/meps/en/full-list/xml
+    type: primaire
+    consulteLe: 2026-12-30
+  - titre: Sarah Knafo, page de la députée
+    editeur: Parlement européen
+    url: https://www.europarl.europa.eu/meps/en/256924/SARAH_KNAFO/home
+    type: primaire
+    consulteLe: 2026-12-30
+  - titre: "Parlement européen : « Le parti d'Eric Zemmour va siéger avec les identitaires les plus radicaux, dont des néonazis », explique le politologue Erwan Lecoeur"
+    editeur: Public Sénat
+    url: https://www.publicsenat.fr/actualites/politique/parlement-europeen-le-parti-deric-zemmour-va-sieger-avec-les-identitaires-les-plus-radicaux-dont-des-neonazis-explique-le-politologue-erwan-lecoeur
+    type: presse
+    publieLe: 2024-07-11
+    consulteLe: 2026-12-30
+corrections: []
+statut: relu
+relecture:
+  par: agents IA
+  le: 2026-12-30
