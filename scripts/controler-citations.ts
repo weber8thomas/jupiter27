@@ -8,6 +8,7 @@
 import { execFileSync } from 'node:child_process';
 import { citationPresente } from '../src/lib/citations';
 import { lireDossier } from '../src/lib/lire-dossier';
+import { ouvrir } from '../src/lib/robots';
 import { schemaInterview, schemaPosition, schemaVerification } from '../src/lib/schemas';
 
 interface Citation {
@@ -35,8 +36,7 @@ const lire = (adresse: string) => {
   const url = adresse.split('#')[0]!;
   let page = cache.get(url);
   if (!page) {
-    page = fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'controle-citations/1.0' } }).then(async (r) => {
-      if (!r.ok) throw new Error(`page inaccessible (${r.status})`);
+    page = ouvrir(url, 'Claude-User/1.0').then(async (r) => {
       if (!r.headers.get('content-type')?.includes('pdf')) return r.text();
       return execFileSync('pdftotext', ['-', '-'], { input: Buffer.from(await r.arrayBuffer()), encoding: 'utf8', maxBuffer: 64e6 });
     });

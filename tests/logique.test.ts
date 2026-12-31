@@ -9,6 +9,7 @@ import { bilan } from '../src/lib/bilan';
 import { surligner } from '../src/lib/extraits';
 import { prefixer, relativiser, relativiserCss } from '../src/lib/exporter';
 import { versSite } from '../src/lib/liens';
+import { permis } from '../src/lib/robots';
 import { de, typo } from '../src/lib/texte';
 import { equilibre, ordreVerifications } from '../src/lib/equite';
 import { entreesPubliees, montrerBrouillons, publiable } from '../src/lib/publication';
@@ -311,5 +312,23 @@ describe('portraits des figures suivies', () => {
   it('nomme le fichier d’après la personne', () => {
     expect(identifiant('Étienne Blanc')).toBe('etienne-blanc');
     expect(identifiant('François-Xavier Bellamy')).toBe('francois-xavier-bellamy');
+  });
+});
+
+describe('règles des sites pour les robots', () => {
+  it('suit la règle générale quand le site ne nous nomme pas', () => {
+    const r = 'User-agent: *\nDisallow: /recherche*\nDisallow: /*.pdf$\n\nUser-agent: AutreRobot\nDisallow: /';
+    expect(permis(r, '/politique/')).toBe(true);
+    expect(permis(r, '/recherche?q=x')).toBe(false);
+    expect([permis(r, '/a.pdf'), permis(r, '/a.pdf?x')]).toEqual([false, true]);
+    expect(permis('', '/x')).toBe(true);
+  });
+  it('s’arrête dès qu’un de nos noms est refusé, même dans un groupe partagé', () => {
+    const r = 'User-agent: *\nAllow: /\n\nUser-agent: AutreRobot\nUser-agent: Claude-User # assistant\nDisallow: /\nAllow: /voyages';
+    expect([permis(r, '/politique'), permis(r, '/voyages/x')]).toEqual([false, true]);
+  });
+  it('n’ouvre pas les pages vidéo quand elles seules sont refusées', () => {
+    const r = 'User-agent: Claude-User\nDisallow: /*_VN-';
+    expect([permis(r, '/a_AV-1.html'), permis(r, '/a_VN-1.html')]).toEqual([true, false]);
   });
 });

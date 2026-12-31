@@ -14,7 +14,8 @@
     "test": "vitest run",
     "contenu": "tsx scripts/valider-contenu.ts",
     "valider": "tsx scripts/valider-brouillons.ts",
-    "citations": "tsx scripts/controler-citations.ts",
+    "citations": "NODE_USE_ENV_PROXY=1 tsx scripts/controler-citations.ts",
+    "titres": "NODE_USE_ENV_PROXY=1 tsx scripts/titres.ts",
     "e2e": "playwright test",
     "pages": "tsx scripts/pages.ts",
     "apercu": "PREVERSION=oui astro build && tsx scripts/exporter.ts"
